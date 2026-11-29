@@ -25,7 +25,7 @@ News week in review, vocabulary and question review of the week, then **the week
 
 ## Content rules
 - **Mechanisms, not math (Ehsan, 28 Nov):** explain how things connect (this goes up, that goes down, why); round-number examples with stated results; no spoken formulas or worked calculations.
-- **Only ask what was taught (Ehsan, 28 Nov):** every quiz and interview question must be answerable from this or earlier lessons; the critic checks this.
+- **Only ask what was taught (Ehsan, 28 and 29 Nov):** every quiz and interview question must be answerable from concepts FULLY taught (definition + mechanism + example) in this or earlier lessons, tracked in TAUGHT.md; a mention is not teaching. The critic checks this.
 - **Asset classes first**: each class is taught beginner to professional, then how it interacts with the others, then how to buy and sell it (where, which instruments, costs, liquidity, settlement, taxes) and what to consider before a transaction (use PRETRADE_CHECKLIST.md). Teach considerations, never "buy this now".
 - **Interview questions inside** every lesson day; collect them in INTERVIEW_BANK.md.
 - **Free tools only** (edge-tts, ffmpeg, GitHub Pages). No paid services.
