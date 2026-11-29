@@ -1,0 +1,97 @@
+Welcome back to your Daily Brief. This is episode twelve, on Sunday, the twenty-ninth of November. It is the last of today's four episodes. This one is the review. The markets were in episode nine. Today you learned three tools: returns, benchmarks and volatility. In this episode we join them together, then a longer quiz that mixes today with last week and with episode one, and one interview question that uses everything. A review is where separate ideas start to fit together, so use the pauses and answer out loud. Let's go.
+
+[pause 1.2]
+
+Part one. The links between today's three lessons.
+
+Think of judging an investment as answering three questions in a row. What did it earn? Compared to what? And how much risk did it take to get there? Episode nine answers the first, episode ten the second, episode eleven the third. A professional never answers only one of them.
+
+Start with what it earned. A return is the price change plus income, as a share of what you put in. So the first check is always: is this a total return, with dividends and coupons, or only the price? Then: before or after fees? And: per year, or over some other period? Each of these can move the number by a few points. Two funds can only be compared once all three are the same.
+
+Then the timing of money. The fund's own number, the time-weighted return, shows what the manager did with each euro. Your number, the money-weighted return, also includes when you added or took out money. If you add a lot of money just before a fall, your return ends below the fund's. So when a client is unhappy while the fund report looks fine, the gap between those two numbers often explains it.
+
+Now compared to what. A return means little alone. The benchmark is the yardstick, and the active return is the fund minus the benchmark. But here the first link appears. The benchmark must be measured the same way as the fund: total return against total return, in the same currency, over the same dates. A fund measured on total return against an index measured on price only will look better than it is, simply because dividends are counted on one side only.
+
+And the currency link. If you count in euros and own American shares, a stronger dollar lifts your return in euros, and a weaker dollar cuts it. Over the past year, the S and P 500 rose much more in euros than in dollars, because the dollar rose against the euro. A benchmark in the wrong currency turns that currency move into fake skill.
+
+Now how much risk. Here is the second link. Volatility, the standard deviation of returns, tells you how bumpy the ride was. A manager who beat the benchmark by taking much more risk, say by holding smaller or more volatile companies, may have just been lucky in a rising market. So a fair judge looks at the active return next to the risk taken. And tracking error, the standard deviation of the active returns, shows how far the manager strayed from the benchmark to get the result.
+
+The third link runs from volatility back to returns. Big swings eat into compound returns. If you lose half your money, the same percentage gain later does not bring you back; you end down a quarter. So of two funds with the same average yearly return, the more volatile one usually ends with less money. That is volatility drag. Risk is not only a feeling. It shows up in the final amount.
+
+And one link back to rates and present value, from episodes six and seven. Interest rates move too, and rate moves drive bond prices through the see-saw. When rates rise, existing bond prices fall, so a bond fund can have a negative return in a year of rising rates even with no defaults at all. Much of its volatility comes from those rate moves.
+
+Here is the whole chain in one breath. Measure the return honestly, compare it to the right benchmark in the right currency, then ask how much risk it took. That is how a professional reads any performance number.
+
+Now let's run the chain once on real data from my News Lab: the past year, Friday to Friday, with prices as of Friday, the twenty-seventh of November. Imagine you, in euros, held a fund that simply copies the S and P 500. What did it earn? The index price rose about six and a half percent in dollars. Dividends would add a little on top, because my data is price only. Compared to what? Your fair benchmark is the same index, measured in euros, with dividends counted, because the fund receives them too. Because the dollar rose against the euro, the index price alone rose about twelve and a half percent in euros. The fair benchmark, with dividends, sits a little above that. A copy fund should land very close to the benchmark, just below, by about its fee. So its active return is roughly minus the fee. That is the honest result of passive investing: the market's return, minus a small cost. And how much risk? The S and P 500 had a volatility of about fifteen percent over the year. Your euro position also carried the currency swings on top. This year the currency helped. In another year it can hurt just as much.
+
+Notice what the chain gave you. Not "twelve percent, great". Instead: market return in dollars, a currency gain on top, a small fee below the benchmark, and a normal amount of stock market risk. Every part has a cause you can name.
+
+Quick vocabulary sprint, today's words in one line each. Total return: price change plus income. Net return: after fees. Geometric mean: the steady yearly rate that gives what you really ended with. Time-weighted return: the manager's number, ignoring when money came and went. Money-weighted return: the investor's own number, including timing. Benchmark: the yardstick. Active return: fund minus benchmark. Survivorship bias: closed funds drop out of the group, so the group looks better than it was. Standard deviation: the typical distance from the average. Volatility: standard deviation per year. Fat tails: more extreme days than the bell curve predicts. Tracking error: how far a fund strays from its benchmark. Volatility drag: big swings shrink the compound return.
+
+[pause 1.2]
+
+Part two. Review quiz. Eight questions, mixing today, last week and episode one. Say each answer out loud in the pause.
+
+Question one, from today. A fund's price-only return was six percent, and it also paid income. Is the total return higher or lower than six percent?
+
+[pause 6]
+
+Higher. Total return adds the income to the price change.
+
+Question two, from today. A technology fund is measured against the broad S and P 500. In a week when technology shares lead the market, will the manager look better or worse than they really are?
+
+[pause 6]
+
+Better. The wrong benchmark turns a market move into fake skill. The fair yardstick would be a technology index.
+
+Question three, from today. An asset with fifteen percent volatility, and another with fifty-seven. Which one has the wider range of normal yearly outcomes?
+
+[pause 6]
+
+The one with fifty-seven percent volatility. That was Brent oil in my data, for the year to the twenty-seventh of November. The S and P 500 had about fifteen.
+
+Question four, from last week, episode three. When interest rates go up, what happens to the price of existing bonds, and why?
+
+[pause 6]
+
+They go down. The see-saw. New bonds now pay more, so an old bond with a lower coupon is worth less to a buyer.
+
+Question five, from episode three. Which usually pays a higher rate: a very strong government, or a weaker company? Why?
+
+[pause 6]
+
+The weaker company. A higher rate is the price of higher risk, here the credit risk that the borrower does not pay you back.
+
+Question six, from episode four. What is the difference between a mutual fund and an E T F in how you buy and sell them?
+
+[pause 6]
+
+A mutual fund is priced once a day, after the markets close. An E T F trades on the stock exchange all day, like a share.
+
+Question seven, from episode two. A company closes down. Who gets paid first, its lenders or its shareholders? And what does that tell you about the risk of shares?
+
+[pause 6]
+
+The lenders. Shareholders are paid last, and that is one reason shares are riskier than bonds.
+
+And question eight, from episode one. What do we call the decision about how much money goes into stocks, bonds and other things?
+
+[pause 6]
+
+Asset allocation. And here is today's link: a blended benchmark, like a mix of a stock index and a bond index, is simply that allocation, held without any clever choices. Well done.
+
+[pause 1.2]
+
+Part three. Interview corner. This question ties today together. A client tells you their fund returned twelve percent last year. Was that good? What would you ask before answering? Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. I can't judge twelve percent on its own. First, I'd check the measure: is it total return or price only, and is it after fees? Second, is it the fund's time-weighted return, or the client's own money-weighted return, which depends on when they added money? Third, compared to what? I'd compare it with the right benchmark for that fund, in the same currency and on the same basis. If the benchmark made fifteen, twelve is weak. Fourth, how much risk did it take? If the fund was much more volatile than its benchmark, part of the return may just be extra risk, not skill. Only then would I say whether it was good. Notice the pattern: measure, benchmark, risk, then a verdict.
+
+[pause 1.2]
+
+One last link before we finish. Every one of today's tools works on numbers from the past. A return, a benchmark gap and a volatility are all facts about what already happened. They help you ask good questions. Past volatility is a rough guide to how bumpy the ride may be. But a past return, or a past win over the benchmark, is a poor guide to what comes next. Keep that in mind when you see any fund's track record.
+
+[pause 1.2]
+
+Tomorrow, Monday, in episode thirteen: distributions. Today you heard that real markets have fatter tails than the bell curve. Tomorrow you'll learn the normal curve, the lognormal, the binomial, and why fat tails matter so much for risk. Plus the markets. See you tomorrow. Educational, not financial advice.

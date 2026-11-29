@@ -1,0 +1,91 @@
+Welcome back to your Daily Brief. This is episode ten, on Sunday, the twenty-ninth of November. It is the second of today's four episodes. The markets were in episode nine, so straight to the lesson. Thirty-second recap of episode nine. A return is the price change plus any income, as a share of what you put in. A total return counts dividends, a price return does not. After a big loss, you need an even bigger gain to get back. Gross is before fees, net is after. And time-weighted return judges the fund manager, while money-weighted return measures what the investor actually earned. Today: benchmarks. Then an interview question and a quiz. Let's go.
+
+[pause 1.2]
+
+Part one. Today's lesson. Benchmarks.
+
+Imagine a friend tells you their fund made eight percent last year. Is that good? You cannot know yet. If similar investments made fifteen percent, eight is poor. If they lost money, eight is excellent. The question every professional asks is: compared to what?
+
+That "what" is the benchmark. A benchmark is the yardstick a manager is measured against, usually an index or a mix of indexes that matches what the manager is allowed to buy. From episode one: an index is a score that tracks a group of companies, like a team average. A benchmark is the index you choose as the fair comparison.
+
+The difference between the fund's return and the benchmark's return is called the active return, or excess return. Fund up eight percent, benchmark up ten. The active return is minus two points. The fund made money, but the manager did worse than a cheap index fund would have done. That is the whole point of a benchmark. It separates what the market gave you from what the manager added or lost.
+
+So the benchmark also defines what passive means. From episode four: a passive fund copies an index, an active fund tries to beat it. The benchmark is the index the passive option would give you. An active manager earns their higher fee only if they beat it after fees, over time.
+
+Now, what makes a good benchmark? The CFA curriculum lists a set of properties. Here are the ones that matter most, in plain words.
+
+One. Appropriate. It must match the manager's style and universe. A fund that buys small European companies should not be compared with the biggest American companies.
+
+Two. Specified in advance. Everyone agrees on it before the period starts, not after the results are in. Picking the yardstick afterwards is like drawing the target around wherever the arrow landed.
+
+Three. Investable. You could actually buy it instead, for example through an index fund or an E T F. Then the comparison is fair: this manager versus the cheap alternative.
+
+Four. Measurable and clear. Its return can be calculated often, from public data, and nobody argues about what is in it.
+
+And five. Owned. The manager accepts it as fair, so a bad result cannot be blamed on the yardstick.
+
+Let me show you why "appropriate" matters, with real data. These are closing prices as of Friday, the twenty-seventh of November. This week, from the Friday before to that Friday, the Nasdaq 100, full of technology companies, rose almost seven percent. The broader S and P 500 rose about five and a half. Now imagine a technology fund whose holdings simply matched the Nasdaq 100. Measured against the S and P 500, the manager looks like a star this week. But nothing clever happened. The fund just owned the index that went up more.
+
+Now look over the past year, Friday to Friday. The Nasdaq 100 rose about five percent, and the S and P 500 about six and a half. Same fund, same wrong yardstick, and now the manager looks weak. In both cases the right benchmark, the Nasdaq 100 itself, would say: no skill shown, the fund just did what its market did. A wrong benchmark turns market moves into fake skill or fake failure.
+
+These are price returns without dividends, so take them as a rough guide. But the lesson holds. The first job of a benchmark is to remove the effect of simply being in a market.
+
+Now the currency trap, which matters a lot for you as a European investor. Say you hold an American stock fund, and you count your money in euros. Over the past year, Friday to Friday, the S and P 500 rose about six and a half percent in dollars. But the euro fell against the dollar over the same year, so each dollar was worth more euros at the end. The mechanism is simple. When the dollar rises against the euro, everything priced in dollars is worth more euros. Measured in euros, the S and P 500 rose about twelve and a half percent, roughly double the dollar number. Same index, same year.
+
+So a European fund that holds American shares must use a benchmark in euros. Otherwise the currency move looks like the manager's skill, or hides it. And it works the other way too: in a year when the euro rises, the currency move cuts the euro value of American assets. The fund's report should say whether its benchmark is hedged, meaning the currency effect is removed, or unhedged.
+
+Next, the common types of benchmark.
+
+A broad market index, like the S and P 500 for big American companies, or the Euro Stoxx 50 for big eurozone companies. Simple and investable. One detail matters here. Most of these indexes are weighted by company size, meaning the market value of the company's shares that investors can trade. So the biggest companies move the index the most. A manager who holds the same companies in equal amounts will drift away from the index whenever the giants move differently from the rest. That is a choice, not skill or failure, and the benchmark should match it.
+
+A style index, for example an index of only small companies, when the manager has a clear style.
+
+A blended benchmark, a mix that matches a fund holding several kinds of assets, like stocks and bonds. A balanced fund might use sixty percent in a world stock index and forty percent in a bond index. This links straight back to asset allocation from episode one: the blend is the allocation you would hold if you did nothing clever.
+
+A peer group, meaning the middle fund of a group of similar funds. Popular in marketing, but weak. You don't know who is in the group until the end, you cannot invest in it, and funds that closed after bad results drop out of the group. That last problem is called survivorship bias, and it makes the group look better than it really was.
+
+An absolute benchmark, like cash plus four percent, used by some funds that are free to invest almost anywhere. Clear for the client, but it says little about whether the manager beat the markets they actually chose.
+
+And for pension funds and insurers, the liabilities themselves. From episode eight: a pension fund owes a long stream of payments, like an annuity. The real test is whether the assets keep up with the value of that stream. When rates fall, that stream is worth more today, so the assets must rise too, just to stand still.
+
+One more term you will hear: tracking error. It measures how far and how often a fund's returns wander from its benchmark. A passive fund should have a tiny tracking error. An active fund needs some, or it is just a copy charging a higher fee. You'll learn standard deviation in the next episode, and that is the tool tracking error is built on.
+
+What does a professional check before trusting a "beat the benchmark" claim? Was the benchmark set in advance? Does it match what the fund actually holds? Is it in the right currency, and total return, so dividends count on both sides? Are both numbers after fees? And over which period? A manager can look great from one start date and poor from another.
+
+There is also a quiet trick. If a manager holds riskier assets than the benchmark, for example smaller companies against a big-company index, they will often beat it in good years just by taking more risk. That is not skill. Later in the course, in the risk and return weeks, you will learn how to adjust for that.
+
+To sum up. A benchmark answers "compared to what?" Active return is how far the fund finished above or below its benchmark. A good benchmark is appropriate, set in advance, investable, measurable and accepted by the manager. A wrong one turns market or currency moves into fake skill. And peer groups suffer from survivorship bias.
+
+[pause 1.2]
+
+Part two. Interview corner. Here is a real interview question. What makes a good benchmark, and why does the choice matter? Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. A benchmark is the yardstick for judging a manager: it shows what the market gave, so the difference shows what the manager added. A good one is appropriate to the manager's style and universe, specified in advance, investable, measurable, and accepted by the manager. In practice it should also be in the investor's currency and on a total return basis. The choice matters because a wrong benchmark turns market moves into fake skill. For example, a technology fund measured against the S and P 500 looked brilliant this week only because the Nasdaq 100 beat the S and P 500. Notice the pattern: define it, list the properties, then show the danger with an example.
+
+[pause 1.2]
+
+Part three. Quiz. Four questions. Say each answer out loud in the pause.
+
+Question one. A fund returned eight percent. Its benchmark returned ten. Did the manager add value?
+
+[pause 6]
+
+No. The active return is minus two points, even though the fund made money. Question two. You count your money in euros and own American shares. The dollar rises against the euro. Does that make your return in euros higher or lower?
+
+[pause 6]
+
+Higher. Each dollar is worth more euros. Question three. Why is the middle fund of a peer group a weak benchmark? Give one reason.
+
+[pause 6]
+
+Any of these: you can't invest in it, you don't know who is in it in advance, and closed funds drop out, which is survivorship bias. And question four, a word from episode four. What do we call a fund that simply copies an index?
+
+[pause 6]
+
+A passive fund. Well done.
+
+[pause 1.2]
+
+Next, in episode eleven: risk in numbers. The average, the standard deviation, and volatility. What it really means when someone says an asset has twenty percent volatility, using a year of real prices from my data. See you in the next one. Educational, not financial advice.

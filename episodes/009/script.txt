@@ -1,0 +1,83 @@
+Good morning, and welcome to your Daily Brief. This is episode nine, on Sunday, the twenty-ninth of November. It is the first of today's four episodes. Thirty-second recap of episode eight. An annuity is the same payment again and again for a fixed time, like rent, a car loan or a mortgage. A perpetuity is the same payment forever. A higher discount rate makes both worth less today. And in a mortgage, the early payments are mostly interest, so the loan shrinks slowly at first. Today: returns. How to measure what an investment really earned, and why a fund and its investors can report two very different numbers for the same years. First the markets, then the lesson, an interview question and a quiz. Let's go.
+
+[pause 1]
+
+Part one. The markets. It is Sunday, so markets are closed, apart from crypto. My newest full set of closing prices is from Friday, the twenty-seventh. American markets were shut on Thursday for Thanksgiving, and Friday was a short session. So for American stocks, Friday's move covers two days, Wednesday to Friday.
+
+Let's look at the whole week, from the Friday before to this Friday. The S and P 500 closed at about seven thousand two hundred and ninety-seven. That is up about five and a half percent on the week. The Nasdaq 100, the technology-heavy index, rose almost seven percent on the week. In Europe, the German DAX rose about two and a half percent, to about twenty-five thousand four hundred and forty. The Euro Stoxx 50 rose about two and a half percent too.
+
+The ten year American government rate ended the week at about four point nine four percent, almost where it started. Gold rose about four percent on the week, to about three thousand six hundred and sixty-nine dollars an ounce. Brent oil fell about two percent, to about ninety-one dollars a barrel. One euro cost about one point one dollars. And Bitcoin, which trades every day, closed Saturday at about sixty thousand dollars, down about two percent that day.
+
+Here is what to notice. The start date changes the story. On the Friday before, the twentieth, the S and P 500 fell almost four percent. On Monday it rose almost five percent. My weekly number starts after that fall, at Friday's close, so it looks strong. Start the week one day earlier, before the fall, and the gain is much smaller, under two percent. That is today's lesson. And as always: price data tells me what happened, not why. I have no published source for the reasons, so I will not invent one.
+
+[pause 1.2]
+
+Part two. Today's lesson. Return types, and money-weighted versus time-weighted return.
+
+Start with the basic word. A return is what an investment earned, as a share of what you put in. It has two parts: the change in price, plus any income you received, like a dividend from a share or a coupon from a bond. Buy a share for one hundred euros. A year later it is worth one hundred and five, and it paid you two euros of dividends. Your return is about seven percent. Most of it came from the price, and a little from the income. Over one period like this, it is called the holding period return.
+
+Now the first trap: price return versus total return. The S and P 500 numbers you hear in my news segment are price-only. They ignore dividends. A total return index assumes every dividend is put back into the shares. So the total return is always at least as high as the price return. One exception in my data: the German DAX is itself a total return index, so it already counts dividends. Compare like with like. A bond fund compared on total return against a stock index on price return is an unfair fight.
+
+The second trap: losses and gains are not symmetric. If you lose half your money, you need to double it to get back to where you were, not gain half. Lose half, then gain half of what is left. You end down a quarter. A real example from my data: as of Saturday, Bitcoin is down about a third from a year earlier. To get back to that level, it would have to rise about half. Big swings eat into what you keep, even when the average looks fine.
+
+This leads to two kinds of average. Take that same example: down half, then up half. The simple average of those two years is zero. But you lost a quarter. The simple average, called the arithmetic mean, tells you about a typical single year. The compound average, called the geometric mean, tells you the steady yearly rate that would have produced what you actually ended with. The geometric mean is never higher than the arithmetic mean, and the more an investment swings, the bigger the gap. For a fund's long-run track record, the geometric one is the honest number.
+
+The third trap: stretching a short return into a yearly one. Returns are usually quoted per year, so you can compare them. That is called annualizing. Going from many years to one year is fine. Say an investment gained fifty percent over five years. Per year, that is about eight percent, a bit less than you might guess, because each year's gain builds on the last. But going from a short period up to a year can mislead. This week the S and P 500 rose about five and a half percent. Repeat that every week for a year, and one hundred dollars would become about seventeen hundred. Never annualize a few days or weeks of returns.
+
+The fourth: gross versus net. Gross return is before fees. Net return is after fees, which is what the investor actually keeps. From episode four, the expense ratio is the yearly fee. So a fund's net return is always below its gross return, by about the fee. And from episode six, your real return, after inflation, is lower again whenever prices are rising. Gross, net, real: three different numbers for the same year. A professional always says which one.
+
+Now the main idea of today. Money-weighted versus time-weighted return. They answer two different questions.
+
+Time-weighted return asks: how well did the fund manager do with each euro, regardless of when money came in or went out? It links the return of each period together and ignores the size of the flows. Money-weighted return asks: how did this particular investor do, given when they put money in and took it out? It gives more weight to the periods when more money was invested. Technically, it is the internal rate of return, the single discount rate that makes the value today of everything you put in equal the value today of everything you got out, plus what you still hold at the end. That links straight back to present value in episode seven.
+
+You put one thousand euros into a fund. In year one the fund rises twenty percent. At the start of year two, you add ten thousand euros more. In year two the fund falls ten percent.
+
+How did the fund do? Up twenty, then down ten. Over the whole period, that is about four percent a year. That is the time-weighted return, and it is positive.
+
+How did you do? Almost all your money was in the fund in the bad year. You put in eleven thousand euros in total and you end with about ten thousand and eighty. You lost money. Your money-weighted return is about minus eight percent a year.
+
+Same fund, same two years. One number is positive, the other negative. Neither is wrong. They measure different things.
+
+So which one judges the manager? Usually the time-weighted return, because a fund manager does not control when clients add or withdraw money. If investors pile in at the top and sell at the bottom, the investors' money-weighted return suffers, but that is not the manager's fault. That is why fund fact sheets and the global performance standards for asset managers, called GIPS, use time-weighted returns for most funds.
+
+When is money-weighted right? When the manager decides the timing of the cash. In private equity, the manager chooses when to call investors' money and when to pay it back. So those funds are judged on the internal rate of return, the money-weighted number. You will meet this again in the private markets weeks.
+
+And for you, as an investor, the money-weighted return is your real experience. If the two numbers differ a lot, the gap tells a story about timing: money came in before a fall, or left before a rise.
+
+What does a professional check before trusting any return number? Five questions. Price or total return? Gross or net of fees? In which currency? Over which period, and who picked the start and end dates? And time-weighted or money-weighted?
+
+To sum up. A return is price change plus income, as a share of what you put in. Losses need bigger gains to recover. The geometric mean is the honest long-run average. Don't stretch short returns into yearly ones. And time-weighted judges the manager, money-weighted measures the investor.
+
+[pause 1.2]
+
+Part three. Interview corner. Here is a real interview question. When do time-weighted and money-weighted returns differ, and which would you use to judge a fund manager? Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. Time-weighted return measures the fund's performance per euro, ignoring when money came in or out. Money-weighted return is the investor's internal rate of return, so it weights the periods when more money was invested. They differ when there are large flows at the wrong or the right time. For example, if clients add a lot of money just before a fall, the money-weighted return will be much lower than the time-weighted one. To judge a fund manager who does not control flows, I use time-weighted, which is also the GIPS standard for most funds. If the manager controls the timing, like in private equity, I use money-weighted. Notice the pattern: define both, say when they split, then say which to use and why.
+
+[pause 1.2]
+
+Part four. Quiz. Four questions. Say each answer out loud in the pause.
+
+Question one. A share's price rises five percent in a year, and it also pays a dividend. Is its total return higher or lower than five percent?
+
+[pause 6]
+
+Higher. Total return is price change plus income. Question two. An investment falls fifty percent, then rises fifty percent. Are you back where you started?
+
+[pause 6]
+
+No. You are down a quarter. After a loss, you need a bigger gain just to get back. Question three. Investors pour money into a fund just before it falls. Which will be lower, the time-weighted or the money-weighted return?
+
+[pause 6]
+
+The money-weighted return, because most of the money was there for the fall. And question four, a word from episode six. What do we call the return left after taking out inflation?
+
+[pause 6]
+
+The real return. Well done.
+
+[pause 1.2]
+
+Next, in episode ten: benchmarks. A return on its own means little until you ask, compared to what? How professionals choose the yardstick, and how a bad one can make an average manager look brilliant. See you in the next one. Educational, not financial advice.

@@ -11,3 +11,19 @@ Model answer: It depends on the discount rate, the return I could earn elsewhere
 ## Ep 8 (Annuities and perpetuities)
 **Q: How do you value a stream of cash flows that never ends, and what can go wrong?**
 Model answer: A constant perpetuity is worth payment / discount rate (50 a year at 5% = 1,000). If it grows steadily, next payment / (rate - growth): the Gordon growth model. Risk: as growth nears the discount rate the value explodes (4/(8%-3%) = 80, but 4/(8%-7%) = 400), so keep long-run growth below the economy's growth and show a sensitivity table. Pattern: formula, example, risk.
+
+## Ep 9 (Returns, TWR vs MWR)
+**Q: When do time-weighted and money-weighted returns differ, and which would you use to judge a fund manager?** (fund-manager curriculum, day 72)
+Model answer: TWR measures the fund per euro, ignoring the timing of flows; MWR is the investor's internal rate of return, so it weights periods with more money in. They split when big flows come at the wrong or right time (money in just before a fall: MWR well below TWR). Judge a manager who doesn't control flows on TWR (GIPS standard for most funds); where the manager controls timing (private equity), use MWR. Pattern: define both, when they split, which to use and why.
+
+## Ep 10 (Benchmarks)
+**Q: What makes a good benchmark, and why does the choice matter?**
+Model answer: It shows what the market gave, so the difference shows what the manager added. Good = appropriate to style and universe, specified in advance, investable, measurable, accepted by the manager; in the investor's currency, total return. A wrong one turns market moves into fake skill (tech fund vs S&P 500 in a week when tech led). Pattern: define, properties, danger with an example.
+
+## Ep 11 (Volatility)
+**Q: What does 20% volatility mean in practice?** (fund-manager curriculum, day 4)
+Model answer: Standard deviation of returns per year. About two-thirds of years within 20 points of the average, about 95% within 40. With a 7% average, -13% is a normal bad year, -30% rare but possible. Cautions: fat tails (extreme days more often than the bell curve), and volatility is not permanent loss. Pattern: define, translate into a range, give the limits.
+
+## Ep 12 (Review)
+**Q: A client's fund returned 12% last year. Was that good? What would you ask?**
+Model answer: Can't judge alone. (1) Measure: total or price return, after fees? (2) Fund's time-weighted or the client's money-weighted return? (3) Compared to the right benchmark, same currency and basis (benchmark 15% makes 12% weak). (4) Risk: more volatile than the benchmark means part of the return may be extra risk, not skill. Then a verdict. Pattern: measure, benchmark, risk, verdict.

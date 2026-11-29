@@ -51,3 +51,26 @@
 | 8 | Amortization (schedule) | Paying off a loan step by step; early payments are mostly interest |
 | 8 | Terminal value | Value of all years after a forecast, often a growing perpetuity |
 | 8 | Preferred share | A share that pays a fixed dividend, sometimes with no end date |
+| 9 | Return | What an investment earned as a share of what you put in: price change plus income |
+| 9 | Holding period return | The return over one period you held an investment |
+| 9 | Price return / total return | Price change only / price change plus reinvested dividends or coupons |
+| 9 | Arithmetic / geometric mean | Simple average of returns / the steady compound rate that gives what you really ended with |
+| 9 | Annualizing | Stating a return per year; never stretch a few days or weeks into a year |
+| 9 | Gross / net return | Before fees / after fees |
+| 9 | Time-weighted return | The manager's return per euro, ignoring when money came in or out (GIPS standard for most funds) |
+| 9 | Money-weighted return (IRR) | The investor's own return, weighting periods with more money in; used for private equity |
+| 10 | Benchmark | The yardstick a manager is judged against, usually an index or blend that matches the mandate |
+| 10 | Active (excess) return | Fund return minus benchmark return |
+| 10 | Valid benchmark | Appropriate, specified in advance, investable, measurable and clear, accepted by the manager |
+| 10 | Hedged / unhedged benchmark | Currency effect removed / currency effect included |
+| 10 | Blended benchmark | A mix of indexes matching a multi-asset fund (for example 60 stocks / 40 bonds) |
+| 10 | Peer group | The middle fund of similar funds; weak benchmark (not investable, not known in advance) |
+| 10 | Survivorship bias | Closed funds drop out of the data, so the group looks better than it was |
+| 10 | Market-cap weighting | Index weights by company size, so the biggest companies move it most |
+| 11 | Mean | The average |
+| 11 | Standard deviation | The typical distance of returns from their average |
+| 11 | Volatility (measured) | Standard deviation of returns, stated per year (S&P 500 about 15% in the year to 27 Nov 2026) |
+| 11 | Square root of time | Risk grows more slowly than time; daily volatility x about 16 = yearly |
+| 11 | Fat tails | More extreme days than the bell curve predicts |
+| 11 | Volatility drag | Big swings lower the compound return, even with the same average |
+| 11 | Tracking error | Standard deviation of a fund's active returns: how far it strays from its benchmark |

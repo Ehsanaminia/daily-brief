@@ -1,0 +1,75 @@
+Welcome back to your Daily Brief. This is episode eleven, on Sunday, the twenty-ninth of November. It is the third of today's four episodes. The markets were in episode nine, so straight to the lesson. Thirty-second recap of episode ten. A benchmark answers the question: compared to what? The fund's return minus the benchmark's return is the active return. A good benchmark fits the manager's style, is set in advance, and could be bought instead. And a wrong benchmark, or the wrong currency, can turn plain market moves into fake skill. Today: risk in numbers. The average, the standard deviation, and volatility. Then an interview question and a quiz. Let's go.
+
+[pause 1.2]
+
+Part one. Today's lesson. Mean, standard deviation and volatility.
+
+In episode four you learned the word volatility: how much and how fast a price swings up and down. Today you learn how professionals put a number on it, and what that number does and does not tell you.
+
+Start with the mean. The mean is simply the average. Take every daily return of the S and P 500 over the past year, Friday to Friday, add them up and divide by the number of days. From my data, the average day was a gain of about three hundredths of a percent. Tiny. Almost nothing.
+
+But the typical day did not feel like almost nothing. On a typical day the index moved about one percent, up or down. So the daily swings were about thirty times bigger than the daily average. Remember that. Over a day or a week, the noise is far louder than the trend. That is why one week's move, like the five and a half percent rise in the S and P 500 this week, tells you almost nothing about the long-run return.
+
+Now the standard deviation. It measures how far the returns usually sit from their average. If every day were exactly average, the standard deviation would be zero. The more the days scatter, some far above, some far below, the bigger it gets. Think of two commutes. Both take thirty minutes on average. One is always between twenty-eight and thirty-two minutes. The other is sometimes twenty and sometimes fifty. Same mean, very different standard deviation. And you know which one makes you late for an interview. The formula is in the notes. The idea is all you need here: a typical distance from the average.
+
+Volatility is simply the standard deviation of returns, usually stated per year. That makes assets comparable. Here is the past year from my data, Friday to Friday, measured on daily closing prices.
+
+The S and P 500: about fifteen percent a year. The Nasdaq 100, with its technology companies: about twenty-three. The German DAX and the Euro Stoxx 50: both about sixteen to seventeen. Gold: about twenty-nine. Brent oil: about fifty-seven. Bitcoin: about forty-four, counting every day of the week because it never closes. And the euro against the dollar: only about five and a half.
+
+Notice the order. Currencies of big economies move least. Broad stock indexes are in the middle. A narrower index, heavy in one sector, moves more. Gold, and above all oil, moved more than stocks this year. Volatility depends on the asset and on the period. Next year's numbers will differ, so these are as of the twenty-seventh of November.
+
+Now an important mechanism: how risk grows with time. If the S and P 500 swings about one percent a day, does it swing two hundred and fifty percent over a year of trading days? No. Up days and down days partly cancel. So volatility does not grow in a straight line with time. It grows more slowly, with the square root of time. Traders use a rule of thumb: a typical daily move of about one percent adds up to only about sixteen percent over a year. That matches what you just heard for the S and P 500. The same logic says: quadruple the time, and volatility only doubles.
+
+So what does a volatility number mean in practice? Let's use round numbers. Say a stock index has an average return of seven percent a year and a volatility of twenty percent. If returns follow the familiar bell-shaped curve, then about two-thirds of years land within twenty points of the average. So most years fall roughly between minus thirteen and plus twenty-seven percent. About ninety-five percent of years land within forty points of the average. So a year of minus thirty percent is rare, but it is not a shock. It is inside the range this volatility already implies.
+
+That is the professional way to read it. Volatility tells you the size of a normal bad year. Twenty percent volatility means you should expect a fall of more than ten percent in some years, and plan for it, rather than be surprised by it.
+
+Now the warnings, because the bell curve is a simplification. In real markets, extreme days come more often than the bell curve says. Here is a real example. On the thirtieth of January this year, gold fell almost eleven percent in a single day. Gold's typical daily move over the year was a bit under two percent. So that day was about six typical moves. Under a perfect bell curve, a day like that should almost never happen. Real prices have what are called fat tails: more very big days than the neat curve predicts. That is the next lesson in this block, distributions, so hold the thought.
+
+A second warning. Volatility counts big up days as risk, just like big down days. But investors mostly fear the downside. That is why later in the course you will meet measures that look only at losses.
+
+And a third, the strongest counter-view. Many famous investors argue that volatility is not risk at all. Warren Buffett has written that volatility is far from the same thing as risk. For a long-term investor who never has to sell, the real risk is a permanent loss of money, or not having enough when the money is needed. A share price swinging around what the business is really worth is not a loss unless you are forced to sell at the bottom. That is a fair point. Volatility is a useful measure, not the whole truth. For a pension fund that must pay next month, or a fund whose clients may leave after a bad year, the swings matter a lot.
+
+Here is how volatility links to what you learned this morning. In episode nine, you heard that big swings eat into what you keep: after a big fall, you need an even bigger rise just to get back. That gap between the simple average and the compound average grows with volatility. Two funds with the same simple average yearly return will usually not end with the same money. The more volatile one usually ends with less. That is called volatility drag.
+
+And in episode ten you heard about tracking error. Now you can define it properly: it is the standard deviation of the fund's active returns, the gaps between fund and benchmark. A small tracking error means the fund stays close to its benchmark. A large one means the manager is taking big bets away from it.
+
+Why does an asset manager care about all this every day? Because volatility is how you compare risk across very different assets, and how you size positions. Put the same amount of money in Brent oil and in the S and P 500, and the oil position swings almost four times as much. So many managers hold less of the more volatile asset, to balance the risk rather than the money. Volatility is also the raw material for measures you will meet soon, like the Sharpe ratio, which asks how much extra return, above a safe rate, you got for each unit of volatility, and value at risk.
+
+What does a professional check about any volatility number? Over which period was it measured, and was that period calm or wild? Daily, weekly or monthly returns? Is it stated per year? And does it hide fat tails or rare big losses?
+
+To sum up. The mean is the average return. The standard deviation is the typical distance from that average. Volatility is the standard deviation stated per year. It grows with the square root of time, not in a straight line. It describes normal swings well, but real markets have fatter tails. And for long-term investors, permanent loss is the risk that matters most.
+
+[pause 1.2]
+
+Part two. Interview corner. Here is a real interview question. What does twenty percent volatility mean in practice? Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. Volatility is the standard deviation of returns, per year. It means about two-thirds of years should land within twenty points of the average return. About ninety-five percent should land within forty points. With an average around seven percent, a year of minus thirteen is normal. A year of minus thirty is rare, but possible. Two cautions. Real returns have fatter tails than the bell curve, so extreme days come more often. And volatility is not the same as permanent loss, which is what a long-term client really fears. Notice the pattern: define it, translate it into a range, then give the limits.
+
+[pause 1.2]
+
+Part three. Quiz. Four questions. Say each answer out loud in the pause.
+
+Question one. Over the past year in my data, which swung more: gold or the S and P 500?
+
+[pause 6]
+
+Gold. About twenty-nine percent volatility, against about fifteen for the S and P 500. Question two. Does volatility grow in a straight line with time? Why or why not?
+
+[pause 6]
+
+No. It grows more slowly, with the square root of time, because up days and down days partly cancel. Question three. Two funds have the same simple average yearly return. One is far more volatile. Which one is likely to end with more money after many years?
+
+[pause 6]
+
+The less volatile one. Big swings eat into the compound return. That is volatility drag. And question four, a word from episode four. What is a fund's yearly fee called, as a percentage of your money?
+
+[pause 6]
+
+The expense ratio. Well done.
+
+[pause 1.2]
+
+Next, in episode twelve: the review for today. A quiz across this week and last week, one interview question that ties returns, benchmarks and volatility together, and the links between them. See you in the next one. Educational, not financial advice.
