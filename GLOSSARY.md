@@ -74,3 +74,20 @@
 | 11 | Fat tails | More extreme days than the bell curve predicts |
 | 11 | Volatility drag | Big swings lower the compound return, even with the same average |
 | 11 | Tracking error | Standard deviation of a fund's active returns: how far it strays from its benchmark |
+| 13 | Inflation | The general rise in prices, so each euro buys less (re-taught) |
+| 13 | Expense ratio | A fund's yearly fee as a percentage of your money, taken whether it rose or fell (re-taught) |
+| 13 | Gross vs net return | Before vs after fees; 8% with a 1% fee leaves about 7% (re-taught) |
+| 13 | Distribution | The shape of all possible outcomes and how often each happens |
+| 13 | Normal distribution (bell curve) | Symmetric, described by mean and standard deviation; about 2/3 within 1 sd, 95% within 2 |
+| 13 | Lognormal distribution | Floor at zero, long right tail; prices compound, so the middle outcome sits below the average |
+| 13 | Binomial distribution | Count of successes in repeated two-outcome tries with the same chance |
+| 13 | Volatility clustering | Calm spells and storms: big moves come in groups, one cause of fat tails |
+| 14 | Covariance | Whether two returns move together; size hard to read |
+| 14 | Correlation | Covariance rescaled to -1..+1: how closely two assets move together |
+| 14 | Diversification | Holding assets that don't move in perfect step so their swings partly cancel |
+| 14 | Beta | How strongly an asset follows the market; market = 1 |
+| 15 | Population vs sample | What you want to know vs what you observed |
+| 15 | Sampling error vs bias | Bad luck (more data helps) vs a skewed sample (more data does not help) |
+| 15 | Central limit theorem | Averages of many independent draws are close to a bell curve; spread shrinks with the square root of the sample size |
+| 15 | Confidence interval | A range built to catch the true value in, say, 95% of repeats |
+| 16 | Underlying assets | The real investments inside a fund, which drive its value |

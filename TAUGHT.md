@@ -31,7 +31,7 @@ Note on cumulative grading: a concept counts as FULL once a, b and c have each b
 | 15 | Shareholder | 002 | FULL (inside share) | 003 | "You are a shareholder." |
 | 16 | Price gain (capital gain) | 002 | FULL | 003 bonus quiz; 009 (price return) | "you bought for fifty dollars, and later you sell for eighty" |
 | 17 | Dividend | 002 | FULL | 003 quiz; 005 sprint; 009 (income part of return) | "a share of the profit that the company pays out to its owners" |
-| 18 | Lenders paid before shareholders (claim priority) | 002 | FULL (bakery: workers, suppliers, lenders, then owners) | 002 bonus quiz; 003 lesson (lenders before shareholders). **No review 004 to 011** | "Shareholders are paid last." |
+| 18 | Lenders paid before shareholders (claim priority) | 002 | FULL (bakery: workers, suppliers, lenders, then owners) | 002 bonus quiz; 003 lesson (lenders before shareholders). **No review 004 to 011**; 016 Fixing gaps (bakery 100k/80k/60k, shares riskier) | "Shareholders are paid last." |
 | 19 | Risk and reward trade-off (more risk, hope for more return) | 002 | LIGHT (002) → FULL ep003 for credit ("higher rate is the price of higher risk") | 006 (riskier borrower pays more); 007 (risk premium) | "in return for taking that risk, investors hope to earn more over the long run" |
 | 20 | Stock exchange | 002 | LIGHT | 004 (ETF trades on exchange) | "like a huge marketplace, but electronic" |
 | 21 | IPO | 002 | LIGHT (def only) | 005 sprint | "sells its shares to the public for the first time" |
@@ -44,19 +44,19 @@ Note on cumulative grading: a concept counts as FULL once a, b and c have each b
 | 28 | Coupon | 003 | FULL | 005 sprint; 006 quiz; 012 Q4 | "the yearly interest payment, here fifty dollars" |
 | 29 | Maturity | 003 | FULL | 005 sprint | "the date the loan ends and you get your money back" |
 | 30 | Treasuries; issuer; bondholder | 003 | LIGHT | — | "The American government's bonds are called Treasuries." |
-| 31 | Credit risk | 003 | FULL (def, why weaker borrowers pay more, govt vs company) | 005 sprint; 006 (credit spread, one line); 007 (risk premium layer). **Not reviewed 008 to 011**; asked 012 Q5 | "The borrower might not pay you back… A higher rate is the price of higher risk." |
+| 31 | Credit risk | 003 | FULL (def, why weaker borrowers pay more, govt vs company) | 005 sprint; 006 (credit spread, one line); 007 (risk premium layer). **Not reviewed 008 to 011**; asked 012 Q5; 016 Fixing gaps (re-explained: price of danger, 3% vs 7% illustration, see-saw) | "The borrower might not pay you back… A higher rate is the price of higher risk." |
 | 32 | Bond price moves opposite to rates (see-saw) | 003 | FULL (50 vs 60 dollar bond) | 004 bonus; 005; 006 news; 007 (price = PV, zero-coupon example); 012 lesson + Q4 | "when rates go up, the price of your existing bond goes down" |
 | 33 | Longer bonds move more (maturity sensitivity) | 003 | LIGHT (numbers only, no why) | 007 ("further away, the more the rate matters") | "Longer bonds move more." |
 | 34 | Duration | 003 | MENTIONED (promised for later) | — | "the professional word for this, which is duration" |
-| 35 | Diversification | 003 (named) / 004 | MENTIONED 003; LIGHT 004 (eggs-in-basket aside, "study it properly in week three") | 004 news (calm bonds, wild stocks) | "don't put all your eggs in one basket" |
+| 35 | Diversification | 003 (named) / 004 | MENTIONED 003; LIGHT 004 (eggs-in-basket aside, "study it properly in week three") | 004 news (calm bonds, wild stocks); **014 lesson → FULL ep014** (correlation mechanism, 20%/14% example, crisis failure); 016 review | "don't put all your eggs in one basket" |
 | 36 | Hold to maturity: price only matters if you sell | 003 | LIGHT | 003 Myth-vs-Math aside | "The price only matters if you sell early." |
 | 37 | Volatility (word) | 004 | LIGHT (news segment; def + round-trip example) | 005 sprint; 011 lesson → FULL ep011 | "how much and how fast a price swings up and down" |
 | 38 | Fund (basket) | 004 | FULL | 005 sprint + model answer | "A fund is a basket." |
-| 39 | Mutual fund | 004 | FULL (priced once a day, vs ETF) | 004 quiz; **no review 005 to 011**; asked 012 Q6 | "You buy or sell it at one price, calculated once a day, after the markets close." |
-| 40 | ETF | 004 | FULL (trades all day, 10 am / 2 pm example) | 005 sprint; 010 ("index fund or an E T F"); 012 Q6 | "a basket, but it trades on the stock exchange all day, just like a single share" |
+| 39 | Mutual fund | 004 | FULL (priced once a day, vs ETF) | 004 quiz; **no review 005 to 011**; asked 012 Q6; 016 Fixing gaps (one evening price vs trades all day, 11 am news example) | "You buy or sell it at one price, calculated once a day, after the markets close." |
+| 40 | ETF | 004 | FULL (trades all day, 10 am / 2 pm example) | 005 sprint; 010 ("index fund or an E T F"); 012 Q6; 016 Fixing gaps | "a basket, but it trades on the stock exchange all day, just like a single share" |
 | 41 | Passive investing | 004 | FULL (copies index, same proportions, S&P 500 fund) | 004 quiz; 010 lesson (benchmark = passive option) + Q4 | "the fund simply copies an index" |
 | 42 | Active investing | 004 | LIGHT (def + "charge more") → FULL ep010 (active return, beat after fees) | 010 | "a manager picks investments and tries to beat the index" |
-| 43 | **Expense ratio** | 004 | **LIGHT** (one paragraph; the "why" exists only inside a 20-year calculation) | 005 sprint (one line); 006 ("compounding, running in reverse", one line); 009 ("From episode four, the expense ratio is the yearly fee", one line); 011 Q4; 012 worked example ("by about its fee"). Never re-taught | "The yearly fee is called the expense ratio. It is a percentage of your money, taken every year." |
+| 43 | **Expense ratio** | 004 | **LIGHT** (one paragraph; the "why" exists only inside a 20-year calculation) | 005 sprint (one line); 006 ("compounding, running in reverse", one line); 009 ("From episode four, the expense ratio is the yearly fee", one line); 011 Q4; 012 worked example ("by about its fee"). Never re-taught; **013 Fixing gaps → FULL ep013** (def, taken whether fund rose or fell, few euros vs about 100 on 10,000, quarter less over 30 years) | "The yearly fee is called the expense ratio. It is a percentage of your money, taken every year." |
 | 44 | Fees are certain, returns are not | 004 | LIGHT (interview bonus line) | — | "fees are certain, returns are not" |
 | 45 | Business model: fund is the product, fee is the income | 004 | LIGHT | — | "The fund is the product, and the fee is the income." |
 | 46 | Return (the word) | 004 (used) | MENTIONED 004 → FULL ep009 | 009 lesson | (004 used without definition) |
@@ -73,7 +73,7 @@ Note on cumulative grading: a concept counts as FULL once a, b and c have each b
 | 57 | Rule of 72 | 006 | FULL | 006 quiz; 007 | "Divide seventy-two by the rate, and you get roughly the years it takes to double." |
 | 58 | Compounding frequency / effective annual rate | 006 | FULL (two-loan example) | 008 Q4 | "Always convert to the effective rate before comparing." |
 | 59 | Continuous compounding | 006 | LIGHT | 007 (with e) | "interest is added every instant" |
-| 60 | Inflation | 006 (used) | **LIGHT**: never given its own definition sentence; meaning only implied by "prices grow three percent" | 007 (layer); 009 Q4 | "Money that grows five percent while prices grow three percent…" |
+| 60 | Inflation | 006 (used) | **LIGHT**: never given its own definition sentence; meaning only implied by "prices grow three percent" | 007 (layer); 009 Q4; **013 Fixing gaps → FULL ep013** (general rise in prices, 100 → 103 basket, earning less than inflation) | "Money that grows five percent while prices grow three percent…" |
 | 61 | Real return (nominal vs real) | 006 | FULL (5% vs 3%, pension reason) | 006 quiz; 009 lesson (one line) + Q4 | "roughly, the nominal return minus inflation" |
 | 62 | Inflation-linked bonds | 006 | MENTIONED | — | "bonds that protect against this" |
 | 63 | Safe / risk-free rate as yardstick | 006 | FULL | 007 (discount rate layers); 011 (Sharpe mention) | "Every riskier investment has to promise more than that to be worth it." |
@@ -87,7 +87,7 @@ Note on cumulative grading: a concept counts as FULL once a, b and c have each b
 | 71 | Risk premium | 007 | LIGHT (a layer in a list; govt vs young company) | 008 recap | "a risk premium, extra return for the chance you will not be paid in full" |
 | 72 | Bond price = PV of its payments | 007 | FULL (zero-coupon example) | 012 lesson | "Its price is the present value of those payments." |
 | 73 | Zero-coupon bond | 007 | LIGHT | — | "pays one thousand dollars in exactly ten years and nothing before" |
-| 74 | Net present value (NPV) | 007 | FULL (formula-heavy; decision rule one sentence) | 007 Q3 | "value in minus value out, all in today's money" |
+| 74 | Net present value (NPV) | 007 | FULL (formula-heavy; decision rule one sentence) | 007 Q3; 013 Fixing gaps: decision rule re-taught (quick vs slow project at 8%) → FULL ep013 | "value in minus value out, all in today's money" |
 | 75 | Solving for the rate (implied growth rate) | 007 | LIGHT (calculation only) | 009 (IRR) | "run the formula backwards to find a rate" |
 | 76 | Discount-rate sensitivity (Stern vs Nordhaus) | 007 | FULL | — | "Present value is only as good as the discount rate you choose" |
 | 77 | Annuity | 008 | FULL | 009 recap; 010 (liabilities) | "a series of equal payments, at equal intervals, for a fixed number of periods" |
@@ -105,7 +105,7 @@ Note on cumulative grading: a concept counts as FULL once a, b and c have each b
 | 89 | Losses need bigger gains (asymmetry) | 009 | FULL | 010 recap; 011 (drag); 012 | "lose half your money, you need to double it" |
 | 90 | Arithmetic vs geometric mean | 009 | FULL (down half, up half) | 012 sprint | "the steady yearly rate that would have produced what you actually ended with" |
 | 91 | Annualizing | 009 | FULL (5-year fine, 1-week misleading) | 012 lesson | "Never annualize a few days or weeks of returns." |
-| 92 | **Gross vs net return** | 009 | **LIGHT** (two definitions + "by about the fee"; no example, relies on expense ratio which is itself LIGHT) | 010 recap (one line); 012 lesson, sprint, interview | "Gross return is before fees. Net return is after fees" |
+| 92 | **Gross vs net return** | 009 | **LIGHT** (two definitions + "by about the fee"; no example, relies on expense ratio which is itself LIGHT) | 010 recap (one line); 012 lesson, sprint, interview; **013 Fixing gaps → FULL ep013** (8% with 1% fee leaves about 7; compare net) | "Gross return is before fees. Net return is after fees" |
 | 93 | Time-weighted return | 009 | FULL (1,000 + 10,000 example) | 010 recap; 012 lesson + sprint + interview | "how well did the fund manager do with each euro" |
 | 94 | Money-weighted return | 009 | FULL | 010 recap; 012 | "how did this particular investor do, given when they put money in" |
 | 95 | Internal rate of return (IRR) | 009 | **LIGHT** (one technical sentence; no example of its own) | 009 interview model answer | "the single discount rate that makes the value today of everything you put in equal…" |
@@ -129,11 +129,11 @@ Note on cumulative grading: a concept counts as FULL once a, b and c have each b
 | 113 | **Taking more risk is not skill (risk-adjusted performance)** | 010 | **LIGHT** (aside, "you will learn how to adjust for that" later) | 012 lesson + interview | "they will often beat it in good years just by taking more risk. That is not skill." |
 | 114 | Mean (average return) | 011 | FULL (S&P daily mean vs typical move) | 012 | "The mean is simply the average." |
 | 115 | Standard deviation | 011 | FULL (two commutes) | 012 lesson + sprint | "how far the returns usually sit from their average" |
-| 116 | Volatility as annualized standard deviation | 011 | FULL (one-year vols of 8 assets) | 012 lesson, sprint, Q3 | "Volatility is simply the standard deviation of returns, usually stated per year." |
-| 117 | Square root of time | 011 | FULL (1% a day ≈ 16% a year) | 011 Q2 | "Up days and down days partly cancel." |
+| 116 | Volatility as annualized standard deviation | 011 | FULL (one-year vols of 8 assets) | 012 lesson, sprint, Q3; 013-015 used throughout | "Volatility is simply the standard deviation of returns, usually stated per year." |
+| 117 | Square root of time | 011 | FULL (1% a day ≈ 16% a year) | 011 Q2; 015 (same mechanism as square-root-of-n); 015 Q4 | "Up days and down days partly cancel." |
 | 118 | Reading volatility with the bell curve (two-thirds / 95%) | 011 | FULL (7% mean, 20% vol) | 011 interview; 012 Q3 | "about two-thirds of years land within twenty points of the average" |
-| 119 | Normal distribution (bell curve) itself | 011 | LIGHT (promised for ep013) | 012 teaser | "the familiar bell-shaped curve" |
-| 120 | Fat tails | 011 | FULL (gold −11% day) | 012 sprint | "more very big days than the neat curve predicts" |
+| 119 | Normal distribution (bell curve) itself | 011 | LIGHT (promised for ep013) | 012 teaser; **013 lesson → FULL ep013** (def, why it appears, 2/3-95-99 rule, S&P 2-sd days fit) | "the familiar bell-shaped curve" |
+| 120 | Fat tails | 011 | FULL (gold −11% day) | 012 sprint; 013 lesson (S&P Nov 2026 days, 1987, Mandelbrot/Taleb); 016 review | "more very big days than the neat curve predicts" |
 | 121 | Volatility is not permanent loss (Buffett) | 011 | FULL | 011 interview | "the real risk is a permanent loss of money" |
 | 122 | Volatility drag | 011 | FULL (cumulative: mechanism 011, example 009 down half / up half) | 011 Q3; 012 lesson + sprint | "The more volatile one usually ends with less." |
 | 123 | Downside-only risk measures | 011 | MENTIONED | — | "measures that look only at losses" |
@@ -141,7 +141,27 @@ Note on cumulative grading: a concept counts as FULL once a, b and c have each b
 | 125 | Sharpe ratio | 011 | MENTIONED (one clause) | — | "how much extra return, above a safe rate, you got for each unit of volatility" |
 | 126 | Value at risk | 011 | MENTIONED | — | "and value at risk" |
 | 127 | Past performance is a poor guide | 012 | LIGHT (closing aside) | — | "a past return… is a poor guide to what comes next" |
+| 128 | Distribution (shape of outcomes) | 013 | FULL (histogram picture, why the assumed shape sets risk) | 016 review | "the shape of all the possible outcomes, and how often each one happens" |
+| 129 | Lognormal distribution | 013 | FULL (def, compounding mechanism, floor at zero, Bessembinder example) | 016 Q2 | "a hard floor at zero and a long tail to the right" |
+| 130 | Middle outcome below average under right skew (median < mean) | 013 | LIGHT (inside lognormal) | — | "the middle outcome, with half above it and half below, ends below the average" |
+| 131 | Binomial distribution | 013 | FULL (coin, conditions, S&P 126 of 250 up days, defaults/option trees uses) | 015 (dice/CLT link) | "counts successes when each try has only two outcomes" |
+| 132 | Volatility clustering (cause of fat tails) | 013 | FULL (calm spells and storms, size not direction clusters, November example) | 015; 016 | "in a storm, big days come in clusters" |
+| 133 | Covariance | 014 | FULL (sign mechanism, size hard to read, wild-vs-calm assets example) | — | "whether two returns tend to move in the same direction at the same time" |
+| 134 | Correlation (-1 to +1) | 014 | FULL (dog-lead analogy, real correlations of 6 assets) | 014 Q1; 016 Q3 + interview | "covariance rescaled so that it always sits between minus one and plus one" |
+| 135 | Measurement frequency / asynchronous closes (daily vs weekly correlation) | 014 | LIGHT | — | "Europe's markets close in the middle of the American trading day" |
+| 136 | Correlations rise in crises | 014 | FULL (Longin-Solnik, 20 Nov gold example, mechanism) | 014 interview; 016 lesson + interview | "correlations between markets rise in big falls" |
+| 137 | Beta | 014 | FULL (def, 1.5 and 0.5 meanings, Nasdaq 100 1.5, Bitcoin loose-link case) | 014 Q3; 016 Q4 + interview | "how strongly one asset follows the market, in size, not just in direction" |
+| 138 | Aggressive vs defensive shares | 014 | LIGHT | — | "betas above one... aggressive" |
+| 139 | Stress test | 014 | LIGHT | 016 interview (as action) | "what happens to the whole portfolio if everything risky falls together?" |
+| 140 | CAPM | 014 | MENTIONED | — | "the capital asset pricing model" |
+| 141 | Population vs sample; statistic as estimate | 015 | FULL (soup) | — | "The sample is the part you actually observed" |
+| 142 | Sampling error vs sampling bias | 015 | FULL (soup from the top) | 015 interview | "more data shrinks it... more data does not help at all" |
+| 143 | Central limit theorem | 015 | FULL (def, dice 1/2/30, conditions) | 015 Q2 + interview; 016 review | "that average follows something close to a bell curve" |
+| 144 | Spread of an average shrinks with the square root of the number of observations (term "standard error" NOT yet taught) | 015 | FULL (4x data halves, link to sqrt time, S&P daily mean example) | 015 Q1; 016 Q5 | "Four times as much data halves the uncertainty." |
+| 145 | Confidence interval | 015 | FULL (def, three width drivers, 15% vol 1/25/100 years, 3-year fund) | 015 Q3 + interview | "a range around an estimate, built so that... the range would catch the true value most of the time" |
+| 146 | Bayesian view (prior + update) | 015 | LIGHT (counter-view) | — | "start from a prior belief... and update it with new data" |
+| 147 | Underlying assets | 016 | FULL (Fixing gaps: def, value comes from them minus costs, S&P 500 fund +1% example) | 016 interview | "the real investments inside a fund, the shares or bonds it actually holds" |
 
 ## Weak spots that matter most for future quizzes
 
-Core terms that are still LIGHT after 12 episodes, so they should not be quizzed until they are re-taught: **expense ratio, gross vs net return, inflation, asset allocation (why it matters), IRR, peer group, survivorship bias, tracking error, risk-adjusted performance, diversification, duration, market-cap weighting, credit spread.**
+Core terms that are still LIGHT after 16 episodes (30 Nov), so they should not be quizzed until they are re-taught: **asset allocation (why it matters), IRR, peer group, survivorship bias, tracking error, risk-adjusted performance, duration, market-cap weighting, credit spread.** (Re-taught FULL on 30 Nov: expense ratio, gross vs net, inflation in ep 013; diversification in ep 014.)

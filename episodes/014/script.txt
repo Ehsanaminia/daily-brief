@@ -1,0 +1,75 @@
+Welcome back to your Daily Brief. This is episode fourteen, on Monday, the thirtieth of November. It is the second of today's four episodes. The markets were in episode thirteen, so straight to the lesson. Thirty-second recap of episode thirteen. A distribution is the shape of all possible outcomes. The bell curve is described by its average and its standard deviation. Prices are closer to a lognormal shape, with a floor at zero and a long tail to the right. And real returns have fat tails: very big days come far more often than the bell curve says, and they tend to come in clusters. Today: how two assets move together. Correlation, covariance and beta, and why mixing assets can lower risk. Then an interview question and a quiz. Let's go.
+
+[pause 1.2]
+
+Part one. Today's lesson. Correlation, covariance and beta.
+
+So far we have looked at one asset at a time: its return, its volatility, the shape of its days. But nobody holds just one asset. An asset manager holds many, and the big question is how they move together. Do they rise and fall on the same days? Or does one tend to rise when another falls?
+
+Start with covariance. Covariance measures whether two returns tend to move in the same direction at the same time. If, on days when one is above its average, the other is usually above its average too, the covariance is positive. If one tends to be up when the other is down, it is negative. If there is no pattern, it is close to zero. The problem with covariance is that its size is hard to read. It depends on how much each asset swings, so a big number may only mean two very volatile assets, not a tight link. For example, two very wild assets with only a loose link can show a bigger covariance than two calm assets that move almost in perfect step.
+
+That is why professionals use correlation. Correlation is covariance rescaled so that it always sits between minus one and plus one. Plus one means the two always move in the same direction, in perfect step. Minus one means they always move in opposite directions, in perfect step. Zero means no straight-line link: on average, knowing which way one moved does not help you guess which way the other moved. Think of two people walking a dog on two leads. If they walk side by side, the leads move together: correlation near plus one. If one walks left whenever the other walks right, near minus one. And if they wander off on their own, near zero.
+
+Now real numbers from my News Lab data, daily returns over the past year to Friday, the twenty-seventh of November.
+
+The S and P 500 and the Nasdaq 100: a correlation of about zero point nine four. Almost in step, which makes sense, because the biggest American technology companies sit in both indexes. The S and P 500 and the Euro Stoxx 50: about zero point six. Related, but far from in step. The S and P 500 and gold: about zero point three seven. A loose link. The euro against the dollar: about zero. And Brent oil: about minus zero point three seven. Over this past year, oil tended to fall on days when American stocks rose, and the other way round. I am telling you what the data shows, not why. That is a pattern of this year, not a law.
+
+One trap in that list. Europe's markets close while America is still trading, hours before the American close. So part of what American stocks do in the afternoon only shows up in European prices the next day. Measured day by day, that makes the link look weaker than it is. Measured week by week, the correlation between the S and P 500 and the Euro Stoxx 50 rises to about zero point seven. A professional always asks how a correlation was measured: daily, weekly or monthly.
+
+Now the reason correlation matters so much: diversification. Diversification means spreading money across assets that do not move in perfect step, so that their swings partly cancel. Here is the mechanism with round numbers. Take two assets. Each has a volatility of twenty percent a year. Put half your money in each.
+
+If their correlation is plus one, they move together perfectly. Nothing cancels. The mix still has a volatility of twenty percent. If their correlation is zero, the bad days of one often meet ordinary or good days of the other. The mix has a volatility of only about fourteen percent. Same expected return, less risk. And if the correlation were minus one, every swing would cancel, and the mix would barely move at all.
+
+So the lower the correlation, the more risk disappears when you combine assets. That is why diversification is sometimes called the only free lunch in finance, a phrase linked to Harry Markowitz, who founded modern portfolio theory in nineteen fifty-two. You do not give up expected return to get it. You simply hold things that do not all fall at once.
+
+Now the bad news. Correlations are not fixed. They change over time, and they often rise exactly when you need them low. In my data, the link between American stocks and gold was weak in the first half of this past year and much tighter in the second half. And look at the twentieth of November. The S and P 500 fell almost four percent that day. Gold, which is often bought as a shelter, fell more than four and a half percent the same day. On that day, the shelter fell too.
+
+Research on stock markets around the world, by François Longin and Bruno Solnik, found the same thing over many years: correlations between markets rise in big falls, much more than in big rises. So a portfolio that looks well spread on normal days can behave like one big bet in a crisis. This links straight back to episode thirteen. Fat tails, clusters of wild days, and correlations that rise together. That is why real crashes hurt more than a simple model predicts.
+
+Now beta. Beta measures how strongly one asset follows the market, in size, not just in direction. The market itself has a beta of one. A beta of one and a half means the asset tends to move about one and a half times as much as the market, in the same direction, on average. A beta of a half means it tends to move about half as much. Shares with betas above one, like many technology companies, are called aggressive. Shares with betas below one, like many utilities or food companies, are called defensive.
+
+In my data, the Nasdaq 100 measured against the S and P 500 has a beta of about one and a half. It is tightly linked, and it swings more. So when American stocks fall, the technology-heavy index tends to fall harder. On the twentieth of November, the S and P 500 fell almost four percent. The Nasdaq 100 fell more than five and a half.
+
+Here is the mechanism that links the three ideas. Beta depends on two things together: how tightly the asset is linked to the market, and how much it swings compared with the market. A tight link with bigger swings gives a high beta, like the Nasdaq 100. But swings that are big enough can push beta up even with a loose link. Bitcoin shows this. Its correlation with the S and P 500 this past year was only about zero point five, a loose link. But Bitcoin swings so much that its beta still came out well above one, at about one point four. A high beta with a loose link means the asset carries a lot of risk that has nothing to do with the market.
+
+Why does an asset manager care? Beta tells you how much market risk a position adds. A fund full of high-beta shares will usually beat the market in a rising year and lose more in a falling one, which links to episode ten: that is not skill, it is just more market risk. Correlation tells you whether a new asset will spread your risk or just add more of the same. And later in the course, beta is the heart of the capital asset pricing model, which links risk to the return investors should expect.
+
+Two cautions, and the strongest counter-view. First, correlation measures moving together, not cause. Two things can move together because a third thing drives both. You will get a full lesson on that later. Second, a beta or a correlation from one year of data is an estimate, not a fixed fact. Change the period, and it changes. Many practitioners therefore distrust historical correlations altogether and prefer stress tests: what happens to the whole portfolio if everything risky falls together? That is a fair challenge. Correlation is a useful summary of normal times. It is a poor guide to a crisis.
+
+What does a professional check? Over which period, and at what frequency, was the correlation measured? Did it hold in the worst weeks, not just on average? And does the beta come from a tight link, or from wild swings with a loose link?
+
+To sum up. Covariance says whether two assets move together. Correlation rescales it to between minus one and plus one. The lower the correlation, the more risk cancels when you combine assets, and that is diversification. Beta measures how strongly an asset follows the market. And correlations tend to rise in a crisis, just when you need them low.
+
+[pause 1.2]
+
+Part two. Interview corner. Here is a real interview question. Why does diversification often fail in a crisis? Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. Diversification works because assets with low correlation partly cancel each other's swings, so the mix is less risky than its parts. But correlations are not stable. In a crisis, many risky assets fall together, and research on world stock markets shows correlations rise in big falls. So the benefit shrinks exactly when you need it. On the twentieth of November this year, American stocks fell almost four percent, and gold fell even more the same day. That is why I would not rely on average correlations alone. I would stress-test the portfolio for everything falling together, and hold some assets that truly behave differently in a sell-off. Notice the pattern: why it works, why it breaks, a real example, then what you would do.
+
+[pause 1.2]
+
+Part three. Quiz. Four questions. Say each answer out loud in the pause.
+
+Question one. Two assets have a correlation of minus one. What does that mean?
+
+[pause 6]
+
+They always move in opposite directions, in perfect step. Question two. You mix two assets with the same volatility, half and half. Does the mix have less risk when their correlation is high, or when it is low?
+
+[pause 6]
+
+When it is low. More of their swings cancel. That is diversification. Question three. A share has a beta of one and a half. The market falls ten percent. Roughly what would you expect the share to do?
+
+[pause 6]
+
+Fall about fifteen percent, on average. A beta above one means it tends to move more than the market. And question four, a term from episode eleven. What do we call the typical distance of returns from their average?
+
+[pause 6]
+
+The standard deviation. Well done.
+
+[pause 1.2]
+
+Next, in episode fifteen: samples, the central limit theorem, and confidence intervals. Why one year of data tells you so little about the true average return, and how professionals put a range around any estimate. See you in the next one. Educational, not financial advice.

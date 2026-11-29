@@ -1,0 +1,87 @@
+Good morning, and welcome to your Daily Brief. This is episode thirteen, on Monday, the thirtieth of November. It is the first of today's four episodes. Thirty-second recap of episode twelve. To judge any performance number, a professional asks three questions in a row. What did it earn? Compared to what? And how much risk did it take to get there? Today: distributions, the shapes that returns come in, and why the most dangerous days are the ones the neat textbook curve says should almost never happen. First the markets, then a short segment fixing a few gaps from earlier episodes, then the lesson, an interview question and a quiz. Let's go.
+
+[pause 1]
+
+Part one. The markets. It is early Monday morning, and my data has no new closing prices yet this week. My newest closing prices are still from Friday, the twenty-seventh of November, the same data as in episode nine. So, a short reminder.
+
+The S and P 500 closed Friday at about seven thousand two hundred and ninety-seven, up about five and a half percent on the week. The ten year American government rate ended the week at about four point nine four percent. Gold closed at about three thousand six hundred and sixty-nine dollars an ounce. Brent oil closed at about ninety-one dollars a barrel. One euro cost about one point one dollars. And Bitcoin, which trades every day, closed Saturday at about sixty thousand dollars.
+
+Here is what to notice, and it is today's lesson. On a typical day over the past year, the S and P 500 moved about one percent. In November it had three days that were about four times that size or more. On the fifth it fell more than four percent. On the twentieth it fell almost four percent. And on the twenty-third it rose almost five percent. As always, price data tells me what happened, not why, and I have no published source for the reasons.
+
+[pause 1.2]
+
+Part two. Fixing gaps. A few ideas from earlier episodes were used in quizzes before they were taught properly. Here they are, done right.
+
+First, inflation. Inflation is the general rise in prices, so each euro buys a little less every year. Say a basket of shopping costs one hundred euros this year and one hundred and three next year. That is inflation of about three percent. If your money earns less than inflation, you can buy less with it later, even though the number in your account went up.
+
+Second, the expense ratio. It is a fund's yearly fee, as a percentage of your money. It is taken from the fund's value every year, whether the fund rose or fell. On ten thousand euros, a cheap index fund costs a few euros a year. An expensive active fund can cost about one hundred. And the gap grows over time, because the fee money is gone for good and never earns anything for you again. That is compounding running in reverse. Take a yearly fee of one percent. Over thirty years, it can leave you with about a quarter less money at the end.
+
+Third, gross versus net return. Gross is before fees. Net is after fees, which is what you actually keep. Say a fund earns eight percent before a one percent fee. You keep about seven. Compare funds on net returns.
+
+Fourth, net present value, and how to choose between two projects. From episode seven: you bring all the future money back to today, then compare it with what the project costs today. The difference is the net present value. Pick the project that adds the most value in today's money, not the one with the biggest total payout. Take a quick project and a slow one. The quick project costs one hundred today. Two years later, it pays one hundred and thirty. The slow project also costs one hundred. It pays one hundred and fifty, but only after ten years. The slow project pays more in total. But at an eight percent discount rate, money that far away shrinks a lot. Its one hundred and fifty is worth only about seventy today, less than it costs. The quick project's payment is worth about one hundred and eleven today, so it adds value. Late money shrinks the most, and it shrinks even more when rates are higher.
+
+[pause 1.2]
+
+Part three. Today's lesson. Distributions: the bell curve, the lognormal, the binomial, and fat tails.
+
+A distribution is the shape of all the possible outcomes, and how often each one happens. Picture a year of daily returns, sorted into boxes by size, small moves in the middle, big gains to the right, big losses to the left. Most days pile up near the middle, fewer sit further out. The shape you assume decides how much risk you think you are taking.
+
+Start with the most famous shape, the normal distribution, also called the bell curve. It is symmetric: big gains and big losses are equally likely. And it is described completely by just two numbers, the mean and the standard deviation from episode eleven. About two-thirds of outcomes land within one standard deviation of the mean. About ninety-five percent land within two. And almost all, more than ninety-nine percent, land within three.
+
+Why does this shape appear so often? Because it is what you get when an outcome is the sum of many small, independent pushes. A day's price move is the sum of thousands of trades, so as a first guess, a bell is not crazy. That is why so many risk models start with it.
+
+But a bell curve has a problem with prices. It stretches forever in both directions, so it would allow a share price below zero. That cannot happen. A share can lose everything, but no more. But it can rise many times over.
+
+The fix is the lognormal distribution. Here is the idea without the maths. Returns multiply over time, they do not add. Ten percent up, then ten percent up again, compounds. If the compounded growth rate follows a bell curve, then the price itself follows a lognormal curve. It has a hard floor at zero and a long tail to the right. Remember the asymmetry from episode nine. A fifty percent loss needs a one hundred percent gain to recover. The lognormal shape is that asymmetry, drawn as a picture.
+
+The lognormal has an important consequence. A few huge winners pull the average up, so the middle outcome, with half above it and half below, ends below the average. A real example. The finance professor Hendrik Bessembinder studied every American share listed since nineteen twenty-six. About four out of every seven did worse over their whole lifetime than Treasury bills, the safest short-term government loans. And about four percent of companies explain all of the stock market's net gain. So the average share did well, while the middle single share did not. That is the lognormal shape at work, and it is one reason professionals hold many shares, not a few.
+
+Next, the binomial distribution. It counts successes when each try has only two outcomes, like heads or tails. Each try must have the same chance, and the tries must not affect each other. Toss a fair coin two hundred and fifty times. You expect about one hundred and twenty-five heads, give or take about eight. Now real data. Over the past year, the S and P 500 rose on one hundred and twenty-six of its two hundred and fifty trading days. Almost exactly what a coin would give. Whether the market goes up tomorrow is, day by day, close to a coin toss.
+
+The binomial is used to count events, such as how many of one hundred bonds might default, and later in the course for option pricing. And here is a link: add up many small up-or-down steps, and the count of ups starts to look like a bell curve. That is the "many small pushes" idea again.
+
+Now the warning, and the most important part. Real returns have fat tails. Compared with a bell curve that has the same mean and standard deviation, real markets have more very quiet days, more very wild days, and fewer days in between.
+
+Look at the past year of the S and P 500. Its typical daily move was about one percent. Under a bell curve, a day about four times that size should come only every half a century or so. This year there were three, all in November. Moderate days, on the other hand, fit the bell well. Days of more than twice the typical size happened eleven times, and the bell curve predicts about eleven. So the bell is fine in the middle and wrong at the edges, which is exactly where the danger is. The extreme case is the crash of October nineteen eighty-seven. On a single day, the S and P 500 fell about twenty percent. A bell curve says a day like that should essentially never happen.
+
+Why are tails fat? One well-documented reason is that volatility is not constant. Markets switch between calm spells and storms, and in a storm, big days come in clusters. That is just what November looked like in my data. So the size of today's move depends on recent days, and the neat "many small independent pushes" story breaks. The direction of each day can still look like a coin toss; it is the size of the moves that clusters. Mix a few stormy weeks into a calm year, and you get more quiet days and more wild days than a single bell curve would give.
+
+The strongest critics of the bell curve are the mathematician Benoit Mandelbrot, who showed fat tails in cotton prices in the nineteen sixties, and the writer and former trader Nassim Taleb. Their point: a model built on the bell curve can say a loss is a once-in-a-century event, and then you see it every few years. The fair defence: the bell is still a useful tool for ordinary days, if you know where it fails.
+
+What does a professional check? Does this risk number assume a bell curve? What were the worst days in the actual data, not just the standard deviation? And what happens to the portfolio if tomorrow brings a day five times the typical move?
+
+To sum up. The bell curve is described by its mean and standard deviation. Prices are closer to a lognormal: a floor at zero, a long right tail, a middle outcome below the average. The binomial counts two-outcome events. And real returns have fat tails, so extreme days come far more often than the bell curve says.
+
+[pause 1.2]
+
+Part four. Interview corner. Here is a real interview question. Why might a risk model that assumes normally distributed returns understate risk? Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. A normal distribution is described only by a mean and a standard deviation, and it makes extreme moves extremely rare. Real returns have fat tails: big days come far more often, and they come in clusters, because volatility switches between calm and stormy periods. So a normal model fits ordinary days but understates the size and frequency of crashes. For example, under a bell curve, a day of about four standard deviations should come only every half a century or so. The S and P 500 had three in November alone. I would look at the worst days in the data and stress-test the portfolio, not rely on the standard deviation alone. Notice the pattern: what the model assumes, where reality differs, a real example, then what you would do.
+
+[pause 1.2]
+
+Part five. Quiz. Four questions. Say each answer out loud in the pause.
+
+Question one. Under a bell curve, about what share of outcomes land within one standard deviation of the average?
+
+[pause 6]
+
+About two-thirds. Question two. Why do analysts describe share prices with a lognormal curve rather than a bell curve?
+
+[pause 6]
+
+Because a price cannot fall below zero but can rise many times over. Returns multiply, so the shape has a floor at zero and a long tail to the right. Question three. A risk model assumes a bell curve. Real returns have fat tails. Will the model see crashes as too rare, or too common?
+
+[pause 6]
+
+Too rare. Real markets have more very big days than the bell curve predicts. And question four, from the gap segment. A fund earns eight percent before fees and charges one percent a year. Roughly what is its net return?
+
+[pause 6]
+
+About seven percent. Net means after fees. Well done.
+
+[pause 1.2]
+
+Next, in episode fourteen: correlation, covariance and beta. How two assets move together, why mixing them can lower risk, and how to measure how strongly a share follows the market. See you in the next one. Educational, not financial advice.

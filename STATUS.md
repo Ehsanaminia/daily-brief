@@ -1,4 +1,4 @@
-# Daily Brief: status (29 Nov 2026)
+# Daily Brief: status (30 Nov 2026)
 
 | Ep | Date | Topic | Length | State |
 |---|---|---|---|---|
@@ -14,6 +14,10 @@
 | 010 | Sun 29 Nov (B) | Benchmarks: compared to what? | ~10 min | Published. Critic: 9 FIX + 1 FAIL round 1, PASS round 2 |
 | 011 | Sun 29 Nov (C) | Mean, standard deviation, volatility (one year of real volatility) | ~10 min | Published. Critic: 7 FIX + 3 FAIL round 1, PASS round 2 |
 | 012 | Sun 29 Nov (D) | Review: returns, benchmarks and risk together | ~10 min | Published. Critic: 6 FIX + 2 FAIL round 1, 1 wording FIX round 2 (applied, critic's exact text) |
+| 013 | Mon 30 Nov (A) | Distributions: bell curve, lognormal, binomial, fat tails (+ fixing gaps: inflation, expense ratio, gross vs net, NPV choice; markets: closes to Fri 27 Nov, crypto Sat 28) | ~11.5 min | Published by the writer. Critic: 4 FIX + 10 FAIL (numbers per sentence) round 1, PASS round 2 |
+| 014 | Mon 30 Nov (B) | Correlation, covariance and beta | ~10 min | Published by the writer. Critic: 5 FIX + 2 FAIL round 1, PASS round 2 |
+| 015 | Mon 30 Nov (C) | Samples, the central limit theorem and confidence intervals | ~9.5 min | Published by the writer. Critic: 3 FIX + 2 FAIL round 1, PASS round 2 |
+| 016 | Mon 30 Nov (D) | Review: shapes, links and samples (+ fixing gaps: credit risk, claim priority, underlying assets, mutual fund vs ETF) | ~10 min | Published by the writer. Critic: 5 FIX round 1, PASS round 2 |
 
 ## Curriculum v5 from Mon 7 Dec 2026 (Ehsan approved 29 Nov)
 Six series in one feed (CURRICULUM.md, rules in WRITER.md section 2): 5 episodes Mon to Fri (new slot E = spaced review), 4 on Sat and Sun. Runs for dates up to Sun 6 Dec stay on CURRICULUM_v4.md. Planned dates: SCHEDULE.csv (estimate; first v5 C lesson DC-01 on Mon 7 Dec).
@@ -34,13 +38,12 @@ Six series in one feed (CURRICULUM.md, rules in WRITER.md section 2): 5 episodes
 - Own project (own repo) for the podcast, and one thread (session) per episode.
 
 ## Next episodes
-- Next run (Mon 30 Nov): A = 013 Distributions: normal, lognormal, binomial, fat tails (W2 #7; ep 12 teaser promises this, plus the markets) with the queued corrections below, B = 014 Correlation, covariance, beta (W2 #8), C = 015 Samples, CLT, confidence intervals (W3 #1), D = 016 Review. Then W3 #2 onwards.
+- Next run (Tue 1 Dec): A = 017 Hypothesis tests and p-values (W3 #2; ep 16 teaser promises this, plus the markets) with the Tue 1 Dec gap items below, B = 018 Regression in practice: what a beta estimate hides (W3 #3), C = 019 Correlation is not causation (W3 #4), D = 020 Review (with the Tue 1 Dec slot D gap items). Then W3 #5 onwards.
 
 ## Open items
+- **Backup voice used (30 Nov check):** eps 009, 010 and 011 (29 Nov) have "voice": "backup" in meta.json, so Andrew's voice was refused for them and the last-resort voice was used; ep 012 is Andrew. Eps 001 to 012 all have an audio_url.
 - **Ep 4 says the evidence on active funds comes "in week nine"** (critic note, 29 Nov): plan has it in W26; covered by correction 3 below.
 - **Gap queue (audits of eps 1 to 8 on 28 Nov and eps 9 to 12 on 29 Nov; files AUDIT_questions_*.md and TAUGHT.md).** Teach each in a "Fixing gaps" segment, FULL standard (definition, mechanism, round-number example; no formulas), then upgrade its TAUGHT.md row and delete it here. Spread it so no episode gets more than about 3 minutes of fixes:
-  - **Mon 30 Nov, slot A (ep 13):** expense ratio (ep 11 quiz asked it; ep 4 gave one paragraph): a yearly fee as a percentage of your money, taken from the fund's value whether it rose or fell; a cheap index fund costs a few euros a year on 10,000, an expensive active fund about 100; the gap grows because fee money never compounds. Net vs gross return: before vs after fees; 8 percent earned with a 1 percent fee leaves about 7. Inflation itself: the general rise in prices, so each euro buys less. NPV and choosing between projects: bring future money back to today and compare with today's cost; pick the project adding most value in today's money, not the biggest total payout; late money shrinks most, more so at higher rates.
-  - **Mon 30 Nov, slot D (ep 16):** re-explain before quizzing: credit risk (weaker borrowers pay more, the rate is the price of the danger); mutual fund vs ETF (priced once a day vs traded all day); lenders paid before shareholders (so shares are riskier and should earn more); underlying assets (the real stocks or bonds inside a fund).
   - **Tue 1 Dec, slot A:** survivorship bias and peer groups (dead funds vanish, survivors flatter the average; 100 funds, 20 worst close); tracking error (how unpredictably a fund wanders from its benchmark: index fund about a tenth of a percent, bold active fund about 5); asset allocation (the stock/bond/cash split drives most of the ride: about 90 percent stocks might fall a third in a bad year, 30 percent stocks about a tenth); extra risk is not skill (riskier holdings beat the benchmark in rising markets and lose in falling ones).
   - **Tue 1 Dec, slot D:** how rates hit company profits and share prices (bigger interest bills, future profits worth less today); IRR vs time-weighted and GIPS (IRR is the investor's own money-weighted return; GIPS uses time-weighted for normal funds; private equity is judged on IRR because managers control the timing of cash); plan update (diversification W5, duration W17, active-fund evidence W26, inflation-linked bonds W20).
 - Publish workflow: 28 Nov run built 006 to 008 (audio_url set in meta.json); earlier Pages glitch resolved.

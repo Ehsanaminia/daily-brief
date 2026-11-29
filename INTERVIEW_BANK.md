@@ -27,3 +27,19 @@ Model answer: Standard deviation of returns per year. About two-thirds of years 
 ## Ep 12 (Review)
 **Q: A client's fund returned 12% last year. Was that good? What would you ask?**
 Model answer: Can't judge alone. (1) Measure: total or price return, after fees? (2) Fund's time-weighted or the client's money-weighted return? (3) Compared to the right benchmark, same currency and basis (benchmark 15% makes 12% weak). (4) Risk: more volatile than the benchmark means part of the return may be extra risk, not skill. Then a verdict. Pattern: measure, benchmark, risk, verdict.
+
+## Ep 13 (Distributions)
+**Q: Why might a risk model that assumes normally distributed returns understate risk?** (fund-manager day 67 angle)
+Model answer: Normal = mean and sd only, extreme moves extremely rare. Real returns have fat tails and clusters (volatility switches between calm and stormy). Fits ordinary days, understates size and frequency of crashes: a ~4-sd day should come every half a century or so, S&P 500 had three in Nov 2026. Look at the worst days and stress-test. Pattern: assumption, reality, example, action.
+
+## Ep 14 (Correlation, beta)
+**Q: Why does diversification often fail in a crisis?** (fund-manager day 66)
+Model answer: Low correlation lets swings cancel, but correlations rise in big falls (Longin and Solnik 2001), so the benefit shrinks when needed. 20 Nov 2026: S&P -3.7%, gold -4.6%. Stress-test for everything falling together; hold assets that truly behave differently in a sell-off. Pattern: why it works, why it breaks, example, action.
+
+## Ep 15 (Samples, CLT)
+**Q: What is the central limit theorem, and why does it matter for an investor?**
+Model answer: Averages of many independent observations are close to normal, spread shrinks with sqrt(n). Lets you put a confidence interval around an average return and shows how little a short track record proves (15% vol, 25 years: about ±6 points). Cautions: fat tails and clusters slow it; more data can't fix a biased sample. Pattern: define, use, number, limits.
+
+## Ep 16 (Review)
+**Q: A client holds an S&P 500 fund and a Nasdaq 100 fund and says they are diversified. What do you say?**
+Model answer: Look through to the underlying assets: large US companies, big tech in both. Correlation ~0.94, Nasdaq 100 beta ~1.5 vs S&P: closer to one bet held twice, more market risk. Correlations rise in sell-offs. Real diversification needs assets that move differently, checked in the worst weeks. Pattern: look through, measure co-movement, think about bad days.
