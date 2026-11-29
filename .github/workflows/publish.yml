@@ -10,8 +10,8 @@ on:
     paths: ["episodes/**", "build/**", "assets/**", ".github/workflows/publish.yml"]
   workflow_dispatch: {}
   schedule:
-    # safety net: every 20 minutes between 02:00 and 05:59 UTC, retry episodes whose audio is still missing
-    - cron: "*/20 2-5 * * *"
+    # Andrew voice only: retry episodes whose audio is still missing every 20 minutes, 00:00-05:59 UTC (01:00-06:59 Berlin in winter)
+    - cron: "*/20 0-5 * * *"
 
 permissions:
   contents: write   # create releases, save audio info back into meta.json
@@ -35,7 +35,7 @@ jobs:
       - name: Install tools
         run: |
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install edge-tts==7.3.1 pillow==11.3.0 piper-tts==1.8.0
+          pip install edge-tts==7.3.1 pillow==11.3.0
       - name: Build and upload new episodes
         env:
           GH_TOKEN: ${{ github.token }}

@@ -1,4 +1,4 @@
-# WRITER: the nightly run (every day, 01:47 Berlin)
+# WRITER: the nightly run (every day, 00:17 Berlin)
 
 Ehsan, 27 Nov 2026: **fully automatic**. The writer pushes straight to `main` after the critic pass; GitHub Actions (`.github/workflows/publish.yml`) then builds the MP3s, stores them in Releases and updates the feed. Nobody approves in between, so the critic pass is the only gate. Mistakes are corrected in the next episode, never by re-rendering.
 
