@@ -33,7 +33,7 @@ Slots from CURRICULUM.md: A, B and C new lessons (A carries the markets news); D
 
 ## 5. Publish
 - Set `"publish": true` on each episode that passed, then print each meta.json and confirm it says true (Actions builds audio only for those; the 27 Nov test run missed this). Update STATUS.md (table and Next episodes), GLOSSARY.md, INTERVIEW_BANK.md.
-- One commit to `main`: "Episodes NNN-NNN for <date>", push (retry on network errors). Aim to push by 04:00 Berlin: building 3 MP3s in Actions can take up to an hour, and Ehsan wakes at 05:30.
+- One commit to `main`: "Episodes NNN-NNN for <date>", push (retry on network errors). Aim to push by about 01:30 Berlin: Andrew's voice service often refuses GitHub's servers, so Actions may need hours of retries before Ehsan wakes at 05:30. There is no backup voice (Ehsan, 29 Nov).
 - If data or the clone fails: publish nothing, write the reason in STATUS.md if you can, and end with a short failure summary. Never guess.
 
 ## 6. Summary
