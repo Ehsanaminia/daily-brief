@@ -1,4 +1,4 @@
-"""Build one episode MP3 (free tools: edge-tts + ffmpeg).
+"""Build one episode MP3 (free tools: edge-tts + ffmpeg; Piper only as a last-resort voice).
 usage: build_episode.py <episode_dir>
 script.txt: paragraphs separated by a blank line; a line like `[pause 7]` inserts 7 s of silence (for quiz answers).
 meta.json: {"number": 2, "title": "...", "date": "2026-11-24", "description": "..."}"""
@@ -8,7 +8,10 @@ import edge_tts
 
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
-VOICE = "en-US-AndrewMultilingualNeural"
+# Andrew is the voice (Ehsan, 29 Nov). publish.py may pick a last-resort voice through these settings.
+ENGINE = os.environ.get("VOICE_ENGINE", "edge")   # edge or piper
+VOICE = os.environ.get("VOICE_NAME", "en-US-AndrewMultilingualNeural")
+TRIES = int(os.environ.get("TTS_TRIES", "15"))
 RATE = "+12%"  # Ehsan, 27 Nov: 5 to 10% faster than the +4% used in eps 1-5
 GAP = 0.45     # seconds of silence between paragraphs
 
@@ -22,7 +25,27 @@ def silence(path, seconds):
                     "-t", str(seconds), str(path)], check=True)
 
 
-async def speak(text, mp3, tries=15):  # Andrew only (Ehsan, 29 Nov): keep trying, about 15 minutes per request
+_piper = None
+
+
+def speak_piper(text, wav_path):
+    """Offline voice (last resort only). Downloads the voice model once."""
+    global _piper
+    import wave
+    from piper import PiperVoice, SynthesisConfig
+    if _piper is None:
+        d = pathlib.Path.home() / ".piper"
+        d.mkdir(exist_ok=True)
+        if not (d / f"{VOICE}.onnx").exists():
+            subprocess.run([sys.executable, "-m", "piper.download_voices", VOICE, "--download-dir", str(d)], check=True)
+        _piper = PiperVoice.load(str(d / f"{VOICE}.onnx"))
+    with wave.open(str(wav_path), "wb") as w:
+        _piper.synthesize_wav(text, w, syn_config=SynthesisConfig(length_scale=0.89))  # about +12%
+
+
+async def speak(text, mp3, tries=TRIES):  # Andrew: keep trying, about 15 minutes per request
+    if ENGINE == "piper":
+        return speak_piper(text, mp3)
     err = None
     for n in range(tries):
         try:
@@ -72,9 +95,10 @@ async def main(ep):
     for i, (kind, val) in enumerate(items):
         wav = work / f"{i:03d}.wav"
         if kind == "s":
-            src = work / f"{i:03d}.mp3"
+            src = work / f"{i:03d}.{'wav' if ENGINE == 'piper' else 'mp3'}"
             await speak(val, src)
-            await asyncio.sleep(1.5)  # be gentle with the free voice service
+            if ENGINE == "edge":
+                await asyncio.sleep(1.5)  # be gentle with the free voice service
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(src), "-ar", "24000", "-ac", "1", str(wav)], check=True)
             files.append(wav)
             gap = work / f"{i:03d}g.wav"; silence(gap, GAP); files.append(gap)

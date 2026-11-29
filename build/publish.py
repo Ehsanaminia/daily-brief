@@ -3,7 +3,10 @@ For every episode whose meta.json says "publish": true and has no "audio_url" ye
   1. build the MP3 (build_episode.py), or reuse one already in audio/ or already uploaded to its Release,
   2. upload it to a GitHub Release named ep-NNN (keeps big files out of the repo),
   3. write audio_url, audio_bytes and audio_seconds back into meta.json.
-Voice: Andrew only (Ehsan, 29 Nov, no backup voice). If the voice service refuses, the episode waits for the next run.
+Voice: Andrew (Ehsan, 29 Nov). If the voice service refuses, the episode waits for the next run.
+Last resort (env LAST_RESORT=1, set by the workflow only for scheduled runs from 04:40 Berlin): try Andrew briefly,
+then a female voice (edge Ava, then Piper lessac), then Piper ryan ("Brian"), so Ehsan has audio at 05:30.
+Ehsan, 29 Nov: "use Brian or someone else only as last resort; instead of Brian try a girl first".
 One failing episode does not stop the others; failures are listed in failed.txt and the next run retries them.
 Episodes without "publish": true are never built (a draft stays a draft).
 Needs: GH_TOKEN and GITHUB_REPOSITORY (both set automatically inside Actions), ffmpeg, edge-tts."""
@@ -13,8 +16,28 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 REPO = os.environ["GITHUB_REPOSITORY"]
 
 
-def run(*cmd):
-    subprocess.run(cmd, check=True)
+ANDREW = "en-US-AndrewMultilingualNeural"
+LAST_RESORT = os.environ.get("LAST_RESORT") == "1"
+VOICES = [("edge", ANDREW, "4"), ("edge", "en-US-AvaMultilingualNeural", "4"),
+          ("piper", "en_US-lessac-high", "1"), ("piper", "en_US-ryan-high", "1")] if LAST_RESORT else [("edge", ANDREW, "15")]
+
+
+def run(*cmd, env=None):
+    subprocess.run(cmd, check=True, env=env)
+
+
+def build(meta_path, meta):
+    """Build the MP3 with Andrew; in last-resort mode fall through the backup voices. Returns the voice used."""
+    err = None
+    for engine, voice, tries in VOICES:
+        env = dict(os.environ, VOICE_ENGINE=engine, VOICE_NAME=voice, TTS_TRIES=tries)
+        try:
+            run(sys.executable, str(ROOT / "build" / "build_episode.py"), str(meta_path.parent), env=env)
+            return voice
+        except Exception as e:
+            err = e
+            print(f"  voice {voice} failed for {meta['number']:03d}", flush=True)
+    raise err
 
 
 def publish(meta_path, meta):
@@ -27,7 +50,9 @@ def publish(meta_path, meta):
         subprocess.run(["gh", "release", "download", tag, "-p", mp3.name, "-D", str(mp3.parent), "-R", REPO],
                        capture_output=True)
     if not mp3.exists():
-        run(sys.executable, str(ROOT / "build" / "build_episode.py"), str(meta_path.parent))
+        voice = build(meta_path, meta)
+        if voice != ANDREW:
+            meta["voice"] = voice  # backup voice used: STATUS.md and the next writer run mention it
     secs = int(float(subprocess.check_output(
         ["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp3)])))
     # create the release, or add the file to it if a previous run already created it
