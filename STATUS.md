@@ -15,6 +15,18 @@
 | 011 | Sun 29 Nov (C) | Mean, standard deviation, volatility (one year of real volatility) | ~10 min | Published. Critic: 7 FIX + 3 FAIL round 1, PASS round 2 |
 | 012 | Sun 29 Nov (D) | Review: returns, benchmarks and risk together | ~10 min | Published. Critic: 6 FIX + 2 FAIL round 1, 1 wording FIX round 2 (applied, critic's exact text) |
 
+## Curriculum v5 from Mon 7 Dec 2026 (Ehsan approved 29 Nov)
+Six series in one feed (CURRICULUM.md, rules in WRITER.md section 2): 5 episodes Mon to Fri (new slot E = spaced review), 4 on Sat and Sun. Runs for dates up to Sun 6 Dec stay on CURRICULUM_v4.md. Planned dates: SCHEDULE.csv (estimate; first v5 C lesson DC-01 on Mon 7 Dec).
+
+### Series progress (writer updates every run from 7 Dec)
+| Series | Last taught | Next | Gate for next | Open? |
+|---|---|---|---|---|
+| DC Deals and Corporate Finance | none | DC-01 | open now | yes |
+| FI Founder to Investor | none | FI-01 | open now | yes |
+| OD On the Desk | none | OD-01 | open now | yes |
+| SP Sector Passport | none | SP-01 | after W11 | no |
+| RI Risk and Insurance | none | RI-01 | after W9 | no |
+
 ## Decisions 27 Nov (Ehsan)
 - Eps 1 to 5 approved. Voice 5 to 10% faster (now +12%). Length is good.
 - Myth vs Math report weekly (Fridays) with growth ideas, not daily; lesson days get longer lessons.

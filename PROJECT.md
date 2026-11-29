@@ -11,6 +11,9 @@ Starts knowing nothing. Plain English, short sentences, each new word explained 
 ## Voice (Ehsan, 27 Nov)
 edge-tts "Andrew", rate **+12%** (5 to 10% faster than eps 1 to 5, which used +4%). Length is right: about 10 minutes now; lessons may grow to 12 to 15.
 
+## Format from Mon 7 Dec 2026 (curriculum v5, Ehsan 29 Nov)
+Six series in one feed, 5 episodes Mon to Fri (A to E) and 4 on Sat and Sun; slot plan, review slots and series rotation in CURRICULUM.md section 2 and WRITER.md section 2. The lesson order below still applies to lesson episodes.
+
 ## Order of every episode, Monday to Thursday
 1. Opening and a 30-second recap of the last lesson.
 2. **Markets news** from the News Lab data, with one "what to notice".

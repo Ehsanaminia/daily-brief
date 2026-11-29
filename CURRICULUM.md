@@ -1,140 +1,368 @@
-# Curriculum v4 (27 Nov 2026): beginner to asset manager, risk manager and CEO
+# Curriculum v5 (29 Nov 2026): six series, five levels, one daily feed
 
-Version 4, after critic round 1 (report: `CRITIC_REPORT_curriculum_v4.md`, 49 findings; all FIX/ADD/MOVE items applied, see the change log at the end).
-Built from: CFA Program Level I 2027 topic outline, Level III 2027 core and pathway outlines (CFA Institute), Level II 2026 topic outline (CFA Institute; module titles cross-checked with prep providers), GARP FRM 2026 Study Guide (Part I and II), plus desk practice, EU fund rules and firm leadership.
+Status: APPROVED by Ehsan on 29 Nov 2026 ("Yes, from Mon 7 Dec"). Critic PASS after two rounds (`CRITIC_REPORT_curriculum_v5.md`). **Applies to runs for dates from Mon 7 Dec 2026.** Runs for earlier dates follow `CURRICULUM_v4.md`. Planned dates for every lesson: `SCHEDULE.csv` (an estimate from `build/schedule_sim.py`; the rules in section 2 are binding, the dates are not).
 
-## Format (Ehsan, 28 Nov): four 10-minute episodes every day
-| Slot | Content |
-|---|---|
-| A | New lesson, with the markets news from News Lab data (and any queued corrections) |
-| B | New lesson (often the applied side: real example with real data, case, "how to buy and sell it") |
-| C | New lesson |
-| D | Review: quiz on today + 1 week ago + 1 month ago (mechanism questions), one interview question, the day's links between topics |
-Friday: A = week review and vocabulary sprint, B = weekly Myth vs Math report and growth ideas, C = new lesson, D = mock interview (5 questions).
-Saturday and Sunday follow the daily plan (markets closed: say so, use the last close).
-**About 19 new lessons a week** (3 a day, 1 on Friday). The "weeks" below are blocks of 8 lessons, so the course moves much faster than the block numbers: about 430 lessons take roughly 23 weeks, ending around June 2027 with buffer. Each lesson: plain definition, mechanism (what moves what, and why), a real-life example with round numbers, real data where it exists (dated, sourced), one "what a pro checks", quiz and interview questions.
-Ethics runs as a strand: one Standard or case every few weeks, not a single block.
+Built from: `CURRICULUM_v4.md` (after two critic rounds), the approved plan "Daily Brief: the bigger plan" (Claude Doc, all six decisions ticked by Ehsan on 29 Nov 2026), the idea log `IDEAS.md` (ideas 1 to 6), `TAUGHT.md` (eps 001 to 012) and the fund-manager repo (`docs/curriculum.md`, required supporting source).
 
-Tags: [L1] [L2] [L3] CFA level, [PM] [PMk] Level III pathways, [F1] [F2] FRM Part I / II, [EU] European rules, [Desk] daily practice, [Lead] firm leadership.
+## 1. What changes from v4
+- **Six series, one feed.** The v4 course becomes series 1, "Markets and Money", the major series. Five new series are added: Risk and Insurance, Deals and Corporate Finance, Sector Passport, Founder to Investor, On the Desk. Ehsan hears them interleaved in one feed; each series is also written to stand alone for later publishing.
+- **Five levels in every series**, beginner to master (section 3). Levels 1 to 4 are planned lesson by lesson. Level 5 is an ongoing stream after the course, with seed topics listed per series.
+- **A 5th weekday episode (slot E)**: spaced review of older lessons from all series. Weekends stay at 4 episodes.
+- **New lessons per week stay at 19** (same as v4). The new series take the C slot, so the main course slows from 19 to 12 lessons a week instead of Ehsan learning faster.
+- **Real example in every lesson** (Ehsan, 29 Nov): at least one real, sourced example per lesson (a company, a market day, a deal, a document), on top of the round-number explanation. For the new series the example is named below; for the main course the writer picks it (v4 cases already named stay).
+- **First two new formats**: deal of the week (the Deals series, on Mondays) and consultant's case (7 lessons of the Founder to Investor series, on Tuesdays). A monthly valuation lab is scheduled from spring 2027. The other formats (investment committee, brand to balance sheet, one shock five chairs) are built into named lessons; they become weekly only if Ehsan asks.
+- **Already taught stays taught**: eps 001 to 012 (Phase 0 and W2 lessons 1 to 6) are unchanged and count as Markets and Money level 1.
+- **Main course themed blocks are now numbered lessons** (W37 to W60 were themes in v4).
 
-## Phase 0. Intro (week 1, done)
-Asset manager, stock, bond, funds and ETFs, review.
+## 2. Schedule
+| Slot | When Ehsan listens | Mon to Thu | Friday | Sat and Sun |
+|---|---|---|---|---|
+| A | Gym | Markets news + main course lesson | Week review + vocabulary sprint | Main course lesson (markets closed: say so, last close) |
+| B | Gym | Main course lesson | Weekly Myth vs Math report + growth ideas | Main course lesson |
+| C | Gym | Series lesson (rotation below) | Series lesson | Series lesson (first Sunday of the month from spring 2027: valuation lab) |
+| D | Gym | Review: today + one week ago | Mock interview (5 questions) | Review of the week |
+| E (new) | Way to work | Spaced review: 30 and 90 days ago + misses | Spaced review | none |
 
-## Phase 1. Foundations (weeks 2 to 13)
-**W2 Money and time, fast refresher** [L1] (Ehsan, 27 Nov: he has a Master of Finance, so basics move fast; one block instead of two): 1 Interest, compounding and real returns. 2 Present value, future value, discounting. 3 Annuities and perpetuities (mortgage example). 4 Return types and money- vs time-weighted return. 5 Benchmarks. 6 Mean, standard deviation, volatility. 7 Distributions: normal, lognormal, binomial, fat tails. 8 Correlation, covariance, beta.
+New lessons per week: main course 12 (A and B, Mon to Thu and Sat to Sun), series 7 (C every day) = **19**.
 
-**W3 Statistics that investors use** [L1, L2, F1]: 1 Samples, CLT, confidence intervals. 2 Hypothesis tests and p-values. 3 Regression in practice: what a beta estimate hides. 4 Correlation is not causation. 5 Monte Carlo and bootstrapping. 6 Why most backtests lie (overfitting, survivorship, look-ahead). 7 Percent vs percentage points vs basis points; reading charts honestly. 8 Review on one page.
+**C-slot rotation**
+| Day | Series | Format |
+|---|---|---|
+| Mon | Deals and Corporate Finance | Deal of the week: one real deal, told from the buyer, seller, banker, lender and fund seats as far as the level allows |
+| Tue | Founder to Investor | Consultant's case when the next lesson is a case (7 of 28) |
+| Wed | Sector Passport | |
+| Thu | Risk and Insurance | |
+| Fri | On the Desk | |
+| Sat | Sector Passport | |
+| Sun | Catch-up: the open series with the most lessons left | |
+Rules: (1) A series lesson plays only when its level's gate is met ("opens after Wxx"); the writer checks before every C lesson. (2) At most 3 C lessons per series in one week (Mon to Sun), so no series runs as a block. (3) If the day's series is closed or at its cap, the slot takes the next open series in this order: Founder to Investor, On the Desk, Deals, Sector Passport, Risk and Insurance; if none, the next main-course lesson. Because of the gates, deal of the week runs on most but not all Mondays and ends when the Deals series reaches the end of level 4 (about June 2027); section 11 gives the real pattern.
 
-(W4 merged into W2 and W3 on 27 Nov: the following blocks keep their numbers.)
+**Slot D (Mon to Thu), about 10 min**: today's lessons plus the lessons of one week ago (Monday D also covers the previous Friday to Sunday lessons, which no other D reviews after one week): one key concept per lesson, re-explained in one or two sentences, then a mechanism question with a pause, plus one interview question.
 
-**W5 Risk and return** [L1, F1]: 1 Risk premium. 2 Diversification math. 3 Efficient frontier. 4 CAPM and beta. 5 Sharpe, Treynor, Sortino, M-squared. 6 Factor models and APT. 7 Market efficiency: EMH and anomalies. 8 VaR and expected shortfall: first look.
+**Slot E, spaced review (about 10 min)**: one key concept from each lesson taught 30 and 90 days ago (about 7 to 8 items a day across the week), plus anything on the review log. Each item is re-explained in one or two sentences, then a quick question; at most half are full mechanism questions. Only FULL concepts are quizzed (the TAUGHT rule). No markets news and no new teaching. If a concept due for review is only LIGHT in TAUGHT.md, E does not quiz it: the writer adds it to the Gap queue in STATUS.md so a lesson slot teaches it properly (only a lesson can raise a grade).
 
-**W6 Clients, minds and ethics I** [L1]: 1 Behavioral biases I: loss aversion, overconfidence. 2 Biases II: herding, anchoring, mental accounting. 3 The investment policy statement (IPS) in 10 minutes. 4 Risk tolerance: ability vs willingness. 5 Ethics: why trust is the product. 6 CFA Code and Standards overview. 7 Standard I: professionalism. 8 Standard II: integrity of markets (insider information, manipulation).
+**Review log**: Ehsan can say in any episode thread what he got wrong or forgot. The writer keeps it in `REVIEW_LOG.md` (private, never in the feed or audio) and puts those concepts first in E. Episodes never say whose miss it was.
 
-**W7 How markets really work** [L1, F1, Desk]: 1 Primary vs secondary markets, IPOs. 2 Exchanges, OTC, dark pools. 3 Brokers, dealers, market makers. 4 Order types and the order book. 5 Bid-ask, liquidity, market impact. 6 Short selling, margin, leverage. 7 Life of a trade: clearing, settlement (US T+1 since 28 May 2024; EU, UK, Switzerland move to T+1 on 11 Oct 2027), custody, corporate actions. 8 Trading costs and taxes.
+**Weekend D**: review of the week (Mon to Sun lessons).
 
-**W8 Economics I** [L1, L2]: 1 Supply, demand and market structures. 2 GDP, jobs and the business cycle. 3 Long-run growth: labour, capital, productivity. 4 Inflation: CPI, PCE, HICP (the ECB's target), core. 5 Central banks and policy rates. 6 QE and QT. 7 Fiscal policy, deficits, government debt. 8 Reading a data release on the day.
+**Buffers**: review-only days with no new lessons (holidays, the last Sunday of each month for catch-up, big market days, catch-up after a FAIL). The calendar in section 11 counts 15 of them to August 2027.
 
-**W9 Economics II and the players** [L1, F1]: 1 Trade, capital flows, balance of payments. 2 Geopolitics and markets. 3 Banks: how they make money. 4 Insurers and pension funds. 5 Asset managers, funds, ETF creation and redemption. 6 Hedge funds, private equity, sovereign funds, endowments. 7 Regulators: SEC, CFTC, ESMA, ECB/SSM, BaFin, FCA, PRA, IOSCO, FSB. 8 The EU rulebook: UCITS, AIFMD, MiFID II, SFDR, PRIIPs.
+**Load check (monthly)**: on the last-Sunday buffer day, D ends with one question for Ehsan: is the pace right? If he says it is too much (likely from level 3 on), the writer drops to 15 new lessons a week (main course 10, series 5) for the next month. Each such month moves the end date by about one week; up to four such months still end by about September 2027.
 
-**W10 Reading company accounts I** [L1]: 1 Why statements. 2 Income statement. 3 Balance sheet. 4 Cash flow statement. 5 How the three link. 6 Inventories, long-term assets, depreciation. 7 Liabilities, leases, pensions. 8 Income taxes and deferred tax.
+## 3. The five levels
+| Level | Ehsan can... | Benchmark | Format |
+|---|---|---|---|
+| 1 Beginner | explain the words and the basic mechanisms | intro books; the news makes sense | audio lessons |
+| 2 Intermediate | link the ideas and read real documents (annual reports, factsheets) | CFA Level I, FRM Part I | audio + quizzes |
+| 3 Professional | do the job: value a company, build a deal case, run a risk report | CFA Level II, FRM Part II, analyst or associate | audio + monthly valuation lab |
+| 4 Expert | judge between methods, spot what others miss, defend a view | CFA Level III, PM, VP or director | investment committee, cases, mock interviews |
+| 5 Master | lead and teach: set strategy, know current research and debates | head of investments, CIO, partner | ongoing stream: research reviews, debates, live cases |
+A series lesson opens only when the main course has taught what it needs ("opens after" on each level). The gates are the minimum; the writer may not move a lesson earlier.
 
-**W11 Reading company accounts II** [L1, L2]: 1 Profitability ratios. 2 Liquidity and solvency ratios. 3 Efficiency and DuPont. 4 Earnings quality and red flags (Enron, Wirecard). 5 IFRS vs US GAAP. 6 Forecasting statements. 7 Subsidiaries, multinationals, share-based pay. 8 Reading a bank's and an insurer's accounts.
+## 4. Rules for every lesson (all series)
+- Plain definition, mechanism (what moves what, and why), a round-number example with the result stated, **one real sourced example** (dated; tier 1 or 2 source, or the company's, fund's or regulator's own document), one "what a pro checks", quiz and interview questions that test only FULL concepts (TAUGHT.md).
+- The example column names only the case and its year. Every number about it is checked by the writer and the critic when the episode is made, and marked "as of" if it can change. Paywalled sell-side research, news articles and leaked documents are never the source of a fact.
+- Mechanisms, not math (Ehsan, 28 Nov): no spoken formulas or worked calculations; formulas and calculations go to notes.md.
+- Never invent a reason for a market move; never say what to buy. Investment committee and debate episodes about companies that are listed today (for example Birkenstock) judge a past decision with what was known then, and never give a view on buying or selling the stock now. End with "Educational, not financial advice."
+- **Standalone series** (for publishing later): every series lesson opens with a 30-second primer of the main-course ideas it uses (named, in one or two sentences each), and never points forward to a lesson that has not played yet. Back-references ("in the Deals series we saw...") are fine.
+- **Built to publish** (plan, 29 Nov): the feed is already public (unlisted link), so nothing personal goes into it: no quiz misses named as Ehsan's, no real account, portfolio or money amounts. Practice-trade lessons use a made-up portfolio. Markets news stays in slot A only. We say "covers topics from the CFA and FRM programs", never anything that suggests a link to CFA Institute or GARP. Our own words only.
+- Overlaps with the main course are taught once at each depth: the series lesson goes deeper or uses a different case, and says what it builds on.
+- Episode numbers in the feed keep counting (013, 014...). Each episode's `meta.json` also gets `"series"` (MM, RI, DC, SP, FI, OD), `"series_no"` and `"level"` (1 to 5), so each series can become its own feed later. This needs a small writer and feed change (ask Ehsan first).
+- Show notes: transcript and sources for every episode. On the Desk lessons also get labelled diagrams or screenshots from free, public tools.
 
-**W12 Corporate finance** [L1, L2]: 1 Company forms and stakeholders. 2 Governance and agency. 3 Working capital. 4 Capital budgeting: NPV and IRR. 5 Cost of capital: WACC. 6 Capital structure and leverage. 7 Dividends and buybacks. 8 M&A and restructuring.
+## 5. Series 1: Markets and Money (MM), the main course
+The v4 course, in v4 order, with block numbers unchanged. Slots A and B. Every lesson gets one real sourced example (the writer picks it unless named). Lesson lists for W2 to W36 are as in v4; only additions are written out here. Blocks that were themes in v4 are now numbered.
 
-**W13 Ethics II and why risk management exists** [L1, L3, F1]: 1 Standard III: duties to clients (fair dealing, suitability). 2 Standard IV: duties to employers. 3 Standard V: analysis, recommendations, records. 4 Standard VI: conflicts of interest. 5 Standard VII: responsibilities as a candidate. 6 GARP Code of Conduct. 7 Why risk management exists: Barings in 10 minutes. 8 Ethics cases: front-running, trade allocation, soft dollars.
+**Level 1 Beginner** (Phase 0, W2 to W9): Phase 0 (done, eps 001 to 005). W2 Money and time (lessons 1 to 6 done in eps 006 to 011; 7 Distributions and 8 Correlation, covariance, beta are next). W3 Statistics that investors use. W5 Risk and return. W6 Clients, minds and ethics I. W7 How markets really work. W8 Economics I. W9 Economics II and the players.
 
-## Phase 2. Instruments and asset classes (weeks 14 to 39)
-**W14 Cash and money markets** [L1, F1]: 1 The risk-free rate. 2 Treasury bills. 3 Commercial paper and CDs. 4 Repo and reverse repo. 5 Money market funds (2008 "breaking the buck"; March 2020). 6 Reference rates: SOFR, €STR, SONIA, EURIBOR; LIBOR ended 30 Sep 2024. 7 Bank deposits and funding. 8 Holding cash well: pre-trade checklist.
+**Level 2 Intermediate** (W10 to W32, W36; CFA Level I and FRM Part I depth): W10 and W11 Reading company accounts. W12 Corporate finance. W13 Ethics II and why risk management exists. W14 Cash and money markets. W15 Derivatives I. W16 to W18 Bonds I to III. W19 Options I. W20 Bonds IV. W21 Swaps and credit derivatives. W22 Bond portfolios. W23 Equities I, plus three lessons from the fund-manager plan: 9 Japan (governance reform, NISA). 10 China, India and emerging Asia. 11 Currency in equity returns. W24 Equities II: valuation. W25 Equities III: return drivers, plus: 9 Sum of the parts. 10 The "football field" of valuations. 11 Building a coverage list. 12 Catalysts and exit conditions. 13 The one-page investment thesis. 14 The two-minute stock pitch. W26 Equity portfolios. W27 to W28 Real estate and real assets. W29 to W30 Commodities and gold. W31 to W32 Currencies. W36 Digital assets.
 
-**W15 Derivatives I: forwards and futures** [L1, F1]: 1 What derivatives are, uses and risks. 2 Exchange vs OTC, central clearing. 3 Margin and marking to market. 4 Arbitrage, replication, cost of carry. 5 Pricing forwards. 6 Futures vs forwards. 7 Hedge ratio and basis risk. 8 Index futures: changing a portfolio's beta.
+**Level 3 Professional** (W33 to W35, W37 to W50; CFA Level II and FRM Part II depth):
+W33 Options II: the Greeks, W34 Volatility, W35 Derivatives in portfolios: as v4.
 
-**W16 Bonds I: features and pricing** [L1]: 1 Features, indenture, covenants. 2 Cash flow types: zero, coupon, amortizing, floating. 3 Issuance and trading: auctions, dealers. 4 Government bond markets: Treasuries, Bunds, gilts. 5 Price and yield to maturity. 6 Clean vs dirty price, accrued interest, day counts. 7 Simple spreads: the G-spread over government bonds. 8 Floating-rate notes and discount margin.
+**W37 to W38 Private markets** [L1, PMk, F2]: 1 GP/LP structures and fund terms. 2 The investment process, sourcing to exit. 3 Buyouts and LBO logic. 4 Venture and growth equity. 5 Private debt and direct lending. 6 Special situations and distressed. 7 Private real estate funds. 8 Infrastructure funds. 9 The J-curve. 10 IRR vs TVPI and DPI. 11 Valuation and smoothing in private funds. 12 Secondaries and co-investments. 13 Fees and carried interest. 14 Due diligence on a private fund. 15 Private credit risks today. 16 Review.
 
-**W17 Bonds II: rate risk** [L1, F1]: 1 Spot, par and forward curves. 2 Z-spread over the spot curve. 3 Yield curve shapes and theories. 4 Macaulay and modified duration. 5 Convexity. 6 DV01 and hedging with bond futures (cheapest to deliver). 7 Key rate duration, non-parallel shifts. 8 Short-rate models in plain words (Vasicek idea).
+W39 Hedge funds: as v4.
 
-**W18 Bonds III: credit** [L1, L2, F1]: 1 PD, LGD, expected loss. 2 Ratings and agencies. 3 Sovereign and country risk. 4 Corporate credit analysis. 5 Investment grade vs high yield. 6 Default, recovery, seniority. 7 Credit spreads through the cycle. 8 Bank capital in plain words: AT1, CoCos and Credit Suisse 2023 (AT1 write-down about CHF 16 bn).
+**Phase 3. How assets interact**
+**W40 Interactions**: 1 Correlations that change. 2 Stock-bond correlation regimes. 3 The dollar and everything else. 4 Real rates and gold. 5 Oil and inflation. 6 Credit vs equity: one company, two views. 7 Risk-on and risk-off. 8 Liquidity and central banks.
+**W41 Crises**: 1 October 1987. 2 1998: Russia, emerging markets and LTCM revisited. 3 2000: the dot-com bust. 4 2008. 5 March 2020, the dash for cash. 6 2022: stocks and bonds fall together. 7 2023: the banking stress, an overview from SVB (10 Mar) to Credit Suisse (19 Mar); the liquidity mechanics come in W49. 8 When diversification failed, and why.
+**W42 to W43 Capital market expectations** [L3, L2]: 1 The framework. 2 Why forecasting from history is hard. 3 Macro inputs. 4 Growth and potential GDP. 5 The business cycle and policy in forecasts. 6 Forecasting bond returns. 7 Forecasting equity returns. 8 Approaches to the equity risk premium. 9 Forecasting real estate returns. 10 Forecasting currencies. 11 Regimes and scenario thinking. 12 Volatility and correlation forecasts. 13 Building a multi-asset view. 14 Published long-term assumptions compared. 15 A full worked example. 16 Review.
 
-**W19 Options I** [L1, L3, F1]: 1 Calls and puts, payoffs. 2 Intrinsic and time value, moneyness. 3 Put-call parity. 4 European vs American. 5 One-period binomial model. 6 Covered call, protective put, collar. 7 Spreads: bull, bear, butterfly. 8 Straddles and strangles.
+**Phase 4. Risk management** [FRM] (these blocks are also tagged RI, so the public Risk and Insurance series can include them)
+**W44 Foundations** [F1]: 1 Risk governance and risk appetite. 2 The three lines model. 3 Enterprise risk management. 4 Risk data aggregation and reporting (BCBS 239). 5 Credit risk transfer. 6 Risk-adjusted performance measurement. 7 The 2007 to 2009 crisis through a risk lens. 8 Review.
+**W45 Bank capital and regulation** [F1, F2]: 1 Basel I and II. 2 Basel III: capital. 3 Leverage ratio and buffers. 4 Economic vs regulatory capital. 5 RAROC. 6 Stress testing basics. 7 Climate risk as a financial risk. 8 Review.
+**W46 Market risk** [F1, F2]: 1 VaR: historical simulation. 2 VaR: parametric. 3 VaR: Monte Carlo. 4 Expected shortfall and coherence. 5 Backtesting VaR. 6 Extreme value theory. 7 Stress tests and scenarios. 8 Correlation and copulas. 9 FRTB.
+**W47 Credit risk** [F2]: 1 Expected and unexpected loss. 2 Credit VaR. 3 Portfolio credit and default correlation. 4 Counterparty exposure. 5 xVA I: CVA. 6 xVA II: DVA, FVA, KVA in plain words. 7 Securitization risk. 8 Bank stress testing.
+**W48 Operational risk and resilience** [F2]: 1 The op-risk framework. 2 Cyber risk. 3 Third parties and DORA (EU, from 17 Jan 2025). 4 Fraud and AML. 5 Model risk and validation. 6 Business continuity. 7 Op-risk capital. 8 Review.
+**W49 Liquidity and treasury risk** [F2]: 1 Funding vs market liquidity. 2 LCR and NSFR. 3 Liquidity stress tests. 4 Contingency funding plans. 5 Funds transfer pricing. 6 Asset-liability management. 7 Fund liquidity tools: swing pricing, gates, notice periods. 8 Case: Northern Rock. 9 Case: SVB in depth: deposits, duration and the run (W41 gave the overview).
+**W50 Risk in investment management** [F2]: 1 Factor risk models. 2 Risk budgeting. 3 Active risk and the information ratio. 4 Risk monitoring. 5 Risk due diligence on managers. 6 Asset liquidity. 7 Current issues I: AI and private credit. 8 Current issues II: geopolitics and government debt.
 
-**W20 Bonds IV: structures and embedded options** [L1, L2, F1]: 1 Securitization. 2 ABS. 3 MBS and prepayment. 4 CMBS, CLOs, CDOs and 2008. 5 Callable, putable, convertible bonds. 6 Rate trees and OAS. 7 Credit models: Merton (equity as a call) and reduced form. 8 Inflation-linked bonds and break-even inflation.
+**Level 4 Expert** (W51 to W60; CFA Level III depth)
+**W51 Clients** [L3]: 1 The IPS in depth. 2 Defined benefit pensions. 3 Endowments and foundations. 4 Sovereign wealth funds. 5 Insurers as clients. 6 Private wealth and goals-based planning. 7 LDI revisited. 8 Behavioural finance in client work.
+**W52 Asset allocation** [L3]: 1 Strategic allocation. 2 Limits of mean-variance. 3 Black-Litterman. 4 Risk parity. 5 Tactical allocation. 6 Rebalancing. 7 Constraints and taxes. 8 Alternatives in the allocation.
+**W53 Trading and execution** [L3]: 1 Market microstructure. 2 Algorithms: VWAP, TWAP, implementation shortfall. 3 Transaction cost analysis. 4 Best execution (MiFID II). 5 Electronic bond and FX markets. 6 Choosing a trade strategy: urgency vs impact. 7 A day on a trading desk. 8 Review.
+**W54 Performance** [L3]: 1 Return attribution. 2 Fixed-income attribution. 3 Risk attribution. 4 Appraisal measures. 5 GIPS. 6 Manager selection. 7 Fee structures. 8 Review.
+**W54b Investment data** (fund-manager plan): 1 Holdings, positions and transactions data. 2 How official fund returns (NAV) are calculated. 3 Risk and portfolio platforms such as Aladdin, and how an order flows through them (OMS and EMS basics are in On the Desk OD-12). 4 Data quality in an investment firm.
+**W55 Cases and the Asset Manager Code** [L3]: 1 Sovereign fund case. 2 Pension fund case. 3 Family office case. 4 Endowment case. 5 The Asset Manager Code. 6 Standards application cases I. 7 Standards application cases II. 8 Review.
+**W56 Quant and modern tools** [L1, L2, F1]: 1 Machine learning in finance. 2 Big and alternative data. 3 AI and LLMs in investing. 4 Python and spreadsheets for analysts. 5 Free data sources. 6 Backtesting done right. 7 Reading filings with AI, and checking it. 8 A bond pricer and a backtest with AI as coding partner. 9 Why ML signals fail. 10 The AI operating model of a firm. 11 AI governance and model risk.
+**W57 to W58 Leading a firm** [Lead]: 1 Economics of asset management: AUM, fees, margins. 2 The passive shift and fee pressure. 3 Distribution. 4 Client service. 5 Product design. 6 Investment committees. 7 Risk culture. 8 Compliance. 9 People and talent. 10 Technology and operations. 11 M&A among asset managers. 12 Boards and governance. 13 Crisis leadership. 14 Founding an asset manager I: from first fund to first outside client. 15 Founding an asset manager II: scaling, partners, succession. 16 Review.
+**W59 to W60 Career and exams**: 1 CFA and FRM paths and how this course maps to them. 2 Roles and firm types. 3 The experienced-hire career-change story. 4 Networking plan. 5 CV and LinkedIn. 6 The stock pitch. 7 The macro pitch. 8 A house view on markets. 9 Technical questions I. 10 Technical questions II. 11 Behavioural questions. 12 Big 4 and consulting interviews: the process and a timed case (builds on the Founder to Investor cases). 13 The mock superday. 14 Full mock interview I. 15 Full mock interview II. 16 A 12-month plan.
 
-**W21 Swaps and credit derivatives** [L1, L2, F1]: 1 Interest rate swaps, swap rates and the I-spread. 2 Swap valuation. 3 Currency swaps. 4 Caps, floors, swaptions. 5 Equity and total return swaps (Archegos). 6 Credit default swaps and CDS indices. 7 Counterparty risk and CVA, first look. 8 ISDA, collateral, clearing.
+**Level 5 Master (stream after the course)**: one research paper or official report a week, reviewed in plain English (for example central bank financial stability reports, BIS papers, the CFA Institute Research Foundation); the yearly debates (active vs passive, the equity risk premium, private markets valuations, the stock-bond correlation); "teach it back" episodes where Ehsan explains and the episode checks him.
 
-**W22 Bond portfolios** [L3, PM]: 1 Roles of fixed income. 2 Liability-driven investing and immunization. 3 Curve strategies: bullet, barbell, roll-down. 4 Credit strategies. 5 Bond indices and passive bond funds. 6 Emerging-market and municipal debt. 7 Case: UK LDI 2022 (Bank of England gilt purchases 28 Sep to 14 Oct 2022). 8 Buying and selling bonds: pre-trade.
+## 6. Series 2: Risk and Insurance (RI), Thursday C
+The asset and investment manager's view (Ehsan, 29 Nov): how insurers and pension funds think about liabilities, and what that means for what they buy. Not actuarial exam level. FRM content stays in the main course (W44 to W50) and is tagged RI for publishing.
 
-**W23 Equities I** [L1]: 1 Share features, classes, voting. 2 Issuance: IPO, follow-on, buybacks. 3 Index construction. 4 Sources of equity returns. 5 Industry analysis: Porter, PESTLE. 6 Company analysis and business models. 7 Cyclical vs defensive sectors. 8 Developed vs emerging markets.
+| # | Lesson | Real example (name and year only; numbers checked at writing) |
+|---|---|---|
+| **Level 1 Beginner** (opens after W9) | | |
+| RI-01 | Insurance in plain words: pooling risk, the law of large numbers | Lloyd's of London, from Edward Lloyd's coffee house (1680s) |
+| RI-02 | How an insurer makes money: premiums, claims and the float | Berkshire Hathaway's insurance float (Buffett's shareholder letters) |
+| RI-03 | The combined ratio: underwriting profit vs investment income | Munich Re annual report: combined ratio by segment |
+| RI-04 | Life vs non-life vs health: short and long promises | Allianz segments (property-casualty, life/health, asset management) |
+| RI-05 | Pension funds: defined benefit vs defined contribution | The Dutch pension reform (Future of Pensions Act, Wtp, in force 1 Jul 2023) |
+| RI-06 | Why insurers and pension funds are huge bond buyers | EIOPA insurance statistics: what EU insurers hold |
+| **Level 2 Intermediate** (opens after W17) | | |
+| RI-07 | Mortality and longevity risk: why living longer is a risk | Human Mortality Database; Destatis life tables |
+| RI-08 | Reserves: money set aside for future claims; releases and strengthening | Lloyd's asbestos and pollution losses and Equitas (1996) |
+| RI-09 | Reinsurance: the insurers' insurers | Hurricane Katrina (2005) losses shared with reinsurers (Swiss Re sigma) |
+| RI-10 | Catastrophe bonds and insurance-linked securities | World Bank cat bond for Mexico (Aug 2017), paid out after the Chiapas earthquake of 7 Sep 2017 |
+| RI-11 | Matching assets to liabilities: why low rates hurt life insurers | Germany's additional interest reserve for life insurers (Zinszusatzreserve, from 2011; reformed 2018) |
+| RI-12 | Solvency II: three pillars, the capital requirement, the solvency ratio | Solvency II in force from 1 Jan 2016 (EIOPA) |
+| **Level 3 Professional** (opens after W24) | | |
+| RI-13 | Reading an insurer's annual report: combined ratio, solvency ratio, investment yield | Allianz annual report |
+| RI-14 | Solvency II capital charges by asset class, and the matching adjustment: why insurers buy what they buy | EIOPA standard formula; the PRA's matching adjustment rules |
+| RI-15 | IFRS 17: the new insurance accounting and the contractual service margin | IFRS 17 effective 1 Jan 2023; an insurer's restated 2022 figures |
+| RI-16 | Guarantees hidden in policies | Equitable Life and its guaranteed annuity rates (closed to new business Dec 2000) |
+| RI-17 | Pension funding: funding ratio and the discount-rate debate | Research on US public pension discount rates (Novy-Marx and Rauh, 2011) |
+| RI-18 | Pension risk transfer: buy-ins, buyouts, longevity swaps | General Motors and Verizon pension transfers to Prudential (2012) |
+| RI-19 | Valuing insurers: price-to-book, return on equity, embedded value; why not EV/EBITDA | Munich Re or Hannover Re annual report and investor-day slides |
+| RI-20 | AIG 2008: the insurer whose trouble was not insurance | AIG Financial Products, CDS and collateral calls (2008) |
+| **Level 4 Expert** (opens after W52) | | |
+| RI-21 | Private equity-owned life insurers and private credit | Apollo and Athene (merger completed 1 Jan 2022) |
+| RI-22 | Insurers vs banks: two capital rulebooks, two ways to invest | Solvency II vs Basel III; Solvency UK, phased in from 31 Dec 2023 to 31 Dec 2024 |
+| RI-23 | Climate and catastrophe risk for investors | Hurricanes Harvey, Irma and Maria (2017) and the ILS market |
+| RI-24 | When policyholders run: lapse and liquidity risk | Executive Life seized by California regulators (1991) |
+| RI-25 | Investment committee: an insurer's asset allocation under Solvency II | EIOPA data and Allianz's investment portfolio disclosure |
+| RI-26 | Review and mock interview: insurance asset management roles | Questions built on RI-01 to RI-25 |
+**Level 5 Master (stream)**: longevity research, PE-backed insurers (IMF and BIS reports), Bermuda reinsurance, climate stress tests (EIOPA), pension system design debates.
 
-**W24 Equities II: valuation** [L1, L2]: 1 Intrinsic vs market value, and the cost of equity you discount with. 2 Dividend discount and Gordon growth. 3 Free cash flow (FCFF, FCFE). 4 DCF in practice, terminal value traps. 5 P/E, P/B, P/S. 6 EV/EBITDA. 7 Residual income. 8 Private company valuation.
+## 7. Series 3: Deals and Corporate Finance (DC), Monday C, "deal of the week"
+Every lesson is told through one real deal. Level 1 is deal stories in plain words, so the format starts at once (Ehsan chose deal of the week first); the technical levels wait for the main-course blocks they need. This is one change from the plan's order, which said the series starts after valuation; now only its technical levels do.
 
-**W25 Equities III: return drivers** [L1, L2, Desk]: 1 Multiple regression and its traps (refresher for factor models). 2 Equity risk premium. 3 Multifactor models (Fama-French, Carhart). 4 Styles: value, growth, quality, momentum, low volatility. 5 Research reports: sell side vs buy side. 6 Activists and short sellers. 7 ESG in analysis. 8 Earnings season and how prices react.
+| # | Lesson | The deal |
+|---|---|---|
+| **Level 1 Beginner** (open now) | | |
+| DC-01 | What a deal is, and why companies buy companies | Disney buys Pixar (2006) |
+| DC-02 | An IPO: a company sells shares to the public | Saudi Aramco IPO (December 2019) |
+| DC-03 | A merger that failed | AOL and Time Warner (announced 2000) |
+| DC-04 | A merger that worked | Exxon and Mobil (completed 1999) |
+| DC-05 | Who is in the room: boards, bankers, lawyers, regulators, shareholders | Microsoft buys Activision Blizzard (announced 2022, closed 2023) |
+| DC-06 | Private equity in plain words | KKR and RJR Nabisco (1988 to 1989) |
+| DC-07 | Venture capital in plain words | Sequoia and Kleiner Perkins invest in Google (1999) |
+| DC-08 | Spin-offs and break-ups | General Electric splits into three (2023 to 2024) |
+| **Level 2 Intermediate** (opens after W12) | | |
+| DC-09 | The M&A process step by step: approach, NDA, due diligence, signing, closing | Microsoft and Activision, the timeline |
+| DC-10 | Paying with cash, shares or both: who carries the risk | Broadcom buys VMware (announced May 2022, closed Nov 2023) |
+| DC-11 | Synergies: cost vs revenue, and why they often fail to appear | Daimler-Benz and Chrysler (1998) |
+| DC-12 | Hostile bids and defences | Kraft and Cadbury (2009 to 2010) |
+| DC-13 | Competition authorities can say no | EU blocks Siemens and Alstom (2019) |
+| DC-14 | Raising capital: rights issues and bonds | Rolls-Royce rights issue and bonds (2020) |
+| DC-15 | IPO mechanics: bookbuilding, pricing, lock-ups, the greenshoe | Facebook IPO (May 2012) |
+| DC-16 | Joint ventures and alliances | Sony Ericsson (2001 to 2012) |
+| DC-17 | Capital allocation: reinvest, buy, or pay out | Apple's capital return program (from 2012) |
+| **Level 3 Professional** (opens after W25) | | |
+| DC-18 | Comparable companies in depth | European luxury peers (LVMH, Hermès, Kering) from their annual reports |
+| DC-19 | Precedent transactions and control premiums | The premium Microsoft paid for Activision |
+| DC-20 | Goodwill and purchase price allocation: what the buyer's balance sheet shows after a deal | Microsoft's annual report after Activision (fiscal 2024) |
+| DC-21 | Earnings accretion and dilution: the logic | Disney buys 21st Century Fox assets (2019) |
+| DC-22 | The three-statement model: how the pieces link | Model built from Adidas's annual report (valuation lab) |
+| DC-23 | Restructuring and bankruptcy: who gets paid | Hertz Chapter 11 (2020 to 2021) |
+| DC-24 | When a giant fails: creditors across borders | Evergrande winding-up order (Hong Kong, January 2024) |
+| DC-25 | Boards, fairness opinions and the duty to get the best price | Revlon court case (Delaware, 1986) |
+| DC-26 | Valuing banks in a deal | UBS takes over Credit Suisse (March 2023) |
+| **Level 4 Expert** (opens after W39) | | |
+| DC-27 | The leveraged buyout in depth | Blackstone buys Hilton (2007) |
+| DC-28 | Leveraged finance: loans, high yield, covenant-lite | The Twitter buyout debt the banks could not sell (2022) |
+| DC-29 | Merger arbitrage from the deal side | Microsoft and Activision: the spread over 21 months |
+| DC-30 | Private equity value creation, and when it destroys value | Toys "R" Us: buyout 2005, bankruptcy 2017 |
+| DC-31 | Exits: trade sale, IPO, secondary buyout, re-listing | Burger King: 3G buyout 2010, partial exit by re-listing through Justice Holdings (2012) |
+| DC-32 | Venture terms: liquidation preference, anti-dilution, IPO ratchets | Square's IPO prospectus (2015): the Series E ratchet |
+| DC-33 | Cap tables and dilution across rounds | Airbnb's IPO prospectus (2020) |
+| DC-34 | Down rounds and unicorn markdowns | Stripe's 2023 round below its 2021 valuation; Klarna 2022 (from FI-19) |
+| DC-35 | Cross-border deals and national security review | Nippon Steel and US Steel (2023 to 2025) |
+| DC-36 | When due diligence misses | HP buys Autonomy (2011) and the write-down (2012) |
+| DC-37 | Hidden liabilities in a deal | Bayer buys Monsanto (2018) and the glyphosate lawsuits |
+| DC-38 | Activists and capital allocation | Carl Icahn and Apple's buybacks (2013) |
+| DC-39 | Investment committee: approve or reject a real past deal, then the outcome | One deal from DC-01 to DC-38, judged with what was known then |
+**Level 5 Master (stream)**: live deals from filings and press releases; research on whether acquirers win; PE performance debates (Kaplan and Schoar; Phalippou); continuation funds and NAV loans.
 
-**W26 Equity portfolios** [L3, PM]: 1 Passive investing and tracking error. 2 Smart beta. 3 Active: fundamental vs quant; the fundamental law (IR ≈ IC × √breadth). 4 Long/short and market neutral. 5 Position sizing and concentration. 6 Small caps and liquidity. 7 Stock lending. 8 Buying and selling stocks: pre-trade.
+## 8. Series 4: Sector Passport (SP), Wednesday and Saturday C
+Twelve sectors. Each gets four lessons across the levels: L1 how it makes money, L2 its key numbers and cycle, L3 how to value it and what moves the stock, L4 the expert debate. All level 1 and 2 lessons run first, then level 3, then level 4. The real company is named per lesson.
 
-**W27 to W28 Real estate and real assets** [L1, L2, PMk]: 1 Direct property vs REITs. 2 NOI and cap rates. 3 Valuation: income, comparables, cost. 4 Financing: LTV, DSCR. 5 Property cycles. 6 Listed vs private, appraisal smoothing. 7 REIT analysis: FFO, AFFO. 8 Commercial vs residential. 9 Infrastructure. 10 Farmland, timberland, natural resources. 11 Case: 2008 housing. 12 Case: the office slump after 2020. 13 Real assets and inflation. 14 Getting real estate exposure: pre-trade. 15 Interview workshop. 16 Review.
+**Level 1 Beginner and Level 2 Intermediate** (open after W11)
+| # | Sector | L1: how it makes money (example) | # | L2: key numbers and cycle (example) |
+|---|---|---|---|---|
+| SP-01 | Software | Subscriptions and recurring revenue (Adobe moves to Creative Cloud, 2013) | SP-13 | ARR, churn, net revenue retention (SAP annual report: cloud backlog) |
+| SP-02 | Semiconductors | Design vs manufacturing: fabless and foundry (Nvidia and TSMC) | SP-14 | Capex, utilisation, the chip cycle (memory downturn 2022 to 2023, Micron reports) |
+| SP-03 | Internet and media platforms | Selling attention: ads vs subscriptions (Alphabet's search ads; Netflix) | SP-15 | Users, engagement, revenue per user (Netflix shareholder letters; Meta 10-K for FY2023 or earlier) |
+| SP-04 | Consumer staples | Brands that sell everyday goods (Nestlé) | SP-16 | Volume vs price, organic growth (Unilever's results: price vs volume, 2022 to 2023) |
+| SP-05 | Retail and luxury | Stores, stock and fashion speed (Inditex/Zara) | SP-17 | Like-for-like sales, margins, inventory (LVMH annual report: organic growth by division) |
+| SP-06 | Oil and gas | Upstream, midstream, downstream (Shell's segments) | SP-18 | Reserves, break-even oil price, refining margins (Shell or BP results in 2022) |
+| SP-07 | Mining and commodity producers | Digging, costs and a price you can't set (BHP) | SP-19 | Cost curves and capex cycles (iron ore and Rio Tinto results) |
+| SP-08 | Industrials and autos | Machines, cars and order books (Siemens) | SP-20 | Order backlog, operating leverage, the EV shift (Volkswagen and Tesla deliveries) |
+| SP-09 | Healthcare and pharma | Patents, trials and blockbusters (Novo Nordisk and GLP-1 drugs) | SP-21 | Pipeline, patent cliffs, pricing rules (Roche annual report; US drug price negotiation, Inflation Reduction Act 2022) |
+| SP-10 | Banks | Borrow short, lend long (Deutsche Bank's businesses) | SP-22 | Net interest margin, loan losses, CET1 ratio (JPMorgan annual report) |
+| SP-11 | Real estate (listed) | Rent, valuations and debt (Vonovia) | SP-23 | Occupancy, rent growth, debt maturities (Vonovia annual report, 2022 to 2023) |
+| SP-12 | Utilities and telecom | Regulated returns and networks (E.ON; Deutsche Telekom) | SP-24 | Regulated asset base, grid capex, debt (E.ON annual report: Energy Networks; Bundesnetzagentur) |
 
-**W29 to W30 Commodities and gold** [L1, L2, F1]: 1 Physical vs futures. 2 Oil and OPEC. 3 Gas and power. 4 Metals. 5 Agriculture. 6 Gold and central banks. 7 Futures curves: contango and backwardation. 8 Roll yield. 9 Commodity indices. 10 Return decomposition. 11 Commodities and inflation. 12 Case: 20 Apr 2020, expiring May WTI future settles at minus 37.63 dollars (Brent stays positive). 13 Trading commodities: pre-trade. 14 Interview workshop. 15 to 16 Review and data practice.
+**Level 3 Professional** (opens after W29-30)
+| # | Sector | How to value it and what moves the stock (example) |
+|---|---|---|
+| SP-25 | Software | EV/sales, "Rule of 40", stock-based pay (Microsoft or SAP) |
+| SP-26 | Semiconductors | Valuing through the cycle (ASML: order book and export rules) |
+| SP-27 | Internet and media platforms | Profit after stock-based pay; buybacks (Alphabet 10-K) |
+| SP-28 | Consumer staples | Steady cash flows, P/E vs bond yields (Nestlé, 2023 to 2024) |
+| SP-29 | Retail and luxury | Brand premium and China exposure (LVMH or Kering results) |
+| SP-30 | Oil and gas | Valuing on cash flow at futures-curve prices; buybacks (ExxonMobil) |
+| SP-31 | Mining | NAV models and commodity price decks (Glencore) |
+| SP-32 | Industrials and autos | Margins through the cycle; sum of the parts (Siemens and Siemens Healthineers) |
+| SP-33 | Healthcare and pharma | Risk-adjusted pipeline value (Roche's tiragolumab late-stage trial setback, 2022) |
+| SP-34 | Banks | Price-to-book and return on tangible equity (European banks 2023 to 2024) |
+| SP-35 | Real estate | NAV vs earnings; cap rates, LTV and FFO in a listed landlord (Vonovia's 2022 to 2023 write-downs) |
+| SP-36 | Utilities and telecom | Regulated asset base valuation; dividends (National Grid rights issue 2024) |
 
-**W31 to W32 Currencies** [L1, L2, L3, F1]: 1 Quotes and cross rates. 2 Forward points. 3 Covered interest parity. 4 Uncovered parity and carry. 5 PPP. 6 Balance of payments and FX. 7 Regimes and pegs. 8 Crises: 1992, 1997, 2015 Swiss franc. 9 FX in a portfolio. 10 Hedging decisions and hedge ratios. 11 Cost of hedging. 12 Emerging-market currencies. 13 How FX trades: spot, forwards, NDFs. 14 Currency management [L3]. 15 Interview workshop. 16 Review.
+**Level 4 Expert** (opens after W37-38)
+| # | Sector | The expert debate (example) |
+|---|---|---|
+| SP-37 | Software | Will AI eat software margins? (SAP annual report and margin guidance, as of date) |
+| SP-38 | Semiconductors | Concentration and geopolitics (TSMC; US CHIPS Act 2022) |
+| SP-39 | Internet and media platforms | Platform rules: the EU Digital Markets Act (gatekeepers designated 2023) |
+| SP-40 | Consumer staples | GLP-1 drugs and snack brands (Nestlé's Vital Pursuit range, 2024) |
+| SP-41 | Retail and luxury | Online vs stores (Zalando; Galeria's three insolvencies, 2020 to 2024) |
+| SP-42 | Oil and gas | Energy transition and stranded assets (IEA World Energy Outlook) |
+| SP-43 | Mining | Critical minerals and supply security (EU Critical Raw Materials Act 2024) |
+| SP-44 | Industrials and autos | China's EV makers vs European incumbents (BYD; EU tariffs on Chinese EVs 2024) |
+| SP-45 | Healthcare and pharma | Weight-loss drugs and the patent cliff (Novo Nordisk and Eli Lilly) |
+| SP-46 | Banks | Private credit vs banks (IMF Global Financial Stability Report, April 2024) |
+| SP-47 | Real estate | Offices after 2020 (builds on the W27 to W28 case) |
+| SP-48 | Utilities and telecom | Who pays for the grid and for 5G (Bundesnetzagentur decisions) |
+**Level 5 Master (stream)**: one sector deep dive a month from fresh annual reports; "one shock, five chairs" episodes on real events.
 
-**W33 Options II: the Greeks** [L2, F1]: 1 Black-Scholes-Merton: the idea. 2 BSM: the inputs and what each does. 3 Delta. 4 Gamma. 5 Vega. 6 Theta and rho. 7 Delta hedging and gamma scalping. 8 Exotics: barrier, Asian, digital.
+## 9. Series 5: Founder to Investor (FI), Tuesday C
+Ehsan's marketing and consulting lens: how a business is built, sold and funded, and how an investor judges it. Consultant's cases use real public data; where the company is hypothetical, the market data is real.
 
-**W34 Volatility** [F1, F2, Desk]: 1 Realized vs implied. 2 Time series and measuring volatility: EWMA, GARCH. 3 The VIX. 4 Smile and skew. 5 Term structure and surface. 6 Variance swaps, volatility as an asset. 7 Case: 5 Feb 2018 (VIX up about 20 points, biggest one-day rise since 1987; XIV lost 84% and was terminated). 8 Reading the volatility market daily.
+| # | Lesson | Real example |
+|---|---|---|
+| **Level 1 Beginner** (open now) | | |
+| FI-01 | Business models: who pays, for what, how often | Spotify: free with ads vs paid subscription |
+| FI-02 | Consultant's case 1: market sizing ("How many public EV chargers does Germany need?") | KBA vehicle registrations; Bundesnetzagentur charging-point register |
+| FI-03 | Unit economics: cost to win a customer vs what the customer is worth | Blue Apron's IPO prospectus (2017) |
+| FI-04 | Consultant's case 2: why are profits falling? (a regional bakery chain) | Destatis producer prices for flour and energy, 2022 |
+| FI-05 | Pricing power | Netflix price rises and subscriber numbers (shareholder letters) |
+| **Level 2 Intermediate** (opens after W11) | | |
+| FI-06 | Brand as an asset that the balance sheet doesn't show | Coca-Cola: brand value vs book value |
+| FI-07 | Consultant's case 3: market entry ("Should a German drugstore chain enter Poland?"), then the real answer | dm-drogerie markt's first Polish store (April 2023); Rossmann in Poland since 1993 |
+| FI-08 | Go-to-market: sales-led vs product-led growth | Atlassian |
+| FI-09 | Brand to balance sheet 1: a price rise | Procter & Gamble's price increases (2022) |
+| FI-10 | Consultant's case 4: pricing ("A streaming service wants to raise prices: by how much?") | Spotify's 2023 price rise (company announcement and results) |
+| FI-11 | Brand to balance sheet 2: when a brand decision backfires | Bud Light (2023) in AB InBev's results |
+| FI-12 | Brand to balance sheet 3: loyalty programs and the cash they hold | Starbucks Rewards: stored-value cards as a liability (10-K) |
+| FI-13 | Marketing return: what really pays back | Airbnb shifts from performance to brand marketing (shareholder letters, 2020 to 2022) |
+| FI-14 | Starting a company in Germany: GmbH, UG, founders' agreements | GmbH Act: minimum share capital 25,000 euros |
+| **Level 3 Professional** (opens after W24) | | |
+| FI-15 | Funding rounds: pre-seed to growth, and dilution | Airbnb's funding history (IPO prospectus 2020) |
+| FI-16 | The investment story: what investors look for in a pitch | Airbnb's IPO prospectus (2020): "Our story" and the founders' letter |
+| FI-17 | Consultant's case 5: commercial due diligence for a PE buyer ("a German fitness chain") | DSSV and Deloitte German fitness market study |
+| FI-18 | How VCs judge a startup: team, market, traction, metrics | Sequoia's own published guidance on business plans |
+| FI-19 | Valuing a startup: the VC method, and why DCF struggles | Klarna's 2022 funding round |
+| FI-20 | Consultant's case 6: growth strategy ("double revenue in five years") | Beiersdorf annual report: segment and regional data |
+| FI-21 | Marketing numbers in company filings: users, subscribers, revenue per user | Spotify annual report (MAUs, premium subscribers, ARPU) |
+| **Level 4 Expert** (opens after W38) | | |
+| FI-22 | Valuing a brand: relief from royalty, and brand write-downs | Kraft Heinz writes down Kraft and Oscar Mayer brands (February 2019) |
+| FI-23 | Founder, CEO, board: governance in a fast-growing company | WeWork and Adam Neumann (2019) |
+| FI-24 | Hype and fraud: what an investor should have checked | Theranos (2015 to 2018) |
+| FI-25 | Founder exits: trade sale, IPO, PE | Zalando IPO (2014) |
+| FI-26 | Consultant's case 7: the PE case interview, full length | Vet clinic roll-ups (IVC Evidensia, EQT-backed) |
+| FI-27 | Investment committee: a consumer brand under PE ownership, judged with what was known then | Birkenstock: L Catterton deal (2021) and IPO (2023) |
+| FI-28 | Review and mock interview: consulting and PE interviews | Questions built on FI-01 to FI-27 |
+**Level 5 Master (stream)**: brand and marketing research (marketing-finance link studies), live consumer IPOs, Ehsan's own consulting experience told as anonymised teaching cases.
 
-**W35 Derivatives in portfolios** [L3]: 1 Options strategies for managers. 2 Swaps, forwards and futures strategies. 3 Overlays. 4 Tail hedging. 5 Portable alpha. 6 Currency overlays. 7 Case: a pension hedging program. 8 Pre-trade checklist for derivatives.
+## 10. Series 6: On the Desk (OD), Friday C
+Platforms, trading and real trades. Teaches how to judge tools and brokers, never which one to pick. Show notes carry labelled diagrams or screenshots from public sources and free tools.
 
-**W36 Digital assets** [L1, F2]: 1 Blockchain. 2 Bitcoin. 3 Ethereum and smart contracts. 4 Stablecoins. 5 Custody and exchanges (FTX). 6 Crypto ETFs and ETPs. 7 Tokenization. 8 Regulation: MiCA (stablecoin rules from 30 Jun 2024, fully from 30 Dec 2024) and portfolio role.
+| # | Lesson | Real example |
+|---|---|---|
+| **Level 1 Beginner** (open now) | | |
+| OD-01 | What a market screen shows: price, bid and ask, volume, chart | SAP's quote page on Xetra (Deutsche Börse) |
+| OD-02 | Free tools that pros also use: FRED, ECB Data Portal, Bundesbank, TradingView, Koyfin, OpenBB | Pulling the 10-year Bund yield from the Bundesbank |
+| OD-03 | Terminals: what Bloomberg and LSEG Workspace are and who uses them | Their public product pages; price quoted "as of" date |
+| OD-04 | Choosing a broker: costs, market access, custody, safety, regulation | BaFin's consumer guidance; German investor compensation scheme (EdW) |
+| OD-05 | How an exchange day runs: auctions and continuous trading | Xetra opening and closing auctions |
+| **Level 2 Intermediate** (opens after W7) | | |
+| OD-06 | Retail brokers and payment for order flow | GameStop and Robinhood (January 2021); banned EU-wide from 30 June 2026, when national exemptions such as Germany's ended (MiFIR Art. 39a) |
+| OD-07 | Prime brokers: financing, lending and custody for hedge funds | Lehman Brothers International (Europe), 2008: client assets stuck in administration |
+| OD-08 | A real trade walk-through: buying an ETF, from order to settlement, with costs | A broad world-equity ETF on Xetra (T+2 in the EU until the T+1 move on 11 Oct 2027) |
+| OD-09 | Paper trading: set-up and rules (made-up portfolio) | TradingView's paper-trading help pages |
+| OD-10 | Bloomberg's daily functions in words: description, chart, financials, world indices, economic calendar | Bloomberg's public help pages; a real data-release day |
+| OD-11 | Bloomberg vs LSEG Workspace vs FactSet vs S&P Capital IQ: who uses which | Vendors' product pages; LSEG annual report (Data & Analytics) |
+| **Level 3 Professional** (opens after W26) | | |
+| OD-12 | OMS and EMS: the life of an institutional order | BlackRock Aladdin; State Street's Charles River (public descriptions) |
+| OD-13 | How bonds trade: dealers, RFQ, electronic platforms | Tradeweb and MarketAxess (annual reports) |
+| OD-14 | Block trades and information leaks | SEC case against Morgan Stanley over block trading (12 January 2024) |
+| OD-15 | Market and reference data: tickers, ISINs, LEIs, and why bad data costs money | GLEIF (the LEI system) and ISIN agencies |
+| OD-16 | When the machine breaks: trading errors | Knight Capital (1 August 2012) |
+| OD-17 | Fat fingers and kill switches | Citigroup's European "flash crash" (2 May 2022), fined by the PRA and FCA (May 2024) |
+| OD-18 | Practice-trade review 1 (made-up portfolio, no personal data) | Paper trades on the OD-09 rules |
+| **Level 4 Expert** (opens after W53) | | |
+| OD-19 | Measuring trading cost: implementation shortfall on a real trade | Perold's "The Implementation Shortfall" (1988) |
+| OD-20 | Best execution in practice | ESMA guidance on best execution |
+| OD-21 | How a big investor runs its trading | NBIM annual report (trading and transaction costs) and its market-structure submissions |
+| OD-22 | Dark pools and market structure debates | SEC and New York settlement with Barclays over its dark pool (2016) |
+| OD-23 | A crisis day on the desk | US Treasury market in March 2020 and the Fed's purchases |
+| OD-24 | Practice-trade review 2, and desk interview questions | Paper trades on the OD-09 rules |
+| OD-25 | Mock interview: trader and dealing-desk roles | Questions built on OD-01 to OD-24 |
+**Level 5 Master (stream)**: market structure research and regulator reports (ESMA, SEC, FCA), the EU T+1 move (11 Oct 2027) as it happens.
 
-**W37 to W38 Private markets** [L1, PMk, F2]: GP/LP structures and terms, investment process, buyouts and LBO math, venture and growth, private debt and direct lending, special situations and distressed, private real estate, infrastructure funds, J-curve, IRR vs TVPI and DPI, valuation and smoothing, secondaries and co-investments, fees and carry, due diligence, private credit risks today, review.
+## 11. Calendar (first estimate; `SCHEDULE.csv` has every lesson's date)
+Assumes the switch on Mon 7 Dec 2026 (v4 runs from 30 Nov to 6 Dec), 15 review-only buffer days (24 to 26 Dec, 31 Dec, 1 Jan, Good Friday and Easter Monday 2027, and the last Sunday of each month), a valuation lab on the first Sunday of each month once W25 is done (April to August 2027), the gates and the 3-a-week cap. A simulation script placed every lesson; dates move if Ehsan pauses, if an episode is blocked, if the load check slows the pace, or if the switch comes later.
 
-**W39 Hedge funds** [L1, L2, F2]: 1 Equity long/short. 2 Global macro. 3 Event-driven and merger arbitrage. 4 Relative value; LTCM 1998. 5 Managed futures (CTAs). 6 Multi-strategy pods. 7 Fees, leverage, liquidity terms. 8 Due diligence and replication.
+| Month | Main course (A, B, and C when no series is open) | C slot: series lessons and labs |
+|---|---|---|
+| 30 Nov to 31 Dec 2026 | W2 #7 to W10 (55, incl. the v4 week 30 Nov to 6 Dec) | DC 7, OD 8, FI 5 |
+| Jan 2027 | W10 to W16 (50) | SP 10, FI 6, DC 5, RI 5, OD 3 |
+| Feb 2027 | W16 to W22 (46) | SP 12, RI 7, DC 5, FI 3 |
+| Mar 2027 | W22 to W27-28 (57) | FI 7, RI 6, DC 3, OD 3, SP 2 |
+| Apr 2027 | W27-28 to W35 (55) | SP 9, DC 6, OD 4, RI 2, lab 1 |
+| May 2027 | W35 to W42-43 (59) | SP 10, FI 7, DC 5, lab 1 |
+| Jun 2027 | W42-43 to W50 (65) | DC 8, SP 5, lab 1 |
+| Jul 2027 | W50 to W57-58 (66) | OD 7, RI 6, lab 1 |
+| Aug 2027 | W57-58 to W59-60 (23) | lab 1 |
 
-## Phase 3. How assets interact (weeks 40 to 43)
-**W40 Interactions**: correlations that change, stock-bond correlation regimes, the dollar, real rates and gold, oil and inflation, credit vs equity, risk-on/risk-off, liquidity and central banks.
-**W41 Crises**: 1987, 1998, 2000, 2008, March 2020 (dash for cash), 2022, 2023 (SVB 10 Mar; Credit Suisse 19 Mar), what diversification failed.
-**W42 to W43 Capital market expectations** [L3, L2]: framework, macro inputs, growth and potential GDP, forecasting bond, equity, real estate and currency returns, regimes, building a multi-asset view, a full worked example, review.
+When each series finishes level 4: Founder to Investor about 28 May 2027, Sector Passport about 11 June, Deals about 16 June, Risk and Insurance about 17 July, On the Desk about 26 July (its level 4 waits for W53). Once a series finishes, its C slots go back to the main course, so the main course speeds up in June and July.
 
-## Phase 4. Risk management (weeks 44 to 50) [FRM]
-**W44 Foundations** [F1]: governance, risk appetite, three lines, ERM, data aggregation and reporting, credit risk transfer, risk-adjusted performance, the 2007 to 2009 crisis.
-**W45 Bank capital and regulation** [F1, F2]: Basel I and II, Basel III (capital, leverage), economic vs regulatory capital, RAROC, stress testing basics, climate risk as a financial risk, review.
-**W46 Market risk** [F1, F2]: VaR three ways (lesson each), expected shortfall and coherence, backtesting, extreme value theory, stress tests and scenarios, correlation and copulas, FRTB.
-**W47 Credit risk** [F2]: expected and unexpected loss, credit VaR, portfolio credit, counterparty risk and xVA (two lessons), securitization risk, bank stress testing.
-**W48 Operational risk and resilience** [F2]: framework, cyber, third parties and DORA (EU, from 17 Jan 2025), fraud and AML, model risk and validation, business continuity, op-risk capital, review.
-**W49 Liquidity and treasury risk** [F2]: funding vs market liquidity, LCR and NSFR, liquidity stress tests, contingency funding, funds transfer pricing, ALM, fund liquidity tools (swing pricing, gates, notice periods); cases Northern Rock and SVB.
-**W50 Risk in investment management** [F2]: factor risk models, risk budgeting, active risk and information ratio, risk monitoring, due diligence, asset liquidity, current issues (AI, private credit, geopolitics, government debt).
+What the gates do to the pattern (honest): deal of the week plays on 17 of the 27 Mondays up to mid-June (the others wait for a gate or the cap); all 7 consultant's cases fall on Tuesdays. Risk and Insurance pauses for about three months (April to July) and On the Desk for about three months (January to March, and April to July), because their next levels need main-course blocks first. In the gaps, slot E keeps their lessons alive.
 
-## Phase 5. Portfolio management (weeks 51 to 55) [L3 core, PM]
-**W51 Clients**: IPS in depth, pensions, endowments, SWFs, insurers, private wealth and goals-based planning, LDI.
-**W52 Asset allocation**: strategic allocation, mean-variance limits, Black-Litterman, risk parity, tactical allocation, rebalancing, constraints and taxes, alternatives.
-**W53 Trading and execution**: microstructure, algorithms (VWAP, TWAP), transaction cost analysis, best execution (MiFID II), electronic markets, a day on a trading desk.
-**W54 Performance**: return attribution, risk attribution, appraisal measures, GIPS, manager selection, fees.
-**W55 Cases and the Asset Manager Code**: sovereign fund, pension fund, family office, endowment, Asset Manager Code, Standards application cases.
+**End of levels 1 to 4: about 9 August 2027.** With a 2 to 4 week summer break, or a few months at the slower pace, that lands at late August to September 2027, in line with the approved plan (about September 2027). Level 5 streams start after that.
 
-## Phase 6. Quant and modern tools (week 56) [L1, L2, F1]
-Machine learning in finance, big and alternative data, AI and LLMs in investing, Python and spreadsheets for analysts, data sources, backtesting done right.
+## 12. Size and honesty
+- Lessons to level 4: 12 already taught (eps 001 to 012) + 476 main-course lessons still to teach (v4 plus the numbered W37 to W60 blocks and fund-manager additions) + 166 new series lessons (SP 48, DC 39, FI 28, RI 26, OD 25) = **about 654 lessons**, plus 5 valuation labs, a review (D) every day and a spaced review (E) every weekday.
+- The new series add 166 lessons, fewer than the plan's first estimate of about 200: each sector got 4 lessons instead of 6, and overlaps with the main course (insurer accounts W11, M&A W12, private markets W37 to W38, trading W53, Aladdin W54b) are taught once at each depth instead of twice.
+- Audio builds understanding and interview answers. Levels 3 and 4 also need practice: the monthly valuation lab, written cases and, for exams, the official question banks (CFA Institute: over 300 hours per level on average; GARP: about 275 hours for FRM).
+- Breadth vs depth: six series is a lot of breadth. Markets and Money is the major series (about three quarters of new lessons); the others are minors with 25 to 48 lessons each. The monthly load check (section 2) is the brake.
+- Master needs the real world: real work, published analysis (Myth vs Math helps) and people in the industry.
+- Some sector data sits behind paywalls; those lessons use free sources (annual reports, regulators, statistics offices) and say so.
 
-## Phase 7. Leading a firm (weeks 57 to 58) [Lead]
-Economics of asset management (AUM, fees, margins, passive shift), distribution and client service, product design, investment committees, risk culture and compliance, people and talent, technology and operations, M&A among managers, board and governance, crisis leadership, founder case studies.
+## 13. What the writer needs before the switch (ask Ehsan first)
+1. WRITER.md: 5 weekday episodes (slot E), the new D and E review rules, C-slot rotation with gates and the 3-a-week cap, the valuation lab, series fields in meta.json, `REVIEW_LOG.md` for misses, the primer and no-forward-link rules.
+2. CURRICULUM.md replaced by this file and `SCHEDULE.csv` added to the repo; STATUS.md "Next episodes" updated.
+3. Feed: unchanged (one feed). Separate public feeds per series are a later, separate decision.
+4. Run time: 5 episodes a night instead of 4 means about 25 percent more writing, critic and voice time; the run starts 00:17 Berlin and must finish by about 05:00.
 
-## Phase 8. Career and exams (weeks 59 to 60)
-CFA and FRM paths and how this course maps to them, roles and firm types, stock and macro pitches, technical and behavioral questions, CV and LinkedIn, full mock interviews, a 12-month plan.
-
-## Alignment with Ehsan's Fund Manager plan (repo Ehsanaminia/fund-manager, docs from 18 Oct 2026)
-The Fund Manager repo holds Ehsan's own 120-lesson, 24-week plan (CFA Level I tagged, with an interview question per day) for a learning game. It is a required supporting source (Ehsan, 27 Nov: must be used, not the main source): the writer always reads `docs/curriculum.md` and `docs/plan.md` for the matching lesson, reuses its interview questions (into INTERVIEW_BANK.md) and its "in the game" exercises as real-life examples. Most of its 120 lessons are already in the blocks above. These were missing and are added:
-- **Equities (W24 to W25):** sum of the parts; a "football field" of valuations; building a coverage list; catalysts and exit conditions; the one-page investment thesis; the two-minute stock pitch.
-- **Global equities (W23):** Japan (governance reform, NISA); China, India and emerging Asia; currency in equity returns.
-- **Investment data (new block after W54):** holdings, positions and transactions data; how official fund returns are calculated; risk and portfolio platforms such as Aladdin; data quality in an investment firm.
-- **AI in asset management (W56):** reading filings with AI and checking it; a bond pricer and a backtest in Python and SQL with AI as coding partner; why ML signals fail; the AI operating model of a firm; AI governance and model risk.
-- **Careers (W59 to W60):** the experienced-hire career-change story; networking plan; consulting case interviews for the Big 4; a house view on markets; the mock superday.
-
-## Size and honesty
-- About 430 new lessons (some later blocks are listed by theme and get their full lessons when planned). At about 19 a week that is roughly 23 weeks; with buffer weeks it ends around June 2027.
-- A 10-minute episode builds understanding and vocabulary. It does not replace exam study: CFA Institute says successful candidates report spending over 300 hours on average per level, and GARP's 2026 candidate guide says candidates spend about 275 hours studying on average. The podcast is the companion; books and question banks are the exam prep.
-- Scope: the CFA Level III Portfolio Management and Private Markets pathways are covered in depth; the Private Wealth pathway only in W51.
-- Facts that go stale (rules, dates, rates) are re-checked before each episode and said "as of".
-
-## Change log after critic round 1 (27 Nov)
-Ethics became a strand (W6, W13, W55) plus the GARP Code. Forwards and futures moved before bonds, commodities and FX; options moved before embedded options and the Merton model; swaps before bond portfolios. Multiple regression and time series moved to W4. Added: benchmarking, CLT and confidence intervals, binomial and lognormal, market structures, economic growth, market efficiency, early IPS and VaR, share-based pay, caps/floors/swaptions, fundamental law, short-rate models, Basel before FRTB, climate risk, DORA, EU rulebook, fund liquidity tools, life of a trade, corporate actions. Facts corrected: settlement dates, LIBOR end and EURIBOR/SONIA, HICP, WTI April 2020, Feb 2018, UK LDI dates, Credit Suisse AT1, MiCA dates, CFA and FRM study hours. CME now 2 weeks; end date Feb 2028.
-
-Critic round 2 (27 Nov): 41 of 49 round-1 items confirmed resolved, all 13 fact lines confirmed against official sources. Applied the 4 remaining fixes (I-spread moved to swaps week, Level II source named, lesson total corrected to about 430, GARP hours wording) plus: advanced regression and time series moved next to the lessons that use them, cost of equity taught inside the valuation week, Private Wealth scope note. Status: PASS for use, to be reviewed by Ehsan.
+## Change log after critic round 1 (29 Nov, `CRITIC_REPORT_v5.md`: 1 FAIL, 33 FIX, 7 ADD)
+- Facts: RWE replaced by E.ON as the regulated-grid example; Mexico cat bond names the Chiapas quake (7 Sep 2017); Solvency UK phased dates; Galeria not "ended"; Vonovia 2022 to 2023; Square's Series E ratchet replaces WeWork for venture terms; Burger King as a re-listing; NBIM sources; Munich Re's own reports replace analyst coverage; Airbnb prospectus replaces the unofficial pitch deck; Meta ARPU year; dm's real 2023 Poland entry.
+- Order: RI L3 now after W24 and RI L4 after W52; Solvency II moved before the insurer annual-report lesson; brand-as-asset moved after W11; LBO, leveraged finance and merger arbitrage moved to DC level 4 (after W39); SP level 3 after W29-30 and level 4 after W37-38; LTV and FFO moved from SP L2 to SP L3; Archegos removed from OD-07 (it stays in W21); Aladdin taught once (W54b), OD-15 is now market and reference data; no forward links (FI-19, DC-34); SVB overview vs depth split; consulting and founder lessons in W57 to W60 reworded to build on, not repeat, the FI series.
+- Added: Solvency II capital charges and the matching adjustment (RI-14), goodwill and purchase price allocation (DC-20), a 12th sector (internet and media platforms, 4 lessons), named examples for every lesson, the valuation lab in the calendar, primer and no-forward-link rules, the "judge with what was known then, no stock views" rule, privacy rule for the public feed, overload rule, major-series note.
+- Round 2 (critic: PASS after 3 one-line fixes, applied): three quarters wording, SAP named in SP-37, Monday D reviews Friday to Sunday lessons.
+- Schedule: 3-a-week cap per series in slot C; D covers today + one week ago and E covers 30 and 90 days with one key concept per lesson; E no longer tries to raise LIGHT concepts (they go to the Gap queue); the calendar and counts were recomputed.
