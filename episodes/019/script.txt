@@ -1,0 +1,71 @@
+Welcome back to your Daily Brief. This is episode nineteen, on Tuesday, the first of December. It is the third of today's four episodes. The markets were in episode seventeen, so straight to the lesson. Thirty-second recap of episode eighteen. Regression draws the best straight line through a cloud of daily dots. Its slope is the beta. R squared says how much of an asset's movement the market explains. And a beta is only an estimate: it has a range, it changes over time, and it depends on how you measure it. Today: correlation is not causation. Why two things that move together may have nothing to do with each other, and how professionals get closer to real causes. Then an interview question and a quiz. Let's go.
+
+[pause 1.2]
+
+Part one. Today's lesson. Correlation is not causation.
+
+You know correlation from episode fourteen. It measures how closely two things move together, from minus one to plus one. Causation is something stronger. It means that changing one thing makes the other change. Push the first domino, and the second falls.
+
+Here is the trap. A correlation can be real, measured correctly, and still tell you nothing about cause. The human mind loves a story, and finance news is full of them: this moved, so that moved. Today you learn the four most common ways a correlation appears without one thing causing the other.
+
+Trap one: a common cause. Ice cream sales and swimming accidents rise and fall together over the year. Ice cream does not cause drowning. Hot weather drives both: people buy more ice cream and swim more. The hidden driver is called a common cause, or a confounder. In markets, you met one in episode sixteen. The S and P 500 and the Nasdaq 100 move almost in step. Neither index pushes the other. They hold many of the same big companies, so the same share moves show up in both. When two things move together, always ask: is something else moving both?
+
+Trap two: reverse causation. The arrow can point the other way. The more firefighters at a fire, the bigger the fire tends to be. Firefighters do not make fires bigger. Bigger fires bring more firefighters. Here is a finance example. Funds with strong recent results tend to receive a lot of new money. A salesperson might say: new money helps a fund perform. But the research mainly shows the other direction. Investors chase past winners, so good results bring the money. Erik Sirri and Peter Tufano documented this for American mutual funds, in a study published in nineteen ninety-eight.
+
+Trap three: two trends. This one fools even professionals, so let's use our own data. Over the year to Friday's close, gold's price and the S and P 500's level had a correlation of about minus a half. That looks like a clear story: when stocks are high, gold is low. Now measure the daily moves instead, the returns, the way you learned in episode fourteen. The correlation of daily returns was about plus zero point three seven. The opposite sign! On a typical day, gold and stocks tended to move the same way, not opposite ways.
+
+What happened? Over the year, stocks drifted up while gold drifted down. Two series that drift in different directions tend to show a negative correlation of their levels, whether they are linked or not. And two series that drift the same way tend to show a positive one. Oil shows the same trick. Brent's level had a correlation of about plus zero point four with the S and P 500. Its daily moves had about minus zero point three seven. Again, the opposite sign.
+
+How strong is this effect? We ran a simple experiment. We made up pairs of random price paths, each one a year of random daily steps, with no link at all between the two. About four pairs in ten still showed a level correlation stronger than a half, plus or minus. Pure accident. So the rule is: for prices, measure the correlation of changes, the daily or weekly returns, never of the price levels themselves.
+
+Trap four: coincidence, found by searching. In episode seventeen you learned that if you test enough ideas, some will pass by luck. The same goes for correlations. Search through thousands of data series, and some will match the stock market beautifully by chance. The researcher David Leinweber made this point with a joke. He showed that butter production in Bangladesh "explained" most of the ups and downs of the S and P 500 over about a decade. Add American cheese production and the sheep population, and the fit became almost perfect. A beautiful correlation, and complete nonsense. A fit found like that has no reason to keep working on new data.
+
+So how do professionals get closer to a real cause? Four checks.
+
+First, a mechanism. Is there a clear, sensible chain of cause and effect, ideally one that published research has tested? You have met real mechanisms in this course. When rates rise, existing bond prices fall, because new bonds pay more. That is a mechanism, not just a pattern.
+
+Second, timing. A cause must come before its effect. But careful: coming first is not enough. Stock prices often fall before a recession starts. That does not mean falling shares cause recessions. Investors may simply see the trouble coming. Something that helps predict is not automatically a cause.
+
+Third, does it hold elsewhere? Check other periods, other countries, and new data that nobody used when the idea was found. A fit found by searching usually fails this test. Real effects tend to survive it, though often smaller.
+
+Fourth, the strongest evidence: an experiment, or something close to one. In medicine, you give a drug to one random group and not to another. In markets, you rarely can. But sometimes events act as a natural experiment: something outside anyone's control changes one thing and leaves the rest the same, almost like a random test. Here is a famous one. When a share is added to the S and P 500, index funds have to buy it, while nothing about the business has changed. In nineteen eighty-six, Andrei Shleifer found that shares jumped almost three percent on average when their inclusion was announced. That is evidence that buying pressure alone can move a price. More recent studies find the jump has become much smaller. One study points mainly to markets becoming easier to trade, so the extra buying moves prices less. Even good evidence needs updating.
+
+This lesson is also why this show never invents a reason for a market move. Two things happening on the same day is a correlation. Saying one caused the other needs evidence. Price data tells you what happened, not why.
+
+The fair counter-view. "Correlation is not causation" can be misused, to brush aside real evidence. In the nineteen fifties, Ronald Fisher, one of the greatest statisticians, argued that the link between smoking and lung cancer might come from a common cause, such as genes. He was wrong. Many kinds of studies, pointing the same way, with a clear mechanism, made the case overwhelming. In nineteen sixty-five, the epidemiologist Austin Bradford Hill listed checks like the ones you just heard. And today, researchers such as Judea Pearl have built formal tools for reasoning about cause from data. So the honest rule is not "a correlation proves nothing". It is: a correlation is a clue, and a cause needs more evidence.
+
+To sum up. A correlation can come from a common cause, from the arrow pointing the other way, from two trends, or from searching until something fits. To get closer to a cause, look for a mechanism, check the timing, test it on new data, and look for experiments or natural experiments. And for prices, correlate the returns, not the levels.
+
+[pause 1.2]
+
+Part two. Interview corner. Here is a real interview question. A strategist shows you a chart. Over twenty years, some economic series and the stock market moved together very closely. Should you invest based on it? Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. Not on that chart alone. First, I would check whether the correlation is between levels or between changes. Two trending series can look linked by accident, so I would measure the correlation of the returns or changes. Second, I would ask how the series was found. If it was chosen from many candidates, it may be a lucky winner, so I would want it tested on data that was not used to find it. Third, I would look for a common cause, or for the arrow pointing the other way: maybe the market moves first and the series follows. Fourth, I would need a clear mechanism, ideally one supported by published research. Only if it survives all of that would I consider it, and then sized carefully, because relationships in markets can change.
+
+[pause 1.2]
+
+Part three. Quiz. Four questions. Say each answer out loud in the pause.
+
+Question one. Ice cream sales and swimming accidents rise together. What most likely explains it?
+
+[pause 6]
+
+A common cause: hot weather drives both. Question two. Two prices have a correlation of about minus a half between their levels, but about plus a third between their daily returns. Which number tells you how they move together day to day?
+
+[pause 6]
+
+The correlation of daily returns. Levels that drift in different directions can look linked by accident. Question three. Funds with strong past results receive a lot of new money. A salesperson says the new money caused the good results. What is the more likely direction?
+
+[pause 6]
+
+The other way round. Investors chase past winners, so good results bring in the money. That is reverse causation. And question four, from episode eighteen. What does R squared tell you in a regression of a share on the market?
+
+[pause 6]
+
+How much of the share's ups and downs the market explains. The rest is the share's own story. Well done.
+
+[pause 1.2]
+
+Next, in episode twenty: the review. We join today's three tools, hypothesis tests, regression and causation, into one way of judging any claim about returns. Plus two ideas from earlier episodes explained properly: how interest rates hit company profits and share prices, and how the internal rate of return differs from the time-weighted return. See you there. Educational, not financial advice.

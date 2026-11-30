@@ -1,0 +1,83 @@
+Welcome back to your Daily Brief. This is episode seventeen, on Tuesday, the first of December. It is the first of today's four episodes. Thirty-second recap of yesterday. Real returns have fat tails, so very big days come more often than a bell curve says. Correlation tells you how closely two assets move together, and correlations tend to rise in a crisis. And every number we measure comes from a sample, so it is a noisy estimate. Three good years prove almost nothing. Today: first the markets, then four ideas from earlier episodes explained properly, then the main lesson, hypothesis tests and P values. Then an interview question and a quiz. Let's go.
+
+[pause 1.2]
+
+Part one. The markets.
+
+A note on the data first. Our News Lab data has not updated since early Saturday morning, so Monday's close is not in it yet. The latest stock, bond, gold and oil prices are still Friday's, the twenty-seventh of November, which you heard in episode thirteen. Bitcoin's latest price is Saturday's. So today, instead of repeating Friday, let's zoom out to November as a whole, up to that Friday close.
+
+Last week, the S and P 500 rose about five and a half percent. But over November so far, it is down almost four percent. The Nasdaq 100 is down almost six percent for the month. Gold is down about six percent too. Oil, measured by Brent, has fallen more than a fifth since the end of October, to about ninety-one dollars a barrel. Bitcoin has also fallen more than a fifth, to about sixty thousand dollars on Saturday. The euro has slipped a little against the dollar, to about one dollar ten.
+
+What to notice: the same market can tell two opposite stories. A strong week sits inside a weak month. That is the time-frame lesson from episode nine. A professional always says which period they mean. And as always, this price data tells us what happened, not why.
+
+[pause 1.2]
+
+Part two. Fixing gaps. Four ideas you met earlier, now explained properly.
+
+First, peer groups and survivorship bias. A peer group is a set of similar funds, and a fund is often judged by where it ranks inside it. For example, a fund that buys large European companies is ranked against other funds that buy large European companies. The problem is that funds with bad results get closed or merged, and they vanish from the group. Imagine one hundred funds start a ten-year race. The twenty worst are shut down along the way. At the end, only eighty survivors are compared, and their average looks much better than the average of all one hundred really was. That flattering effect is survivorship bias. The survivors were not better because they survived. They survived because they happened to be better.
+
+Second, tracking error. Tracking error measures how unpredictably a fund wanders away from its benchmark, year by year. It is the standard deviation of the gaps between the fund's return and the benchmark's return. A fund that copies an index closely might have a tracking error of about a tenth of a percent. A bold active fund might have about five percent. Here is why it matters. A big tracking error means the fund's result could land far above or far below the benchmark, so you need a lot of years to judge it. Hold that thought for the main lesson.
+
+Third, asset allocation. Asset allocation is how you split your money between big groups of assets, like stocks, bonds and cash. Here is the mechanism. Stocks swing much more than bonds or cash, so the stock share sets most of the ride. Imagine two portfolios. One is about ninety percent stocks. In a very bad year, it might fall about a third. The other is thirty percent stocks and the rest in bonds and cash. In the same bad year, it might fall less than a tenth. Picking individual shares changes the ride far less than that one split. That is why the split comes first.
+
+Fourth, extra risk is not skill. If a manager quietly holds riskier assets than the benchmark, like smaller or more volatile companies, the fund will tend to beat the benchmark when markets rise and lose to it when markets fall. Picture a fund with a beta of one and a half, the word from episode fourteen. In a year when the market rises ten percent, it might rise about fifteen. That looks like skill, but it is just more market risk. In a falling year, the same fund falls further. So before praising a manager, ask how much risk they took to get there.
+
+[pause 1.2]
+
+Part three. Today's lesson. Hypothesis tests and P values.
+
+Here is the question every investor faces. A fund beat its benchmark. Was it skill, or just luck? A hypothesis test is the standard tool for that question. It does not prove anything. It asks one thing: if nothing special were going on, how surprising would this result be?
+
+Step one is to set up the boring explanation. Statisticians call it the null hypothesis. For a fund, it says: this manager has no skill, and the true average active return is zero. The other possibility, that the manager has real skill, is called the alternative hypothesis. Notice the logic. We do not try to prove skill directly. We assume no skill, and then ask whether the data looks too good for that assumption.
+
+Step two is to compare the signal with the noise. The signal is the average result, say how much the fund beat its benchmark each year. The noise is how much that average would wander from luck alone. From episode fifteen you know that noise shrinks as you collect more data, with the square root rule. Comparing the signal with the noise gives the test statistic, often called the t statistic: the bigger the signal is compared with the noise, the bigger the t statistic. Roughly, a value of about two or more means the result stands out from the noise.
+
+Step three is the P value. The P value is the chance of seeing a result at least this extreme if the boring explanation were true. A small P value says: luck alone would rarely produce this. A large one says: luck could easily produce this.
+
+Before looking at the data, you choose a cut-off, called the significance level. Five percent is common. If the P value falls below it, you reject the boring explanation and call the result statistically significant. If not, you do not reject it. And careful: not rejecting is not the same as proving no skill. It only means the data is not strong enough to tell.
+
+Now let's test real data. Over the year up to Friday's close, the S and P 500 rose about six and a half percent, not counting dividends. That sounds clearly positive. But test it. The boring explanation: the true average daily return is zero. The average day was tiny, about three hundredths of a percent, while the typical day moved about one percent. So the signal is buried in the noise. The P value comes out at about six in ten. In other words, if the true average were zero, a year at least this far from it, up or down, would happen about six times in ten by luck alone. One year of daily data cannot prove that stocks go up. That is not a statement about the future. It is a statement about how little one year can show.
+
+Now a fund manager. Say a manager beats the benchmark by two percent a year, with a tracking error of about five percent. How many years of that record would you need before the result stands out, at the usual five percent level? About twenty-five years. Longer than most managers keep the same job. With a tracking error of only two percent, the same lead would stand out in about four years. So the lower the noise, the faster skill can be seen.
+
+Two kinds of mistakes can happen. A type one error is a false alarm: you call a lucky manager skilled. A type two error is a miss: a truly skilled manager is dismissed as lucky. You can lower one only by raising the other, unless you collect more data. A stricter cut-off means fewer false alarms but more misses.
+
+And here is the biggest trap. Test enough managers, and some will pass by luck alone. Picture one thousand managers with no skill at all, each tested at the five percent level. About fifty will look significant anyway, roughly half of them brilliant and half of them terrible. The lucky stars get the advertising, while the losers quietly close, which is survivorship bias again. The same problem hits strategies. Try hundreds of trading rules on the same past data, and a few will look brilliant by chance. That is called data mining.
+
+The fair counter-view. Many statisticians warn that P values are misused. In twenty sixteen, the American Statistical Association said a P value does not measure the chance that a hypothesis is true, and that a result should not be judged by one cut-off alone. In finance, Campbell Harvey and his co-authors argued that, because so many ideas get tested, a new investment factor should clear a much higher bar, a t statistic of about three instead of two. And some prefer a Bayesian approach, which starts from a prior belief and updates it with the data. Today's tool is still the standard first step. Just remember what it can and cannot say.
+
+To sum up. Start from the boring explanation. Compare signal with noise. The P value says how surprising the result would be under pure luck. Small P, the result stands out. Large P, luck can explain it. And the more things you test, the more lucky winners you will find.
+
+[pause 1.2]
+
+Part four. Interview corner. This is a real interview question. How would you test whether a fund manager has skill? Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. I would start from the null hypothesis that the manager has no skill, so the true average active return against the right benchmark is zero. First I make sure the benchmark fits, and that the return is net of fees and adjusted for extra risk taken, like a high beta. Then I compare the average active return with its noise, which depends on the tracking error and on how many years of data I have. If the t statistic is about two or more, luck alone would rarely explain it. But I stay careful. Short records prove little, survivorship bias flatters the surviving funds, and if many managers are screened, some will pass by luck. So I would also want a clear process that explains the results, and results that hold up in later years.
+
+[pause 1.2]
+
+Part five. Quiz. Four questions. Say each answer out loud in the pause.
+
+Question one. In a test of a fund manager, what does the null hypothesis usually say?
+
+[pause 6]
+
+That the manager has no skill: the true average active return is zero. Question two. A test gives a P value of about six in ten. Does that prove the manager has no skill?
+
+[pause 6]
+
+No. It only means luck could easily explain the result. The data is not strong enough to tell. Question three. One thousand managers with no skill are each tested at the five percent level. Roughly how many will look significant anyway?
+
+[pause 6]
+
+About fifty, by luck alone. And question four, an idea from earlier today. One hundred funds start, and the twenty worst are closed. Why does the average of the survivors look too good?
+
+[pause 6]
+
+Survivorship bias. The losers dropped out, so only the better results are left in the group. Well done.
+
+[pause 1.2]
+
+Next, in episode eighteen: regression in practice, and what a beta estimate hides. You will see the same Nasdaq beta from episode fourteen measured in four different quarters, and why it keeps changing. See you there. Educational, not financial advice.

@@ -1,4 +1,4 @@
-# Daily Brief: status (30 Nov 2026)
+# Daily Brief: status (1 Dec 2026)
 
 | Ep | Date | Topic | Length | State |
 |---|---|---|---|---|
@@ -18,6 +18,10 @@
 | 014 | Mon 30 Nov (B) | Correlation, covariance and beta | ~10 min | Published by the writer. Critic: 5 FIX + 2 FAIL round 1, PASS round 2 |
 | 015 | Mon 30 Nov (C) | Samples, the central limit theorem and confidence intervals | ~9.5 min | Published by the writer. Critic: 3 FIX + 2 FAIL round 1, PASS round 2 |
 | 016 | Mon 30 Nov (D) | Review: shapes, links and samples (+ fixing gaps: credit risk, claim priority, underlying assets, mutual fund vs ETF) | ~10 min | Published by the writer. Critic: 5 FIX round 1, PASS round 2 |
+| 017 | Tue 1 Dec (A) | Hypothesis tests and P values: skill or luck? (+ fixing gaps: survivorship bias and peer groups, tracking error, asset allocation, extra risk is not skill; markets: November to Fri 27 Nov close, Bitcoin Sat 28) | ~11.5 min | Published by the writer. Critic: 2 FIX round 1, PASS round 2 |
+| 018 | Tue 1 Dec (B) | Regression in practice: what a beta estimate hides | ~10 min | Published by the writer. Critic: 5 FIX + 3 FAIL round 1, PASS round 2 |
+| 019 | Tue 1 Dec (C) | Correlation is not causation | ~10 min | Published by the writer. Critic: 4 FIX round 1, PASS round 2 |
+| 020 | Tue 1 Dec (D) | Review: luck, measurement and cause (+ fixing gaps: rates and share prices, IRR and GIPS, plan update) | ~10 min | Published by the writer. Critic: 4 FIX round 1, PASS round 2 |
 
 ## Curriculum v5 from Mon 7 Dec 2026 (Ehsan approved 29 Nov)
 Six series in one feed (CURRICULUM.md, rules in WRITER.md section 2): 5 episodes Mon to Fri (new slot E = spaced review), 4 on Sat and Sun. Runs for dates up to Sun 6 Dec stay on CURRICULUM_v4.md. Planned dates: SCHEDULE.csv (estimate; first v5 C lesson DC-01 on Mon 7 Dec).
@@ -40,14 +44,13 @@ Atlas progress (from Mon 7 Dec, slot E; `atlas/ATLAS_PLAN.md`): last card: none.
 - Own project (own repo) for the podcast, and one thread (session) per episode.
 
 ## Next episodes
-- Next run (Tue 1 Dec): A = 017 Hypothesis tests and p-values (W3 #2; ep 16 teaser promises this, plus the markets) with the Tue 1 Dec gap items below, B = 018 Regression in practice: what a beta estimate hides (W3 #3), C = 019 Correlation is not causation (W3 #4), D = 020 Review (with the Tue 1 Dec slot D gap items). Then W3 #5 onwards.
+- Next run (Wed 2 Dec): A = 021 Monte Carlo and bootstrapping (W3 #5; ep 20 teaser promises this, plus the markets), B = 022 Why most backtests lie: overfitting, survivorship, look-ahead (W3 #6), C = 023 Percent vs percentage points vs basis points; reading charts honestly (W3 #7), D = 024 Review. Then Thu 3 Dec: W3 #8 review on one page, W5 #1 Risk premium, W5 #2 Diversification math (ep 20 promised diversification maths on Thursday).
 
 ## Open items
+- **News Lab data not updated since Sat 28 Nov 04:05 UTC (1 Dec check):** no prices.csv commits on 29 or 30 Nov, so Monday 30 Nov's close was missing for ep 017 (it used November to Fri 27 Nov). Check the market-news-lab GitHub Actions run.
+- **Gap queue is now empty** (all Mon 30 Nov and Tue 1 Dec items taught in eps 013, 016, 017, 020).
 - **Backup voice used (30 Nov check):** eps 009, 010 and 011 (29 Nov) have "voice": "backup" in meta.json, so Andrew's voice was refused for them and the last-resort voice was used; ep 012 is Andrew. Eps 001 to 012 all have an audio_url.
-- **Ep 4 says the evidence on active funds comes "in week nine"** (critic note, 29 Nov): plan has it in W26; covered by correction 3 below.
 - **Gap queue (audits of eps 1 to 8 on 28 Nov and eps 9 to 12 on 29 Nov; files AUDIT_questions_*.md and TAUGHT.md).** Teach each in a "Fixing gaps" segment, FULL standard (definition, mechanism, round-number example; no formulas), then upgrade its TAUGHT.md row and delete it here. Spread it so no episode gets more than about 3 minutes of fixes:
-  - **Tue 1 Dec, slot A:** survivorship bias and peer groups (dead funds vanish, survivors flatter the average; 100 funds, 20 worst close); tracking error (how unpredictably a fund wanders from its benchmark: index fund about a tenth of a percent, bold active fund about 5); asset allocation (the stock/bond/cash split drives most of the ride: about 90 percent stocks might fall a third in a bad year, 30 percent stocks about a tenth); extra risk is not skill (riskier holdings beat the benchmark in rising markets and lose in falling ones).
-  - **Tue 1 Dec, slot D:** how rates hit company profits and share prices (bigger interest bills, future profits worth less today); IRR vs time-weighted and GIPS (IRR is the investor's own money-weighted return; GIPS uses time-weighted for normal funds; private equity is judged on IRR because managers control the timing of cash); plan update (diversification W5, duration W17, active-fund evidence W26, inflation-linked bonds W20).
 - Publish workflow: 28 Nov run built 006 to 008 (audio_url set in meta.json); earlier Pages glitch resolved.
 - **Ep 5 correction told in ep 6:** gold Wed 25 Nov was 3,605.20 in the data when ep 5 was made, 3,535.80 now.
 - **Data revisions (26 Nov):** the 20 Nov rows for Brent and gold changed in prices.csv after eps 1 and 3 were made. Both re-rendered with the corrected numbers. Check the data again before each episode (rows can be revised).

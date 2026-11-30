@@ -91,3 +91,22 @@
 | 15 | Central limit theorem | Averages of many independent draws are close to a bell curve; spread shrinks with the square root of the sample size |
 | 15 | Confidence interval | A range built to catch the true value in, say, 95% of repeats |
 | 16 | Underlying assets | The real investments inside a fund, which drive its value |
+| 17 | Null hypothesis | The boring explanation a test starts from (e.g. no skill: true active return zero) |
+| 17 | Test statistic (t statistic) | Signal divided by noise; about 2 or more stands out from luck |
+| 17 | P value | Chance of a result at least this extreme if the boring explanation were true |
+| 17 | Significance level | Cut-off chosen in advance (often 5%); P below it = statistically significant |
+| 17 | Type I / type II error | False alarm (luck called skill) / miss (skill called luck) |
+| 17 | Multiple testing, data mining | Test enough ideas and some pass by luck alone |
+| 17 | Survivorship bias | Closed funds drop out, so survivors' average looks too good |
+| 17 | Tracking error | How unpredictably a fund wanders from its benchmark (standard deviation of active returns) |
+| 18 | Regression line | Best straight line through a cloud of points; slope = beta |
+| 18 | Alpha (intercept) | Leftover return when the market does nothing; usually noisy |
+| 18 | R squared | Share of an asset's ups and downs the market line explains |
+| 18 | Adjusted beta | Raw beta pulled about a third of the way toward one |
+| 19 | Causation | Changing one thing makes the other change |
+| 19 | Common cause (confounder) | A hidden driver moving two things at once |
+| 19 | Reverse causation | The arrow points the other way (good results bring fund inflows) |
+| 19 | Spurious correlation of levels | Two trending prices look linked by accident; correlate returns instead |
+| 19 | Natural experiment | An event that changes one thing only (index inclusion forces buying) |
+| 20 | Internal rate of return (IRR) | The investor's money-weighted return: one steady rate matching all money in and out |
+| 20 | GIPS | Global performance standards: time-weighted for normal funds, IRR where the manager controls cash timing (private equity) |

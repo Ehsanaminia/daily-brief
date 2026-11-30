@@ -43,3 +43,19 @@ Model answer: Averages of many independent observations are close to normal, spr
 ## Ep 16 (Review)
 **Q: A client holds an S&P 500 fund and a Nasdaq 100 fund and says they are diversified. What do you say?**
 Model answer: Look through to the underlying assets: large US companies, big tech in both. Correlation ~0.94, Nasdaq 100 beta ~1.5 vs S&P: closer to one bet held twice, more market risk. Correlations rise in sell-offs. Real diversification needs assets that move differently, checked in the worst weeks. Pattern: look through, measure co-movement, think about bad days.
+
+## Ep 17 (Hypothesis tests)
+**Q: How would you test whether a fund manager has skill?** (fund-manager curriculum, day 107)
+Model answer: Null = no skill, true average active return vs the right benchmark is zero. Check the benchmark fits, returns are net of fees and adjusted for extra risk (high beta). Compare average active return with its noise (tracking error, number of years): t of about 2 or more means luck rarely explains it (2% a year with 5% tracking error needs about 25 years). Cautions: short records prove little, survivorship bias, many managers screened means lucky winners; want a process that explains results and results that hold up later.
+
+## Ep 18 (Regression, beta)
+**Q: Your data screen says a share has a beta of 1.2. How much do you trust it?** (fund-manager curriculum, days 22 and 63 angle)
+Model answer: An estimate, not a fact. Check index, window and frequency (daily vs weekly vs monthly change it). Check R squared: low means most risk is the share's own and the beta has a wide range. Measure over sub-periods for stability (beta changes as the business changes). Extreme betas drift toward one: consider an adjusted beta or peers' betas. Then use it, e.g. for the position's contribution to market risk.
+
+## Ep 19 (Correlation vs causation)
+**Q: A strategist shows a chart: over 20 years an economic series and the stock market moved together closely. Should you invest on it?**
+Model answer: Not on the chart alone. (1) Levels or changes? Trending series look linked by accident: use returns/changes. (2) How was it found? If picked from many candidates, test on data not used to find it. (3) Common cause or reverse direction (market moves first)? (4) A clear, ideally published, mechanism. Even then size carefully: relationships change.
+
+## Ep 20 (Review)
+**Q: A backtest beat the market in 9 of 10 years and moves with a popular indicator. The manager says this proves it works. What do you ask?**
+Model answer: Luck, measurement, cause. How many strategies were tried (data mining); does it work on data not used to build it? Regression vs the right benchmark: how much is market risk (beta) vs leftover alpha, with its range? Is the indicator link in changes, not levels; common cause (business cycle); clear mechanism? Even then start small.

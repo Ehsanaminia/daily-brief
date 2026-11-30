@@ -1,0 +1,85 @@
+Welcome back to your Daily Brief. This is episode twenty, on Tuesday, the first of December. It is the last of today's four episodes. This one is the review. The markets were in episode seventeen. Today you learned three tools for judging evidence: hypothesis tests, regression, and the difference between correlation and causation. First we join them into one way of checking any claim about returns. Then two ideas from earlier episodes, explained properly, and a short update on when some promised topics will come. Then an eight-question quiz and one interview question. Use the pauses, and answer out loud. Let's go.
+
+[pause 1.2]
+
+Part one. One way to check any claim.
+
+Here is a claim you might hear from a fund salesperson. "Our fund beat its benchmark three years in a row. It has an alpha of four percent. And our returns follow consumer confidence, so you know what drives them." Today's three lessons give you three questions to ask.
+
+Question one, from episode seventeen: could luck explain it? Start from the boring explanation, the null hypothesis: no skill, a true active return of zero. Then compare the signal with the noise. Three years is a tiny sample. With a typical tracking error for an active fund, a lead of a few percent a year over three years can easily come from luck. And remember the thousand managers. If many funds are out there, some will have three great years by chance, and those are the ones that get advertised. So the first question is always: how surprising would this be if nobody had any skill?
+
+Question two, from episode eighteen: what exactly was measured, and how sure is it? That alpha comes from a regression line. Against which benchmark? Over which window? If the fund simply holds riskier shares than its benchmark, part of its lead is market risk, not skill. A beta above one in a rising market does that on its own. And how tightly do the dots hug the line? If R squared is low, the alpha and the beta are both loose estimates with wide ranges. A number on a fact sheet is one estimate, from one window.
+
+Question three, from episode nineteen: does the link mean what they say? "Our returns follow consumer confidence." Maybe. But are they comparing levels or changes? Two series that both trend upward will look linked by accident. Is there a common cause, like the whole economy, driving both? Does the arrow point the other way? And was this the one link that worked out of dozens they tried?
+
+Here is how the three tools connect. The hypothesis test tells you whether a result stands out from luck. Regression tells you what the result is made of, and how precise each piece is. And the causation checks tell you whether a story about why is earned or just invented. A professional asks all three before believing any return number, including their own.
+
+[pause 1.2]
+
+Part two. Two ideas from earlier episodes, explained properly.
+
+First, how interest rates hit company profits and share prices. There are two direct channels.
+
+Channel one is the interest bill. Many companies borrow. Imagine a company that owes one hundred million euros. Say the rate it pays rises from four to six percent. Its yearly interest bill then rises by about two million euros. Every euro of extra interest is a euro less profit before tax. So companies with a lot of debt, especially debt whose rate resets often, feel higher rates first.
+
+Channel two is the discount rate, from episode seven. A share is worth today's value of all the profits investors expect in the future. When rates rise, investors demand more from every investment, so they discount future profits more heavily. And the further away a profit is, the more it shrinks. Take a profit of a hundred euros, arriving in ten years. At a five percent discount rate, it is worth about sixty euros today. At seven percent, it is worth only about fifty. That is why companies whose profits lie mostly far in the future, like young, fast-growing firms, are usually hit hardest when rates rise. Mature companies that earn steady profits now feel it less.
+
+Put both channels together. Other things equal, higher rates mean lower profits and lower values today. That is also why rising rates can hit stocks and bonds at the same time: bond prices fall on the see-saw from episode three, and share values fall through these two channels. Higher rates also work more slowly through customers: borrowing costs more, so people and firms spend less, and sales can fall later. And other things are not always equal, of course. Rates often rise when the economy is strong, and strong sales can outweigh the higher costs.
+
+Second, the internal rate of return, and why some funds are judged on it. Remember the example from episode nine. You put one thousand euros into a fund. It rises twenty percent. Then you add ten thousand euros, and it falls ten percent. The fund's time-weighted return, which measures how the fund did with each euro and ignores when money came in or went out, was about plus four percent a year. Your own money-weighted return was about minus eight percent a year, because most of your money was there for the fall.
+
+The internal rate of return, or I R R, is the exact name for that money-weighted number. It is the one steady yearly rate that, applied to every euro you put in and took out, at the moments you did, would leave you exactly where you ended. Here is the mechanism. Because it follows your actual euros, it gives more weight to the periods when more of your money was invested. So the timing of the money changes it, not just how well the fund did.
+
+That leads to the rule for judging managers. The global performance standards for asset managers are called GIPS. For normal funds, like mutual funds, GIPS uses the time-weighted return, because clients decide when money comes in and goes out, not the manager. Judging the manager on the investors' timing would be unfair. Private equity is different. These funds buy whole companies that are not on the stock exchange, and they usually run for about ten years. There, the manager decides when to call money from investors and when to hand it back. Timing is part of the manager's job, so private equity funds are judged on the I R R.
+
+Finally, a short plan update, because earlier episodes promised some topics. Diversification was taught yesterday, in episode fourteen, and the maths of mixing assets comes on Thursday. Duration, the professional word for how much a bond's price moves when rates move, comes in early February. Inflation-linked bonds come in late February. And the evidence on whether active funds beat index funds comes in March, not in week nine as episode four said. These are planned dates, and they may shift a little.
+
+[pause 1.2]
+
+Part three. Quiz. Eight questions. Say each answer out loud in the pause.
+
+Question one. A test of a fund manager gives a very small P value. What does that tell you?
+
+[pause 6]
+
+That luck alone would rarely produce a result like this. The result stands out from the noise. It does not prove the reason for it. Question two. A manager beat the benchmark for three years. Why is that weak evidence of skill?
+
+[pause 6]
+
+Three years is a tiny sample. The noise is large, so luck can easily explain it. And among many managers, some will do it by chance. Question three. In a regression of a fund on the market, what is the slope, and what is the leftover return called?
+
+[pause 6]
+
+The slope is the beta. The leftover return is the intercept, called alpha. Question four. A share's beta comes with an R squared of only ten percent. Should you trust the beta much?
+
+[pause 6]
+
+No. The market explains little of its moves, so the beta is loose, with a wide range around it. Question five. Two prices both drifted upward all year. Their levels show a strong correlation. Does that prove they are linked?
+
+[pause 6]
+
+No. Two trends can look linked by accident. Check the correlation of their daily or weekly returns instead. Question six. Rates rise. Which is usually hit harder: a young company whose profits are mostly far in the future, or a mature company with steady profits today?
+
+[pause 6]
+
+The young company. Higher discount rates shrink faraway profits the most. Question seven. Name the two direct channels through which higher rates hurt a company's share value.
+
+[pause 6]
+
+A bigger interest bill, which cuts profits, and a higher discount rate, which makes future profits worth less today. And question eight. Why are private equity funds judged on the internal rate of return, while normal funds use the time-weighted return?
+
+[pause 6]
+
+Because in private equity the manager controls when money is called and returned, so timing is part of the job. In normal funds, clients control the timing. Well done.
+
+[pause 1.2]
+
+Part four. Interview corner. Here is a question that uses today's ideas together. A manager shows you a backtest. Their strategy beat the market in nine of the last ten years, and its returns move closely with a popular economic indicator. They say this proves the strategy works. What do you ask? Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. I would ask three things. First, is it more than luck? How many strategies were tried before this one was chosen? If many were tested on the same past data, a few will look brilliant by chance. I would want to see it work on data that was not used to build it. Second, what is the result made of? I would run a regression against the right benchmark, to see how much of the return is just market risk, a high beta, and how much is left over, with its range. Third, does the link with the indicator mean anything? I would check the correlation of changes, not levels, look for a common cause such as the business cycle, and ask for a clear mechanism. If it passes all three, I would still start small, because relationships in markets change. Notice the pattern: luck, measurement, cause.
+
+[pause 1.2]
+
+Tomorrow, Wednesday, in episode twenty-one: Monte Carlo and bootstrapping. How professionals use thousands of simulated futures to see the range of what could happen to a portfolio, and why the simulation is only as good as its inputs. Plus the markets. See you tomorrow. Educational, not financial advice.

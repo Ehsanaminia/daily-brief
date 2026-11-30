@@ -1,0 +1,69 @@
+Welcome back to your Daily Brief. This is episode eighteen, on Tuesday, the first of December. It is the second of today's four episodes. The markets were in episode seventeen, so straight to the lesson. Thirty-second recap of episode seventeen. A hypothesis test starts from the boring explanation, for example that a manager has no skill. It compares the signal with the noise. The P value says how surprising the result would be if only luck were at work. A small P value means the result stands out. And test enough managers, and some will pass by luck alone. Today: regression in practice, and what a beta estimate hides. Then an interview question and a quiz. Let's go.
+
+[pause 1.2]
+
+Part one. Today's lesson. Regression, and what a beta estimate hides.
+
+In episode fourteen you met beta: how strongly an asset follows the market, in size and not just in direction. You heard that the Nasdaq 100 had a beta of about one and a half against the S and P 500. Today you learn where that number comes from, and why a professional never takes it at face value.
+
+Start with a picture. Take one year of trading days. For each day, put a dot on a chart. How far along the dot sits shows what the market did that day. How high it sits shows what the Nasdaq 100 did. After a year, you have about two hundred and fifty dots, a cloud that slopes upward. On days the market rose, the Nasdaq mostly rose too.
+
+Regression draws the one straight line that fits that cloud best. Best means the line that keeps the misses, the gaps between the dots and the line, as small as possible overall. That line is the regression line, and it tells you three things.
+
+First, the slope: how steep the line is. If the market moves one percent, how much does the asset move, on average? That slope is the beta. A steep line, like the Nasdaq's, means a beta above one. A flat line means the asset barely cares what the market does.
+
+Second, where the line crosses the middle: what the asset did, on average, on a day when the market did nothing. That leftover return is called the intercept. Professionals call it alpha, and you will meet alpha properly in the risk and return lessons from Thursday. For today, just notice this. Over the year to Friday, the twenty-seventh of November, the Nasdaq 100's leftover return worked out at about minus three percent a year. That sounds bad. But apply episode seventeen's test, and the P value is about seven in ten. Luck explains it easily. Most alphas you will ever see are like that: a number with a lot of noise around it.
+
+Third, how tightly the dots hug the line. That is measured by a number called R squared. It is the share of the asset's ups and downs that the market line explains, from zero to one hundred percent. The rest is the asset's own story, the misses, which have nothing to do with the market. For the Nasdaq 100 against the S and P 500, R squared was almost ninety percent. The two move almost as one. For gold it was only about thirteen percent. Gold mostly follows its own drivers.
+
+So far, so neat. Now what does a beta estimate hide? Five things.
+
+One. A beta is an estimate, not a fact. Remember from episode fifteen: every number from a sample comes with a range. For the Nasdaq 100, the beta was about one and a half. Its usual range runs only from about one point four to about one point five. That is the ninety-five percent range from episode fifteen. That is tight, because the dots hug the line. Gold's beta was about zero point seven. But its range runs all the way from about one half to almost one. That is wide, because gold's dots are scattered. So the less of the asset's movement the market explains, the less you can trust its beta.
+
+Two. Beta changes over time. Split the same year into four quarters and measure again. In the first two quarters, the Nasdaq 100's beta came out at about one point three. In the third quarter it jumped to about one point seven. In the last quarter it was about one and a half. Bitcoin moved even more. In the first quarter its beta was about three. For the middle two quarters it was about one. In the last quarter it was about one point three. A company changes its business, its debt, its customers. A market changes its mood. So yesterday's beta is a guess about tomorrow's, not a promise.
+
+Three. The window and the frequency change the answer. Remember from episode fourteen that European markets close early in the American trading day, with most of it still to come. So on a day-by-day basis, part of America's move only shows up in Europe the next morning. Measured with daily data, the DAX had a beta of about zero point six against the S and P 500. Measured week by week, which gives the late move time to arrive, it was about zero point seven five. Same two markets, same year, a different beta. Data providers use different windows, like two years of weekly data or five years of monthly data, so two screens can show two different betas for the same share.
+
+Four. Beta only sees the part of risk that moves with the market. A low R squared means most of the risk sits in the misses. Bitcoin's beta over the year was about one point four, close to the Nasdaq's. But its R squared was only about a quarter. So Bitcoin's beta says little about how wild it really is. Most of its swings came from its own story. Two assets can share the same beta and carry very different total risk.
+
+Five. Measured betas drift toward one. This is an old finding, published by Marshall Blume in the nineteen seventies. Very high and very low betas tend to move closer to one in later periods. Part of the reason is noise: an extreme estimate is partly bad luck in the sample, and that luck does not repeat. Part is real: companies tend to become more ordinary over time. So many data services show an adjusted beta that pulls the raw number about a third of the way toward one. A raw beta of one and a half becomes about one and a third.
+
+Why does all this matter to an asset manager? Beta feeds into a lot of decisions. It sets how much a fund will swing with the market. It is used to judge whether a manager's return was skill or just market risk, as you heard in episode seventeen. And later in the course, it feeds into the cost of capital for companies, which drives valuations. A wrong beta spreads its error into all of them.
+
+The fair counter-view. Some argue that history is the wrong place to look. They prefer a beta built from what a business does: take the typical beta of similar companies, then adjust for how much the company borrows. Aswath Damodaran at New York University is a well-known voice for this approach, and he points out how noisy single-company regression betas are. Others go further and question whether beta explains returns at all. Eugene Fama and Kenneth French found that, in American data from the nineteen sixties to nineteen ninety, beta did little to explain why some shares earned more than others. That debate belongs to the risk and return lessons. Today's point is simpler: the beta on your screen is one estimate, from one window, with a range around it.
+
+To sum up. Regression draws the best straight line through the cloud of days. The slope is the beta. The intercept is the leftover return, alpha, which is usually noisy. R squared says how much of the movement the market explains. And a beta hides its range, its changes over time, the choice of window and frequency, the risk the market does not explain, and its drift toward one.
+
+[pause 1.2]
+
+Part two. Interview corner. Here is a real interview question. Your data screen says a share has a beta of one point two. How much do you trust that number? Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. I treat it as an estimate, not a fact. First I check how it was measured: which index, over how many years, with daily, weekly or monthly returns. Different choices give different betas. Then I look at R squared. If it is low, most of the share's risk is its own, and the beta is loose, with a wide range around it. I would also measure it over several shorter periods to see if it is stable, because beta changes as the business changes. And I know that extreme betas tend to drift toward one, so I might use an adjusted beta instead. Only then would I use it, for example to judge how much a position adds to the fund's market risk.
+
+[pause 1.2]
+
+Part three. Quiz. Four questions. Say each answer out loud in the pause.
+
+Question one. In a regression of a share's daily returns on the market's daily returns, what does the slope of the line tell you?
+
+[pause 6]
+
+The beta: how much the share tends to move when the market moves one percent. Question two. A regression shows an R squared of about ten percent. What does that tell you about the beta?
+
+[pause 6]
+
+The market explains only a small part of the moves. Most of the risk is the asset's own, so the beta is loose and has a wide range. Question three. You measure a share's beta in four different quarters and get four quite different numbers. What is the lesson?
+
+[pause 6]
+
+Beta changes over time. Yesterday's beta is only a guess about tomorrow's. And question four, from episode seventeen. You test whether a fund's leftover return, its alpha, is really above zero. What is the boring explanation you start from, the null hypothesis?
+
+[pause 6]
+
+That the true alpha is zero: the manager adds nothing beyond what the market gave. Well done.
+
+[pause 1.2]
+
+Next, in episode nineteen: correlation is not causation. You will see two prices that rose and fell together over the year, but whose daily moves told the opposite story, and the four traps behind most false causes. See you there. Educational, not financial advice.

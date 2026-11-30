@@ -24,7 +24,7 @@ Note on cumulative grading: a concept counts as FULL once a, b and c have each b
 | 8 | Data shows what, not why (no invented reasons) | 001 | LIGHT (habit, repeated) | every news segment | "Price data tells me what happened. It does not tell me why." |
 | 9 | Asset | 001 | FULL | 002 recap; 005 sprint | "anything that you own that has value, or that can make you money" |
 | 10 | Asset manager (three jobs) | 001 | FULL | 002 recap+quiz; 004; 005 sprint+big question | "An asset manager does three things…" |
-| 11 | Asset allocation | 001 | LIGHT (def + claim "most important", no mechanism, no concrete example) | 002 quiz; 005 sprint + model answer; 010 aside (60/40 blended benchmark); 012 Q8. Never raised to FULL: *why* it matters most is never explained | "That decision is called asset allocation, and it is the single most important decision in investing." |
+| 11 | Asset allocation | 001 | LIGHT (def + claim "most important", no mechanism, no concrete example) | 002 quiz; 005 sprint + model answer; 010 aside (60/40 blended benchmark); 012 Q8. Never raised to FULL: *why* it matters most is never explained; **017 Fixing gaps → FULL ep017** (stock share sets most of the ride; about 90% stocks might fall a third in a very bad year, 30% less than a tenth) | "That decision is called asset allocation, and it is the single most important decision in investing." |
 | 12 | Risk (general) | 001 | LIGHT in 001 → FULL by ep002/003 (stock risk, credit risk) | 005 sprint; 011 (volatility as a risk measure) | "the chance that things go worse than you hoped" |
 | 13 | Management fee (asset manager's pay) | 001 | FULL (def, why: income of the industry, 10 bn × 0.5% example) | 004 (expense ratio); 005 sprint | "a small percentage of the money they manage, taken every year" |
 | 14 | Share / stock | 002 | FULL (bakery) | 003 recap; 005 sprint | "A share is a small piece of ownership in a company." |
@@ -108,9 +108,9 @@ Note on cumulative grading: a concept counts as FULL once a, b and c have each b
 | 92 | **Gross vs net return** | 009 | **LIGHT** (two definitions + "by about the fee"; no example, relies on expense ratio which is itself LIGHT) | 010 recap (one line); 012 lesson, sprint, interview; **013 Fixing gaps → FULL ep013** (8% with 1% fee leaves about 7; compare net) | "Gross return is before fees. Net return is after fees" |
 | 93 | Time-weighted return | 009 | FULL (1,000 + 10,000 example) | 010 recap; 012 lesson + sprint + interview | "how well did the fund manager do with each euro" |
 | 94 | Money-weighted return | 009 | FULL | 010 recap; 012 | "how did this particular investor do, given when they put money in" |
-| 95 | Internal rate of return (IRR) | 009 | **LIGHT** (one technical sentence; no example of its own) | 009 interview model answer | "the single discount rate that makes the value today of everything you put in equal…" |
-| 96 | GIPS | 009 | LIGHT (one line) | 009 interview | "the global performance standards for asset managers, called GIPS" |
-| 97 | Private equity (manager controls timing) | 009 | LIGHT (aside) | 009 interview | "the manager chooses when to call investors' money and when to pay it back" |
+| 95 | Internal rate of return (IRR) | 009 | **LIGHT** (one technical sentence; no example of its own) | 009 interview model answer; **020 Fixing gaps → FULL ep020** (steady rate matching every euro in and out; ep 009 example −8% vs fund +4%; timing changes it) | "the single discount rate that makes the value today of everything you put in equal…" |
+| 96 | GIPS | 009 | LIGHT (one line) | 009 interview; **020 → FULL ep020** (TWR for normal funds because clients control flows; TWR re-explained in ep 020) | "the global performance standards for asset managers, called GIPS" |
+| 97 | Private equity (manager controls timing) | 009 | LIGHT (aside) | 009 interview; **020 → FULL ep020** (private equity defined: buys whole unlisted companies, funds run about ten years; manager calls and returns money, so judged on IRR) | "the manager chooses when to call investors' money and when to pay it back" |
 | 98 | Currency of a return | 009 | MENTIONED (checklist) → FULL ep010 | 010 | "In which currency?" |
 | 99 | Benchmark | 010 | FULL | 011 recap; 012 | "the yardstick a manager is measured against" |
 | 100 | Active return / excess return | 010 | FULL (8 vs 10) | 011 recap; 012 | "the difference between the fund's return and the benchmark's return" |
@@ -121,12 +121,12 @@ Note on cumulative grading: a concept counts as FULL once a, b and c have each b
 | 105 | Market-cap weighting | 010 | LIGHT (def + mechanism, no worked example) | — | "the biggest companies move the index the most" |
 | 106 | Style index | 010 | LIGHT | — | "an index of only small companies" |
 | 107 | Blended benchmark | 010 | FULL (60/40, link to allocation) | 012 Q8 answer | "the blend is the allocation you would hold if you did nothing clever" |
-| 108 | **Peer-group benchmark** | 010 | **LIGHT** (def + three reasons it is weak; no example) | 010 Q3 | "the middle fund of a group of similar funds… Popular in marketing, but weak" |
-| 109 | **Survivorship bias** | 010 | **LIGHT** (one sentence inside peer group; no example) | 010 Q3; 012 sprint | "funds that closed after bad results drop out of the group" |
+| 108 | **Peer-group benchmark** | 010 | **LIGHT** (def + three reasons it is weak; no example) | 010 Q3; **017 Fixing gaps → FULL ep017** (ranking set; closed funds vanish; 100 funds, 20 closed) | "the middle fund of a group of similar funds… Popular in marketing, but weak" |
+| 109 | **Survivorship bias** | 010 | **LIGHT** (one sentence inside peer group; no example) | 010 Q3; 012 sprint; **017 Fixing gaps → FULL ep017** (def, mechanism, 100/20 example); 017 Q4; 017 lesson (lucky stars advertised) | "funds that closed after bad results drop out of the group" |
 | 110 | Absolute benchmark | 010 | LIGHT (cash + 4%) | — | "used by some funds that are free to invest almost anywhere" |
 | 111 | Liability benchmark | 010 | LIGHT | — | "whether the assets keep up with the value of that stream" |
-| 112 | **Tracking error** | 010 | **LIGHT** (010: one paragraph, no example; 011: "SD of active returns", no example) | 011 lesson (re-defined); 012 lesson + sprint | "how far and how often a fund's returns wander from its benchmark" |
-| 113 | **Taking more risk is not skill (risk-adjusted performance)** | 010 | **LIGHT** (aside, "you will learn how to adjust for that" later) | 012 lesson + interview | "they will often beat it in good years just by taking more risk. That is not skill." |
+| 112 | **Tracking error** | 010 | **LIGHT** (010: one paragraph, no example; 011: "SD of active returns", no example) | 011 lesson (re-defined); 012 lesson + sprint; **017 Fixing gaps → FULL ep017** (index fund about a tenth of a percent vs bold active about 5; why: needs many years to judge); 017 lesson (25 vs 4 years) | "how far and how often a fund's returns wander from its benchmark" |
+| 113 | **Taking more risk is not skill (risk-adjusted performance)** | 010 | **LIGHT** (aside, "you will learn how to adjust for that" later) | 012 lesson + interview; **017 Fixing gaps → FULL ep017** (beta 1.5 fund: about 15 when market +10, falls further in falling years) | "they will often beat it in good years just by taking more risk. That is not skill." |
 | 114 | Mean (average return) | 011 | FULL (S&P daily mean vs typical move) | 012 | "The mean is simply the average." |
 | 115 | Standard deviation | 011 | FULL (two commutes) | 012 lesson + sprint | "how far the returns usually sit from their average" |
 | 116 | Volatility as annualized standard deviation | 011 | FULL (one-year vols of 8 assets) | 012 lesson, sprint, Q3; 013-015 used throughout | "Volatility is simply the standard deviation of returns, usually stated per year." |
@@ -148,7 +148,7 @@ Note on cumulative grading: a concept counts as FULL once a, b and c have each b
 | 132 | Volatility clustering (cause of fat tails) | 013 | FULL (calm spells and storms, size not direction clusters, November example) | 015; 016 | "in a storm, big days come in clusters" |
 | 133 | Covariance | 014 | FULL (sign mechanism, size hard to read, wild-vs-calm assets example) | — | "whether two returns tend to move in the same direction at the same time" |
 | 134 | Correlation (-1 to +1) | 014 | FULL (dog-lead analogy, real correlations of 6 assets) | 014 Q1; 016 Q3 + interview | "covariance rescaled so that it always sits between minus one and plus one" |
-| 135 | Measurement frequency / asynchronous closes (daily vs weekly correlation) | 014 | LIGHT | — | "Europe's markets close in the middle of the American trading day" |
+| 135 | Measurement frequency / asynchronous closes (daily vs weekly correlation) | 014 | LIGHT | —; **018 lesson → FULL ep018** (DAX beta about 0.6 daily vs about 0.75 weekly) | "Europe's markets close in the middle of the American trading day" |
 | 136 | Correlations rise in crises | 014 | FULL (Longin-Solnik, 20 Nov gold example, mechanism) | 014 interview; 016 lesson + interview | "correlations between markets rise in big falls" |
 | 137 | Beta | 014 | FULL (def, 1.5 and 0.5 meanings, Nasdaq 100 1.5, Bitcoin loose-link case) | 014 Q3; 016 Q4 + interview | "how strongly one asset follows the market, in size, not just in direction" |
 | 138 | Aggressive vs defensive shares | 014 | LIGHT | — | "betas above one... aggressive" |
@@ -161,7 +161,29 @@ Note on cumulative grading: a concept counts as FULL once a, b and c have each b
 | 145 | Confidence interval | 015 | FULL (def, three width drivers, 15% vol 1/25/100 years, 3-year fund) | 015 Q3 + interview | "a range around an estimate, built so that... the range would catch the true value most of the time" |
 | 146 | Bayesian view (prior + update) | 015 | LIGHT (counter-view) | — | "start from a prior belief... and update it with new data" |
 | 147 | Underlying assets | 016 | FULL (Fixing gaps: def, value comes from them minus costs, S&P 500 fund +1% example) | 016 interview | "the real investments inside a fund, the shares or bonds it actually holds" |
+| 148 | Null and alternative hypothesis | 017 | FULL (no-skill null for a manager; assume boring explanation, ask if data looks too good) | 017 Q1; 018 Q4; 020 review | "Statisticians call it the null hypothesis." |
+| 149 | Test statistic (t statistic) as signal over noise | 017 | FULL (signal = average result, noise shrinks with square root rule; about 2 stands out; 25 vs 4 years example) | 017 interview; 020 review | "Divide the signal by the noise and you get the test statistic" |
+| 150 | P value | 017 | FULL (def; S&P year: about six in ten, one year cannot prove stocks go up) | 017 Q2; 020 Q1 | "the chance of seeing a result at least this extreme if the boring explanation were true" |
+| 151 | Significance level / statistically significant; not rejecting ≠ proving | 017 | FULL (5% cut-off chosen in advance) | 017 Q2 | "not rejecting is not the same as proving no skill" |
+| 152 | Type I and type II errors | 017 | FULL (false alarm vs miss; stricter cut-off trade-off) | — | "A type one error is a false alarm" |
+| 153 | Multiple testing / data mining | 017 | FULL (1,000 no-skill managers, about 50 significant; trading rules) | 017 Q3; 019 trap four (Leinweber); 020 review + Q2 + interview | "Test enough managers, and some will pass by luck alone." |
+| 154 | Regression line (least squares), slope = beta | 018 | FULL (cloud of daily dots, Nasdaq 100 vs S&P 500) | 018 Q1; 020 Q3 | "Regression draws the one straight line that fits that cloud best." |
+| 155 | Intercept / alpha as leftover return (regression term; CAPM alpha comes in W5) | 018 | FULL (Nasdaq about −3% a year, P about seven in ten) | 018 Q4; 020 Q3 | "That leftover return is called the intercept. Professionals call it alpha" |
+| 156 | R squared | 018 | FULL (Nasdaq almost 90%, gold about 13%) | 018 Q2; 019 Q4; 020 Q4 | "the share of the asset's ups and downs that the market line explains" |
+| 157 | Beta is an estimate with a range | 018 | FULL (Nasdaq 1.4 to 1.5 tight vs gold one half to almost one) | 018 Q2; 020 Q4 | "A beta is an estimate, not a fact." |
+| 158 | Beta changes over time | 018 | FULL (Nasdaq quarters 1.3 to 1.7; Bitcoin about 3 then about 1) | 018 Q3 | "yesterday's beta is a guess about tomorrow's, not a promise" |
+| 159 | Beta sees only market risk (same beta, different total risk) | 018 | FULL (Bitcoin beta about 1.4 but R squared about a quarter) | — | "Beta only sees the part of risk that moves with the market." |
+| 160 | Adjusted beta / drift toward one (Blume) | 018 | FULL (noise + firms become ordinary; 1.5 → about 1.33) | — | "Measured betas drift toward one." |
+| 161 | Bottom-up beta (Damodaran) | 018 | LIGHT (counter-view) | — | "take the typical beta of similar companies" |
+| 162 | Causation vs correlation | 019 | FULL (domino; four traps) | 020 review | "Causation ... means that changing one thing makes the other change." |
+| 163 | Common cause (confounder) | 019 | FULL (ice cream/drowning; S&P and Nasdaq share companies) | 019 Q1; 020 review | "The hidden driver is called a common cause, or a confounder." |
+| 164 | Reverse causation | 019 | FULL (firefighters; fund flows chase performance, Sirri-Tufano) | 019 Q3 | "The arrow can point the other way." |
+| 165 | Spurious correlation of trending levels (correlate returns, not levels) | 019 | FULL (gold level −0.5 vs returns +0.37; Brent; random-walk experiment 4 in 10) | 019 Q2; 020 Q5 + interview | "for prices, measure the correlation of changes ... never of the price levels" |
+| 166 | Four checks toward cause (mechanism, timing, out of sample, experiment) | 019 | FULL | 019 interview; 020 interview | "So how do professionals get closer to a real cause? Four checks." |
+| 167 | Natural experiment (S&P 500 inclusion, Shleifer 1986) | 019 | FULL (def, mechanism forced buying, almost 3% example, smaller now) | — | "sometimes events act as a natural experiment" |
+| 168 | Predicting is not causing (stocks fall before recessions) | 019 | LIGHT | — | "Something that helps predict is not automatically a cause." |
+| 169 | Rates hit share prices through two direct channels (interest bill; discount rate, far-future profits hit hardest); slower demand channel LIGHT | 020 | FULL (Fixing gaps: 100m debt 4→6%; 100 in 10 years about 60 vs 50; young vs mature) | 020 Q6, Q7 | "There are two channels." |
 
 ## Weak spots that matter most for future quizzes
 
-Core terms that are still LIGHT after 16 episodes (30 Nov), so they should not be quizzed until they are re-taught: **asset allocation (why it matters), IRR, peer group, survivorship bias, tracking error, risk-adjusted performance, duration, market-cap weighting, credit spread.** (Re-taught FULL on 30 Nov: expense ratio, gross vs net, inflation in ep 013; diversification in ep 014.)
+Core terms that are still LIGHT after 20 episodes (1 Dec), so they should not be quizzed until they are re-taught: **duration, market-cap weighting, credit spread, risk premium, Sharpe ratio, value at risk.** (Re-taught FULL on 30 Nov: expense ratio, gross vs net, inflation in ep 013; diversification in ep 014. On 1 Dec: asset allocation, peer group, survivorship bias, tracking error, extra risk is not skill in ep 017; asynchronous closes in ep 018; IRR and GIPS in ep 020.)
