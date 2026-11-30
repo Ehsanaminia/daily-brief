@@ -360,6 +360,9 @@ What the gates do to the pattern (honest): deal of the week plays on 17 of the 2
 3. Feed: unchanged (one feed). Separate public feeds per series are a later, separate decision.
 4. Run time: 5 episodes a night instead of 4 means about 25 percent more writing, critic and voice time; the run starts 00:17 Berlin and must finish by about 05:00.
 
+## 14. Instrument Atlas (added 30 Nov 2026, Ehsan)
+Every investment instrument, down to the details, as a ~4-minute card at the end of slot E (Mon to Fri) from Mon 7 Dec 2026, plus a weekly Mystery term sheet on Fridays once W21 is taught. 232 cards in 17 families, each gated on the main-course block that teaches its parts; ends about 26 Oct 2027. Plan and rules: `atlas/ATLAS_PLAN.md`; order: `atlas/ATLAS_SCHEDULE.csv`; critic: `atlas/CRITIC_REPORT_atlas.md` (PASS after 2 rounds). Writer rules: WRITER.md section 2.
+
 ## Change log after critic round 1 (29 Nov, `CRITIC_REPORT_v5.md`: 1 FAIL, 33 FIX, 7 ADD)
 - Facts: RWE replaced by E.ON as the regulated-grid example; Mexico cat bond names the Chiapas quake (7 Sep 2017); Solvency UK phased dates; Galeria not "ended"; Vonovia 2022 to 2023; Square's Series E ratchet replaces WeWork for venture terms; Burger King as a re-listing; NBIM sources; Munich Re's own reports replace analyst coverage; Airbnb prospectus replaces the unofficial pitch deck; Meta ARPU year; dm's real 2023 Poland entry.
 - Order: RI L3 now after W24 and RI L4 after W52; Solvency II moved before the insurer annual-report lesson; brand-as-asset moved after W11; LBO, leveraged finance and merger arbitrage moved to DC level 4 (after W39); SP level 3 after W29-30 and level 4 after W37-38; LTV and FFO moved from SP L2 to SP L3; Archegos removed from OD-07 (it stays in W21); Aladdin taught once (W54b), OD-15 is now market and reference data; no forward links (FI-19, DC-34); SVB overview vs depth split; consulting and founder lessons in W57 to W60 reworded to build on, not repeat, the FI series.

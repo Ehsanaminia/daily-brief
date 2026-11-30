@@ -22,6 +22,8 @@
 ## Curriculum v5 from Mon 7 Dec 2026 (Ehsan approved 29 Nov)
 Six series in one feed (CURRICULUM.md, rules in WRITER.md section 2): 5 episodes Mon to Fri (new slot E = spaced review), 4 on Sat and Sun. Runs for dates up to Sun 6 Dec stay on CURRICULUM_v4.md. Planned dates: SCHEDULE.csv (estimate; first v5 C lesson DC-01 on Mon 7 Dec).
 
+Atlas progress (from Mon 7 Dec, slot E; `atlas/ATLAS_PLAN.md`): last card: none. Next card: D1 How to decode any product (Mon 7 Dec). Next Mystery term sheet: #1 (first Friday after W21 is fully taught, about 26 Feb 2027).
+
 ### Series progress (writer updates every run from 7 Dec)
 | Series | Last taught | Next | Gate for next | Open? |
 |---|---|---|---|---|
