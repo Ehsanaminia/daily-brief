@@ -21,7 +21,11 @@ It gets only `script.txt`, `notes.md` and the data. Its job is to try to prove t
    - A teaser must match what the next lesson really covers.
 7. **Mechanisms, not math (Ehsan, 28 Nov).** FAIL any spoken formula, step-by-step calculation, or more than two numbers in one sentence. FIX any lesson that doesn't explain the mechanism: what goes up, what goes down, why, and how it connects to other assets. Examples use round numbers with the result stated ("about double"), never worked arithmetic. Formulas may appear only in notes.md.
 8. **Language.** Grammar, typos, words the voice will mispronounce, numbers written so the voice reads them right.
-9. **Rules.** No advice on what to buy, ends with "Educational, not financial advice", no personal data.
+9. **Statistical precision (Ehsan, 1 Dec 2026, from the eps 015-020 fact-check).** FIX if:
+   - a named performance or risk statistic (alpha, Sharpe ratio, beta, information ratio, etc.) is spoken without the script or notes.md saying whether it is computed on raw returns or on excess returns (return minus the risk-free rate). "Alpha" means Jensen's alpha on excess returns (Jensen 1968; CFA L1 Portfolio Risk and Return II); a raw-return intercept must be called "leftover return", not alpha.
+   - a confidence range or significance test built from fewer than 30 observations uses the normal multiplier (about 2) instead of the t-distribution (CFA L1 Quantitative Methods). Say the range is wider for small samples.
+   - a named study is summarised with a single cause when the paper gives several; check the paper's own conclusion section.
+10. **Rules.** No advice on what to buy, ends with "Educational, not financial advice", no personal data.
 
 ## Atlas cards (slot E, from 7 Dec 2026)
 Also check each Atlas card against `atlas/ATLAS_PLAN.md`: gate block fully taught; recipe and mechanism correct; balanced framing for risky retail products (who wins in each scenario, seller's margin, regulator warning, never "should you buy"); changeable facts said "as of"; Mystery term sheets use only public documents and parts already played.
