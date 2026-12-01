@@ -1,0 +1,83 @@
+Welcome back to your Daily Brief. This is episode twenty-two, on Wednesday, the second of December. It is the second of today's four episodes. The markets were in episode twenty-one, so straight to the lesson. Thirty-second recap of episode twenty-one. Monte Carlo simulation draws thousands of random futures from a model you choose. Bootstrapping redraws real past days in a new order. Both show the range of outcomes, not one answer. And both are only as good as their inputs: garbage in, garbage out. Today: why most backtests lie. Then an interview question and a quiz. Let's go.
+
+[pause 1.2]
+
+Part one. Today's lesson. Why most backtests lie.
+
+A backtest is a test of an investment rule on past data, as if you had followed the rule back then. For example: buy shares when this happens, sell them when that happens, and see what you would have earned over the last twenty years. Almost every rules-based fund and every trading idea is sold with a backtest. The chart always goes up. That is exactly the problem. A backtest is a story about the past told by someone who already knows how it ended.
+
+There are three classic ways a backtest lies. Overfitting, survivorship bias, and look-ahead bias. Let's take them one by one, starting with a real test.
+
+[pause 1.2]
+
+Lie number one: overfitting. Here is an experiment with our own data. A very old trading rule uses a moving average. A moving average is simply the average price of the last few days, for example the last twenty. The rule says: when today's price is above that average, the trend looks up, so hold the S and P 500. When it is below, sell and hold cash. Now, how many days should the average cover? Ten? Fifty? A hundred? Nobody knows, so I tried every choice from five days to one hundred. That is ninety-six versions of one simple rule.
+
+I tested them on the first half of the past year, from early December twenty twenty-five to early June twenty twenty-six. In that half, simply holding the index gained about eleven percent. Most versions of the rule did worse. But the best one, using a seven-day average, gained about thirteen percent. It beat the index. A salesperson could now show you that chart.
+
+Then I ran that champion on the second half of the year, from June to Monday's close. It had never seen that data. Testing on data like that is called testing out of sample. Simply holding the index lost about three and a half percent. The champion lost almost ten percent. And that is before trading costs, which a seven-day rule would pay often.
+
+What happened? With ninety-six tries, one of them was bound to fit the first half well. It did not find a law of markets. It found the noise of those particular months, and noise does not repeat. That is overfitting: a rule tuned so closely to past data that it learns the accidents, not the pattern. Think of a student who memorises the answers to last year's exam. They score perfectly on last year's paper, and fail this year's.
+
+Overfitting is the same trap as multiple testing, from episode seventeen. Try enough ideas, and some will look brilliant by luck alone. The more knobs a strategy has to tune, the more ways it can fit noise. A rule with ten settings, each tried ten ways, is not a single idea. It is ten billion versions, and the backtest shows you the luckiest.
+
+To be fair to the rule: half a year is a tiny sample, and one failure does not prove that trend rules never work. The point is how the winner was chosen.
+
+A real study showed this at scale. In twenty sixteen, researchers at the trading platform Quantopian took about nine hundred trading algorithms written by its users. They compared how good each one looked in its backtest with how it did afterwards, on new data. How good the backtest looked explained less than three percent of the later results. In the language of episode eighteen, the R squared was below three percent. Other clues in the backtests, like how much an algorithm swung up and down, did help a little. But the headline result, how good it looked, told almost nothing. And the users who had run the most backtests on an algorithm tended to see the biggest gap between backtest and reality.
+
+[pause 1.2]
+
+Lie number two: survivorship bias. You met it in episode seventeen, with funds that close after bad results and vanish from the peer group. Backtests have the same problem with companies. Say you test a rule on the five hundred companies in today's S and P 500, going back twenty years. You have already picked winners. Those companies are in the index today because they grew and survived. The ones that shrank, were taken over or went bust are missing from your test. So a rule like "buy large companies and hold them" looks great, because you only tested it on the ones that made it. An honest backtest uses the companies that were really in the index on each past date, including the failures.
+
+[pause 1.2]
+
+Lie number three: look-ahead bias. This means the backtest uses information on a date before anyone could have known it.
+
+The classic example is company results. For most companies, the first quarter of the year ends on the thirty-first of March, but the results are often published weeks later, sometimes more than a month. A backtest that buys a share on the thirty-first of March because its first-quarter profits were strong is cheating. On that day, nobody knew them.
+
+The second example is data that gets revised. Our own News Lab data showed this. When episode five was made, gold's close for the twenty-fifth of November was about three thousand six hundred and five dollars. Today the same file says about three thousand five hundred and thirty-six. A backtest run on today's file uses a number our file did not show back then. For prices, a revision usually fixes an error. But economic data is different: the first figure is what everyone traded on, and the revised one came later. The size of the economy, for example, is often revised months later, sometimes a lot.
+
+And the third example is timing. In episode twenty-one you heard that our file holds Tuesday rows saved at midday, before the close. If a backtest treated those as closing prices, it would mix up what was known when.
+
+The fix has a name: point-in-time data. That means data exactly as it looked on each past date, with the delays and the errors it had back then.
+
+[pause 1.2]
+
+So how do professionals check a backtest? Five questions. One: how many versions were tried before this one? Two: does it work on data it was never fitted on, out of sample, as in episode nineteen? Three: does the test include the losers that disappeared? Four: was every piece of information really available on the trading date? And five: does it include trading costs? A good backtest also comes with a mechanism, a reason why the effect should exist, like the forced buying in episode nineteen.
+
+The fair counter-view. Backtests are not useless. Nobody can test a rule on the future, so the past is the only lab we have. And some effects have held up for a very long time. Researchers at the fund manager A Q R studied trend-following rules over more than a century of data, and found positive average returns across many markets and in every decade they looked at. A study published in twenty twenty-three by Theis Jensen, Bryan Kelly and Lasse Pedersen found that most of the well-known stock patterns they re-tested still showed up, though often weaker. You heard in episode nineteen that published effects usually shrink after they become known, but often do not vanish. So the lesson is not "never trust a backtest". It is: trust it in proportion to how honestly it was built.
+
+To sum up. A backtest tests a rule on the past. It lies through overfitting, learning the noise; through survivorship bias, testing only the winners; and through look-ahead bias, using information nobody had yet. Ask how many tries, test out of sample, include the losers, use point-in-time data, and count the costs.
+
+[pause 1.2]
+
+Part two. Interview corner. This is a real interview question. What makes a backtest misleading? Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. Three main things. First, overfitting. If many versions of a rule were tried, the best one probably fits the noise of the past, not a real pattern, so I ask how many versions were tested and whether it works out of sample. Second, survivorship bias. If the test uses only companies or funds that exist today, it leaves out the failures and flatters the result. Third, look-ahead bias. The test must only use information that was really available on each date, so company results only after they were published, and data as it was before revisions. I would also check that trading costs are included, and ask for an economic reason why the effect should last. A strong backtest survives all of that, and even then I would start small.
+
+[pause 1.2]
+
+Part three. Quiz. Four questions. Pause and answer out loud.
+
+Question one. What is overfitting?
+
+[pause 6]
+
+Tuning a rule so closely to past data that it learns the accidents, the noise, instead of a real pattern. It looks great on the past and fails on new data. Question two. A backtest buys a share on the thirty-first of March because its first-quarter profits were high. What is wrong?
+
+[pause 6]
+
+Look-ahead bias. Those results were published weeks later, so nobody knew them on the thirty-first of March. Question three. Someone tests a rule on the companies in today's S and P 500 over the last twenty years. What bias is built in?
+
+[pause 6]
+
+Survivorship bias. Today's members are the companies that grew and survived. The ones that failed or dropped out are missing, so the result looks too good. And question four, an older idea. In the study of nine hundred algorithms, how good the backtests looked explained less than three percent of the later results. Which measure from episode eighteen says how much one thing explains another?
+
+[pause 6]
+
+R squared: the share of the ups and downs that the line explains. Here it was close to zero, so how good a backtest looked told almost nothing about its future. Well done.
+
+[pause 1.2]
+
+Next, in episode twenty-three: percent, percentage points and basis points. Why "rates rose twenty percent" and "rates rose one point" can describe the same move, and how charts can mislead you, with real examples from this year's data. See you there. Educational, not financial advice.

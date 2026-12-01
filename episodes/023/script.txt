@@ -1,0 +1,79 @@
+Welcome back to your Daily Brief. This is episode twenty-three, on Wednesday, the second of December. It is the third of today's four episodes. The markets were in episode twenty-one, so straight to the lesson. Thirty-second recap of episode twenty-two. A backtest tests a rule on past data, and it can lie in three ways. Overfitting: with many tries, the winner learns the noise. Survivorship bias: testing only the companies that survived. Look-ahead bias: using information nobody had yet. Our seven-day rule beat the index in one half-year and lost almost ten percent in the next. Today: percent, percentage points and basis points, and how to read a chart honestly. Then an interview question and a quiz. Let's go.
+
+[pause 1.2]
+
+Part one. Today's lesson. Percent, percentage points, basis points, and honest charts.
+
+This lesson sounds basic. It is not. Professionals lose credibility in one sentence when they mix these words up, and headlines use the confusion every day.
+
+Start with three words.
+
+A percent change compares a move with where it started. Say a share goes from one hundred dollars to one hundred and ten. It rose ten percent.
+
+A percentage point is the plain gap between two numbers that are already percentages. Say an interest rate goes from four percent to five percent. It rose by one percentage point. But measured as a percent change, the rate itself is twenty-five percent higher. Both are true. They answer different questions. And the headline writer can pick whichever sounds more dramatic.
+
+A basis point is one hundredth of a percentage point. So one hundred basis points make one percentage point. A quarter of a point is twenty-five basis points. Why such a tiny unit? Because in rates, yields and fees, small moves carry big money. Central banks often move their rates in steps of twenty-five basis points. Bond traders talk about a yield moving three or four basis points in a day. Professionals say "bips" for short.
+
+Now real data. A year ago, the ten-year Treasury yield was about four point zero two percent. On Monday it closed at about four point nine two. So it rose about ninety basis points, almost one full percentage point. In percent terms, the yield is more than a fifth higher. Same move, three ways to say it. A professional says "up about ninety basis points". The yield has come down since its high in early October, at about five point three one percent. That is a fall of almost forty basis points from the peak.
+
+And here is a trap inside our own data. Our News Lab file has a column for the daily change in percent. On Monday, for the ten-year yield, it shows minus zero point two six percent. That sounds like a real move. It is not. It is the percent change of the yield itself. In professional language, the yield fell about one basis point. Almost nothing. So for rates, always ask for the change in basis points, not in percent.
+
+Why does a yield move matter? Remember the see-saw from episode three. When rates rise, the price of a bond you already own falls, because new bonds pay more. And from episode twenty, higher rates also hurt shares through two channels: a bigger interest bill and a higher discount rate, which hits young companies with faraway profits hardest. So a rise of ninety basis points is not a small detail. It pushes on bonds and shares at the same time.
+
+Next, fees. Say a fund cuts its yearly fee from one percent to three quarters of a percent. That is a cut of twenty-five basis points. On one hundred thousand euros, that saves about two hundred and fifty euros a year. The same cut can be advertised as "fees down a quarter". Both are true, but the basis points tell you the money.
+
+Now points versus percent for share indexes. On the twentieth of November this year, the S and P 500 fell about two hundred and sixty-five points. On Black Monday, in October nineteen eighty-seven, it fell only about fifty-eight points. Which day was worse? Black Monday, by far. In percent, the twentieth of November was a fall of about three point seven percent. Black Monday was a fall of about twenty percent. The index was simply much lower in nineteen eighty-seven, so the same size of fall in percent was far fewer points. Points depend on the level. To compare moves, use percent.
+
+And one more percent trap, which you met in episode nine: losses need bigger gains to recover. Brent oil lost almost a fifth in November. From Monday's close, it needs to rise almost a quarter to get back to where it started. Bitcoin lost more than a fifth, so from Monday's close it needs about thirty percent. The reason is the base. The gain starts from a smaller number than the loss did.
+
+[pause 1.2]
+
+Now charts. A chart can be completely accurate and still mislead. Here are four tricks to check for.
+
+Trick one: the cut-off axis. Draw the S and P 500 in November with the vertical axis running only from six thousand nine hundred to seven thousand seven hundred. The fall to the low on the twentieth of November looks like a cliff, almost to the floor of the chart. Draw it from zero, and the same move, a fall of about a tenth from the November high, looks like a gentle dip. So always read the numbers on the axis before you feel the shape.
+
+Trick two: the chosen start date. You know this from episode nine. Over the year to Monday, the S and P 500 rose about seven percent. Over November, it lost about three percent. From the low on the twentieth of November, it rose about six percent in just one week of trading. Three honest charts, three different stories. Whoever picks the start date picks the story.
+
+Trick three: the wrong scale for long periods. On a normal chart, every step of one hundred points looks the same size. But when an index stands at two hundred, a fall of one hundred points halves it. When it stands at two thousand, the same fall is only five percent. On a long chart of the S and P 500, the crash of nineteen eighty-seven looks like a tiny wobble, because the index was so low. A log scale fixes this. On a log scale, equal percent moves have equal heights, so a halving looks the same in any decade. For long periods, professionals use log charts.
+
+Trick four: two lines with two axes. Put oil on the left axis and a share index on the right, and you can stretch each axis until the two lines seem to move in lockstep. And remember episode nineteen: two trending price levels can look linked by accident. Ask for the correlation of changes, not a picture of two levels.
+
+So here is a five-second chart check. What is the unit, percent or points? Where does the axis start? Which dates, and who chose them? Normal or log scale? And what is the source?
+
+The fair counter-view. Not every cut-off axis is a lie. Alberto Cairo, a well-known expert on charts, argues that bar charts should start at zero, because the bar's length is the message, but a line chart may zoom in when small moves matter. A chart of a bond yield drawn from zero would hide moves of fifty basis points, and those can move billions. The test is not "does it start at zero". The test is "does the picture give a fair sense of the size of the move".
+
+To sum up. A percent change compares with the start. A percentage point is the gap between two percentages. A basis point is one hundredth of a point. For rates and fees, speak in basis points. For moves in indexes, use percent, not points. And before you trust a chart, check the axis, the dates, the scale and the source.
+
+[pause 1.2]
+
+Part two. Interview corner. This is a real interview question. Rates just rose one hundred basis points. What happens to a portfolio of stocks, bonds and cash? Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. One hundred basis points is one full percentage point, which is a big move. Bonds we already own fall in price, because new bonds now pay more. Shares are usually hurt too, through two channels: companies pay more interest, and future profits are discounted at a higher rate. Young companies whose profits lie far in the future are hit hardest. Cash is the one winner, because it now earns more interest. So in this kind of shock, stocks and bonds can both fall on the same day. Notice the two steps: first the size, one full percentage point, then the direction for each asset, from the see-saw and the two channels.
+
+[pause 1.2]
+
+Part three. Quiz. Four questions. Pause and answer out loud.
+
+Question one. A central bank raises its rate from two percent to two and a half. How many basis points is that?
+
+[pause 6]
+
+Fifty basis points, which is half a percentage point. In percent terms, the rate is a quarter higher, but professionals say fifty basis points. Question two. An index fell four hundred points today. Is that a big day?
+
+[pause 6]
+
+You cannot tell from points. It depends on the level of the index. Ask for the move in percent. Question three. Name two things to check on a chart before you trust its shape.
+
+[pause 6]
+
+Any two of these: where the axis starts, which dates were chosen, whether the scale is normal or log, the unit, and the source. And question four, an older idea. Oil fell almost a fifth in November. Does a rise of a fifth bring it back to where it started?
+
+[pause 6]
+
+No. Losses need bigger gains, because the gain starts from a smaller base. From Monday's close, it needs to rise almost a quarter. Well done.
+
+[pause 1.2]
+
+Next, in episode twenty-four, today's review. We join Monte Carlo, backtests and honest numbers into one habit, then an eight-question quiz and an interview question. See you there. Educational, not financial advice.

@@ -110,3 +110,13 @@
 | 19 | Natural experiment | An event that changes one thing only (index inclusion forces buying) |
 | 20 | Internal rate of return (IRR) | The investor's money-weighted return: one steady rate matching all money in and out |
 | 20 | GIPS | Global performance standards: time-weighted for normal funds, IRR where the manager controls cash timing (private equity) |
+| 21 | Monte Carlo simulation | Thousands of random futures drawn from a model you choose (average, volatility), read together as a range |
+| 21 | Bootstrapping | Building new possible years by redrawing real past days, putting each back after drawing it |
+| 21 | Garbage in, garbage out | A simulation only repeats its assumptions; more paths cannot fix a wrong input |
+| 22 | Backtest | A test of an investment rule on past data, as if you had followed it then |
+| 22 | Overfitting | A rule tuned so closely to past data that it learns the noise, not a pattern |
+| 22 | Look-ahead bias | A backtest using information before anyone could have known it (late results, revised data) |
+| 22 | Point-in-time data | Data exactly as it looked on each past date |
+| 23 | Percentage point | The plain gap between two percentages (4% to 5% = one point) |
+| 23 | Basis point (bp, "bip") | One hundredth of a percentage point; 100 bp = 1 point |
+| 23 | Log scale | A chart scale where equal percent moves have equal heights |

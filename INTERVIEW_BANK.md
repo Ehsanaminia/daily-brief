@@ -59,3 +59,19 @@ Model answer: Not on the chart alone. (1) Levels or changes? Trending series loo
 ## Ep 20 (Review)
 **Q: A backtest beat the market in 9 of 10 years and moves with a popular indicator. The manager says this proves it works. What do you ask?**
 Model answer: Luck, measurement, cause. How many strategies were tried (data mining); does it work on data not used to build it? Regression vs the right benchmark: how much is market risk (beta) vs leftover alpha, with its range? Is the indicator link in changes, not levels; common cause (business cycle); clear mechanism? Even then start small.
+
+## Ep 21 (Monte Carlo, bootstrapping)
+**Q: A client asks: "Your simulation says my plan has an 85% chance of success. How much should I trust that?"**
+Model answer: Useful, not a promise. Thousands of futures, all built from our assumptions; the average return is the most sensitive input and the least known, so show the plan with a lower return assumption and the whole range. The model may miss crashes worse than its data and stormy clustered periods. Then decide what to do in the bad futures (spend less, work longer). The value is the conversation about the bad cases.
+
+## Ep 22 (Backtests)
+**Q: What makes a backtest misleading?** (fund-manager curriculum, day 75)
+Model answer: Overfitting (many versions tried, the best fits noise: ask how many, test out of sample); survivorship bias (only today's companies or funds); look-ahead bias (only information available on each date: results after publication, data before revisions, point-in-time data). Include trading costs; ask for an economic reason. Even then start small.
+
+## Ep 23 (Percent, points, basis points)
+**Q: Rates just rose 100 basis points. What happens to a portfolio of stocks, bonds and cash?** (fund-manager plan, Rate Shock Lab)
+Model answer: 100 bp = one full percentage point, a big move. Existing bonds fall (new bonds pay more). Shares hurt through a bigger interest bill and a higher discount rate; young companies with far-off profits hit hardest. Cash earns more. So stocks and bonds can fall together. First the size, then the direction per asset.
+
+## Ep 24 (Review)
+**Q: A provider shows a long backtest and a simulation giving a 90% chance of beating cash over ten years. How do you judge it?**
+Model answer: What went in, how was it chosen, how is it shown. Backtest: versions tried, out of sample, failures included, point-in-time data, costs. Simulation: where does its average come from (often the same backtest, so flattery is copied); ask for the range and a lower-return run. Presentation: percent vs bp, fair axis, log scale for long periods. Treat 90% as a scenario, not a promise.

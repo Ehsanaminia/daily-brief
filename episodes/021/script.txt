@@ -1,0 +1,75 @@
+Welcome back to your Daily Brief. This is episode twenty-one, on Wednesday, the second of December. It is the first of today's four episodes. Thirty-second recap of yesterday. Three questions check any claim about returns. Could luck explain it? Start from the boring explanation, no skill, and compare the signal with the noise. What exactly was measured, and how sure is it? A beta, or the leftover return of a regression, is an estimate from one window, with a range around it. And does a link mean a cause? Look for a common cause, check the direction, and test on new data. Today: first the markets, then the lesson, Monte Carlo and bootstrapping. Then an interview question and a quiz. Let's go.
+
+[pause 1.2]
+
+Part one. The markets.
+
+Good news on the data. Our News Lab data has updated again, so today we use Monday's close, the thirtieth of November. That was also the last trading day of November.
+
+On Monday, the S and P 500 rose about six tenths of a percent, to about seven thousand three hundred and forty-five. The Nasdaq 100 rose about one and a quarter percent. In Europe, the DAX slipped about a quarter of a percent, and the Euro Stoxx 50 was almost flat. The ten-year Treasury yield ended at about four point nine two percent, almost unchanged. Gold rose about seven tenths of a percent, to about three thousand six hundred and sixty-six dollars an ounce. Brent oil ended at about ninety-five dollars and seventy cents a barrel.
+
+Now November as a whole, from the end of October to Monday's close. The S and P 500 lost about three percent. The Nasdaq 100 lost almost five percent. The DAX lost almost two percent. Gold lost about six percent. Brent oil lost almost a fifth. Bitcoin lost more than a fifth, ending the month near sixty thousand dollars. And the euro fell about two percent against the dollar, to about one dollar and nine cents.
+
+One more thing. Our data file also holds readings for Tuesday, but they were saved around midday in Europe, before the markets closed. So they are not closes. One of them stands out: Brent oil near eighty-nine dollars, about six and a half percent below Monday's close. Treat that as a midday snapshot that can change. We will check the real close tomorrow.
+
+What to notice: a big move in a snapshot is a reason to look again, not to explain. Our price data tells us what happened, not why, and a midday number is not even the final what.
+
+[pause 1.2]
+
+Part two. Today's lesson. Monte Carlo and bootstrapping.
+
+Every investor asks the same question: what could happen to my money? Not one answer, but the whole range. On Monday, in episode thirteen, you learned about distributions, the shape of all possible outcomes. Today you learn how professionals build that shape when no simple formula can. They simulate thousands of possible futures, and then they look at all of them together.
+
+There are two main ways to do it. The first is Monte Carlo simulation. You decide on a model of how returns behave, for example an average return and a volatility. Then the computer draws random returns from that model, day after day or year after year, and builds one possible future. Then it does it again, ten thousand times. The name comes from the casino in Monte Carlo, because the method runs on random draws, like a roulette wheel. Scientists at the Los Alamos laboratory, where the atomic bomb was built, gave it that name in the nineteen forties.
+
+The second way is bootstrapping. Here you do not choose a model. You take real history as your bag of possible days. Imagine writing every daily return of the past year on a slip of paper and putting all the slips in a hat. Draw one slip, write it down, and put it back. Do that two hundred and fifty times, and you have one new possible year, made only of days that really happened, in a new order. Then do it ten thousand times. Putting each slip back is the key. It means a bad day can be drawn twice, and a good day can be missed.
+
+Let's do both with real data. Take the S and P 500 over the year to Monday's close. It rose about seven percent, and its volatility was about fifteen percent. That one year is the only history we feed in.
+
+First, the bootstrap. Ten thousand new years, each built from last year's real days. In the middle outcome, the index rises about seven percent, just like the real year. But look at the range. The worst five percent of simulated years lose about sixteen percent or more. The best five percent gain about thirty-seven percent or more. And about one year in three ends with a loss. So the same days, in a different order, could have told a very different story. The real year was just one draw.
+
+Second, Monte Carlo with a bell curve, using the same average and the same volatility. The range for a whole year comes out almost the same. Why? You know this from episode fifteen. A year is the sum of many daily moves, and the central limit theorem says sums of many moves look like a bell curve. But now look at single days. In the bootstrap, the worst day in a typical simulated year is a fall of about four percent. In the bell-curve version, it is only about two and a half percent. The real days have fat tails, and the bell curve smooths them away. So if you care about the worst day, for example because a client might panic, the choice of model matters a lot.
+
+Now the most important point. A simulation is only as good as its inputs. Professionals say: garbage in, garbage out. Watch what happens if I change one input. Keep the same volatility, but assume an average return of zero instead of about seven percent. Now about half of all simulated years end with a loss. Before, it was about one in three. And the worst five percent of years now lose about twenty-three percent or more. Running more paths does not help here. More paths make the answer less jumpy, by the square root rule from episode fifteen, but they cannot fix a wrong input. Remember episode seventeen: one year of data cannot even tell us whether the true average is above zero. So the input that moves the answer most is the one we know least.
+
+Here is how a planner uses this for a real decision. Picture a client with one hundred thousand euros for ten years. Assume six percent a year on average, with fifteen percent volatility. The simulation says the middle outcome is about one hundred and sixty thousand. Notice that this is less than the hundred and eighty thousand you would get from a steady six percent every year. That gap is volatility drag, from episode eleven: ups and downs eat into compounding. And in about one future in seven, the client ends with less than they started with. Now assume four percent instead of six. That loss chance rises to about one in four. The client does not need a single forecast. They need to see the range, and how much it depends on the assumptions.
+
+Monte Carlo is used everywhere in finance. Pension funds use it to see if they can pay future pensions. Banks use it for risk. Option desks use it to price contracts whose payoff depends on the path a price takes. Insurers use it for rare disasters.
+
+The fair counter-view. Simulations can look more certain than they are. Thousands of neat paths and a precise number like "eighty-five percent chance of success" sound scientific, but they only repeat the assumptions. Nassim Taleb and others warn that models built on past data miss events that have never happened before. And a plain bootstrap has a clear limit: it can never produce a day worse than the worst day in its history. Before the crash of nineteen eighty-seven, no history contained a one-day fall of twenty percent. A plain bootstrap also shuffles days, so it breaks up the storms you met in episode thirteen, where big days come in clusters. One fix is the block bootstrap, which draws whole weeks or months together, so the storms stay intact.
+
+To sum up. Monte Carlo draws random futures from a model you choose. Bootstrapping redraws real history in new orders. Both show the range, not just one answer. And both are only as good as what you feed them.
+
+[pause 1.2]
+
+Part three. Interview corner. This is a real interview question. A client asks: "Your simulation says my plan has an eighty-five percent chance of success. How much should I trust that number?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. I would say the number is useful, but it is not a promise. It comes from thousands of simulated futures, and every one of them is built from our assumptions about returns and volatility. The most sensitive input is the average return, and that is the one history pins down least. So I would show you the same plan with a lower return assumption, and the range of outcomes, not just one percentage. I would also point out what the model may leave out, like crashes worse than anything in its data, or stormy periods, when big moves come in clusters. Then we decide what you would do in the bad futures, for example spend less or work a little longer. The value of the simulation is the conversation about the bad cases, not the eighty-five.
+
+[pause 1.2]
+
+Part four. Quiz. Four questions. Pause and answer out loud.
+
+Question one. What is the difference between Monte Carlo simulation and bootstrapping?
+
+[pause 6]
+
+Monte Carlo draws random returns from a model you choose, like an average and a volatility. Bootstrapping redraws real past returns, in a new order, putting each one back after drawing it. Question two. You double the number of simulated paths, but keep the same assumed return. Does that make the answer more trustworthy?
+
+[pause 6]
+
+Only a little. More paths make the simulation less noisy, but they cannot fix a wrong assumption. Garbage in, garbage out. Question three. Why can a plain bootstrap never show a crash worse than the worst day in its data?
+
+[pause 6]
+
+Because it only reuses days that really happened. It can put bad days together, but it cannot invent a new, worse day. And question four, an older idea. The simulated client's middle outcome is below what a steady six percent a year would give. What is that effect called?
+
+[pause 6]
+
+Volatility drag. Ups and downs eat into compounding, so the more volatile path usually ends with less. Well done.
+
+[pause 1.2]
+
+Next, in episode twenty-two: why most backtests lie. How testing a rule on past data can fool you through overfitting, survivorship and look-ahead bias, with a real test on this year's S and P 500. See you there. Educational, not financial advice.

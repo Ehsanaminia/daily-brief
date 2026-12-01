@@ -1,4 +1,4 @@
-# Daily Brief: status (1 Dec 2026)
+# Daily Brief: status (2 Dec 2026)
 
 | Ep | Date | Topic | Length | State |
 |---|---|---|---|---|
@@ -22,6 +22,10 @@
 | 018 | Tue 1 Dec (B) | Regression in practice: what a beta estimate hides | ~10 min | Published by the writer. Critic: 5 FIX + 3 FAIL round 1, PASS round 2 |
 | 019 | Tue 1 Dec (C) | Correlation is not causation | ~10 min | Published by the writer. Critic: 4 FIX round 1, PASS round 2 |
 | 020 | Tue 1 Dec (D) | Review: luck, measurement and cause (+ fixing gaps: rates and share prices, IRR and GIPS, plan update) | ~10 min | Published by the writer. Critic: 4 FIX round 1, PASS round 2 |
+| 021 | Wed 2 Dec (A) | Monte Carlo and bootstrapping (markets: Mon 30 Nov close and November as a whole; Tue 1 Dec midday snapshot flagged, not used as a close) | ~11 min | Published by the writer. Critic: 3 FIX round 1, PASS round 2 |
+| 022 | Wed 2 Dec (B) | Why most backtests lie: overfitting, survivorship, look-ahead (real moving-average test on the S&P 500) | ~10.5 min | Published by the writer. Critic: 6 FIX round 1, PASS round 2 |
+| 023 | Wed 2 Dec (C) | Percent vs percentage points vs basis points; reading charts honestly | ~10 min | Published by the writer. Critic: 2 FIX round 1, PASS round 2 |
+| 024 | Wed 2 Dec (D) | Review: what went in, how was it chosen, how is it shown (+ confidence interval vs simulation range, credit risk in basis points) | ~10 min | Published by the writer. Critic: 4 FIX round 1, PASS round 2 |
 
 ## Curriculum v5 from Mon 7 Dec 2026 (Ehsan approved 29 Nov)
 Six series in one feed (CURRICULUM.md, rules in WRITER.md section 2): 5 episodes Mon to Fri (new slot E = spaced review), 4 on Sat and Sun. Runs for dates up to Sun 6 Dec stay on CURRICULUM_v4.md. Planned dates: SCHEDULE.csv (estimate; first v5 C lesson DC-01 on Mon 7 Dec).
@@ -44,11 +48,12 @@ Atlas progress (from Mon 7 Dec, slot E; `atlas/ATLAS_PLAN.md`): last card: none.
 - Own project (own repo) for the podcast, and one thread (session) per episode.
 
 ## Next episodes
-- Next run (Wed 2 Dec): A = 021 Monte Carlo and bootstrapping (W3 #5; ep 20 teaser promises this, plus the markets), B = 022 Why most backtests lie: overfitting, survivorship, look-ahead (W3 #6), C = 023 Percent vs percentage points vs basis points; reading charts honestly (W3 #7), D = 024 Review. Then Thu 3 Dec: W3 #8 review on one page, W5 #1 Risk premium, W5 #2 Diversification math (ep 20 promised diversification maths on Thursday).
+- Next run (Thu 3 Dec, still v4): A = 025 W3 #8 Statistics review on one page (plus the markets; ep 024 teaser promises "the whole statistics block on one page ... plus the markets", and "later that day ... the risk premium"), B = 026 W5 #1 Risk premium (re-teach risk premium FULL; still LIGHT), C = 027 W5 #2 Diversification math (ep 20 promised diversification maths on Thursday), D = 028 Review. Then Fri 4 Dec (v4 Friday): A week review + vocabulary sprint, B Myth vs Math report + growth ideas, C W5 #3 Efficient frontier, D mock interview.
 
 ## Open items
-- **News Lab data not updated since Sat 28 Nov 04:05 UTC (1 Dec check):** no prices.csv commits on 29 or 30 Nov, so Monday 30 Nov's close was missing for ep 017 (it used November to Fri 27 Nov). Check the market-news-lab GitHub Actions run.
-- **Gap queue is now empty** (all Mon 30 Nov and Tue 1 Dec items taught in eps 013, 016, 017, 020).
+- **News Lab data (2 Dec check):** updated again on 1 Dec (commit 42b2f05, Mon 30 Nov closes complete). But that run was committed at 11:05 UTC, so the rows dated 1 Dec are a midday snapshot, not closes (e.g. Brent 89.44, −6.5%; no US rows). Ep 021 used Mon 30 Nov and flagged the snapshot. Writers: check commit time before treating the newest date as a close. Earlier gap: no commits 29 and 30 Nov.
+- **Audio check (2 Dec):** eps 017 to 020 all have an audio_url and no backup-voice field.
+- **Gap queue (2 Dec):** one correction for Thu 3 Dec slot A or D: ep 015's three-year fund confidence range used the normal multiplier (about 2) with only 3 observations (CRITIC.md check 9); say in one or two sentences that with so few years the t-distribution gives a much wider range, so three years prove even less. Delete this item once done.
 - **Backup voice used (30 Nov check):** eps 009, 010 and 011 (29 Nov) have "voice": "backup" in meta.json, so Andrew's voice was refused for them and the last-resort voice was used; ep 012 is Andrew. Eps 001 to 012 all have an audio_url.
 - **Gap queue (audits of eps 1 to 8 on 28 Nov and eps 9 to 12 on 29 Nov; files AUDIT_questions_*.md and TAUGHT.md).** Teach each in a "Fixing gaps" segment, FULL standard (definition, mechanism, round-number example; no formulas), then upgrade its TAUGHT.md row and delete it here. Spread it so no episode gets more than about 3 minutes of fixes:
 - Publish workflow: 28 Nov run built 006 to 008 (audio_url set in meta.json); earlier Pages glitch resolved.

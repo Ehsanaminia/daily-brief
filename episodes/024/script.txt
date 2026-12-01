@@ -1,0 +1,83 @@
+Welcome back to your Daily Brief. This is episode twenty-four, on Wednesday, the second of December. It is the last of today's four episodes. This one is the review. The markets were in episode twenty-one. Today you learned three things about numbers: how to simulate the future with Monte Carlo and bootstrapping, why most backtests lie, and how to say and show numbers honestly. First we join them into one habit. Then two earlier ideas, refreshed and linked to today. Then an eight-question quiz and one interview question. Use the pauses, and answer out loud. Let's go.
+
+[pause 1.2]
+
+Part one. One habit: three questions for any number.
+
+Here is a claim you could meet in a sales pitch next week. "Our strategy returned twelve percent a year in its backtest. Our simulation gives it a ninety percent chance of beating cash over ten years. Look at this chart." Today's three lessons give you three questions.
+
+Question one: what went in? That comes from episode twenty-one. A Monte Carlo simulation draws thousands of random futures from a model, usually an average return and a volatility. A bootstrap redraws real past days in a new order. Either way, the output can only be as good as the input. The choice of model matters too. Real daily returns have fat tails, more very big days than a bell curve predicts, so a bell-curve simulation makes the worst single days look milder than a bootstrap of real days. And here is the catch in this pitch. Where did the average return in the simulation come from? Very likely from the backtest itself. So if the backtest is flattered, the simulation is flattered too, ten thousand times over. Thousands of neat paths do not add any new information. They only spread the assumptions out into a range. Remember the S and P 500 test. With the past year's average, about one simulated year in three lost money. With an assumed average of zero, about half did.
+
+Question two: how was it chosen? That comes from episode twenty-two. A backtest is the past, told by someone who knows how it ended. Ask how many versions were tried. If many were, the winner probably learned the noise. That is overfitting, and our seven-day rule showed it: best in one half-year, much worse than the index in the next. That second half-year was an out-of-sample test: data the rule was never fitted on. Always ask for one. Ask whether the test includes the companies or funds that failed, or only the survivors. And ask whether every piece of information was really known on each date, or whether the backtest peeked at results published later, or at revised data. That is look-ahead bias. The fix is point-in-time data.
+
+Question three: how is it shown? That comes from episode twenty-three. Is a rate move given in percent or in basis points? Say a yield rises from four percent to five. That is a rise of one percentage point. Professionals call that one hundred basis points. A headline can call it a twenty-five percent rise. Is an index move given in points or in percent? Points depend on the level. And on the chart, where does the axis start, who picked the dates, and is a long period shown on a log scale, where equal percent moves look equal?
+
+Let's practise question three right now, with three headlines. Answer each one in your head before I do.
+
+Headline one: "Mortgage rates jump ten percent." Ten percent of what? Say a rate went from five percent to five and a half. That is a rise of fifty basis points. Calling it a ten percent jump is true, but it sounds far bigger.
+
+Headline two: "Index suffers its biggest points drop in years." Points depend on the level. When an index sits near a record high, even an ordinary bad day can be a big number of points. Ask for the percent.
+
+Headline three: a chart of one fund since its launch, a steep line up, with the axis starting just below its lowest point. Ask who chose the start date, and how the fund did against a fair benchmark over the same years. And ask whether this fund is shown because it survived while its sister funds closed.
+
+Each headline was accurate. Each could still mislead. And notice that none of them needed a single lie. Choosing the unit, the start date and the survivors was enough. That is why professionals check the presentation as carefully as the numbers themselves.
+
+What went in, how was it chosen, and how is it shown. Notice how the three connect. A flattering backtest feeds a flattering simulation, and a flattering chart sells both. One honest question at each step breaks the chain.
+
+[pause 1.2]
+
+Part two. Two earlier ideas, refreshed.
+
+First, a confidence interval, from episode fifteen. A confidence interval is a range around an estimate, built so that, if you repeated the whole exercise many times, the range would catch the true value most of the time. It gets narrower with more data and wider with more volatility. Now here is the link to today, and a common mix-up. A confidence interval answers: how sure are we about a number we measured, like a fund's true average return? A simulation range answers a different question: given our assumptions, how widely could the future spread out? The first is about not knowing the true average. The second is about the ups and downs around it. A careful planner uses both. For example, three good years give a fund's average return a very wide confidence interval. A simulation that plugs in that average as if it were certain will look far too sure of itself. If you are unsure of the true average, the honest simulation range is wider than one run with one fixed average suggests. That is exactly why we ran the S and P 500 simulation a second time, with a zero average.
+
+Second, credit risk, from episode three. Credit risk is the chance that a borrower does not pay you back in full. A higher rate is the price of that danger. That is why a shaky company must pay more to borrow than a strong government. Picture a strong government that pays about three percent. A weaker company that wants to borrow for the same years might need to offer about seven. Investors only take the extra danger if they are paid for it. And today's lesson tells you how professionals would say that gap: about four hundred basis points. Notice the unit again. When the gap between a risky borrower and a safe one widens by a few dozen basis points, investors are demanding more for the danger, and existing bonds of that borrower fall in price.
+
+[pause 1.2]
+
+Part three. Quiz. Eight questions. Pause after each and answer out loud.
+
+Question one. A simulation draws daily returns from a bell curve. What does it tend to hide, compared with a bootstrap of real days?
+
+[pause 6]
+
+The very bad single days. Real returns have fat tails, and a bell curve smooths them away. Over a whole year the two ranges can look similar, but the worst days are milder in the bell-curve version. Question two. A bootstrap is built only from one calm year. What can it never show you?
+
+[pause 6]
+
+A day worse than the worst day in that calm year. It only reuses days that really happened. Garbage in, garbage out. Question three. A manager tried two hundred versions of a rule and shows you the best backtest. What is the danger, and what test would you ask for?
+
+[pause 6]
+
+Overfitting. The best of many versions probably fits the noise of the past. Ask for a test on data it was never fitted on, out of sample. Question four. A backtest uses today's version of past economic data, which has since been revised. Which bias is that, and what is the fix?
+
+[pause 6]
+
+Look-ahead bias. The fix is point-in-time data, exactly as it looked on each past date. Question five. A yield rises from three and a half percent to three and three quarters. How many basis points is that?
+
+[pause 6]
+
+Twenty-five basis points, a quarter of a percentage point. Question six. A chart shows forty years of the S and P 500, and the old crashes look like tiny wobbles. What would show them fairly?
+
+[pause 6]
+
+A log scale, where equal percent moves have equal heights. Question seven. Why must a weaker company pay a higher rate than a strong government?
+
+[pause 6]
+
+Because of credit risk, the chance it does not pay back in full. Investors want to be paid for that danger. Question eight. What is the difference between a confidence interval for a fund's average return and the range from a simulation of the fund's future?
+
+[pause 6]
+
+The confidence interval shows how unsure we are about the true average we measured. The simulation range shows how widely the future could spread, given our assumptions. Well done.
+
+[pause 1.2]
+
+Part four. Interview corner. Here is a question that uses today's ideas together. A product provider shows you a long backtest, and a simulation that gives a ninety percent chance of beating cash over ten years. How do you judge it? Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. I would check three things. First, the backtest. How many versions were tried before this one? Does it work on data it was not fitted on? Does it include funds or companies that failed, only information known at the time, and trading costs? Second, the simulation. Where does its average return come from? If it comes from that same backtest, any flattery in the backtest is copied into the ninety percent. I would ask for the range of outcomes, and for a run with a much lower return assumption. Third, the presentation. Are moves shown in percent or basis points, does the chart's axis start in a fair place, and is a long period shown on a log scale? If it survives all three, I would still treat the ninety percent as a scenario, not a promise.
+
+[pause 1.2]
+
+Tomorrow, Thursday, in episode twenty-five: the whole statistics block on one page. Every tool from samples to honest charts in one map, and when to use which, plus the markets. Later that day we start a new block, risk and return, with the risk premium. See you tomorrow. Educational, not financial advice.
