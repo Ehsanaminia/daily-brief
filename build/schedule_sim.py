@@ -70,8 +70,10 @@ while d.year<2028:
     while last.weekday()!=6: last-=dt.timedelta(days=1)
     BUF.add(last); d=nxt
 
-START_SWITCH = dt.date(2026,12,7)
-# v4 until switch: Nov 30 .. Dec 6 -> 3 main lessons a day (Fri 1)
+START_SWITCH = dt.date(2026,12,3)  # Ehsan 2 Dec 2026: v5 from Thu 3 Dec (was Mon 7 Dec)
+# Switch day Thu 3 Dec: C stays a main-course lesson (W5 #2 Diversification math, promised for Thursday in ep 020)
+TRANSITION_C_MAIN = {dt.date(2026,12,3)}
+# v4 until switch: Nov 30 .. Dec 2 -> 3 main lessons a day
 mi=0
 d=dt.date(2026,11,30)
 rows=[]
@@ -116,6 +118,8 @@ while (mi<len(main) or any(ptr[k]<len(series[k]) for k in series)) and d<dt.date
                 opn=[k for k in fallback if is_open(k)]
                 if opn: take_series(max(opn,key=lambda k:len(series[k])-ptr[k]),d)
     # C slot
+    if d in TRANSITION_C_MAIN:
+        take_main(d,"C"); d+=dt.timedelta(days=1); continue
     if wd==6 and d.day<=7 and 'W25' in done_blocks and (mi<len(main)):
         rows.append((d,'C','LAB','Valuation lab',3)); d+=dt.timedelta(days=1); continue
     k = rot.get(wd)

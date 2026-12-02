@@ -27,7 +27,7 @@ It gets only `script.txt`, `notes.md` and the data. Its job is to try to prove t
    - a named study is summarised with a single cause when the paper gives several; check the paper's own conclusion section.
 10. **Rules.** No advice on what to buy, ends with "Educational, not financial advice", no personal data.
 
-## Atlas cards (slot E, from 7 Dec 2026)
+## Atlas cards (slot E, from 3 Dec 2026)
 Also check each Atlas card against `atlas/ATLAS_PLAN.md`: gate block fully taught; recipe and mechanism correct; balanced framing for risky retail products (who wins in each scenario, seller's margin, regulator warning, never "should you buy"); changeable facts said "as of"; Mystery term sheets use only public documents and parts already played.
 
 ## Report: `CRITIC_REPORT.md` in the episode folder

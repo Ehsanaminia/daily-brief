@@ -27,12 +27,12 @@
 | 023 | Wed 2 Dec (C) | Percent vs percentage points vs basis points; reading charts honestly | ~10 min | Published by the writer. Critic: 2 FIX round 1, PASS round 2 |
 | 024 | Wed 2 Dec (D) | Review: what went in, how was it chosen, how is it shown (+ confidence interval vs simulation range, credit risk in basis points) | ~10 min | Published by the writer. Critic: 4 FIX round 1, PASS round 2 |
 
-## Curriculum v5 from Mon 7 Dec 2026 (Ehsan approved 29 Nov)
-Six series in one feed (CURRICULUM.md, rules in WRITER.md section 2): 5 episodes Mon to Fri (new slot E = spaced review), 4 on Sat and Sun. Runs for dates up to Sun 6 Dec stay on CURRICULUM_v4.md. Planned dates: SCHEDULE.csv (estimate; first v5 C lesson DC-01 on Mon 7 Dec).
+## Curriculum v5 from Thu 3 Dec 2026 (Ehsan approved 29 Nov; start moved from Mon 7 Dec on 2 Dec)
+Six series in one feed (CURRICULUM.md, rules in WRITER.md section 2): 5 episodes Mon to Fri (new slot E = spaced review + Atlas card), 4 on Sat and Sun. Runs for dates up to Wed 2 Dec stayed on CURRICULUM_v4.md. Planned dates: SCHEDULE.csv (estimate; switch day Thu 3 Dec keeps C as W5 #2; first series lesson OD-01 on Fri 4 Dec, then FI-01 Sat 5, DC-01 Sun 6, DC-02 deal of the week Mon 7 Dec).
 
-Atlas progress (from Mon 7 Dec, slot E; `atlas/ATLAS_PLAN.md`): last card: none. Next card: D1 How to decode any product (Mon 7 Dec). Next Mystery term sheet: #1 (first Friday after W21 is fully taught, about 26 Feb 2027).
+Atlas progress (from Thu 3 Dec, slot E; `atlas/ATLAS_PLAN.md`): last card: none. Next card: D1 How to decode any product (Thu 3 Dec), then D2 (Fri 4 Dec); no card 7 to 16 Dec until W7 is taught. Next Mystery term sheet: #1 (first Friday after W21 is fully taught, about 26 Feb 2027).
 
-### Series progress (writer updates every run from 7 Dec)
+### Series progress (writer updates every run from 3 Dec)
 | Series | Last taught | Next | Gate for next | Open? |
 |---|---|---|---|---|
 | DC Deals and Corporate Finance | none | DC-01 | open now | yes |
@@ -48,7 +48,7 @@ Atlas progress (from Mon 7 Dec, slot E; `atlas/ATLAS_PLAN.md`): last card: none.
 - Own project (own repo) for the podcast, and one thread (session) per episode.
 
 ## Next episodes
-- Next run (Thu 3 Dec, still v4): A = 025 W3 #8 Statistics review on one page (plus the markets; ep 024 teaser promises "the whole statistics block on one page ... plus the markets", and "later that day ... the risk premium"), B = 026 W5 #1 Risk premium (re-teach risk premium FULL; still LIGHT), C = 027 W5 #2 Diversification math (ep 20 promised diversification maths on Thursday), D = 028 Review. Then Fri 4 Dec (v4 Friday): A week review + vocabulary sprint, B Myth vs Math report + growth ideas, C W5 #3 Efficient frontier, D mock interview.
+- Next run (Thu 3 Dec, FIRST v5 day, 5 episodes): A = 025 W3 #8 Statistics review on one page (plus the markets; ep 024 teaser promises "the whole statistics block on one page ... plus the markets", and "later that day ... the risk premium"), B = 026 W5 #1 Risk premium (re-teach risk premium FULL; still LIGHT), C = 027 W5 #2 Diversification math (switch-day exception: ep 20 promised diversification maths on Thursday), D = 028 v5 review (today's lessons + one week ago, Thu 26 Nov ep 004), E = 029 spaced review (early-E rule: oldest lessons from ep 001) + Atlas card D1. The ep 015 t-distribution correction (Gap queue) goes in A or D. Then Fri 4 Dec (v5 Friday): A week review + vocabulary sprint, B Myth vs Math report + growth ideas, C OD-01 (On the Desk), D mock interview, E spaced review + Atlas D2. Sat 5: A W5 #3 Efficient frontier, B W5 #4, C FI-01, D week review. Sun 6: A W5 #5, B W5 #6, C DC-01, D week review.
 
 ## Open items
 - **News Lab data (2 Dec check):** updated again on 1 Dec (commit 42b2f05, Mon 30 Nov closes complete). But that run was committed at 11:05 UTC, so the rows dated 1 Dec are a midday snapshot, not closes (e.g. Brent 89.44, −6.5%; no US rows). Ep 021 used Mon 30 Nov and flagged the snapshot. Writers: check commit time before treating the newest date as a close. Earlier gap: no commits 29 and 30 Nov.

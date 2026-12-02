@@ -1,6 +1,6 @@
 # Curriculum v5 (29 Nov 2026): six series, five levels, one daily feed
 
-Status: APPROVED by Ehsan on 29 Nov 2026 ("Yes, from Mon 7 Dec"). Critic PASS after two rounds (`CRITIC_REPORT_curriculum_v5.md`). **Applies to runs for dates from Mon 7 Dec 2026.** Runs for earlier dates follow `CURRICULUM_v4.md`. Planned dates for every lesson: `SCHEDULE.csv` (an estimate from `build/schedule_sim.py`; the rules in section 2 are binding, the dates are not).
+Status: APPROVED by Ehsan on 29 Nov 2026 ("Yes, from Mon 7 Dec"); on 2 Dec 2026 Ehsan moved the start to **Thu 3 Dec 2026** ("push the plan from tomorrow. Let's have 5 episodes"). Critic PASS after two rounds (`CRITIC_REPORT_curriculum_v5.md`). **Applies to runs for dates from Thu 3 Dec 2026.** Runs for earlier dates (to Wed 2 Dec) follow `CURRICULUM_v4.md`. Switch day Thu 3 Dec only: C stays a main-course lesson (W5 #2 Diversification math, promised for Thursday in ep 020); from Fri 4 Dec C follows the rotation. Planned dates for every lesson: `SCHEDULE.csv` (an estimate from `build/schedule_sim.py`; the rules in section 2 are binding, the dates are not).
 
 Built from: `CURRICULUM_v4.md` (after two critic rounds), the approved plan "Daily Brief: the bigger plan" (Claude Doc, all six decisions ticked by Ehsan on 29 Nov 2026), the idea log `IDEAS.md` (ideas 1 to 6), `TAUGHT.md` (eps 001 to 012) and the fund-manager repo (`docs/curriculum.md`, required supporting source).
 
@@ -40,6 +40,8 @@ Rules: (1) A series lesson plays only when its level's gate is met ("opens after
 **Slot D (Mon to Thu), about 10 min**: today's lessons plus the lessons of one week ago (Monday D also covers the previous Friday to Sunday lessons, which no other D reviews after one week): one key concept per lesson, re-explained in one or two sentences, then a mechanism question with a pause, plus one interview question.
 
 **Slot E, spaced review (about 10 min)**: one key concept from each lesson taught 30 and 90 days ago (about 7 to 8 items a day across the week), plus anything on the review log. Each item is re-explained in one or two sentences, then a quick question; at most half are full mechanism questions. Only FULL concepts are quizzed (the TAUGHT rule). No markets news and no new teaching. If a concept due for review is only LIGHT in TAUGHT.md, E does not quiz it: the writer adds it to the Gap queue in STATUS.md so a lesson slot teaches it properly (only a lesson can raise a grade).
+
+**Slot E before anything is 30 days old (Ehsan moved the switch to Thu 3 Dec, 2 Dec 2026):** the first lesson turns 30 days old on 21 Dec (ep 001). Until then E reviews the oldest lessons not yet reviewed in E, in episode order from ep 001 (one key concept each, about 7 to 8 items), skipping anything D quizzed in the last 4 days; `REVIEW_LOG.md` items still come first. Never review a lesson from the last 14 days in E. When every older lesson has had one E review, start again from ep 001 with a second key concept. Only FULL concepts are quizzed; a LIGHT one goes to the Gap queue. From 21 Dec use the 30 and 90 day rule, and fill up to about 7 items with this early-E order while fewer are due.
 
 **Review log**: Ehsan can say in any episode thread what he got wrong or forgot. The writer keeps it in `REVIEW_LOG.md` (private, never in the feed or audio) and puts those concepts first in E. Episodes never say whose miss it was.
 
@@ -326,13 +328,13 @@ Platforms, trading and real trades. Teaches how to judge tools and brokers, neve
 **Level 5 Master (stream)**: market structure research and regulator reports (ESMA, SEC, FCA), the EU T+1 move (11 Oct 2027) as it happens.
 
 ## 11. Calendar (first estimate; `SCHEDULE.csv` has every lesson's date)
-Assumes the switch on Mon 7 Dec 2026 (v4 runs from 30 Nov to 6 Dec), 15 review-only buffer days (24 to 26 Dec, 31 Dec, 1 Jan, Good Friday and Easter Monday 2027, and the last Sunday of each month), a valuation lab on the first Sunday of each month once W25 is done (April to August 2027), the gates and the 3-a-week cap. A simulation script placed every lesson; dates move if Ehsan pauses, if an episode is blocked, if the load check slows the pace, or if the switch comes later.
+Assumes the switch on Thu 3 Dec 2026 (v4 runs from 30 Nov to 2 Dec; moved from Mon 7 Dec by Ehsan on 2 Dec; the end date is unchanged), 15 review-only buffer days (24 to 26 Dec, 31 Dec, 1 Jan, Good Friday and Easter Monday 2027, and the last Sunday of each month), a valuation lab on the first Sunday of each month once W25 is done (April to August 2027), the gates and the 3-a-week cap. A simulation script placed every lesson; dates move if Ehsan pauses, if an episode is blocked, if the load check slows the pace, or if the switch comes later.
 
 | Month | Main course (A, B, and C when no series is open) | C slot: series lessons and labs |
 |---|---|---|
-| 30 Nov to 31 Dec 2026 | W2 #7 to W10 (55, incl. the v4 week 30 Nov to 6 Dec) | DC 7, OD 8, FI 5 |
-| Jan 2027 | W10 to W16 (50) | SP 10, FI 6, DC 5, RI 5, OD 3 |
-| Feb 2027 | W16 to W22 (46) | SP 12, RI 7, DC 5, FI 3 |
+| 30 Nov to 31 Dec 2026 | W2 #7 to W10 (52, incl. v4 30 Nov to 2 Dec) | OD 11, DC 7, FI 5 |
+| Jan 2027 | W10 to W16 (52) | SP 10, FI 7, RI 6, DC 4 |
+| Feb 2027 | W16 to W22 (47) | SP 12, RI 6, DC 6, FI 2 |
 | Mar 2027 | W22 to W27-28 (57) | FI 7, RI 6, DC 3, OD 3, SP 2 |
 | Apr 2027 | W27-28 to W35 (55) | SP 9, DC 6, OD 4, RI 2, lab 1 |
 | May 2027 | W35 to W42-43 (59) | SP 10, FI 7, DC 5, lab 1 |
@@ -361,7 +363,7 @@ What the gates do to the pattern (honest): deal of the week plays on 17 of the 2
 4. Run time: 5 episodes a night instead of 4 means about 25 percent more writing, critic and voice time; the run starts 00:17 Berlin and must finish by about 05:00.
 
 ## 14. Instrument Atlas (added 30 Nov 2026, Ehsan)
-Every investment instrument, down to the details, as a ~4-minute card at the end of slot E (Mon to Fri) from Mon 7 Dec 2026, plus a weekly Mystery term sheet on Fridays once W21 is taught. 232 cards in 17 families, each gated on the main-course block that teaches its parts; ends about 26 Oct 2027. Plan and rules: `atlas/ATLAS_PLAN.md`; order: `atlas/ATLAS_SCHEDULE.csv`; critic: `atlas/CRITIC_REPORT_atlas.md` (PASS after 2 rounds). Writer rules: WRITER.md section 2.
+Every investment instrument, down to the details, as a ~4-minute card at the end of slot E (Mon to Fri) from Thu 3 Dec 2026 (moved from Mon 7 Dec on 2 Dec), plus a weekly Mystery term sheet on Fridays once W21 is taught. 232 cards in 17 families, each gated on the main-course block that teaches its parts; ends about 27 Oct 2027. Plan and rules: `atlas/ATLAS_PLAN.md`; order: `atlas/ATLAS_SCHEDULE.csv`; critic: `atlas/CRITIC_REPORT_atlas.md` (PASS after 2 rounds). Writer rules: WRITER.md section 2.
 
 ## Change log after critic round 1 (29 Nov, `CRITIC_REPORT_v5.md`: 1 FAIL, 33 FIX, 7 ADD)
 - Facts: RWE replaced by E.ON as the regulated-grid example; Mexico cat bond names the Chiapas quake (7 Sep 2017); Solvency UK phased dates; Galeria not "ended"; Vonovia 2022 to 2023; Square's Series E ratchet replaces WeWork for venture terms; Burger King as a re-listing; NBIM sources; Munich Re's own reports replace analyst coverage; Airbnb prospectus replaces the unofficial pitch deck; Meta ARPU year; dm's real 2023 Poland entry.

@@ -268,7 +268,8 @@ cards.sort(key=lambda c: (c['opens'], c['n']))
 BUFFER = {'2026-12-24','2026-12-25','2026-12-31','2027-01-01','2027-03-26','2027-03-29'}
 mystery_from = opens('W21')
 COURSE_END = sched[-1]['date']
-d = dt.date(2026, 12, 7); out = []; pending = cards[:]; mno = 0
+d = dt.date(2026, 12, 3)  # Atlas from Thu 3 Dec 2026 (Ehsan 2 Dec; was Mon 7 Dec)
+out = []; pending = cards[:]; mno = 0
 while pending:
     ds = d.isoformat()
     if d.weekday() < 5 and ds not in BUFFER:

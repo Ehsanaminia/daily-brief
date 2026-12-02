@@ -8,9 +8,9 @@ Status: format chosen by Ehsan (30 Nov: a card at the end of the weekday review 
 3. **The decoder:** five questions to take apart any product: who pays whom, how much, when, linked to what, who carries which risk. Practised every Friday from 26 Feb 2027 with a Mystery term sheet.
 
 ## Pace and dates (from `ATLAS_SCHEDULE.csv`, made by `atlas_schedule.py`)
-- Starts Mon 7 Dec 2026, weekdays only, no cards on the buffer days (24, 25, 31 Dec, 1 Jan, Good Friday, Easter Monday).
-- 5 cards a week until 25 Feb 2027, then 4 cards plus a Mystery Friday. After the main course ends (9 Aug 2027) two cards a day. Last card about 26 Oct 2027. 34 Mystery sheets.
-- 5 December weekdays have no card yet (9 to 11, 14 and 15 Dec); E is review only then.
+- Starts Thu 3 Dec 2026 (moved from Mon 7 Dec by Ehsan on 2 Dec), weekdays only, no cards on the buffer days (24, 25, 31 Dec, 1 Jan, Good Friday, Easter Monday).
+- 5 cards a week until 25 Feb 2027, then 4 cards plus a Mystery Friday. After the main course ends (9 Aug 2027) two cards a day. Last card about 27 Oct 2027. 34 Mystery sheets.
+- D1 and D2 play Thu 3 and Fri 4 Dec. Then 8 December weekdays have no card yet (7 to 11 and 14 to 16 Dec, until W7 is taught); E is review only then.
 - Honest point: from February many cards open at once, so a card plays on average about three months after its block (up to five and a half). That is late reinforcement, not "next to the lesson", which is good for memory. If Ehsan wants cards closer to the lessons, E can take two cards Mon to Thu while the queue is long (E gets longer).
 
 ## The card

@@ -11,221 +11,221 @@ date,weekday,slot,series,lesson,level
 2026-12-03,Thu,A,MM,W3 #8,1
 2026-12-03,Thu,B,MM,W5 #1,1
 2026-12-03,Thu,C,MM,W5 #2,1
-2026-12-04,Fri,C,MM,W5 #3,1
-2026-12-05,Sat,A,MM,W5 #4,1
-2026-12-05,Sat,B,MM,W5 #5,1
-2026-12-05,Sat,C,MM,W5 #6,1
-2026-12-06,Sun,A,MM,W5 #7,1
-2026-12-06,Sun,B,MM,W5 #8,1
-2026-12-06,Sun,C,MM,W6 #1,1
-2026-12-07,Mon,A,MM,W6 #2,1
-2026-12-07,Mon,B,MM,W6 #3,1
-2026-12-07,Mon,C,DC,"DC-01 What a deal is, and why companies buy companies",1
-2026-12-08,Tue,A,MM,W6 #4,1
-2026-12-08,Tue,B,MM,W6 #5,1
-2026-12-08,Tue,C,FI,"FI-01 Business models: who pays, for what, how often",1
-2026-12-09,Wed,A,MM,W6 #6,1
-2026-12-09,Wed,B,MM,W6 #7,1
-2026-12-09,Wed,C,OD,"OD-01 What a market screen shows: price, bid and ask, volume, chart",1
-2026-12-10,Thu,A,MM,W6 #8,1
-2026-12-10,Thu,B,MM,W7 #1,1
+2026-12-04,Fri,C,OD,"OD-01 What a market screen shows: price, bid and ask, volume, chart",1
+2026-12-05,Sat,A,MM,W5 #3,1
+2026-12-05,Sat,B,MM,W5 #4,1
+2026-12-05,Sat,C,FI,"FI-01 Business models: who pays, for what, how often",1
+2026-12-06,Sun,A,MM,W5 #5,1
+2026-12-06,Sun,B,MM,W5 #6,1
+2026-12-06,Sun,C,DC,"DC-01 What a deal is, and why companies buy companies",1
+2026-12-07,Mon,A,MM,W5 #7,1
+2026-12-07,Mon,B,MM,W5 #8,1
+2026-12-07,Mon,C,DC,DC-02 An IPO: a company sells shares to the public,1
+2026-12-08,Tue,A,MM,W6 #1,1
+2026-12-08,Tue,B,MM,W6 #2,1
+2026-12-08,Tue,C,FI,"FI-02 Consultant's case 1: market sizing (""How many public EV chargers does Germany need?"")",1
+2026-12-09,Wed,A,MM,W6 #3,1
+2026-12-09,Wed,B,MM,W6 #4,1
+2026-12-09,Wed,C,FI,FI-03 Unit economics: cost to win a customer vs what the customer is worth,1
+2026-12-10,Thu,A,MM,W6 #5,1
+2026-12-10,Thu,B,MM,W6 #6,1
 2026-12-10,Thu,C,OD,"OD-02 Free tools that pros also use: FRED, ECB Data Portal, Bundesbank, TradingView, Koyfin, OpenBB",1
 2026-12-11,Fri,C,OD,OD-03 Terminals: what Bloomberg and LSEG Workspace are and who uses them,1
-2026-12-12,Sat,A,MM,W7 #2,1
-2026-12-12,Sat,B,MM,W7 #3,1
-2026-12-12,Sat,C,DC,DC-02 An IPO: a company sells shares to the public,1
-2026-12-13,Sun,A,MM,W7 #4,1
-2026-12-13,Sun,B,MM,W7 #5,1
+2026-12-12,Sat,A,MM,W6 #7,1
+2026-12-12,Sat,B,MM,W6 #8,1
+2026-12-12,Sat,C,OD,"OD-04 Choosing a broker: costs, market access, custody, safety, regulation",1
+2026-12-13,Sun,A,MM,W7 #1,1
+2026-12-13,Sun,B,MM,W7 #2,1
 2026-12-13,Sun,C,DC,DC-03 A merger that failed,1
-2026-12-14,Mon,A,MM,W7 #6,1
-2026-12-14,Mon,B,MM,W7 #7,1
+2026-12-14,Mon,A,MM,W7 #3,1
+2026-12-14,Mon,B,MM,W7 #4,1
 2026-12-14,Mon,C,DC,DC-04 A merger that worked,1
-2026-12-15,Tue,A,MM,W7 #8,1
-2026-12-15,Tue,B,MM,W8 #1,1
-2026-12-15,Tue,C,FI,"FI-02 Consultant's case 1: market sizing (""How many public EV chargers does Germany need?"")",1
-2026-12-16,Wed,A,MM,W8 #2,1
-2026-12-16,Wed,B,MM,W8 #3,1
-2026-12-16,Wed,C,FI,FI-03 Unit economics: cost to win a customer vs what the customer is worth,1
-2026-12-17,Thu,A,MM,W8 #4,1
-2026-12-17,Thu,B,MM,W8 #5,1
-2026-12-17,Thu,C,OD,"OD-04 Choosing a broker: costs, market access, custody, safety, regulation",1
-2026-12-18,Fri,C,OD,OD-05 How an exchange day runs: auctions and continuous trading,1
-2026-12-19,Sat,A,MM,W8 #6,1
-2026-12-19,Sat,B,MM,W8 #7,1
-2026-12-19,Sat,C,OD,OD-06 Retail brokers and payment for order flow,2
-2026-12-20,Sun,A,MM,W8 #8,1
-2026-12-20,Sun,B,MM,W9 #1,1
+2026-12-15,Tue,A,MM,W7 #5,1
+2026-12-15,Tue,B,MM,W7 #6,1
+2026-12-15,Tue,C,FI,FI-04 Consultant's case 2: why are profits falling? (a regional bakery chain),1
+2026-12-16,Wed,A,MM,W7 #7,1
+2026-12-16,Wed,B,MM,W7 #8,1
+2026-12-16,Wed,C,FI,FI-05 Pricing power,1
+2026-12-17,Thu,A,MM,W8 #1,1
+2026-12-17,Thu,B,MM,W8 #2,1
+2026-12-17,Thu,C,OD,OD-05 How an exchange day runs: auctions and continuous trading,1
+2026-12-18,Fri,C,OD,OD-06 Retail brokers and payment for order flow,2
+2026-12-19,Sat,A,MM,W8 #3,1
+2026-12-19,Sat,B,MM,W8 #4,1
+2026-12-19,Sat,C,OD,"OD-07 Prime brokers: financing, lending and custody for hedge funds",2
+2026-12-20,Sun,A,MM,W8 #5,1
+2026-12-20,Sun,B,MM,W8 #6,1
 2026-12-20,Sun,C,DC,"DC-05 Who is in the room: boards, bankers, lawyers, regulators, shareholders",1
-2026-12-21,Mon,A,MM,W9 #2,1
-2026-12-21,Mon,B,MM,W9 #3,1
+2026-12-21,Mon,A,MM,W8 #7,1
+2026-12-21,Mon,B,MM,W8 #8,1
 2026-12-21,Mon,C,DC,DC-06 Private equity in plain words,1
-2026-12-22,Tue,A,MM,W9 #4,1
-2026-12-22,Tue,B,MM,W9 #5,1
-2026-12-22,Tue,C,FI,FI-04 Consultant's case 2: why are profits falling? (a regional bakery chain),1
-2026-12-23,Wed,A,MM,W9 #6,1
-2026-12-23,Wed,B,MM,W9 #7,1
-2026-12-23,Wed,C,FI,FI-05 Pricing power,1
-2026-12-28,Mon,A,MM,W9 #8,1
-2026-12-28,Mon,B,MM,W10 #1,2
+2026-12-22,Tue,A,MM,W9 #1,1
+2026-12-22,Tue,B,MM,W9 #2,1
+2026-12-22,Tue,C,OD,"OD-08 A real trade walk-through: buying an ETF, from order to settlement, with costs",2
+2026-12-23,Wed,A,MM,W9 #3,1
+2026-12-23,Wed,B,MM,W9 #4,1
+2026-12-23,Wed,C,OD,OD-09 Paper trading: set-up and rules (made-up portfolio),2
+2026-12-28,Mon,A,MM,W9 #5,1
+2026-12-28,Mon,B,MM,W9 #6,1
 2026-12-28,Mon,C,DC,DC-07 Venture capital in plain words,1
-2026-12-29,Tue,A,MM,W10 #2,2
-2026-12-29,Tue,B,MM,W10 #3,2
-2026-12-29,Tue,C,OD,"OD-07 Prime brokers: financing, lending and custody for hedge funds",2
-2026-12-30,Wed,A,MM,W10 #4,2
-2026-12-30,Wed,B,MM,W10 #5,2
-2026-12-30,Wed,C,OD,"OD-08 A real trade walk-through: buying an ETF, from order to settlement, with costs",2
-2027-01-02,Sat,A,MM,W10 #6,2
-2027-01-02,Sat,B,MM,W10 #7,2
-2027-01-02,Sat,C,OD,OD-09 Paper trading: set-up and rules (made-up portfolio),2
-2027-01-03,Sun,A,MM,W10 #8,2
-2027-01-03,Sun,B,MM,W11 #1,2
-2027-01-03,Sun,C,DC,DC-08 Spin-offs and break-ups,1
-2027-01-04,Mon,A,MM,W11 #2,2
-2027-01-04,Mon,B,MM,W11 #3,2
-2027-01-04,Mon,C,OD,"OD-10 Bloomberg's daily functions in words: description, chart, financials, world indices, economic calendar",2
-2027-01-05,Tue,A,MM,W11 #4,2
-2027-01-05,Tue,B,MM,W11 #5,2
-2027-01-05,Tue,C,OD,OD-11 Bloomberg vs LSEG Workspace vs FactSet vs S&P Capital IQ: who uses which,2
-2027-01-06,Wed,A,MM,W11 #6,2
-2027-01-06,Wed,B,MM,W11 #7,2
-2027-01-06,Wed,C,RI,"RI-01 Insurance in plain words: pooling risk, the law of large numbers",1
-2027-01-07,Thu,A,MM,W11 #8,2
-2027-01-07,Thu,B,MM,W12 #1,2
-2027-01-07,Thu,C,RI,"RI-02 How an insurer makes money: premiums, claims and the float",1
-2027-01-08,Fri,C,FI,FI-06 Brand as an asset that the balance sheet doesn't show,2
-2027-01-09,Sat,A,MM,W12 #2,2
-2027-01-09,Sat,B,MM,W12 #3,2
+2026-12-29,Tue,A,MM,W9 #7,1
+2026-12-29,Tue,B,MM,W9 #8,1
+2026-12-29,Tue,C,OD,"OD-10 Bloomberg's daily functions in words: description, chart, financials, world indices, economic calendar",2
+2026-12-30,Wed,A,MM,W10 #1,2
+2026-12-30,Wed,B,MM,W10 #2,2
+2026-12-30,Wed,C,OD,OD-11 Bloomberg vs LSEG Workspace vs FactSet vs S&P Capital IQ: who uses which,2
+2027-01-02,Sat,A,MM,W10 #3,2
+2027-01-02,Sat,B,MM,W10 #4,2
+2027-01-02,Sat,C,DC,DC-08 Spin-offs and break-ups,1
+2027-01-03,Sun,A,MM,W10 #5,2
+2027-01-03,Sun,B,MM,W10 #6,2
+2027-01-03,Sun,C,RI,"RI-01 Insurance in plain words: pooling risk, the law of large numbers",1
+2027-01-04,Mon,A,MM,W10 #7,2
+2027-01-04,Mon,B,MM,W10 #8,2
+2027-01-04,Mon,C,RI,"RI-02 How an insurer makes money: premiums, claims and the float",1
+2027-01-05,Tue,A,MM,W11 #1,2
+2027-01-05,Tue,B,MM,W11 #2,2
+2027-01-05,Tue,C,RI,RI-03 The combined ratio: underwriting profit vs investment income,1
+2027-01-06,Wed,A,MM,W11 #3,2
+2027-01-06,Wed,B,MM,W11 #4,2
+2027-01-06,Wed,C,RI,RI-04 Life vs non-life vs health: short and long promises,1
+2027-01-07,Thu,A,MM,W11 #5,2
+2027-01-07,Thu,B,MM,W11 #6,2
+2027-01-07,Thu,C,MM,W11 #7,2
+2027-01-08,Fri,C,MM,W11 #8,2
+2027-01-09,Sat,A,MM,W12 #1,2
+2027-01-09,Sat,B,MM,W12 #2,2
 2027-01-09,Sat,C,SP,SP-01 Software,1
-2027-01-10,Sun,A,MM,W12 #4,2
-2027-01-10,Sun,B,MM,W12 #5,2
+2027-01-10,Sun,A,MM,W12 #3,2
+2027-01-10,Sun,B,MM,W12 #4,2
 2027-01-10,Sun,C,SP,SP-02 Semiconductors,1
-2027-01-11,Mon,A,MM,W12 #6,2
-2027-01-11,Mon,B,MM,W12 #7,2
-2027-01-11,Mon,C,SP,SP-03 Internet and media platforms,1
-2027-01-12,Tue,A,MM,W12 #8,2
-2027-01-12,Tue,B,MM,W13 #1,2
+2027-01-11,Mon,A,MM,W12 #5,2
+2027-01-11,Mon,B,MM,W12 #6,2
+2027-01-11,Mon,C,FI,FI-06 Brand as an asset that the balance sheet doesn't show,2
+2027-01-12,Tue,A,MM,W12 #7,2
+2027-01-12,Tue,B,MM,W12 #8,2
 2027-01-12,Tue,C,FI,"FI-07 Consultant's case 3: market entry (""Should a German drugstore chain enter Poland?""), then the real answer",2
-2027-01-13,Wed,A,MM,W13 #2,2
-2027-01-13,Wed,B,MM,W13 #3,2
-2027-01-13,Wed,C,SP,SP-04 Consumer staples,1
-2027-01-14,Thu,A,MM,W13 #4,2
-2027-01-14,Thu,B,MM,W13 #5,2
-2027-01-14,Thu,C,RI,RI-03 The combined ratio: underwriting profit vs investment income,1
+2027-01-13,Wed,A,MM,W13 #1,2
+2027-01-13,Wed,B,MM,W13 #2,2
+2027-01-13,Wed,C,SP,SP-03 Internet and media platforms,1
+2027-01-14,Thu,A,MM,W13 #3,2
+2027-01-14,Thu,B,MM,W13 #4,2
+2027-01-14,Thu,C,RI,RI-05 Pension funds: defined benefit vs defined contribution,1
 2027-01-15,Fri,C,FI,FI-08 Go-to-market: sales-led vs product-led growth,2
-2027-01-16,Sat,A,MM,W13 #6,2
-2027-01-16,Sat,B,MM,W13 #7,2
-2027-01-16,Sat,C,SP,SP-05 Retail and luxury,1
-2027-01-17,Sun,A,MM,W13 #8,2
-2027-01-17,Sun,B,MM,W14 #1,2
-2027-01-17,Sun,C,DC,"DC-09 The M&A process step by step: approach, NDA, due diligence, signing, closing",2
-2027-01-18,Mon,A,MM,W14 #2,2
-2027-01-18,Mon,B,MM,W14 #3,2
-2027-01-18,Mon,C,DC,"DC-10 Paying with cash, shares or both: who carries the risk",2
-2027-01-19,Tue,A,MM,W14 #4,2
-2027-01-19,Tue,B,MM,W14 #5,2
+2027-01-16,Sat,A,MM,W13 #5,2
+2027-01-16,Sat,B,MM,W13 #6,2
+2027-01-16,Sat,C,SP,SP-04 Consumer staples,1
+2027-01-17,Sun,A,MM,W13 #7,2
+2027-01-17,Sun,B,MM,W13 #8,2
+2027-01-17,Sun,C,SP,SP-05 Retail and luxury,1
+2027-01-18,Mon,A,MM,W14 #1,2
+2027-01-18,Mon,B,MM,W14 #2,2
+2027-01-18,Mon,C,DC,"DC-09 The M&A process step by step: approach, NDA, due diligence, signing, closing",2
+2027-01-19,Tue,A,MM,W14 #3,2
+2027-01-19,Tue,B,MM,W14 #4,2
 2027-01-19,Tue,C,FI,FI-09 Brand to balance sheet 1: a price rise,2
-2027-01-20,Wed,A,MM,W14 #6,2
-2027-01-20,Wed,B,MM,W14 #7,2
+2027-01-20,Wed,A,MM,W14 #5,2
+2027-01-20,Wed,B,MM,W14 #6,2
 2027-01-20,Wed,C,SP,SP-06 Oil and gas,1
-2027-01-21,Thu,A,MM,W14 #8,2
-2027-01-21,Thu,B,MM,W15 #1,2
-2027-01-21,Thu,C,RI,RI-04 Life vs non-life vs health: short and long promises,1
-2027-01-22,Fri,C,DC,"DC-11 Synergies: cost vs revenue, and why they often fail to appear",2
-2027-01-23,Sat,A,MM,W15 #2,2
-2027-01-23,Sat,B,MM,W15 #3,2
+2027-01-21,Thu,A,MM,W14 #7,2
+2027-01-21,Thu,B,MM,W14 #8,2
+2027-01-21,Thu,C,RI,RI-06 Why insurers and pension funds are huge bond buyers,1
+2027-01-22,Fri,C,DC,"DC-10 Paying with cash, shares or both: who carries the risk",2
+2027-01-23,Sat,A,MM,W15 #1,2
+2027-01-23,Sat,B,MM,W15 #2,2
 2027-01-23,Sat,C,SP,SP-07 Mining and commodity producers,1
-2027-01-24,Sun,A,MM,W15 #4,2
-2027-01-24,Sun,B,MM,W15 #5,2
+2027-01-24,Sun,A,MM,W15 #3,2
+2027-01-24,Sun,B,MM,W15 #4,2
 2027-01-24,Sun,C,SP,SP-08 Industrials and autos,1
-2027-01-25,Mon,A,MM,W15 #6,2
-2027-01-25,Mon,B,MM,W15 #7,2
-2027-01-25,Mon,C,DC,DC-12 Hostile bids and defences,2
-2027-01-26,Tue,A,MM,W15 #8,2
-2027-01-26,Tue,B,MM,W16 #1,2
+2027-01-25,Mon,A,MM,W15 #5,2
+2027-01-25,Mon,B,MM,W15 #6,2
+2027-01-25,Mon,C,DC,"DC-11 Synergies: cost vs revenue, and why they often fail to appear",2
+2027-01-26,Tue,A,MM,W15 #7,2
+2027-01-26,Tue,B,MM,W15 #8,2
 2027-01-26,Tue,C,FI,"FI-10 Consultant's case 4: pricing (""A streaming service wants to raise prices: by how much?"")",2
-2027-01-27,Wed,A,MM,W16 #2,2
-2027-01-27,Wed,B,MM,W16 #3,2
+2027-01-27,Wed,A,MM,W16 #1,2
+2027-01-27,Wed,B,MM,W16 #2,2
 2027-01-27,Wed,C,SP,SP-09 Healthcare and pharma,1
-2027-01-28,Thu,A,MM,W16 #4,2
-2027-01-28,Thu,B,MM,W16 #5,2
-2027-01-28,Thu,C,RI,RI-05 Pension funds: defined benefit vs defined contribution,1
-2027-01-29,Fri,C,FI,FI-11 Brand to balance sheet 2: when a brand decision backfires,2
-2027-01-30,Sat,A,MM,W16 #6,2
-2027-01-30,Sat,B,MM,W16 #7,2
+2027-01-28,Thu,A,MM,W16 #3,2
+2027-01-28,Thu,B,MM,W16 #4,2
+2027-01-28,Thu,C,FI,FI-11 Brand to balance sheet 2: when a brand decision backfires,2
+2027-01-29,Fri,C,FI,FI-12 Brand to balance sheet 3: loyalty programs and the cash they hold,2
+2027-01-30,Sat,A,MM,W16 #5,2
+2027-01-30,Sat,B,MM,W16 #6,2
 2027-01-30,Sat,C,SP,SP-10 Banks,1
-2027-02-01,Mon,A,MM,W16 #8,2
-2027-02-01,Mon,B,MM,W17 #1,2
-2027-02-01,Mon,C,DC,DC-13 Competition authorities can say no,2
-2027-02-02,Tue,A,MM,W17 #2,2
-2027-02-02,Tue,B,MM,W17 #3,2
-2027-02-02,Tue,C,FI,FI-12 Brand to balance sheet 3: loyalty programs and the cash they hold,2
-2027-02-03,Wed,A,MM,W17 #4,2
-2027-02-03,Wed,B,MM,W17 #5,2
+2027-02-01,Mon,A,MM,W16 #7,2
+2027-02-01,Mon,B,MM,W16 #8,2
+2027-02-01,Mon,C,DC,DC-12 Hostile bids and defences,2
+2027-02-02,Tue,A,MM,W17 #1,2
+2027-02-02,Tue,B,MM,W17 #2,2
+2027-02-02,Tue,C,FI,FI-13 Marketing return: what really pays back,2
+2027-02-03,Wed,A,MM,W17 #3,2
+2027-02-03,Wed,B,MM,W17 #4,2
 2027-02-03,Wed,C,SP,SP-11 Real estate (listed),1
-2027-02-04,Thu,A,MM,W17 #6,2
-2027-02-04,Thu,B,MM,W17 #7,2
-2027-02-04,Thu,C,RI,RI-06 Why insurers and pension funds are huge bond buyers,1
-2027-02-05,Fri,C,FI,FI-13 Marketing return: what really pays back,2
-2027-02-06,Sat,A,MM,W17 #8,2
-2027-02-06,Sat,B,MM,W18 #1,2
+2027-02-04,Thu,A,MM,W17 #5,2
+2027-02-04,Thu,B,MM,W17 #6,2
+2027-02-04,Thu,C,FI,"FI-14 Starting a company in Germany: GmbH, UG, founders' agreements",2
+2027-02-05,Fri,C,DC,DC-13 Competition authorities can say no,2
+2027-02-06,Sat,A,MM,W17 #7,2
+2027-02-06,Sat,B,MM,W17 #8,2
 2027-02-06,Sat,C,SP,SP-12 Utilities and telecom,1
-2027-02-07,Sun,A,MM,W18 #2,2
-2027-02-07,Sun,B,MM,W18 #3,2
+2027-02-07,Sun,A,MM,W18 #1,2
+2027-02-07,Sun,B,MM,W18 #2,2
 2027-02-07,Sun,C,SP,"SP-13 ARR, churn, net revenue retention (SAP annual report: cloud backlog)",2
-2027-02-08,Mon,A,MM,W18 #4,2
-2027-02-08,Mon,B,MM,W18 #5,2
+2027-02-08,Mon,A,MM,W18 #3,2
+2027-02-08,Mon,B,MM,W18 #4,2
 2027-02-08,Mon,C,DC,DC-14 Raising capital: rights issues and bonds,2
-2027-02-09,Tue,A,MM,W18 #6,2
-2027-02-09,Tue,B,MM,W18 #7,2
-2027-02-09,Tue,C,FI,"FI-14 Starting a company in Germany: GmbH, UG, founders' agreements",2
-2027-02-10,Wed,A,MM,W18 #8,2
-2027-02-10,Wed,B,MM,W19 #1,2
+2027-02-09,Tue,A,MM,W18 #5,2
+2027-02-09,Tue,B,MM,W18 #6,2
+2027-02-09,Tue,C,DC,"DC-15 IPO mechanics: bookbuilding, pricing, lock-ups, the greenshoe",2
+2027-02-10,Wed,A,MM,W18 #7,2
+2027-02-10,Wed,B,MM,W18 #8,2
 2027-02-10,Wed,C,SP,"SP-14 Capex, utilisation, the chip cycle (memory downturn 2022 to 2023, Micron reports)",2
-2027-02-11,Thu,A,MM,W19 #2,2
-2027-02-11,Thu,B,MM,W19 #3,2
+2027-02-11,Thu,A,MM,W19 #1,2
+2027-02-11,Thu,B,MM,W19 #2,2
 2027-02-11,Thu,C,RI,RI-07 Mortality and longevity risk: why living longer is a risk,2
-2027-02-12,Fri,C,DC,"DC-15 IPO mechanics: bookbuilding, pricing, lock-ups, the greenshoe",2
-2027-02-13,Sat,A,MM,W19 #4,2
-2027-02-13,Sat,B,MM,W19 #5,2
+2027-02-12,Fri,C,DC,DC-16 Joint ventures and alliances,2
+2027-02-13,Sat,A,MM,W19 #3,2
+2027-02-13,Sat,B,MM,W19 #4,2
 2027-02-13,Sat,C,SP,"SP-15 Users, engagement, revenue per user (Netflix shareholder letters; Meta 10-K for FY2023 or earlier)",2
-2027-02-14,Sun,A,MM,W19 #6,2
-2027-02-14,Sun,B,MM,W19 #7,2
+2027-02-14,Sun,A,MM,W19 #5,2
+2027-02-14,Sun,B,MM,W19 #6,2
 2027-02-14,Sun,C,SP,"SP-16 Volume vs price, organic growth (Unilever's results: price vs volume, 2022 to 2023)",2
-2027-02-15,Mon,A,MM,W19 #8,2
-2027-02-15,Mon,B,MM,W20 #1,2
-2027-02-15,Mon,C,DC,DC-16 Joint ventures and alliances,2
-2027-02-16,Tue,A,MM,W20 #2,2
-2027-02-16,Tue,B,MM,W20 #3,2
-2027-02-16,Tue,C,DC,"DC-17 Capital allocation: reinvest, buy, or pay out",2
-2027-02-17,Wed,A,MM,W20 #4,2
-2027-02-17,Wed,B,MM,W20 #5,2
-2027-02-17,Wed,C,SP,"SP-17 Like-for-like sales, margins, inventory (LVMH annual report: organic growth by division)",2
-2027-02-18,Thu,A,MM,W20 #6,2
-2027-02-18,Thu,B,MM,W20 #7,2
+2027-02-15,Mon,A,MM,W19 #7,2
+2027-02-15,Mon,B,MM,W19 #8,2
+2027-02-15,Mon,C,DC,"DC-17 Capital allocation: reinvest, buy, or pay out",2
+2027-02-16,Tue,A,MM,W20 #1,2
+2027-02-16,Tue,B,MM,W20 #2,2
+2027-02-16,Tue,C,SP,"SP-17 Like-for-like sales, margins, inventory (LVMH annual report: organic growth by division)",2
+2027-02-17,Wed,A,MM,W20 #3,2
+2027-02-17,Wed,B,MM,W20 #4,2
+2027-02-17,Wed,C,SP,"SP-18 Reserves, break-even oil price, refining margins (Shell or BP results in 2022)",2
+2027-02-18,Thu,A,MM,W20 #5,2
+2027-02-18,Thu,B,MM,W20 #6,2
 2027-02-18,Thu,C,RI,RI-08 Reserves: money set aside for future claims; releases and strengthening,2
-2027-02-19,Fri,C,SP,"SP-18 Reserves, break-even oil price, refining margins (Shell or BP results in 2022)",2
-2027-02-20,Sat,A,MM,W20 #8,2
-2027-02-20,Sat,B,MM,W21 #1,2
-2027-02-20,Sat,C,SP,SP-19 Cost curves and capex cycles (iron ore and Rio Tinto results),2
-2027-02-21,Sun,A,MM,W21 #2,2
-2027-02-21,Sun,B,MM,W21 #3,2
-2027-02-21,Sun,C,RI,RI-09 Reinsurance: the insurers' insurers,2
-2027-02-22,Mon,A,MM,W21 #4,2
-2027-02-22,Mon,B,MM,W21 #5,2
+2027-02-19,Fri,C,SP,SP-19 Cost curves and capex cycles (iron ore and Rio Tinto results),2
+2027-02-20,Sat,A,MM,W20 #7,2
+2027-02-20,Sat,B,MM,W20 #8,2
+2027-02-20,Sat,C,RI,RI-09 Reinsurance: the insurers' insurers,2
+2027-02-21,Sun,A,MM,W21 #1,2
+2027-02-21,Sun,B,MM,W21 #2,2
+2027-02-21,Sun,C,RI,RI-10 Catastrophe bonds and insurance-linked securities,2
+2027-02-22,Mon,A,MM,W21 #3,2
+2027-02-22,Mon,B,MM,W21 #4,2
 2027-02-22,Mon,C,SP,"SP-20 Order backlog, operating leverage, the EV shift (Volkswagen and Tesla deliveries)",2
-2027-02-23,Tue,A,MM,W21 #6,2
-2027-02-23,Tue,B,MM,W21 #7,2
+2027-02-23,Tue,A,MM,W21 #5,2
+2027-02-23,Tue,B,MM,W21 #6,2
 2027-02-23,Tue,C,SP,"SP-21 Pipeline, patent cliffs, pricing rules (Roche annual report; US drug price negotiation, Inflation Reduction Act 2022)",2
-2027-02-24,Wed,A,MM,W21 #8,2
-2027-02-24,Wed,B,MM,W22 #1,2
+2027-02-24,Wed,A,MM,W21 #7,2
+2027-02-24,Wed,B,MM,W21 #8,2
 2027-02-24,Wed,C,SP,"SP-22 Net interest margin, loan losses, CET1 ratio (JPMorgan annual report)",2
-2027-02-25,Thu,A,MM,W22 #2,2
-2027-02-25,Thu,B,MM,W22 #3,2
-2027-02-25,Thu,C,RI,RI-10 Catastrophe bonds and insurance-linked securities,2
-2027-02-26,Fri,C,RI,RI-11 Matching assets to liabilities: why low rates hurt life insurers,2
-2027-02-27,Sat,A,MM,W22 #4,2
-2027-02-27,Sat,B,MM,W22 #5,2
-2027-02-27,Sat,C,RI,"RI-12 Solvency II: three pillars, the capital requirement, the solvency ratio",2
+2027-02-25,Thu,A,MM,W22 #1,2
+2027-02-25,Thu,B,MM,W22 #2,2
+2027-02-25,Thu,C,RI,RI-11 Matching assets to liabilities: why low rates hurt life insurers,2
+2027-02-26,Fri,C,RI,"RI-12 Solvency II: three pillars, the capital requirement, the solvency ratio",2
+2027-02-27,Sat,A,MM,W22 #3,2
+2027-02-27,Sat,B,MM,W22 #4,2
+2027-02-27,Sat,C,MM,W22 #5,2
 2027-03-01,Mon,A,MM,W22 #6,2
 2027-03-01,Mon,B,MM,W22 #7,2
 2027-03-01,Mon,C,SP,"SP-23 Occupancy, rent growth, debt maturities (Vonovia annual report, 2022 to 2023)",2

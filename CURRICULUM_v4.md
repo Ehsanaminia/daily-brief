@@ -1,4 +1,4 @@
-# Curriculum v4 (27 Nov 2026) — applies to runs for dates up to Sun 6 Dec 2026; from Mon 7 Dec see CURRICULUM.md (v5): beginner to asset manager, risk manager and CEO
+# Curriculum v4 (27 Nov 2026) — applies to runs for dates up to Wed 2 Dec 2026; from Thu 3 Dec see CURRICULUM.md (v5; switch moved from 7 Dec by Ehsan on 2 Dec): beginner to asset manager, risk manager and CEO
 
 Version 4, after critic round 1 (report: `CRITIC_REPORT_curriculum_v4.md`, 49 findings; all FIX/ADD/MOVE items applied, see the change log at the end).
 Built from: CFA Program Level I 2027 topic outline, Level III 2027 core and pathway outlines (CFA Institute), Level II 2026 topic outline (CFA Institute; module titles cross-checked with prep providers), GARP FRM 2026 Study Guide (Part I and II), plus desk practice, EU fund rules and firm leadership.
