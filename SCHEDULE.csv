@@ -17,10 +17,10 @@ date,weekday,slot,series,lesson,level
 2026-12-05,Sat,C,FI,"FI-01 Business models: who pays, for what, how often",1
 2026-12-06,Sun,A,MM,W5 #5,1
 2026-12-06,Sun,B,MM,W5 #6,1
-2026-12-06,Sun,C,DC,"DC-01 What a deal is, and why companies buy companies",1
+2026-12-06,Sun,C,DD,DD-1 Monte Carlo at work: how asset managers use it,2
 2026-12-07,Mon,A,MM,W5 #7,1
 2026-12-07,Mon,B,MM,W5 #8,1
-2026-12-07,Mon,C,DC,DC-02 An IPO: a company sells shares to the public,1
+2026-12-07,Mon,C,DC,"DC-01 What a deal is, and why companies buy companies",1
 2026-12-08,Tue,A,MM,W6 #1,1
 2026-12-08,Tue,B,MM,W6 #2,1
 2026-12-08,Tue,C,FI,"FI-02 Consultant's case 1: market sizing (""How many public EV chargers does Germany need?"")",1
@@ -36,10 +36,10 @@ date,weekday,slot,series,lesson,level
 2026-12-12,Sat,C,OD,"OD-04 Choosing a broker: costs, market access, custody, safety, regulation",1
 2026-12-13,Sun,A,MM,W7 #1,1
 2026-12-13,Sun,B,MM,W7 #2,1
-2026-12-13,Sun,C,DC,DC-03 A merger that failed,1
+2026-12-13,Sun,C,DD,DD-2 Bootstrap at work: how asset managers use it,2
 2026-12-14,Mon,A,MM,W7 #3,1
 2026-12-14,Mon,B,MM,W7 #4,1
-2026-12-14,Mon,C,DC,DC-04 A merger that worked,1
+2026-12-14,Mon,C,DC,DC-02 An IPO: a company sells shares to the public,1
 2026-12-15,Tue,A,MM,W7 #5,1
 2026-12-15,Tue,B,MM,W7 #6,1
 2026-12-15,Tue,C,FI,FI-04 Consultant's case 2: why are profits falling? (a regional bakery chain),1
@@ -55,10 +55,10 @@ date,weekday,slot,series,lesson,level
 2026-12-19,Sat,C,OD,"OD-07 Prime brokers: financing, lending and custody for hedge funds",2
 2026-12-20,Sun,A,MM,W8 #5,1
 2026-12-20,Sun,B,MM,W8 #6,1
-2026-12-20,Sun,C,DC,"DC-05 Who is in the room: boards, bankers, lawyers, regulators, shareholders",1
+2026-12-20,Sun,C,DC,DC-03 A merger that failed,1
 2026-12-21,Mon,A,MM,W8 #7,1
 2026-12-21,Mon,B,MM,W8 #8,1
-2026-12-21,Mon,C,DC,DC-06 Private equity in plain words,1
+2026-12-21,Mon,C,DC,DC-04 A merger that worked,1
 2026-12-22,Tue,A,MM,W9 #1,1
 2026-12-22,Tue,B,MM,W9 #2,1
 2026-12-22,Tue,C,OD,"OD-08 A real trade walk-through: buying an ETF, from order to settlement, with costs",2
@@ -67,7 +67,7 @@ date,weekday,slot,series,lesson,level
 2026-12-23,Wed,C,OD,OD-09 Paper trading: set-up and rules (made-up portfolio),2
 2026-12-28,Mon,A,MM,W9 #5,1
 2026-12-28,Mon,B,MM,W9 #6,1
-2026-12-28,Mon,C,DC,DC-07 Venture capital in plain words,1
+2026-12-28,Mon,C,DC,"DC-05 Who is in the room: boards, bankers, lawyers, regulators, shareholders",1
 2026-12-29,Tue,A,MM,W9 #7,1
 2026-12-29,Tue,B,MM,W9 #8,1
 2026-12-29,Tue,C,OD,"OD-10 Bloomberg's daily functions in words: description, chart, financials, world indices, economic calendar",2
@@ -76,573 +76,575 @@ date,weekday,slot,series,lesson,level
 2026-12-30,Wed,C,OD,OD-11 Bloomberg vs LSEG Workspace vs FactSet vs S&P Capital IQ: who uses which,2
 2027-01-02,Sat,A,MM,W10 #3,2
 2027-01-02,Sat,B,MM,W10 #4,2
-2027-01-02,Sat,C,DC,DC-08 Spin-offs and break-ups,1
+2027-01-02,Sat,C,DC,DC-06 Private equity in plain words,1
 2027-01-03,Sun,A,MM,W10 #5,2
 2027-01-03,Sun,B,MM,W10 #6,2
-2027-01-03,Sun,C,RI,"RI-01 Insurance in plain words: pooling risk, the law of large numbers",1
+2027-01-03,Sun,C,DC,DC-07 Venture capital in plain words,1
 2027-01-04,Mon,A,MM,W10 #7,2
 2027-01-04,Mon,B,MM,W10 #8,2
-2027-01-04,Mon,C,RI,"RI-02 How an insurer makes money: premiums, claims and the float",1
+2027-01-04,Mon,C,DC,DC-08 Spin-offs and break-ups,1
 2027-01-05,Tue,A,MM,W11 #1,2
 2027-01-05,Tue,B,MM,W11 #2,2
-2027-01-05,Tue,C,RI,RI-03 The combined ratio: underwriting profit vs investment income,1
+2027-01-05,Tue,C,RI,"RI-01 Insurance in plain words: pooling risk, the law of large numbers",1
 2027-01-06,Wed,A,MM,W11 #3,2
 2027-01-06,Wed,B,MM,W11 #4,2
-2027-01-06,Wed,C,RI,RI-04 Life vs non-life vs health: short and long promises,1
+2027-01-06,Wed,C,RI,"RI-02 How an insurer makes money: premiums, claims and the float",1
 2027-01-07,Thu,A,MM,W11 #5,2
 2027-01-07,Thu,B,MM,W11 #6,2
-2027-01-07,Thu,C,MM,W11 #7,2
-2027-01-08,Fri,C,MM,W11 #8,2
-2027-01-09,Sat,A,MM,W12 #1,2
-2027-01-09,Sat,B,MM,W12 #2,2
+2027-01-07,Thu,C,RI,RI-03 The combined ratio: underwriting profit vs investment income,1
+2027-01-08,Fri,C,MM,W11 #7,2
+2027-01-09,Sat,A,MM,W11 #8,2
+2027-01-09,Sat,B,MM,W12 #1,2
 2027-01-09,Sat,C,SP,SP-01 Software,1
-2027-01-10,Sun,A,MM,W12 #3,2
-2027-01-10,Sun,B,MM,W12 #4,2
+2027-01-10,Sun,A,MM,W12 #2,2
+2027-01-10,Sun,B,MM,W12 #3,2
 2027-01-10,Sun,C,SP,SP-02 Semiconductors,1
-2027-01-11,Mon,A,MM,W12 #5,2
-2027-01-11,Mon,B,MM,W12 #6,2
+2027-01-11,Mon,A,MM,W12 #4,2
+2027-01-11,Mon,B,MM,W12 #5,2
 2027-01-11,Mon,C,FI,FI-06 Brand as an asset that the balance sheet doesn't show,2
-2027-01-12,Tue,A,MM,W12 #7,2
-2027-01-12,Tue,B,MM,W12 #8,2
+2027-01-12,Tue,A,MM,W12 #6,2
+2027-01-12,Tue,B,MM,W12 #7,2
 2027-01-12,Tue,C,FI,"FI-07 Consultant's case 3: market entry (""Should a German drugstore chain enter Poland?""), then the real answer",2
-2027-01-13,Wed,A,MM,W13 #1,2
-2027-01-13,Wed,B,MM,W13 #2,2
+2027-01-13,Wed,A,MM,W12 #8,2
+2027-01-13,Wed,B,MM,W13 #1,2
 2027-01-13,Wed,C,SP,SP-03 Internet and media platforms,1
-2027-01-14,Thu,A,MM,W13 #3,2
-2027-01-14,Thu,B,MM,W13 #4,2
-2027-01-14,Thu,C,RI,RI-05 Pension funds: defined benefit vs defined contribution,1
+2027-01-14,Thu,A,MM,W13 #2,2
+2027-01-14,Thu,B,MM,W13 #3,2
+2027-01-14,Thu,C,RI,RI-04 Life vs non-life vs health: short and long promises,1
 2027-01-15,Fri,C,FI,FI-08 Go-to-market: sales-led vs product-led growth,2
-2027-01-16,Sat,A,MM,W13 #5,2
-2027-01-16,Sat,B,MM,W13 #6,2
+2027-01-16,Sat,A,MM,W13 #4,2
+2027-01-16,Sat,B,MM,W13 #5,2
 2027-01-16,Sat,C,SP,SP-04 Consumer staples,1
-2027-01-17,Sun,A,MM,W13 #7,2
-2027-01-17,Sun,B,MM,W13 #8,2
+2027-01-17,Sun,A,MM,W13 #6,2
+2027-01-17,Sun,B,MM,W13 #7,2
 2027-01-17,Sun,C,SP,SP-05 Retail and luxury,1
-2027-01-18,Mon,A,MM,W14 #1,2
-2027-01-18,Mon,B,MM,W14 #2,2
+2027-01-18,Mon,A,MM,W13 #8,2
+2027-01-18,Mon,B,MM,W14 #1,2
 2027-01-18,Mon,C,DC,"DC-09 The M&A process step by step: approach, NDA, due diligence, signing, closing",2
-2027-01-19,Tue,A,MM,W14 #3,2
-2027-01-19,Tue,B,MM,W14 #4,2
+2027-01-19,Tue,A,MM,W14 #2,2
+2027-01-19,Tue,B,MM,W14 #3,2
 2027-01-19,Tue,C,FI,FI-09 Brand to balance sheet 1: a price rise,2
-2027-01-20,Wed,A,MM,W14 #5,2
-2027-01-20,Wed,B,MM,W14 #6,2
+2027-01-20,Wed,A,MM,W14 #4,2
+2027-01-20,Wed,B,MM,W14 #5,2
 2027-01-20,Wed,C,SP,SP-06 Oil and gas,1
-2027-01-21,Thu,A,MM,W14 #7,2
-2027-01-21,Thu,B,MM,W14 #8,2
-2027-01-21,Thu,C,RI,RI-06 Why insurers and pension funds are huge bond buyers,1
+2027-01-21,Thu,A,MM,W14 #6,2
+2027-01-21,Thu,B,MM,W14 #7,2
+2027-01-21,Thu,C,RI,RI-05 Pension funds: defined benefit vs defined contribution,1
 2027-01-22,Fri,C,DC,"DC-10 Paying with cash, shares or both: who carries the risk",2
-2027-01-23,Sat,A,MM,W15 #1,2
-2027-01-23,Sat,B,MM,W15 #2,2
+2027-01-23,Sat,A,MM,W14 #8,2
+2027-01-23,Sat,B,MM,W15 #1,2
 2027-01-23,Sat,C,SP,SP-07 Mining and commodity producers,1
-2027-01-24,Sun,A,MM,W15 #3,2
-2027-01-24,Sun,B,MM,W15 #4,2
+2027-01-24,Sun,A,MM,W15 #2,2
+2027-01-24,Sun,B,MM,W15 #3,2
 2027-01-24,Sun,C,SP,SP-08 Industrials and autos,1
-2027-01-25,Mon,A,MM,W15 #5,2
-2027-01-25,Mon,B,MM,W15 #6,2
+2027-01-25,Mon,A,MM,W15 #4,2
+2027-01-25,Mon,B,MM,W15 #5,2
 2027-01-25,Mon,C,DC,"DC-11 Synergies: cost vs revenue, and why they often fail to appear",2
-2027-01-26,Tue,A,MM,W15 #7,2
-2027-01-26,Tue,B,MM,W15 #8,2
+2027-01-26,Tue,A,MM,W15 #6,2
+2027-01-26,Tue,B,MM,W15 #7,2
 2027-01-26,Tue,C,FI,"FI-10 Consultant's case 4: pricing (""A streaming service wants to raise prices: by how much?"")",2
-2027-01-27,Wed,A,MM,W16 #1,2
-2027-01-27,Wed,B,MM,W16 #2,2
+2027-01-27,Wed,A,MM,W15 #8,2
+2027-01-27,Wed,B,MM,W16 #1,2
 2027-01-27,Wed,C,SP,SP-09 Healthcare and pharma,1
-2027-01-28,Thu,A,MM,W16 #3,2
-2027-01-28,Thu,B,MM,W16 #4,2
-2027-01-28,Thu,C,FI,FI-11 Brand to balance sheet 2: when a brand decision backfires,2
-2027-01-29,Fri,C,FI,FI-12 Brand to balance sheet 3: loyalty programs and the cash they hold,2
-2027-01-30,Sat,A,MM,W16 #5,2
-2027-01-30,Sat,B,MM,W16 #6,2
+2027-01-28,Thu,A,MM,W16 #2,2
+2027-01-28,Thu,B,MM,W16 #3,2
+2027-01-28,Thu,C,RI,RI-06 Why insurers and pension funds are huge bond buyers,1
+2027-01-29,Fri,C,FI,FI-11 Brand to balance sheet 2: when a brand decision backfires,2
+2027-01-30,Sat,A,MM,W16 #4,2
+2027-01-30,Sat,B,MM,W16 #5,2
 2027-01-30,Sat,C,SP,SP-10 Banks,1
-2027-02-01,Mon,A,MM,W16 #7,2
-2027-02-01,Mon,B,MM,W16 #8,2
+2027-02-01,Mon,A,MM,W16 #6,2
+2027-02-01,Mon,B,MM,W16 #7,2
 2027-02-01,Mon,C,DC,DC-12 Hostile bids and defences,2
-2027-02-02,Tue,A,MM,W17 #1,2
-2027-02-02,Tue,B,MM,W17 #2,2
-2027-02-02,Tue,C,FI,FI-13 Marketing return: what really pays back,2
-2027-02-03,Wed,A,MM,W17 #3,2
-2027-02-03,Wed,B,MM,W17 #4,2
+2027-02-02,Tue,A,MM,W16 #8,2
+2027-02-02,Tue,B,MM,W17 #1,2
+2027-02-02,Tue,C,FI,FI-12 Brand to balance sheet 3: loyalty programs and the cash they hold,2
+2027-02-03,Wed,A,MM,W17 #2,2
+2027-02-03,Wed,B,MM,W17 #3,2
 2027-02-03,Wed,C,SP,SP-11 Real estate (listed),1
-2027-02-04,Thu,A,MM,W17 #5,2
-2027-02-04,Thu,B,MM,W17 #6,2
-2027-02-04,Thu,C,FI,"FI-14 Starting a company in Germany: GmbH, UG, founders' agreements",2
-2027-02-05,Fri,C,DC,DC-13 Competition authorities can say no,2
-2027-02-06,Sat,A,MM,W17 #7,2
-2027-02-06,Sat,B,MM,W17 #8,2
+2027-02-04,Thu,A,MM,W17 #4,2
+2027-02-04,Thu,B,MM,W17 #5,2
+2027-02-04,Thu,C,FI,FI-13 Marketing return: what really pays back,2
+2027-02-05,Fri,C,FI,"FI-14 Starting a company in Germany: GmbH, UG, founders' agreements",2
+2027-02-06,Sat,A,MM,W17 #6,2
+2027-02-06,Sat,B,MM,W17 #7,2
 2027-02-06,Sat,C,SP,SP-12 Utilities and telecom,1
-2027-02-07,Sun,A,MM,W18 #1,2
-2027-02-07,Sun,B,MM,W18 #2,2
+2027-02-07,Sun,A,MM,W17 #8,2
+2027-02-07,Sun,B,MM,W18 #1,2
 2027-02-07,Sun,C,SP,"SP-13 ARR, churn, net revenue retention (SAP annual report: cloud backlog)",2
-2027-02-08,Mon,A,MM,W18 #3,2
-2027-02-08,Mon,B,MM,W18 #4,2
-2027-02-08,Mon,C,DC,DC-14 Raising capital: rights issues and bonds,2
-2027-02-09,Tue,A,MM,W18 #5,2
-2027-02-09,Tue,B,MM,W18 #6,2
-2027-02-09,Tue,C,DC,"DC-15 IPO mechanics: bookbuilding, pricing, lock-ups, the greenshoe",2
-2027-02-10,Wed,A,MM,W18 #7,2
-2027-02-10,Wed,B,MM,W18 #8,2
+2027-02-08,Mon,A,MM,W18 #2,2
+2027-02-08,Mon,B,MM,W18 #3,2
+2027-02-08,Mon,C,DC,DC-13 Competition authorities can say no,2
+2027-02-09,Tue,A,MM,W18 #4,2
+2027-02-09,Tue,B,MM,W18 #5,2
+2027-02-09,Tue,C,DC,DC-14 Raising capital: rights issues and bonds,2
+2027-02-10,Wed,A,MM,W18 #6,2
+2027-02-10,Wed,B,MM,W18 #7,2
 2027-02-10,Wed,C,SP,"SP-14 Capex, utilisation, the chip cycle (memory downturn 2022 to 2023, Micron reports)",2
-2027-02-11,Thu,A,MM,W19 #1,2
-2027-02-11,Thu,B,MM,W19 #2,2
+2027-02-11,Thu,A,MM,W18 #8,2
+2027-02-11,Thu,B,MM,W19 #1,2
 2027-02-11,Thu,C,RI,RI-07 Mortality and longevity risk: why living longer is a risk,2
-2027-02-12,Fri,C,DC,DC-16 Joint ventures and alliances,2
-2027-02-13,Sat,A,MM,W19 #3,2
-2027-02-13,Sat,B,MM,W19 #4,2
+2027-02-12,Fri,C,DC,"DC-15 IPO mechanics: bookbuilding, pricing, lock-ups, the greenshoe",2
+2027-02-13,Sat,A,MM,W19 #2,2
+2027-02-13,Sat,B,MM,W19 #3,2
 2027-02-13,Sat,C,SP,"SP-15 Users, engagement, revenue per user (Netflix shareholder letters; Meta 10-K for FY2023 or earlier)",2
-2027-02-14,Sun,A,MM,W19 #5,2
-2027-02-14,Sun,B,MM,W19 #6,2
+2027-02-14,Sun,A,MM,W19 #4,2
+2027-02-14,Sun,B,MM,W19 #5,2
 2027-02-14,Sun,C,SP,"SP-16 Volume vs price, organic growth (Unilever's results: price vs volume, 2022 to 2023)",2
-2027-02-15,Mon,A,MM,W19 #7,2
-2027-02-15,Mon,B,MM,W19 #8,2
-2027-02-15,Mon,C,DC,"DC-17 Capital allocation: reinvest, buy, or pay out",2
-2027-02-16,Tue,A,MM,W20 #1,2
-2027-02-16,Tue,B,MM,W20 #2,2
-2027-02-16,Tue,C,SP,"SP-17 Like-for-like sales, margins, inventory (LVMH annual report: organic growth by division)",2
-2027-02-17,Wed,A,MM,W20 #3,2
-2027-02-17,Wed,B,MM,W20 #4,2
-2027-02-17,Wed,C,SP,"SP-18 Reserves, break-even oil price, refining margins (Shell or BP results in 2022)",2
-2027-02-18,Thu,A,MM,W20 #5,2
-2027-02-18,Thu,B,MM,W20 #6,2
+2027-02-15,Mon,A,MM,W19 #6,2
+2027-02-15,Mon,B,MM,W19 #7,2
+2027-02-15,Mon,C,DC,DC-16 Joint ventures and alliances,2
+2027-02-16,Tue,A,MM,W19 #8,2
+2027-02-16,Tue,B,MM,W20 #1,2
+2027-02-16,Tue,C,DC,"DC-17 Capital allocation: reinvest, buy, or pay out",2
+2027-02-17,Wed,A,MM,W20 #2,2
+2027-02-17,Wed,B,MM,W20 #3,2
+2027-02-17,Wed,C,SP,"SP-17 Like-for-like sales, margins, inventory (LVMH annual report: organic growth by division)",2
+2027-02-18,Thu,A,MM,W20 #4,2
+2027-02-18,Thu,B,MM,W20 #5,2
 2027-02-18,Thu,C,RI,RI-08 Reserves: money set aside for future claims; releases and strengthening,2
-2027-02-19,Fri,C,SP,SP-19 Cost curves and capex cycles (iron ore and Rio Tinto results),2
-2027-02-20,Sat,A,MM,W20 #7,2
-2027-02-20,Sat,B,MM,W20 #8,2
-2027-02-20,Sat,C,RI,RI-09 Reinsurance: the insurers' insurers,2
-2027-02-21,Sun,A,MM,W21 #1,2
-2027-02-21,Sun,B,MM,W21 #2,2
-2027-02-21,Sun,C,RI,RI-10 Catastrophe bonds and insurance-linked securities,2
-2027-02-22,Mon,A,MM,W21 #3,2
-2027-02-22,Mon,B,MM,W21 #4,2
+2027-02-19,Fri,C,SP,"SP-18 Reserves, break-even oil price, refining margins (Shell or BP results in 2022)",2
+2027-02-20,Sat,A,MM,W20 #6,2
+2027-02-20,Sat,B,MM,W20 #7,2
+2027-02-20,Sat,C,SP,SP-19 Cost curves and capex cycles (iron ore and Rio Tinto results),2
+2027-02-21,Sun,A,MM,W20 #8,2
+2027-02-21,Sun,B,MM,W21 #1,2
+2027-02-21,Sun,C,RI,RI-09 Reinsurance: the insurers' insurers,2
+2027-02-22,Mon,A,MM,W21 #2,2
+2027-02-22,Mon,B,MM,W21 #3,2
 2027-02-22,Mon,C,SP,"SP-20 Order backlog, operating leverage, the EV shift (Volkswagen and Tesla deliveries)",2
-2027-02-23,Tue,A,MM,W21 #5,2
-2027-02-23,Tue,B,MM,W21 #6,2
+2027-02-23,Tue,A,MM,W21 #4,2
+2027-02-23,Tue,B,MM,W21 #5,2
 2027-02-23,Tue,C,SP,"SP-21 Pipeline, patent cliffs, pricing rules (Roche annual report; US drug price negotiation, Inflation Reduction Act 2022)",2
-2027-02-24,Wed,A,MM,W21 #7,2
-2027-02-24,Wed,B,MM,W21 #8,2
+2027-02-24,Wed,A,MM,W21 #6,2
+2027-02-24,Wed,B,MM,W21 #7,2
 2027-02-24,Wed,C,SP,"SP-22 Net interest margin, loan losses, CET1 ratio (JPMorgan annual report)",2
-2027-02-25,Thu,A,MM,W22 #1,2
-2027-02-25,Thu,B,MM,W22 #2,2
-2027-02-25,Thu,C,RI,RI-11 Matching assets to liabilities: why low rates hurt life insurers,2
-2027-02-26,Fri,C,RI,"RI-12 Solvency II: three pillars, the capital requirement, the solvency ratio",2
-2027-02-27,Sat,A,MM,W22 #3,2
-2027-02-27,Sat,B,MM,W22 #4,2
-2027-02-27,Sat,C,MM,W22 #5,2
-2027-03-01,Mon,A,MM,W22 #6,2
-2027-03-01,Mon,B,MM,W22 #7,2
+2027-02-25,Thu,A,MM,W21 #8,2
+2027-02-25,Thu,B,MM,W22 #1,2
+2027-02-25,Thu,C,RI,RI-10 Catastrophe bonds and insurance-linked securities,2
+2027-02-26,Fri,C,RI,RI-11 Matching assets to liabilities: why low rates hurt life insurers,2
+2027-02-27,Sat,A,MM,W22 #2,2
+2027-02-27,Sat,B,MM,W22 #3,2
+2027-02-27,Sat,C,RI,"RI-12 Solvency II: three pillars, the capital requirement, the solvency ratio",2
+2027-03-01,Mon,A,MM,W22 #4,2
+2027-03-01,Mon,B,MM,W22 #5,2
 2027-03-01,Mon,C,SP,"SP-23 Occupancy, rent growth, debt maturities (Vonovia annual report, 2022 to 2023)",2
-2027-03-02,Tue,A,MM,W22 #8,2
-2027-03-02,Tue,B,MM,W23 #1,2
+2027-03-02,Tue,A,MM,W22 #6,2
+2027-03-02,Tue,B,MM,W22 #7,2
 2027-03-02,Tue,C,SP,"SP-24 Regulated asset base, grid capex, debt (E.ON annual report: Energy Networks; Bundesnetzagentur)",2
-2027-03-03,Wed,A,MM,W23 #2,2
-2027-03-03,Wed,B,MM,W23 #3,2
-2027-03-03,Wed,C,MM,W23 #4,2
-2027-03-04,Thu,A,MM,W23 #5,2
-2027-03-04,Thu,B,MM,W23 #6,2
-2027-03-04,Thu,C,MM,W23 #7,2
-2027-03-05,Fri,C,MM,W23 #8,2
-2027-03-06,Sat,A,MM,W23 #9,2
-2027-03-06,Sat,B,MM,W23 #10,2
-2027-03-06,Sat,C,MM,W23 #11,2
-2027-03-07,Sun,A,MM,W24 #1,2
-2027-03-07,Sun,B,MM,W24 #2,2
-2027-03-07,Sun,C,MM,W24 #3,2
-2027-03-08,Mon,A,MM,W24 #4,2
-2027-03-08,Mon,B,MM,W24 #5,2
-2027-03-08,Mon,C,MM,W24 #6,2
-2027-03-09,Tue,A,MM,W24 #7,2
-2027-03-09,Tue,B,MM,W24 #8,2
-2027-03-09,Tue,C,FI,"FI-15 Funding rounds: pre-seed to growth, and dilution",3
-2027-03-10,Wed,A,MM,W25 #1,2
-2027-03-10,Wed,B,MM,W25 #2,2
-2027-03-10,Wed,C,FI,FI-16 The investment story: what investors look for in a pitch,3
-2027-03-11,Thu,A,MM,W25 #3,2
-2027-03-11,Thu,B,MM,W25 #4,2
+2027-03-03,Wed,A,MM,W22 #8,2
+2027-03-03,Wed,B,MM,W23 #1,2
+2027-03-03,Wed,C,MM,W23 #2,2
+2027-03-04,Thu,A,MM,W23 #3,2
+2027-03-04,Thu,B,MM,W23 #4,2
+2027-03-04,Thu,C,MM,W23 #5,2
+2027-03-05,Fri,C,MM,W23 #6,2
+2027-03-06,Sat,A,MM,W23 #7,2
+2027-03-06,Sat,B,MM,W23 #8,2
+2027-03-06,Sat,C,MM,W23 #9,2
+2027-03-07,Sun,A,MM,W23 #10,2
+2027-03-07,Sun,B,MM,W23 #11,2
+2027-03-07,Sun,C,MM,W24 #1,2
+2027-03-08,Mon,A,MM,W24 #2,2
+2027-03-08,Mon,B,MM,W24 #3,2
+2027-03-08,Mon,C,MM,W24 #4,2
+2027-03-09,Tue,A,MM,W24 #5,2
+2027-03-09,Tue,B,MM,W24 #6,2
+2027-03-09,Tue,C,MM,W24 #7,2
+2027-03-10,Wed,A,MM,W24 #8,2
+2027-03-10,Wed,B,MM,W25 #1,2
+2027-03-10,Wed,C,FI,"FI-15 Funding rounds: pre-seed to growth, and dilution",3
+2027-03-11,Thu,A,MM,W25 #2,2
+2027-03-11,Thu,B,MM,W25 #3,2
 2027-03-11,Thu,C,RI,"RI-13 Reading an insurer's annual report: combined ratio, solvency ratio, investment yield",3
-2027-03-12,Fri,C,RI,"RI-14 Solvency II capital charges by asset class, and the matching adjustment: why insurers buy what they buy",3
-2027-03-13,Sat,A,MM,W25 #5,2
-2027-03-13,Sat,B,MM,W25 #6,2
-2027-03-13,Sat,C,RI,RI-15 IFRS 17: the new insurance accounting and the contractual service margin,3
-2027-03-14,Sun,A,MM,W25 #7,2
-2027-03-14,Sun,B,MM,W25 #8,2
-2027-03-14,Sun,C,MM,W25 #9,2
-2027-03-15,Mon,A,MM,W25 #10,2
-2027-03-15,Mon,B,MM,W25 #11,2
+2027-03-12,Fri,C,FI,FI-16 The investment story: what investors look for in a pitch,3
+2027-03-13,Sat,A,MM,W25 #4,2
+2027-03-13,Sat,B,MM,W25 #5,2
+2027-03-13,Sat,C,RI,"RI-14 Solvency II capital charges by asset class, and the matching adjustment: why insurers buy what they buy",3
+2027-03-14,Sun,A,MM,W25 #6,2
+2027-03-14,Sun,B,MM,W25 #7,2
+2027-03-14,Sun,C,RI,RI-15 IFRS 17: the new insurance accounting and the contractual service margin,3
+2027-03-15,Mon,A,MM,W25 #8,2
+2027-03-15,Mon,B,MM,W25 #9,2
 2027-03-15,Mon,C,RI,RI-16 Guarantees hidden in policies,3
-2027-03-16,Tue,A,MM,W25 #12,2
-2027-03-16,Tue,B,MM,W25 #13,2
+2027-03-16,Tue,A,MM,W25 #10,2
+2027-03-16,Tue,B,MM,W25 #11,2
 2027-03-16,Tue,C,FI,"FI-17 Consultant's case 5: commercial due diligence for a PE buyer (""a German fitness chain"")",3
-2027-03-17,Wed,A,MM,W25 #14,2
-2027-03-17,Wed,B,MM,W26 #1,2
+2027-03-17,Wed,A,MM,W25 #12,2
+2027-03-17,Wed,B,MM,W25 #13,2
 2027-03-17,Wed,C,FI,"FI-18 How VCs judge a startup: team, market, traction, metrics",3
-2027-03-18,Thu,A,MM,W26 #2,2
-2027-03-18,Thu,B,MM,W26 #3,2
+2027-03-18,Thu,A,MM,W25 #14,2
+2027-03-18,Thu,B,MM,W26 #1,2
 2027-03-18,Thu,C,RI,RI-17 Pension funding: funding ratio and the discount-rate debate,3
 2027-03-19,Fri,C,FI,"FI-19 Valuing a startup: the VC method, and why DCF struggles",3
-2027-03-20,Sat,A,MM,W26 #4,2
-2027-03-20,Sat,B,MM,W26 #5,2
+2027-03-20,Sat,A,MM,W26 #2,2
+2027-03-20,Sat,B,MM,W26 #3,2
 2027-03-20,Sat,C,DC,DC-18 Comparable companies in depth,3
-2027-03-21,Sun,A,MM,W26 #6,2
-2027-03-21,Sun,B,MM,W26 #7,2
+2027-03-21,Sun,A,MM,W26 #4,2
+2027-03-21,Sun,B,MM,W26 #5,2
 2027-03-21,Sun,C,DC,DC-19 Precedent transactions and control premiums,3
-2027-03-22,Mon,A,MM,W26 #8,2
-2027-03-22,Mon,B,MM,W27-28 #1,2
+2027-03-22,Mon,A,MM,W26 #6,2
+2027-03-22,Mon,B,MM,W26 #7,2
 2027-03-22,Mon,C,DC,DC-20 Goodwill and purchase price allocation: what the buyer's balance sheet shows after a deal,3
-2027-03-23,Tue,A,MM,W27-28 #2,2
-2027-03-23,Tue,B,MM,W27-28 #3,2
+2027-03-23,Tue,A,MM,W26 #8,2
+2027-03-23,Tue,B,MM,W27-28 #1,2
 2027-03-23,Tue,C,FI,"FI-20 Consultant's case 6: growth strategy (""double revenue in five years"")",3
-2027-03-24,Wed,A,MM,W27-28 #4,2
-2027-03-24,Wed,B,MM,W27-28 #5,2
+2027-03-24,Wed,A,MM,W27-28 #2,2
+2027-03-24,Wed,B,MM,W27-28 #3,2
 2027-03-24,Wed,C,FI,"FI-21 Marketing numbers in company filings: users, subscribers, revenue per user",3
-2027-03-25,Thu,A,MM,W27-28 #6,2
-2027-03-25,Thu,B,MM,W27-28 #7,2
+2027-03-25,Thu,A,MM,W27-28 #4,2
+2027-03-25,Thu,B,MM,W27-28 #5,2
 2027-03-25,Thu,C,RI,"RI-18 Pension risk transfer: buy-ins, buyouts, longevity swaps",3
-2027-03-27,Sat,A,MM,W27-28 #8,2
-2027-03-27,Sat,B,MM,W27-28 #9,2
+2027-03-27,Sat,A,MM,W27-28 #6,2
+2027-03-27,Sat,B,MM,W27-28 #7,2
 2027-03-27,Sat,C,OD,OD-12 OMS and EMS: the life of an institutional order,3
-2027-03-30,Tue,A,MM,W27-28 #10,2
-2027-03-30,Tue,B,MM,W27-28 #11,2
+2027-03-30,Tue,A,MM,W27-28 #8,2
+2027-03-30,Tue,B,MM,W27-28 #9,2
 2027-03-30,Tue,C,OD,"OD-13 How bonds trade: dealers, RFQ, electronic platforms",3
-2027-03-31,Wed,A,MM,W27-28 #12,2
-2027-03-31,Wed,B,MM,W27-28 #13,2
+2027-03-31,Wed,A,MM,W27-28 #10,2
+2027-03-31,Wed,B,MM,W27-28 #11,2
 2027-03-31,Wed,C,OD,OD-14 Block trades and information leaks,3
-2027-04-01,Thu,A,MM,W27-28 #14,2
-2027-04-01,Thu,B,MM,W27-28 #15,2
+2027-04-01,Thu,A,MM,W27-28 #12,2
+2027-04-01,Thu,B,MM,W27-28 #13,2
 2027-04-01,Thu,C,RI,"RI-19 Valuing insurers: price-to-book, return on equity, embedded value; why not EV/EBITDA",3
 2027-04-02,Fri,C,OD,"OD-15 Market and reference data: tickers, ISINs, LEIs, and why bad data costs money",3
-2027-04-03,Sat,A,MM,W27-28 #16,2
-2027-04-03,Sat,B,MM,W29-30 #1,2
+2027-04-03,Sat,A,MM,W27-28 #14,2
+2027-04-03,Sat,B,MM,W27-28 #15,2
 2027-04-03,Sat,C,DC,DC-21 Earnings accretion and dilution: the logic,3
-2027-04-04,Sun,A,MM,W29-30 #2,2
-2027-04-04,Sun,B,MM,W29-30 #3,2
+2027-04-04,Sun,A,MM,W27-28 #16,2
+2027-04-04,Sun,B,MM,W29-30 #1,2
 2027-04-04,Sun,C,LAB,Valuation lab,3
-2027-04-05,Mon,A,MM,W29-30 #4,2
-2027-04-05,Mon,B,MM,W29-30 #5,2
+2027-04-05,Mon,A,MM,W29-30 #2,2
+2027-04-05,Mon,B,MM,W29-30 #3,2
 2027-04-05,Mon,C,DC,DC-22 The three-statement model: how the pieces link,3
-2027-04-06,Tue,A,MM,W29-30 #6,2
-2027-04-06,Tue,B,MM,W29-30 #7,2
+2027-04-06,Tue,A,MM,W29-30 #4,2
+2027-04-06,Tue,B,MM,W29-30 #5,2
 2027-04-06,Tue,C,OD,OD-16 When the machine breaks: trading errors,3
-2027-04-07,Wed,A,MM,W29-30 #8,2
-2027-04-07,Wed,B,MM,W29-30 #9,2
+2027-04-07,Wed,A,MM,W29-30 #6,2
+2027-04-07,Wed,B,MM,W29-30 #7,2
 2027-04-07,Wed,C,OD,OD-17 Fat fingers and kill switches,3
-2027-04-08,Thu,A,MM,W29-30 #10,2
-2027-04-08,Thu,B,MM,W29-30 #11,2
+2027-04-08,Thu,A,MM,W29-30 #8,2
+2027-04-08,Thu,B,MM,W29-30 #9,2
 2027-04-08,Thu,C,RI,RI-20 AIG 2008: the insurer whose trouble was not insurance,3
 2027-04-09,Fri,C,OD,"OD-18 Practice-trade review 1 (made-up portfolio, no personal data)",3
-2027-04-10,Sat,A,MM,W29-30 #12,2
-2027-04-10,Sat,B,MM,W29-30 #13,2
+2027-04-10,Sat,A,MM,W29-30 #10,2
+2027-04-10,Sat,B,MM,W29-30 #11,2
 2027-04-10,Sat,C,DC,DC-23 Restructuring and bankruptcy: who gets paid,3
-2027-04-11,Sun,A,MM,W29-30 #14,2
-2027-04-11,Sun,B,MM,W29-30 #15,2
+2027-04-11,Sun,A,MM,W29-30 #12,2
+2027-04-11,Sun,B,MM,W29-30 #13,2
 2027-04-11,Sun,C,DC,DC-24 When a giant fails: creditors across borders,3
-2027-04-12,Mon,A,MM,W29-30 #16,2
-2027-04-12,Mon,B,MM,W31-32 #1,2
+2027-04-12,Mon,A,MM,W29-30 #14,2
+2027-04-12,Mon,B,MM,W29-30 #15,2
 2027-04-12,Mon,C,DC,"DC-25 Boards, fairness opinions and the duty to get the best price",3
-2027-04-13,Tue,A,MM,W31-32 #2,2
-2027-04-13,Tue,B,MM,W31-32 #3,2
+2027-04-13,Tue,A,MM,W29-30 #16,2
+2027-04-13,Tue,B,MM,W31-32 #1,2
 2027-04-13,Tue,C,DC,DC-26 Valuing banks in a deal,3
-2027-04-14,Wed,A,MM,W31-32 #4,2
-2027-04-14,Wed,B,MM,W31-32 #5,2
+2027-04-14,Wed,A,MM,W31-32 #2,2
+2027-04-14,Wed,B,MM,W31-32 #3,2
 2027-04-14,Wed,C,SP,SP-25 Software,3
-2027-04-15,Thu,A,MM,W31-32 #6,2
-2027-04-15,Thu,B,MM,W31-32 #7,2
+2027-04-15,Thu,A,MM,W31-32 #4,2
+2027-04-15,Thu,B,MM,W31-32 #5,2
 2027-04-15,Thu,C,SP,SP-26 Semiconductors,3
 2027-04-16,Fri,C,SP,SP-27 Internet and media platforms,3
-2027-04-17,Sat,A,MM,W31-32 #8,2
-2027-04-17,Sat,B,MM,W31-32 #9,2
-2027-04-17,Sat,C,MM,W31-32 #10,2
-2027-04-18,Sun,A,MM,W31-32 #11,2
-2027-04-18,Sun,B,MM,W31-32 #12,2
-2027-04-18,Sun,C,MM,W31-32 #13,2
-2027-04-19,Mon,A,MM,W31-32 #14,2
-2027-04-19,Mon,B,MM,W31-32 #15,2
+2027-04-17,Sat,A,MM,W31-32 #6,2
+2027-04-17,Sat,B,MM,W31-32 #7,2
+2027-04-17,Sat,C,MM,W31-32 #8,2
+2027-04-18,Sun,A,MM,W31-32 #9,2
+2027-04-18,Sun,B,MM,W31-32 #10,2
+2027-04-18,Sun,C,MM,W31-32 #11,2
+2027-04-19,Mon,A,MM,W31-32 #12,2
+2027-04-19,Mon,B,MM,W31-32 #13,2
 2027-04-19,Mon,C,SP,SP-28 Consumer staples,3
-2027-04-20,Tue,A,MM,W31-32 #16,2
-2027-04-20,Tue,B,MM,W33 #1,3
+2027-04-20,Tue,A,MM,W31-32 #14,2
+2027-04-20,Tue,B,MM,W31-32 #15,2
 2027-04-20,Tue,C,SP,SP-29 Retail and luxury,3
-2027-04-21,Wed,A,MM,W33 #2,3
-2027-04-21,Wed,B,MM,W33 #3,3
+2027-04-21,Wed,A,MM,W31-32 #16,2
+2027-04-21,Wed,B,MM,W33 #1,3
 2027-04-21,Wed,C,SP,SP-30 Oil and gas,3
-2027-04-22,Thu,A,MM,W33 #4,3
-2027-04-22,Thu,B,MM,W33 #5,3
-2027-04-22,Thu,C,MM,W33 #6,3
-2027-04-23,Fri,C,MM,W33 #7,3
-2027-04-24,Sat,A,MM,W33 #8,3
-2027-04-24,Sat,B,MM,W34 #1,3
-2027-04-24,Sat,C,MM,W34 #2,3
-2027-04-26,Mon,A,MM,W34 #3,3
-2027-04-26,Mon,B,MM,W34 #4,3
+2027-04-22,Thu,A,MM,W33 #2,3
+2027-04-22,Thu,B,MM,W33 #3,3
+2027-04-22,Thu,C,MM,W33 #4,3
+2027-04-23,Fri,C,MM,W33 #5,3
+2027-04-24,Sat,A,MM,W33 #6,3
+2027-04-24,Sat,B,MM,W33 #7,3
+2027-04-24,Sat,C,MM,W33 #8,3
+2027-04-26,Mon,A,MM,W34 #1,3
+2027-04-26,Mon,B,MM,W34 #2,3
 2027-04-26,Mon,C,SP,SP-31 Mining,3
-2027-04-27,Tue,A,MM,W34 #5,3
-2027-04-27,Tue,B,MM,W34 #6,3
+2027-04-27,Tue,A,MM,W34 #3,3
+2027-04-27,Tue,B,MM,W34 #4,3
 2027-04-27,Tue,C,SP,SP-32 Industrials and autos,3
-2027-04-28,Wed,A,MM,W34 #7,3
-2027-04-28,Wed,B,MM,W34 #8,3
+2027-04-28,Wed,A,MM,W34 #5,3
+2027-04-28,Wed,B,MM,W34 #6,3
 2027-04-28,Wed,C,SP,SP-33 Healthcare and pharma,3
-2027-04-29,Thu,A,MM,W35 #1,3
-2027-04-29,Thu,B,MM,W35 #2,3
-2027-04-29,Thu,C,MM,W35 #3,3
-2027-04-30,Fri,C,MM,W35 #4,3
-2027-05-01,Sat,A,MM,W35 #5,3
-2027-05-01,Sat,B,MM,W35 #6,3
-2027-05-01,Sat,C,MM,W35 #7,3
-2027-05-02,Sun,A,MM,W35 #8,3
-2027-05-02,Sun,B,MM,W36 #1,2
+2027-04-29,Thu,A,MM,W34 #7,3
+2027-04-29,Thu,B,MM,W34 #8,3
+2027-04-29,Thu,C,MM,W35 #1,3
+2027-04-30,Fri,C,MM,W35 #2,3
+2027-05-01,Sat,A,MM,W35 #3,3
+2027-05-01,Sat,B,MM,W35 #4,3
+2027-05-01,Sat,C,MM,W35 #5,3
+2027-05-02,Sun,A,MM,W35 #6,3
+2027-05-02,Sun,B,MM,W35 #7,3
 2027-05-02,Sun,C,LAB,Valuation lab,3
-2027-05-03,Mon,A,MM,W36 #2,2
-2027-05-03,Mon,B,MM,W36 #3,2
+2027-05-03,Mon,A,MM,W35 #8,3
+2027-05-03,Mon,B,MM,W36 #1,2
 2027-05-03,Mon,C,SP,SP-34 Banks,3
-2027-05-04,Tue,A,MM,W36 #4,2
-2027-05-04,Tue,B,MM,W36 #5,2
+2027-05-04,Tue,A,MM,W36 #2,2
+2027-05-04,Tue,B,MM,W36 #3,2
 2027-05-04,Tue,C,SP,SP-35 Real estate,3
-2027-05-05,Wed,A,MM,W36 #6,2
-2027-05-05,Wed,B,MM,W36 #7,2
+2027-05-05,Wed,A,MM,W36 #4,2
+2027-05-05,Wed,B,MM,W36 #5,2
 2027-05-05,Wed,C,SP,SP-36 Utilities and telecom,3
-2027-05-06,Thu,A,MM,W36 #8,2
-2027-05-06,Thu,B,MM,W37-38 #1,3
-2027-05-06,Thu,C,MM,W37-38 #2,3
-2027-05-07,Fri,C,MM,W37-38 #3,3
-2027-05-08,Sat,A,MM,W37-38 #4,3
-2027-05-08,Sat,B,MM,W37-38 #5,3
-2027-05-08,Sat,C,MM,W37-38 #6,3
-2027-05-09,Sun,A,MM,W37-38 #7,3
-2027-05-09,Sun,B,MM,W37-38 #8,3
-2027-05-09,Sun,C,MM,W37-38 #9,3
-2027-05-10,Mon,A,MM,W37-38 #10,3
-2027-05-10,Mon,B,MM,W37-38 #11,3
-2027-05-10,Mon,C,MM,W37-38 #12,3
-2027-05-11,Tue,A,MM,W37-38 #13,3
-2027-05-11,Tue,B,MM,W37-38 #14,3
-2027-05-11,Tue,C,MM,W37-38 #15,3
-2027-05-12,Wed,A,MM,W37-38 #16,3
-2027-05-12,Wed,B,MM,W39 #1,3
-2027-05-12,Wed,C,SP,SP-37 Software,4
-2027-05-13,Thu,A,MM,W39 #2,3
-2027-05-13,Thu,B,MM,W39 #3,3
+2027-05-06,Thu,A,MM,W36 #6,2
+2027-05-06,Thu,B,MM,W36 #7,2
+2027-05-06,Thu,C,MM,W36 #8,2
+2027-05-07,Fri,C,MM,W37-38 #1,3
+2027-05-08,Sat,A,MM,W37-38 #2,3
+2027-05-08,Sat,B,MM,W37-38 #3,3
+2027-05-08,Sat,C,MM,W37-38 #4,3
+2027-05-09,Sun,A,MM,W37-38 #5,3
+2027-05-09,Sun,B,MM,W37-38 #6,3
+2027-05-09,Sun,C,MM,W37-38 #7,3
+2027-05-10,Mon,A,MM,W37-38 #8,3
+2027-05-10,Mon,B,MM,W37-38 #9,3
+2027-05-10,Mon,C,MM,W37-38 #10,3
+2027-05-11,Tue,A,MM,W37-38 #11,3
+2027-05-11,Tue,B,MM,W37-38 #12,3
+2027-05-11,Tue,C,MM,W37-38 #13,3
+2027-05-12,Wed,A,MM,W37-38 #14,3
+2027-05-12,Wed,B,MM,W37-38 #15,3
+2027-05-12,Wed,C,MM,W37-38 #16,3
+2027-05-13,Thu,A,MM,W39 #1,3
+2027-05-13,Thu,B,MM,W39 #2,3
 2027-05-13,Thu,C,FI,"FI-22 Valuing a brand: relief from royalty, and brand write-downs",4
 2027-05-14,Fri,C,FI,"FI-23 Founder, CEO, board: governance in a fast-growing company",4
-2027-05-15,Sat,A,MM,W39 #4,3
-2027-05-15,Sat,B,MM,W39 #5,3
-2027-05-15,Sat,C,SP,SP-38 Semiconductors,4
-2027-05-16,Sun,A,MM,W39 #6,3
-2027-05-16,Sun,B,MM,W39 #7,3
-2027-05-16,Sun,C,SP,SP-39 Internet and media platforms,4
-2027-05-17,Mon,A,MM,W39 #8,3
-2027-05-17,Mon,B,MM,W40 #1,3
+2027-05-15,Sat,A,MM,W39 #3,3
+2027-05-15,Sat,B,MM,W39 #4,3
+2027-05-15,Sat,C,SP,SP-37 Software,4
+2027-05-16,Sun,A,MM,W39 #5,3
+2027-05-16,Sun,B,MM,W39 #6,3
+2027-05-16,Sun,C,SP,SP-38 Semiconductors,4
+2027-05-17,Mon,A,MM,W39 #7,3
+2027-05-17,Mon,B,MM,W39 #8,3
 2027-05-17,Mon,C,DC,DC-27 The leveraged buyout in depth,4
-2027-05-18,Tue,A,MM,W40 #2,3
-2027-05-18,Tue,B,MM,W40 #3,3
+2027-05-18,Tue,A,MM,W40 #1,3
+2027-05-18,Tue,B,MM,W40 #2,3
 2027-05-18,Tue,C,FI,FI-24 Hype and fraud: what an investor should have checked,4
-2027-05-19,Wed,A,MM,W40 #4,3
-2027-05-19,Wed,B,MM,W40 #5,3
-2027-05-19,Wed,C,SP,SP-40 Consumer staples,4
-2027-05-20,Thu,A,MM,W40 #6,3
-2027-05-20,Thu,B,MM,W40 #7,3
+2027-05-19,Wed,A,MM,W40 #3,3
+2027-05-19,Wed,B,MM,W40 #4,3
+2027-05-19,Wed,C,SP,SP-39 Internet and media platforms,4
+2027-05-20,Thu,A,MM,W40 #5,3
+2027-05-20,Thu,B,MM,W40 #6,3
 2027-05-20,Thu,C,FI,"FI-25 Founder exits: trade sale, IPO, PE",4
 2027-05-21,Fri,C,DC,"DC-28 Leveraged finance: loans, high yield, covenant-lite",4
-2027-05-22,Sat,A,MM,W40 #8,3
-2027-05-22,Sat,B,MM,W41 #1,3
-2027-05-22,Sat,C,SP,SP-41 Retail and luxury,4
-2027-05-23,Sun,A,MM,W41 #2,3
-2027-05-23,Sun,B,MM,W41 #3,3
+2027-05-22,Sat,A,MM,W40 #7,3
+2027-05-22,Sat,B,MM,W40 #8,3
+2027-05-22,Sat,C,SP,SP-40 Consumer staples,4
+2027-05-23,Sun,A,MM,W41 #1,3
+2027-05-23,Sun,B,MM,W41 #2,3
 2027-05-23,Sun,C,DC,DC-29 Merger arbitrage from the deal side,4
-2027-05-24,Mon,A,MM,W41 #4,3
-2027-05-24,Mon,B,MM,W41 #5,3
+2027-05-24,Mon,A,MM,W41 #3,3
+2027-05-24,Mon,B,MM,W41 #4,3
 2027-05-24,Mon,C,DC,"DC-30 Private equity value creation, and when it destroys value",4
-2027-05-25,Tue,A,MM,W41 #6,3
-2027-05-25,Tue,B,MM,W41 #7,3
+2027-05-25,Tue,A,MM,W41 #5,3
+2027-05-25,Tue,B,MM,W41 #6,3
 2027-05-25,Tue,C,FI,"FI-26 Consultant's case 7: the PE case interview, full length",4
-2027-05-26,Wed,A,MM,W41 #8,3
-2027-05-26,Wed,B,MM,W42-43 #1,3
-2027-05-26,Wed,C,SP,SP-42 Oil and gas,4
-2027-05-27,Thu,A,MM,W42-43 #2,3
-2027-05-27,Thu,B,MM,W42-43 #3,3
+2027-05-26,Wed,A,MM,W41 #7,3
+2027-05-26,Wed,B,MM,W41 #8,3
+2027-05-26,Wed,C,SP,SP-41 Retail and luxury,4
+2027-05-27,Thu,A,MM,W42-43 #1,3
+2027-05-27,Thu,B,MM,W42-43 #2,3
 2027-05-27,Thu,C,FI,"FI-27 Investment committee: a consumer brand under PE ownership, judged with what was known then",4
 2027-05-28,Fri,C,FI,FI-28 Review and mock interview: consulting and PE interviews,4
-2027-05-29,Sat,A,MM,W42-43 #4,3
-2027-05-29,Sat,B,MM,W42-43 #5,3
-2027-05-29,Sat,C,SP,SP-43 Mining,4
-2027-05-31,Mon,A,MM,W42-43 #6,3
-2027-05-31,Mon,B,MM,W42-43 #7,3
+2027-05-29,Sat,A,MM,W42-43 #3,3
+2027-05-29,Sat,B,MM,W42-43 #4,3
+2027-05-29,Sat,C,SP,SP-42 Oil and gas,4
+2027-05-31,Mon,A,MM,W42-43 #5,3
+2027-05-31,Mon,B,MM,W42-43 #6,3
 2027-05-31,Mon,C,DC,"DC-31 Exits: trade sale, IPO, secondary buyout, re-listing",4
-2027-06-01,Tue,A,MM,W42-43 #8,3
-2027-06-01,Tue,B,MM,W42-43 #9,3
+2027-06-01,Tue,A,MM,W42-43 #7,3
+2027-06-01,Tue,B,MM,W42-43 #8,3
 2027-06-01,Tue,C,DC,"DC-32 Venture terms: liquidation preference, anti-dilution, IPO ratchets",4
-2027-06-02,Wed,A,MM,W42-43 #10,3
-2027-06-02,Wed,B,MM,W42-43 #11,3
-2027-06-02,Wed,C,SP,SP-44 Industrials and autos,4
-2027-06-03,Thu,A,MM,W42-43 #12,3
-2027-06-03,Thu,B,MM,W42-43 #13,3
+2027-06-02,Wed,A,MM,W42-43 #9,3
+2027-06-02,Wed,B,MM,W42-43 #10,3
+2027-06-02,Wed,C,SP,SP-43 Mining,4
+2027-06-03,Thu,A,MM,W42-43 #11,3
+2027-06-03,Thu,B,MM,W42-43 #12,3
 2027-06-03,Thu,C,DC,DC-33 Cap tables and dilution across rounds,4
-2027-06-04,Fri,C,SP,SP-45 Healthcare and pharma,4
-2027-06-05,Sat,A,MM,W42-43 #14,3
-2027-06-05,Sat,B,MM,W42-43 #15,3
-2027-06-05,Sat,C,SP,SP-46 Banks,4
-2027-06-06,Sun,A,MM,W42-43 #16,3
-2027-06-06,Sun,B,MM,W44 #1,3
+2027-06-04,Fri,C,SP,SP-44 Industrials and autos,4
+2027-06-05,Sat,A,MM,W42-43 #13,3
+2027-06-05,Sat,B,MM,W42-43 #14,3
+2027-06-05,Sat,C,SP,SP-45 Healthcare and pharma,4
+2027-06-06,Sun,A,MM,W42-43 #15,3
+2027-06-06,Sun,B,MM,W42-43 #16,3
 2027-06-06,Sun,C,LAB,Valuation lab,3
-2027-06-07,Mon,A,MM,W44 #2,3
-2027-06-07,Mon,B,MM,W44 #3,3
+2027-06-07,Mon,A,MM,W44 #1,3
+2027-06-07,Mon,B,MM,W44 #2,3
 2027-06-07,Mon,C,DC,DC-34 Down rounds and unicorn markdowns,4
-2027-06-08,Tue,A,MM,W44 #4,3
-2027-06-08,Tue,B,MM,W44 #5,3
+2027-06-08,Tue,A,MM,W44 #3,3
+2027-06-08,Tue,B,MM,W44 #4,3
 2027-06-08,Tue,C,DC,DC-35 Cross-border deals and national security review,4
-2027-06-09,Wed,A,MM,W44 #6,3
-2027-06-09,Wed,B,MM,W44 #7,3
-2027-06-09,Wed,C,SP,SP-47 Real estate,4
-2027-06-10,Thu,A,MM,W44 #8,3
-2027-06-10,Thu,B,MM,W45 #1,3
+2027-06-09,Wed,A,MM,W44 #5,3
+2027-06-09,Wed,B,MM,W44 #6,3
+2027-06-09,Wed,C,SP,SP-46 Banks,4
+2027-06-10,Thu,A,MM,W44 #7,3
+2027-06-10,Thu,B,MM,W44 #8,3
 2027-06-10,Thu,C,DC,DC-36 When due diligence misses,4
-2027-06-11,Fri,C,SP,SP-48 Utilities and telecom,4
-2027-06-12,Sat,A,MM,W45 #2,3
-2027-06-12,Sat,B,MM,W45 #3,3
-2027-06-12,Sat,C,MM,W45 #4,3
-2027-06-13,Sun,A,MM,W45 #5,3
-2027-06-13,Sun,B,MM,W45 #6,3
-2027-06-13,Sun,C,MM,W45 #7,3
-2027-06-14,Mon,A,MM,W45 #8,3
-2027-06-14,Mon,B,MM,W46 #1,3
+2027-06-11,Fri,C,SP,SP-47 Real estate,4
+2027-06-12,Sat,A,MM,W45 #1,3
+2027-06-12,Sat,B,MM,W45 #2,3
+2027-06-12,Sat,C,SP,SP-48 Utilities and telecom,4
+2027-06-13,Sun,A,MM,W45 #3,3
+2027-06-13,Sun,B,MM,W45 #4,3
+2027-06-13,Sun,C,MM,W45 #5,3
+2027-06-14,Mon,A,MM,W45 #6,3
+2027-06-14,Mon,B,MM,W45 #7,3
 2027-06-14,Mon,C,DC,DC-37 Hidden liabilities in a deal,4
-2027-06-15,Tue,A,MM,W46 #2,3
-2027-06-15,Tue,B,MM,W46 #3,3
+2027-06-15,Tue,A,MM,W45 #8,3
+2027-06-15,Tue,B,MM,W46 #1,3
 2027-06-15,Tue,C,DC,DC-38 Activists and capital allocation,4
-2027-06-16,Wed,A,MM,W46 #4,3
-2027-06-16,Wed,B,MM,W46 #5,3
+2027-06-16,Wed,A,MM,W46 #2,3
+2027-06-16,Wed,B,MM,W46 #3,3
 2027-06-16,Wed,C,DC,"DC-39 Investment committee: approve or reject a real past deal, then the outcome",4
-2027-06-17,Thu,A,MM,W46 #6,3
-2027-06-17,Thu,B,MM,W46 #7,3
-2027-06-17,Thu,C,MM,W46 #8,3
-2027-06-18,Fri,C,MM,W46 #9,3
-2027-06-19,Sat,A,MM,W47 #1,3
-2027-06-19,Sat,B,MM,W47 #2,3
-2027-06-19,Sat,C,MM,W47 #3,3
-2027-06-20,Sun,A,MM,W47 #4,3
-2027-06-20,Sun,B,MM,W47 #5,3
-2027-06-20,Sun,C,MM,W47 #6,3
-2027-06-21,Mon,A,MM,W47 #7,3
-2027-06-21,Mon,B,MM,W47 #8,3
-2027-06-21,Mon,C,MM,W48 #1,3
-2027-06-22,Tue,A,MM,W48 #2,3
-2027-06-22,Tue,B,MM,W48 #3,3
-2027-06-22,Tue,C,MM,W48 #4,3
-2027-06-23,Wed,A,MM,W48 #5,3
-2027-06-23,Wed,B,MM,W48 #6,3
-2027-06-23,Wed,C,MM,W48 #7,3
-2027-06-24,Thu,A,MM,W48 #8,3
-2027-06-24,Thu,B,MM,W49 #1,3
-2027-06-24,Thu,C,MM,W49 #2,3
-2027-06-25,Fri,C,MM,W49 #3,3
-2027-06-26,Sat,A,MM,W49 #4,3
-2027-06-26,Sat,B,MM,W49 #5,3
-2027-06-26,Sat,C,MM,W49 #6,3
-2027-06-28,Mon,A,MM,W49 #7,3
-2027-06-28,Mon,B,MM,W49 #8,3
-2027-06-28,Mon,C,MM,W49 #9,3
-2027-06-29,Tue,A,MM,W50 #1,3
-2027-06-29,Tue,B,MM,W50 #2,3
-2027-06-29,Tue,C,MM,W50 #3,3
-2027-06-30,Wed,A,MM,W50 #4,3
-2027-06-30,Wed,B,MM,W50 #5,3
-2027-06-30,Wed,C,MM,W50 #6,3
-2027-07-01,Thu,A,MM,W50 #7,3
-2027-07-01,Thu,B,MM,W50 #8,3
-2027-07-01,Thu,C,MM,W51 #1,4
-2027-07-02,Fri,C,MM,W51 #2,4
-2027-07-03,Sat,A,MM,W51 #3,4
-2027-07-03,Sat,B,MM,W51 #4,4
-2027-07-03,Sat,C,MM,W51 #5,4
-2027-07-04,Sun,A,MM,W51 #6,4
-2027-07-04,Sun,B,MM,W51 #7,4
+2027-06-17,Thu,A,MM,W46 #4,3
+2027-06-17,Thu,B,MM,W46 #5,3
+2027-06-17,Thu,C,MM,W46 #6,3
+2027-06-18,Fri,C,MM,W46 #7,3
+2027-06-19,Sat,A,MM,W46 #8,3
+2027-06-19,Sat,B,MM,W46 #9,3
+2027-06-19,Sat,C,MM,W47 #1,3
+2027-06-20,Sun,A,MM,W47 #2,3
+2027-06-20,Sun,B,MM,W47 #3,3
+2027-06-20,Sun,C,MM,W47 #4,3
+2027-06-21,Mon,A,MM,W47 #5,3
+2027-06-21,Mon,B,MM,W47 #6,3
+2027-06-21,Mon,C,MM,W47 #7,3
+2027-06-22,Tue,A,MM,W47 #8,3
+2027-06-22,Tue,B,MM,W48 #1,3
+2027-06-22,Tue,C,MM,W48 #2,3
+2027-06-23,Wed,A,MM,W48 #3,3
+2027-06-23,Wed,B,MM,W48 #4,3
+2027-06-23,Wed,C,MM,W48 #5,3
+2027-06-24,Thu,A,MM,W48 #6,3
+2027-06-24,Thu,B,MM,W48 #7,3
+2027-06-24,Thu,C,MM,W48 #8,3
+2027-06-25,Fri,C,MM,W49 #1,3
+2027-06-26,Sat,A,MM,W49 #2,3
+2027-06-26,Sat,B,MM,W49 #3,3
+2027-06-26,Sat,C,MM,W49 #4,3
+2027-06-28,Mon,A,MM,W49 #5,3
+2027-06-28,Mon,B,MM,W49 #6,3
+2027-06-28,Mon,C,MM,W49 #7,3
+2027-06-29,Tue,A,MM,W49 #8,3
+2027-06-29,Tue,B,MM,W49 #9,3
+2027-06-29,Tue,C,MM,W50 #1,3
+2027-06-30,Wed,A,MM,W50 #2,3
+2027-06-30,Wed,B,MM,W50 #3,3
+2027-06-30,Wed,C,MM,W50 #4,3
+2027-07-01,Thu,A,MM,W50 #5,3
+2027-07-01,Thu,B,MM,W50 #6,3
+2027-07-01,Thu,C,MM,W50 #7,3
+2027-07-02,Fri,C,MM,W50 #8,3
+2027-07-03,Sat,A,MM,W51 #1,4
+2027-07-03,Sat,B,MM,W51 #2,4
+2027-07-03,Sat,C,MM,W51 #3,4
+2027-07-04,Sun,A,MM,W51 #4,4
+2027-07-04,Sun,B,MM,W51 #5,4
 2027-07-04,Sun,C,LAB,Valuation lab,3
-2027-07-05,Mon,A,MM,W51 #8,4
-2027-07-05,Mon,B,MM,W52 #1,4
-2027-07-05,Mon,C,MM,W52 #2,4
-2027-07-06,Tue,A,MM,W52 #3,4
-2027-07-06,Tue,B,MM,W52 #4,4
-2027-07-06,Tue,C,MM,W52 #5,4
-2027-07-07,Wed,A,MM,W52 #6,4
-2027-07-07,Wed,B,MM,W52 #7,4
-2027-07-07,Wed,C,MM,W52 #8,4
-2027-07-08,Thu,A,MM,W53 #1,4
-2027-07-08,Thu,B,MM,W53 #2,4
+2027-07-05,Mon,A,MM,W51 #6,4
+2027-07-05,Mon,B,MM,W51 #7,4
+2027-07-05,Mon,C,MM,W51 #8,4
+2027-07-06,Tue,A,MM,W52 #1,4
+2027-07-06,Tue,B,MM,W52 #2,4
+2027-07-06,Tue,C,MM,W52 #3,4
+2027-07-07,Wed,A,MM,W52 #4,4
+2027-07-07,Wed,B,MM,W52 #5,4
+2027-07-07,Wed,C,MM,W52 #6,4
+2027-07-08,Thu,A,MM,W52 #7,4
+2027-07-08,Thu,B,MM,W52 #8,4
 2027-07-08,Thu,C,RI,RI-21 Private equity-owned life insurers and private credit,4
 2027-07-09,Fri,C,RI,"RI-22 Insurers vs banks: two capital rulebooks, two ways to invest",4
-2027-07-10,Sat,A,MM,W53 #3,4
-2027-07-10,Sat,B,MM,W53 #4,4
+2027-07-10,Sat,A,MM,W53 #1,4
+2027-07-10,Sat,B,MM,W53 #2,4
 2027-07-10,Sat,C,RI,RI-23 Climate and catastrophe risk for investors,4
-2027-07-11,Sun,A,MM,W53 #5,4
-2027-07-11,Sun,B,MM,W53 #6,4
-2027-07-11,Sun,C,MM,W53 #7,4
-2027-07-12,Mon,A,MM,W53 #8,4
-2027-07-12,Mon,B,MM,W54 #1,4
-2027-07-12,Mon,C,OD,OD-19 Measuring trading cost: implementation shortfall on a real trade,4
-2027-07-13,Tue,A,MM,W54 #2,4
-2027-07-13,Tue,B,MM,W54 #3,4
-2027-07-13,Tue,C,OD,OD-20 Best execution in practice,4
-2027-07-14,Wed,A,MM,W54 #4,4
-2027-07-14,Wed,B,MM,W54 #5,4
-2027-07-14,Wed,C,OD,OD-21 How a big investor runs its trading,4
-2027-07-15,Thu,A,MM,W54 #6,4
-2027-07-15,Thu,B,MM,W54 #7,4
-2027-07-15,Thu,C,RI,RI-24 When policyholders run: lapse and liquidity risk,4
-2027-07-16,Fri,C,RI,RI-25 Investment committee: an insurer's asset allocation under Solvency II,4
-2027-07-17,Sat,A,MM,W54 #8,4
-2027-07-17,Sat,B,MM,W54b #1,4
+2027-07-11,Sun,A,MM,W53 #3,4
+2027-07-11,Sun,B,MM,W53 #4,4
+2027-07-11,Sun,C,MM,W53 #5,4
+2027-07-12,Mon,A,MM,W53 #6,4
+2027-07-12,Mon,B,MM,W53 #7,4
+2027-07-12,Mon,C,RI,RI-24 When policyholders run: lapse and liquidity risk,4
+2027-07-13,Tue,A,MM,W53 #8,4
+2027-07-13,Tue,B,MM,W54 #1,4
+2027-07-13,Tue,C,OD,OD-19 Measuring trading cost: implementation shortfall on a real trade,4
+2027-07-14,Wed,A,MM,W54 #2,4
+2027-07-14,Wed,B,MM,W54 #3,4
+2027-07-14,Wed,C,OD,OD-20 Best execution in practice,4
+2027-07-15,Thu,A,MM,W54 #4,4
+2027-07-15,Thu,B,MM,W54 #5,4
+2027-07-15,Thu,C,RI,RI-25 Investment committee: an insurer's asset allocation under Solvency II,4
+2027-07-16,Fri,C,OD,OD-21 How a big investor runs its trading,4
+2027-07-17,Sat,A,MM,W54 #6,4
+2027-07-17,Sat,B,MM,W54 #7,4
 2027-07-17,Sat,C,RI,RI-26 Review and mock interview: insurance asset management roles,4
-2027-07-18,Sun,A,MM,W54b #2,4
-2027-07-18,Sun,B,MM,W54b #3,4
-2027-07-18,Sun,C,MM,W54b #4,4
-2027-07-19,Mon,A,MM,W55 #1,4
-2027-07-19,Mon,B,MM,W55 #2,4
+2027-07-18,Sun,A,MM,W54 #8,4
+2027-07-18,Sun,B,MM,W54b #1,4
+2027-07-18,Sun,C,MM,W54b #2,4
+2027-07-19,Mon,A,MM,W54b #3,4
+2027-07-19,Mon,B,MM,W54b #4,4
 2027-07-19,Mon,C,OD,OD-22 Dark pools and market structure debates,4
-2027-07-20,Tue,A,MM,W55 #3,4
-2027-07-20,Tue,B,MM,W55 #4,4
+2027-07-20,Tue,A,MM,W55 #1,4
+2027-07-20,Tue,B,MM,W55 #2,4
 2027-07-20,Tue,C,OD,OD-23 A crisis day on the desk,4
-2027-07-21,Wed,A,MM,W55 #5,4
-2027-07-21,Wed,B,MM,W55 #6,4
+2027-07-21,Wed,A,MM,W55 #3,4
+2027-07-21,Wed,B,MM,W55 #4,4
 2027-07-21,Wed,C,OD,"OD-24 Practice-trade review 2, and desk interview questions",4
-2027-07-22,Thu,A,MM,W55 #7,4
-2027-07-22,Thu,B,MM,W55 #8,4
-2027-07-22,Thu,C,MM,W56 #1,4
-2027-07-23,Fri,C,MM,W56 #2,4
-2027-07-24,Sat,A,MM,W56 #3,4
-2027-07-24,Sat,B,MM,W56 #4,4
-2027-07-24,Sat,C,MM,W56 #5,4
-2027-07-26,Mon,A,MM,W56 #6,4
-2027-07-26,Mon,B,MM,W56 #7,4
+2027-07-22,Thu,A,MM,W55 #5,4
+2027-07-22,Thu,B,MM,W55 #6,4
+2027-07-22,Thu,C,MM,W55 #7,4
+2027-07-23,Fri,C,MM,W55 #8,4
+2027-07-24,Sat,A,MM,W56 #1,4
+2027-07-24,Sat,B,MM,W56 #2,4
+2027-07-24,Sat,C,MM,W56 #3,4
+2027-07-26,Mon,A,MM,W56 #4,4
+2027-07-26,Mon,B,MM,W56 #5,4
 2027-07-26,Mon,C,OD,OD-25 Mock interview: trader and dealing-desk roles,4
-2027-07-27,Tue,A,MM,W56 #8,4
-2027-07-27,Tue,B,MM,W56 #9,4
-2027-07-27,Tue,C,MM,W56 #10,4
-2027-07-28,Wed,A,MM,W56 #11,4
-2027-07-28,Wed,B,MM,W57-58 #1,4
-2027-07-28,Wed,C,MM,W57-58 #2,4
-2027-07-29,Thu,A,MM,W57-58 #3,4
-2027-07-29,Thu,B,MM,W57-58 #4,4
-2027-07-29,Thu,C,MM,W57-58 #5,4
-2027-07-30,Fri,C,MM,W57-58 #6,4
-2027-07-31,Sat,A,MM,W57-58 #7,4
-2027-07-31,Sat,B,MM,W57-58 #8,4
-2027-07-31,Sat,C,MM,W57-58 #9,4
-2027-08-01,Sun,A,MM,W57-58 #10,4
-2027-08-01,Sun,B,MM,W57-58 #11,4
+2027-07-27,Tue,A,MM,W56 #6,4
+2027-07-27,Tue,B,MM,W56 #7,4
+2027-07-27,Tue,C,MM,W56 #8,4
+2027-07-28,Wed,A,MM,W56 #9,4
+2027-07-28,Wed,B,MM,W56 #10,4
+2027-07-28,Wed,C,MM,W56 #11,4
+2027-07-29,Thu,A,MM,W57-58 #1,4
+2027-07-29,Thu,B,MM,W57-58 #2,4
+2027-07-29,Thu,C,MM,W57-58 #3,4
+2027-07-30,Fri,C,MM,W57-58 #4,4
+2027-07-31,Sat,A,MM,W57-58 #5,4
+2027-07-31,Sat,B,MM,W57-58 #6,4
+2027-07-31,Sat,C,MM,W57-58 #7,4
+2027-08-01,Sun,A,MM,W57-58 #8,4
+2027-08-01,Sun,B,MM,W57-58 #9,4
 2027-08-01,Sun,C,LAB,Valuation lab,3
-2027-08-02,Mon,A,MM,W57-58 #12,4
-2027-08-02,Mon,B,MM,W57-58 #13,4
-2027-08-02,Mon,C,MM,W57-58 #14,4
-2027-08-03,Tue,A,MM,W57-58 #15,4
-2027-08-03,Tue,B,MM,W57-58 #16,4
-2027-08-03,Tue,C,MM,W59-60 #1,4
-2027-08-04,Wed,A,MM,W59-60 #2,4
-2027-08-04,Wed,B,MM,W59-60 #3,4
-2027-08-04,Wed,C,MM,W59-60 #4,4
-2027-08-05,Thu,A,MM,W59-60 #5,4
-2027-08-05,Thu,B,MM,W59-60 #6,4
-2027-08-05,Thu,C,MM,W59-60 #7,4
-2027-08-06,Fri,C,MM,W59-60 #8,4
-2027-08-07,Sat,A,MM,W59-60 #9,4
-2027-08-07,Sat,B,MM,W59-60 #10,4
-2027-08-07,Sat,C,MM,W59-60 #11,4
-2027-08-08,Sun,A,MM,W59-60 #12,4
-2027-08-08,Sun,B,MM,W59-60 #13,4
-2027-08-08,Sun,C,MM,W59-60 #14,4
-2027-08-09,Mon,A,MM,W59-60 #15,4
-2027-08-09,Mon,B,MM,W59-60 #16,4
+2027-08-02,Mon,A,MM,W57-58 #10,4
+2027-08-02,Mon,B,MM,W57-58 #11,4
+2027-08-02,Mon,C,MM,W57-58 #12,4
+2027-08-03,Tue,A,MM,W57-58 #13,4
+2027-08-03,Tue,B,MM,W57-58 #14,4
+2027-08-03,Tue,C,MM,W57-58 #15,4
+2027-08-04,Wed,A,MM,W57-58 #16,4
+2027-08-04,Wed,B,MM,W59-60 #1,4
+2027-08-04,Wed,C,MM,W59-60 #2,4
+2027-08-05,Thu,A,MM,W59-60 #3,4
+2027-08-05,Thu,B,MM,W59-60 #4,4
+2027-08-05,Thu,C,MM,W59-60 #5,4
+2027-08-06,Fri,C,MM,W59-60 #6,4
+2027-08-07,Sat,A,MM,W59-60 #7,4
+2027-08-07,Sat,B,MM,W59-60 #8,4
+2027-08-07,Sat,C,MM,W59-60 #9,4
+2027-08-08,Sun,A,MM,W59-60 #10,4
+2027-08-08,Sun,B,MM,W59-60 #11,4
+2027-08-08,Sun,C,MM,W59-60 #12,4
+2027-08-09,Mon,A,MM,W59-60 #13,4
+2027-08-09,Mon,B,MM,W59-60 #14,4
+2027-08-09,Mon,C,MM,W59-60 #15,4
+2027-08-10,Tue,A,MM,W59-60 #16,4

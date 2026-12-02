@@ -29,247 +29,247 @@ date,weekday,family,card,gate,gate_opens
 2027-01-15,Fri,07 Funds,[plumbing] Robo-advisor portfolios,W9,2026-12-30
 2027-01-18,Mon,07 Funds,"Retirement and tax wrappers worldwide: 401(k), IRA, ISA, SIPP, NISA, Riester",W9,2026-12-30
 2027-01-19,Tue,07 Funds,Unit-linked insurance,W9,2026-12-30
-2027-01-20,Wed,06 Equity,Employee stock options and RSUs,W11,2027-01-09
-2027-01-21,Thu,06 Equity,Preferred shares,W12,2027-01-13
-2027-01-22,Fri,06 Equity,Rights issues,W12,2027-01-13
-2027-01-25,Mon,06 Equity,Tracking stocks,W12,2027-01-13
-2027-01-26,Tue,06 Equity,[plumbing] Buybacks as a tool,W12,2027-01-13
-2027-01-27,Wed,06 Equity,PIPEs and private secondary shares,W12,2027-01-13
-2027-01-28,Thu,01 Cash,Treasury bills,W14,2027-01-22
-2027-01-29,Fri,01 Cash,Certificates of deposit,W14,2027-01-22
-2027-02-01,Mon,01 Cash,Commercial paper,W14,2027-01-22
-2027-02-02,Tue,01 Cash,"Repo and reverse repo, including tri-party",W14,2027-01-22
-2027-02-03,Wed,01 Cash,Money market funds: EU CNAV/LVNAV/VNAV and US government/prime,W14,2027-01-22
-2027-02-04,Thu,01 Cash,Bankers' acceptances (mostly history),W14,2027-01-22
-2027-02-05,Fri,01 Cash,[plumbing] Securities lending,W14,2027-01-22
-2027-02-08,Mon,08 Rates,"Short-term rate futures: SOFR, Euribor, ESTR",W15,2027-01-27
-2027-02-09,Tue,10 Equity deriv,Single-stock and index futures,W15,2027-01-27
-2027-02-10,Wed,11 FX,FX spot,W15,2027-01-27
-2027-02-11,Thu,11 FX,FX outright forwards,W15,2027-01-27
-2027-02-12,Fri,11 FX,Currency futures,W15,2027-01-27
-2027-02-15,Mon,02 Government,"Conventional government bonds: Bund, Treasury, gilt, JGB",W16,2027-02-02
-2027-02-16,Tue,02 Government,Floating rate notes: government and corporate,W16,2027-02-02
-2027-02-17,Wed,02 Government,Agency bonds,W16,2027-02-02
-2027-02-18,Thu,02 Government,"Supranational bonds: EIB, World Bank",W16,2027-02-02
-2027-02-19,Fri,02 Government,"Eurobonds and foreign bonds: Yankee, Samurai, Panda, Dim Sum",W16,2027-02-02
-2027-02-22,Mon,02 Government,Perpetual government bonds: consols (history),W16,2027-02-02
-2027-02-23,Tue,02 Government,STRIPS,W17,2027-02-07
-2027-02-24,Wed,08 Rates,Forward rate agreements,W17,2027-02-07
-2027-02-25,Thu,08 Rates,Bond futures and the cheapest-to-deliver,W17,2027-02-07
+2027-01-20,Wed,06 Equity,Employee stock options and RSUs,W11,2027-01-10
+2027-01-21,Thu,06 Equity,Preferred shares,W12,2027-01-14
+2027-01-22,Fri,06 Equity,Rights issues,W12,2027-01-14
+2027-01-25,Mon,06 Equity,Tracking stocks,W12,2027-01-14
+2027-01-26,Tue,06 Equity,[plumbing] Buybacks as a tool,W12,2027-01-14
+2027-01-27,Wed,06 Equity,PIPEs and private secondary shares,W12,2027-01-14
+2027-01-28,Thu,01 Cash,Treasury bills,W14,2027-01-24
+2027-01-29,Fri,01 Cash,Certificates of deposit,W14,2027-01-24
+2027-02-01,Mon,01 Cash,Commercial paper,W14,2027-01-24
+2027-02-02,Tue,01 Cash,"Repo and reverse repo, including tri-party",W14,2027-01-24
+2027-02-03,Wed,01 Cash,Money market funds: EU CNAV/LVNAV/VNAV and US government/prime,W14,2027-01-24
+2027-02-04,Thu,01 Cash,Bankers' acceptances (mostly history),W14,2027-01-24
+2027-02-05,Fri,01 Cash,[plumbing] Securities lending,W14,2027-01-24
+2027-02-08,Mon,08 Rates,"Short-term rate futures: SOFR, Euribor, ESTR",W15,2027-01-28
+2027-02-09,Tue,10 Equity deriv,Single-stock and index futures,W15,2027-01-28
+2027-02-10,Wed,11 FX,FX spot,W15,2027-01-28
+2027-02-11,Thu,11 FX,FX outright forwards,W15,2027-01-28
+2027-02-12,Fri,11 FX,Currency futures,W15,2027-01-28
+2027-02-15,Mon,02 Government,"Conventional government bonds: Bund, Treasury, gilt, JGB",W16,2027-02-03
+2027-02-16,Tue,02 Government,Floating rate notes: government and corporate,W16,2027-02-03
+2027-02-17,Wed,02 Government,Agency bonds,W16,2027-02-03
+2027-02-18,Thu,02 Government,"Supranational bonds: EIB, World Bank",W16,2027-02-03
+2027-02-19,Fri,02 Government,"Eurobonds and foreign bonds: Yankee, Samurai, Panda, Dim Sum",W16,2027-02-03
+2027-02-22,Mon,02 Government,Perpetual government bonds: consols (history),W16,2027-02-03
+2027-02-23,Tue,02 Government,STRIPS,W17,2027-02-08
+2027-02-24,Wed,08 Rates,Forward rate agreements,W17,2027-02-08
+2027-02-25,Thu,08 Rates,Bond futures and the cheapest-to-deliver,W17,2027-02-08
 2027-02-26,Fri,Decoder,Mystery term sheet #1,,
-2027-03-01,Mon,03 Corporate,Plain vanilla fixed-rate corporate bond,W18,2027-02-11
-2027-03-02,Tue,03 Corporate,Fixed-to-float bonds,W18,2027-02-11
-2027-03-03,Wed,03 Corporate,Zero-coupon corporates,W18,2027-02-11
-2027-03-04,Thu,03 Corporate,Step-up coupons,W18,2027-02-11
+2027-03-01,Mon,03 Corporate,Plain vanilla fixed-rate corporate bond,W18,2027-02-12
+2027-03-02,Tue,03 Corporate,Fixed-to-float bonds,W18,2027-02-12
+2027-03-03,Wed,03 Corporate,Zero-coupon corporates,W18,2027-02-12
+2027-03-04,Thu,03 Corporate,Step-up coupons,W18,2027-02-12
 2027-03-05,Fri,Decoder,Mystery term sheet #2,,
-2027-03-08,Mon,03 Corporate,Medium-term notes,W18,2027-02-11
-2027-03-09,Tue,03 Corporate,"Private placements: Schuldschein, US PP",W18,2027-02-11
-2027-03-10,Wed,03 Corporate,High-yield bonds,W18,2027-02-11
-2027-03-11,Thu,03 Corporate,Covered bonds (Pfandbriefe),W18,2027-02-11
+2027-03-08,Mon,03 Corporate,Medium-term notes,W18,2027-02-12
+2027-03-09,Tue,03 Corporate,"Private placements: Schuldschein, US PP",W18,2027-02-12
+2027-03-10,Wed,03 Corporate,High-yield bonds,W18,2027-02-12
+2027-03-11,Thu,03 Corporate,Covered bonds (Pfandbriefe),W18,2027-02-12
 2027-03-12,Fri,Decoder,Mystery term sheet #3,,
-2027-03-15,Mon,03 Corporate,Danish mortgage bonds: match funding,W18,2027-02-11
-2027-03-16,Tue,03 Corporate,Senior preferred and non-preferred,W18,2027-02-11
-2027-03-17,Wed,03 Corporate,Tier 2 bank debt,W18,2027-02-11
-2027-03-18,Thu,03 Corporate,"AT1 and CoCos (Credit Suisse 2023 and the court case, as of airing)",W18,2027-02-11
+2027-03-15,Mon,03 Corporate,Danish mortgage bonds: match funding,W18,2027-02-12
+2027-03-16,Tue,03 Corporate,Senior preferred and non-preferred,W18,2027-02-12
+2027-03-17,Wed,03 Corporate,Tier 2 bank debt,W18,2027-02-12
+2027-03-18,Thu,03 Corporate,"AT1 and CoCos (Credit Suisse 2023 and the court case, as of airing)",W18,2027-02-12
 2027-03-19,Fri,Decoder,Mystery term sheet #4,,
-2027-03-22,Mon,03 Corporate,PIK and PIK toggle,W18,2027-02-11
-2027-03-23,Tue,02 Government,Municipal bonds: GO and revenue,W18,2027-02-11
-2027-03-24,Wed,02 Government,Brady bonds (history),W18,2027-02-11
-2027-03-25,Thu,02 Government,"EM sovereign debt: hard vs local currency, index inclusion",W18,2027-02-11
-2027-03-30,Tue,02 Government,China LGFV bonds,W18,2027-02-11
-2027-03-31,Wed,02 Government,"Green, social and sustainability bonds",W18,2027-02-11
-2027-04-01,Thu,02 Government,Sustainability-linked bonds,W18,2027-02-11
+2027-03-22,Mon,03 Corporate,PIK and PIK toggle,W18,2027-02-12
+2027-03-23,Tue,02 Government,Municipal bonds: GO and revenue,W18,2027-02-12
+2027-03-24,Wed,02 Government,Brady bonds (history),W18,2027-02-12
+2027-03-25,Thu,02 Government,"EM sovereign debt: hard vs local currency, index inclusion",W18,2027-02-12
+2027-03-30,Tue,02 Government,China LGFV bonds,W18,2027-02-12
+2027-03-31,Wed,02 Government,"Green, social and sustainability bonds",W18,2027-02-12
+2027-04-01,Thu,02 Government,Sustainability-linked bonds,W18,2027-02-12
 2027-04-02,Fri,Decoder,Mystery term sheet #5,,
-2027-04-05,Mon,02 Government,State-contingent debt: GDP-linked bonds and climate-resilient clauses,W18,2027-02-11
-2027-04-06,Tue,04 Loans,"Syndicated loans: revolvers, TLA, TLB",W18,2027-02-11
-2027-04-07,Wed,04 Loans,Trade finance and supply chain finance (Greensill 2021),W18,2027-02-11
-2027-04-08,Thu,04 Loans,Peer-to-peer and marketplace loans,W18,2027-02-11
+2027-04-05,Mon,02 Government,State-contingent debt: GDP-linked bonds and climate-resilient clauses,W18,2027-02-12
+2027-04-06,Tue,04 Loans,"Syndicated loans: revolvers, TLA, TLB",W18,2027-02-12
+2027-04-07,Wed,04 Loans,Trade finance and supply chain finance (Greensill 2021),W18,2027-02-12
+2027-04-08,Thu,04 Loans,Peer-to-peer and marketplace loans,W18,2027-02-12
 2027-04-09,Fri,Decoder,Mystery term sheet #6,,
-2027-04-12,Mon,04 Loans,Distressed debt,W18,2027-02-11
-2027-04-13,Tue,04 Loans,Non-performing loan portfolios,W18,2027-02-11
-2027-04-14,Wed,04 Loans,Lombard (securities-backed) loans,W18,2027-02-11
-2027-04-15,Thu,04 Loans,Litigation finance,W18,2027-02-11
+2027-04-12,Mon,04 Loans,Distressed debt,W18,2027-02-12
+2027-04-13,Tue,04 Loans,Non-performing loan portfolios,W18,2027-02-12
+2027-04-14,Wed,04 Loans,Lombard (securities-backed) loans,W18,2027-02-12
+2027-04-15,Thu,04 Loans,Litigation finance,W18,2027-02-12
 2027-04-16,Fri,Decoder,Mystery term sheet #7,,
-2027-04-19,Mon,14 Insurance,Funding-agreement-backed notes,W18,2027-02-11
-2027-04-20,Tue,07 Funds,ETNs: an index promise backed by a bank,W18,2027-02-11
-2027-04-21,Wed,07 Funds,China wealth management and trust products,W18,2027-02-11
-2027-04-22,Thu,17 Islamic,Islamic finance principles mapped to the Lego kit,W18,2027-02-11
+2027-04-19,Mon,14 Insurance,Funding-agreement-backed notes,W18,2027-02-12
+2027-04-20,Tue,07 Funds,ETNs: an index promise backed by a bank,W18,2027-02-12
+2027-04-21,Wed,07 Funds,China wealth management and trust products,W18,2027-02-12
+2027-04-22,Thu,17 Islamic,Islamic finance principles mapped to the Lego kit,W18,2027-02-12
 2027-04-23,Fri,Decoder,Mystery term sheet #8,,
-2027-04-26,Mon,17 Islamic,"Murabaha, ijara, musharaka and mudaraba",W18,2027-02-11
-2027-04-27,Tue,17 Islamic,"Sukuk types (ijara, wakala, mudaraba): Dana Gas 2017",W18,2027-02-11
-2027-04-28,Wed,17 Islamic,Sharia-screened funds and indices; takaful,W18,2027-02-11
-2027-04-29,Thu,14 Insurance,Guaranteed investment contracts,W18,2027-02-11
+2027-04-26,Mon,17 Islamic,"Murabaha, ijara, musharaka and mudaraba",W18,2027-02-12
+2027-04-27,Tue,17 Islamic,"Sukuk types (ijara, wakala, mudaraba): Dana Gas 2017",W18,2027-02-12
+2027-04-28,Wed,17 Islamic,Sharia-screened funds and indices; takaful,W18,2027-02-12
+2027-04-29,Thu,14 Insurance,Guaranteed investment contracts,W18,2027-02-12
 2027-04-30,Fri,Decoder,Mystery term sheet #9,,
-2027-05-03,Mon,10 Equity deriv,Listed calls and puts,W19,2027-02-16
-2027-05-04,Tue,10 Equity deriv,LEAPS,W19,2027-02-16
-2027-05-05,Wed,10 Equity deriv,OTC equity options,W19,2027-02-16
-2027-05-06,Thu,06 Equity,Company warrants,W19,2027-02-16
+2027-05-03,Mon,10 Equity deriv,Listed calls and puts,W19,2027-02-17
+2027-05-04,Tue,10 Equity deriv,LEAPS,W19,2027-02-17
+2027-05-05,Wed,10 Equity deriv,OTC equity options,W19,2027-02-17
+2027-05-06,Thu,06 Equity,Company warrants,W19,2027-02-17
 2027-05-07,Fri,Decoder,Mystery term sheet #10,,
-2027-05-10,Mon,06 Equity,SPAC shares and warrants,W19,2027-02-16
-2027-05-11,Tue,14 Insurance,"Annuities: fixed, variable, indexed (and RILAs)",W19,2027-02-16
-2027-05-12,Wed,15 Structured,Capital-protected notes,W19,2027-02-16
-2027-05-13,Thu,15 Structured,Discount certificates,W19,2027-02-16
+2027-05-10,Mon,06 Equity,SPAC shares and warrants,W19,2027-02-17
+2027-05-11,Tue,14 Insurance,"Annuities: fixed, variable, indexed (and RILAs)",W19,2027-02-17
+2027-05-12,Wed,15 Structured,Capital-protected notes,W19,2027-02-17
+2027-05-13,Thu,15 Structured,Discount certificates,W19,2027-02-17
 2027-05-14,Fri,Decoder,Mystery term sheet #11,,
-2027-05-17,Mon,15 Structured,Reverse convertibles (buyer and bank side),W19,2027-02-16
-2027-05-18,Tue,15 Structured,Bank-issued warrants,W19,2027-02-16
-2027-05-19,Wed,15 Structured,Structured deposits,W19,2027-02-16
-2027-05-20,Thu,15 Structured,Outperformance certificates,W19,2027-02-16
+2027-05-17,Mon,15 Structured,Reverse convertibles (buyer and bank side),W19,2027-02-17
+2027-05-18,Tue,15 Structured,Bank-issued warrants,W19,2027-02-17
+2027-05-19,Wed,15 Structured,Structured deposits,W19,2027-02-17
+2027-05-20,Thu,15 Structured,Outperformance certificates,W19,2027-02-17
 2027-05-21,Fri,Decoder,Mystery term sheet #12,,
-2027-05-24,Mon,03 Corporate,Callable bonds and make-whole calls,W20,2027-02-21
-2027-05-25,Tue,03 Corporate,Puttable bonds,W20,2027-02-21
-2027-05-26,Wed,03 Corporate,Convertible bonds,W20,2027-02-21
-2027-05-27,Thu,03 Corporate,Exchangeable bonds,W20,2027-02-21
+2027-05-24,Mon,03 Corporate,Callable bonds and make-whole calls,W20,2027-02-22
+2027-05-25,Tue,03 Corporate,Puttable bonds,W20,2027-02-22
+2027-05-26,Wed,03 Corporate,Convertible bonds,W20,2027-02-22
+2027-05-27,Thu,03 Corporate,Exchangeable bonds,W20,2027-02-22
 2027-05-28,Fri,Decoder,Mystery term sheet #13,,
-2027-05-31,Mon,03 Corporate,Mandatory convertibles,W20,2027-02-21
-2027-06-01,Tue,03 Corporate,Hybrid corporate bonds,W20,2027-02-21
-2027-06-02,Wed,02 Government,"Inflation-linked bonds: TIPS, linkers, OATi and OAT€i",W20,2027-02-21
-2027-06-03,Thu,05 Securitised,Agency MBS pass-throughs,W20,2027-02-21
+2027-05-31,Mon,03 Corporate,Mandatory convertibles,W20,2027-02-22
+2027-06-01,Tue,03 Corporate,Hybrid corporate bonds,W20,2027-02-22
+2027-06-02,Wed,02 Government,"Inflation-linked bonds: TIPS, linkers, OATi and OAT€i",W20,2027-02-22
+2027-06-03,Thu,05 Securitised,Agency MBS pass-throughs,W20,2027-02-22
 2027-06-04,Fri,Decoder,Mystery term sheet #14,,
-2027-06-07,Mon,05 Securitised,[plumbing] The TBA market,W20,2027-02-21
-2027-06-08,Tue,05 Securitised,"CMOs: PAC, IO and PO",W20,2027-02-21
-2027-06-09,Wed,05 Securitised,Non-agency RMBS,W20,2027-02-21
-2027-06-10,Thu,05 Securitised,CMBS,W20,2027-02-21
+2027-06-07,Mon,05 Securitised,[plumbing] The TBA market,W20,2027-02-22
+2027-06-08,Tue,05 Securitised,"CMOs: PAC, IO and PO",W20,2027-02-22
+2027-06-09,Wed,05 Securitised,Non-agency RMBS,W20,2027-02-22
+2027-06-10,Thu,05 Securitised,CMBS,W20,2027-02-22
 2027-06-11,Fri,Decoder,Mystery term sheet #15,,
-2027-06-14,Mon,05 Securitised,"Auto, card and student-loan ABS",W20,2027-02-21
-2027-06-15,Tue,05 Securitised,CLOs: debt and equity tranches,W20,2027-02-21
-2027-06-16,Wed,05 Securitised,CDOs and CDO-squared (history),W20,2027-02-21
-2027-06-17,Thu,05 Securitised,CDO of ABS in 2008,W20,2027-02-21
+2027-06-14,Mon,05 Securitised,"Auto, card and student-loan ABS",W20,2027-02-22
+2027-06-15,Tue,05 Securitised,CLOs: debt and equity tranches,W20,2027-02-22
+2027-06-16,Wed,05 Securitised,CDOs and CDO-squared (history),W20,2027-02-22
+2027-06-17,Thu,05 Securitised,CDO of ABS in 2008,W20,2027-02-22
 2027-06-18,Fri,Decoder,Mystery term sheet #16,,
-2027-06-21,Mon,05 Securitised,ABCP conduits and SIVs (2007),W20,2027-02-21
-2027-06-22,Tue,05 Securitised,Whole-business securitisation,W20,2027-02-21
-2027-06-23,Wed,05 Securitised,[plumbing] Covered bond vs securitisation,W20,2027-02-21
-2027-06-24,Thu,05 Securitised,"Esoteric ABS: royalties, aircraft, data centres",W20,2027-02-21
+2027-06-21,Mon,05 Securitised,ABCP conduits and SIVs (2007),W20,2027-02-22
+2027-06-22,Tue,05 Securitised,Whole-business securitisation,W20,2027-02-22
+2027-06-23,Wed,05 Securitised,[plumbing] Covered bond vs securitisation,W20,2027-02-22
+2027-06-24,Thu,05 Securitised,"Esoteric ABS: royalties, aircraft, data centres",W20,2027-02-22
 2027-06-25,Fri,Decoder,Mystery term sheet #17,,
-2027-06-28,Mon,14 Insurance,"Catastrophe bonds, industry loss warranties and ILS",W20,2027-02-21
-2027-06-29,Tue,10 Equity deriv,Dividend futures and dividend swaps,W21,2027-02-25
-2027-06-30,Wed,08 Rates,Interest rate swaps: fixed vs floating,W21,2027-02-25
-2027-07-01,Thu,08 Rates,Overnight index swaps,W21,2027-02-25
+2027-06-28,Mon,14 Insurance,"Catastrophe bonds, industry loss warranties and ILS",W20,2027-02-22
+2027-06-29,Tue,10 Equity deriv,Dividend futures and dividend swaps,W21,2027-02-26
+2027-06-30,Wed,08 Rates,Interest rate swaps: fixed vs floating,W21,2027-02-26
+2027-07-01,Thu,08 Rates,Overnight index swaps,W21,2027-02-26
 2027-07-02,Fri,Decoder,Mystery term sheet #18,,
-2027-07-05,Mon,08 Rates,Basis swaps,W21,2027-02-25
-2027-07-06,Tue,08 Rates,Cross-currency swaps,W21,2027-02-25
-2027-07-07,Wed,08 Rates,Amortising and forward-starting swaps,W21,2027-02-25
-2027-07-08,Thu,08 Rates,Caps and floors,W21,2027-02-25
+2027-07-05,Mon,08 Rates,Basis swaps,W21,2027-02-26
+2027-07-06,Tue,08 Rates,Cross-currency swaps,W21,2027-02-26
+2027-07-07,Wed,08 Rates,Amortising and forward-starting swaps,W21,2027-02-26
+2027-07-08,Thu,08 Rates,Caps and floors,W21,2027-02-26
 2027-07-09,Fri,Decoder,Mystery term sheet #19,,
-2027-07-12,Mon,08 Rates,Collars,W21,2027-02-25
-2027-07-13,Tue,08 Rates,"Swaptions: payer, receiver, Bermudan",W21,2027-02-25
-2027-07-14,Wed,08 Rates,Inflation swaps: zero-coupon and year-on-year,W21,2027-02-25
-2027-07-15,Thu,08 Rates,Inflation caps and floors,W21,2027-02-25
+2027-07-12,Mon,08 Rates,Collars,W21,2027-02-26
+2027-07-13,Tue,08 Rates,"Swaptions: payer, receiver, Bermudan",W21,2027-02-26
+2027-07-14,Wed,08 Rates,Inflation swaps: zero-coupon and year-on-year,W21,2027-02-26
+2027-07-15,Thu,08 Rates,Inflation caps and floors,W21,2027-02-26
 2027-07-16,Fri,Decoder,Mystery term sheet #20,,
-2027-07-19,Mon,08 Rates,Constant maturity swaps,W21,2027-02-25
-2027-07-20,Tue,08 Rates,Inverse floaters (Orange County 1994),W21,2027-02-25
-2027-07-21,Wed,09 Credit,Total return swaps on bonds and loans,W21,2027-02-25
-2027-07-22,Thu,09 Credit,Single-name CDS,W21,2027-02-25
+2027-07-19,Mon,08 Rates,Constant maturity swaps,W21,2027-02-26
+2027-07-20,Tue,08 Rates,Inverse floaters (Orange County 1994),W21,2027-02-26
+2027-07-21,Wed,09 Credit,Total return swaps on bonds and loans,W21,2027-02-26
+2027-07-22,Thu,09 Credit,Single-name CDS,W21,2027-02-26
 2027-07-23,Fri,Decoder,Mystery term sheet #21,,
-2027-07-26,Mon,09 Credit,CDS indices: CDX and iTraxx; ABX and CMBX,W21,2027-02-25
-2027-07-27,Tue,09 Credit,Sovereign CDS,W21,2027-02-25
-2027-07-28,Wed,09 Credit,[plumbing] CDS auctions and the 2009 Big Bang and Small Bang,W21,2027-02-25
-2027-07-29,Thu,09 Credit,"Credit-linked notes (Lehman ""minibonds"")",W21,2027-02-25
+2027-07-26,Mon,09 Credit,CDS indices: CDX and iTraxx; ABX and CMBX,W21,2027-02-26
+2027-07-27,Tue,09 Credit,Sovereign CDS,W21,2027-02-26
+2027-07-28,Wed,09 Credit,[plumbing] CDS auctions and the 2009 Big Bang and Small Bang,W21,2027-02-26
+2027-07-29,Thu,09 Credit,"Credit-linked notes (Lehman ""minibonds"")",W21,2027-02-26
 2027-07-30,Fri,Decoder,Mystery term sheet #22,,
-2027-08-02,Mon,09 Credit,Loan CDS and recovery swaps,W21,2027-02-25
-2027-08-03,Tue,10 Equity deriv,Equity swaps and CFDs (Swiss franc 2015 retail losses),W21,2027-02-25
-2027-08-04,Wed,10 Equity deriv,Equity total return swaps: Archegos,W21,2027-02-25
-2027-08-05,Thu,07 Funds,Synthetic ETFs,W21,2027-02-25
+2027-08-02,Mon,09 Credit,Loan CDS and recovery swaps,W21,2027-02-26
+2027-08-03,Tue,10 Equity deriv,Equity swaps and CFDs (Swiss franc 2015 retail losses),W21,2027-02-26
+2027-08-04,Wed,10 Equity deriv,Equity total return swaps: Archegos,W21,2027-02-26
+2027-08-05,Thu,07 Funds,Synthetic ETFs,W21,2027-02-26
 2027-08-06,Fri,Decoder,Mystery term sheet #23,,
-2027-08-09,Mon,11 FX,FX swaps,W21,2027-02-25
-2027-08-10,Tue,05 Securitised,Synthetic risk transfer (SRT),W21,2027-02-25
-2027-08-10,Tue,05 Securitised,"Credit risk transfer notes: CAS, STACR",W21,2027-02-25
-2027-08-11,Wed,14 Insurance,Longevity swaps and mortality bonds,W21,2027-02-25
-2027-08-11,Wed,04 Loans,BDCs: listed private credit,W21,2027-02-25
-2027-08-12,Thu,14 Insurance,Pension buy-ins and buyouts,W22,2027-03-03
-2027-08-12,Thu,14 Insurance,With-profits policies,W22,2027-03-03
+2027-08-09,Mon,11 FX,FX swaps,W21,2027-02-26
+2027-08-10,Tue,05 Securitised,Synthetic risk transfer (SRT),W21,2027-02-26
+2027-08-11,Wed,05 Securitised,"Credit risk transfer notes: CAS, STACR",W21,2027-02-26
+2027-08-11,Wed,14 Insurance,Longevity swaps and mortality bonds,W21,2027-02-26
+2027-08-12,Thu,04 Loans,BDCs: listed private credit,W21,2027-02-26
+2027-08-12,Thu,14 Insurance,Pension buy-ins and buyouts,W22,2027-03-04
 2027-08-13,Fri,Decoder,Mystery term sheet #24,,
-2027-08-16,Mon,14 Insurance,Life settlements,W22,2027-03-03
-2027-08-16,Mon,14 Insurance,Collateralised reinsurance and sidecars,W22,2027-03-03
-2027-08-17,Tue,06 Equity,China A and H shares and Stock Connect (access routes),W23,2027-03-07
-2027-08-17,Tue,06 Equity,India access routes: FPI and P-notes,W23,2027-03-07
-2027-08-18,Wed,13 Real assets,"Direct property: residential, office, logistics",W28,2027-04-04
-2027-08-18,Wed,06 Equity,"REITs: listed, J-REITs, and REITs vs direct property",W28,2027-04-04
-2027-08-19,Thu,13 Real assets,"Non-traded REITs (BREIT limits, Dec 2022)",W28,2027-04-04
-2027-08-19,Thu,13 Real assets,Real estate debt,W28,2027-04-04
+2027-08-16,Mon,14 Insurance,With-profits policies,W22,2027-03-04
+2027-08-16,Mon,14 Insurance,Life settlements,W22,2027-03-04
+2027-08-17,Tue,14 Insurance,Collateralised reinsurance and sidecars,W22,2027-03-04
+2027-08-17,Tue,06 Equity,China A and H shares and Stock Connect (access routes),W23,2027-03-08
+2027-08-18,Wed,06 Equity,India access routes: FPI and P-notes,W23,2027-03-08
+2027-08-18,Wed,13 Real assets,"Direct property: residential, office, logistics",W28,2027-04-05
+2027-08-19,Thu,06 Equity,"REITs: listed, J-REITs, and REITs vs direct property",W28,2027-04-05
+2027-08-19,Thu,13 Real assets,"Non-traded REITs (BREIT limits, Dec 2022)",W28,2027-04-05
 2027-08-20,Fri,Decoder,Mystery term sheet #25,,
-2027-08-23,Mon,13 Real assets,Infrastructure equity,W28,2027-04-04
-2027-08-23,Mon,13 Real assets,Infrastructure debt,W28,2027-04-04
-2027-08-24,Tue,13 Real assets,Farmland and timberland,W28,2027-04-04
-2027-08-24,Tue,13 Real assets,Ground rents and sale-leasebacks,W28,2027-04-04
-2027-08-25,Wed,13 Real assets,Renewable energy projects,W28,2027-04-04
-2027-08-25,Wed,13 Real assets,Data centres and towers,W28,2027-04-04
-2027-08-26,Thu,13 Real assets,Aircraft and shipping leases,W28,2027-04-04
-2027-08-26,Thu,13 Real assets,Collectibles and fractional platforms,W28,2027-04-04
+2027-08-23,Mon,13 Real assets,Real estate debt,W28,2027-04-05
+2027-08-23,Mon,13 Real assets,Infrastructure equity,W28,2027-04-05
+2027-08-24,Tue,13 Real assets,Infrastructure debt,W28,2027-04-05
+2027-08-24,Tue,13 Real assets,Farmland and timberland,W28,2027-04-05
+2027-08-25,Wed,13 Real assets,Ground rents and sale-leasebacks,W28,2027-04-05
+2027-08-25,Wed,13 Real assets,Renewable energy projects,W28,2027-04-05
+2027-08-26,Thu,13 Real assets,Data centres and towers,W28,2027-04-05
+2027-08-26,Thu,13 Real assets,Aircraft and shipping leases,W28,2027-04-05
 2027-08-27,Fri,Decoder,Mystery term sheet #26,,
-2027-08-30,Mon,06 Equity,MLP units,W30,2027-04-13
-2027-08-30,Mon,12 Commodities,"Commodity futures: energy, metals, ags, softs",W30,2027-04-13
-2027-08-31,Tue,12 Commodities,ETCs: commodity exposure in a note,W30,2027-04-13
-2027-08-31,Tue,12 Commodities,Commodity options,W30,2027-04-13
-2027-09-01,Wed,12 Commodities,Commodity swaps: airline fuel hedges,W30,2027-04-13
-2027-09-01,Wed,12 Commodities,"[strategy] Spread trades: crack, spark, calendar",W30,2027-04-13
-2027-09-02,Thu,12 Commodities,Commodity index products and roll yield,W30,2027-04-13
-2027-09-02,Thu,12 Commodities,Carbon allowances (EU ETS),W30,2027-04-13
+2027-08-30,Mon,13 Real assets,Collectibles and fractional platforms,W28,2027-04-05
+2027-08-30,Mon,06 Equity,MLP units,W30,2027-04-14
+2027-08-31,Tue,12 Commodities,"Commodity futures: energy, metals, ags, softs",W30,2027-04-14
+2027-08-31,Tue,12 Commodities,ETCs: commodity exposure in a note,W30,2027-04-14
+2027-09-01,Wed,12 Commodities,Commodity options,W30,2027-04-14
+2027-09-01,Wed,12 Commodities,Commodity swaps: airline fuel hedges,W30,2027-04-14
+2027-09-02,Thu,12 Commodities,"[strategy] Spread trades: crack, spark, calendar",W30,2027-04-14
+2027-09-02,Thu,12 Commodities,Commodity index products and roll yield,W30,2027-04-14
 2027-09-03,Fri,Decoder,Mystery term sheet #27,,
-2027-09-06,Mon,12 Commodities,Power contracts and PPAs,W30,2027-04-13
-2027-09-06,Mon,12 Commodities,Freight: forward freight agreements and freight futures,W30,2027-04-13
-2027-09-07,Tue,12 Commodities,Royalty and streaming deals,W30,2027-04-13
-2027-09-07,Tue,12 Commodities,[strategy] How storage arbitrage works,W30,2027-04-13
-2027-09-08,Wed,12 Commodities,Weather derivatives,W30,2027-04-13
-2027-09-08,Wed,11 FX,Non-deliverable forwards,W32,2027-04-21
-2027-09-09,Thu,11 FX,Vanilla FX options,W32,2027-04-21
-2027-09-09,Thu,11 FX,Currency-hedged share classes,W32,2027-04-21
+2027-09-06,Mon,12 Commodities,Carbon allowances (EU ETS),W30,2027-04-14
+2027-09-06,Mon,12 Commodities,Power contracts and PPAs,W30,2027-04-14
+2027-09-07,Tue,12 Commodities,Freight: forward freight agreements and freight futures,W30,2027-04-14
+2027-09-07,Tue,12 Commodities,Royalty and streaming deals,W30,2027-04-14
+2027-09-08,Wed,12 Commodities,[strategy] How storage arbitrage works,W30,2027-04-14
+2027-09-08,Wed,12 Commodities,Weather derivatives,W30,2027-04-14
+2027-09-09,Thu,11 FX,Non-deliverable forwards,W32,2027-04-22
+2027-09-09,Thu,11 FX,Vanilla FX options,W32,2027-04-22
 2027-09-10,Fri,Decoder,Mystery term sheet #28,,
-2027-09-13,Mon,11 FX,Dual-currency deposits and Uridashi bonds,W32,2027-04-21
-2027-09-13,Mon,11 FX,[strategy] The carry trade: mechanism and crashes,W32,2027-04-21
+2027-09-13,Mon,11 FX,Currency-hedged share classes,W32,2027-04-22
+2027-09-13,Mon,11 FX,Dual-currency deposits and Uridashi bonds,W32,2027-04-22
+2027-09-14,Tue,11 FX,[strategy] The carry trade: mechanism and crashes,W32,2027-04-22
 2027-09-14,Tue,10 Equity deriv,Barrier options,W33,2027-04-25
-2027-09-14,Tue,10 Equity deriv,Quanto and compo options,W33,2027-04-25
+2027-09-15,Wed,10 Equity deriv,Quanto and compo options,W33,2027-04-25
 2027-09-15,Wed,10 Equity deriv,Weekly and 0DTE options,W33,2027-04-25
-2027-09-15,Wed,11 FX,Barrier and digital FX options,W33,2027-04-25
+2027-09-16,Thu,11 FX,Barrier and digital FX options,W33,2027-04-25
 2027-09-16,Thu,11 FX,Target redemption forwards (TARFs) and Korean KIKO 2008,W33,2027-04-25
-2027-09-16,Thu,15 Structured,Bonus certificates,W33,2027-04-25
 2027-09-17,Fri,Decoder,Mystery term sheet #29,,
+2027-09-20,Mon,15 Structured,Bonus certificates,W33,2027-04-25
 2027-09-20,Mon,15 Structured,"Autocalls, express and Phoenix notes (retail side)",W33,2027-04-25
-2027-09-20,Mon,15 Structured,Twin-win certificates,W33,2027-04-25
+2027-09-21,Tue,15 Structured,Twin-win certificates,W33,2027-04-25
 2027-09-21,Tue,15 Structured,Shark fins,W33,2027-04-25
-2027-09-21,Tue,15 Structured,"Leverage certificates: knock-outs, Turbos and mini-futures",W33,2027-04-25
+2027-09-22,Wed,15 Structured,"Leverage certificates: knock-outs, Turbos and mini-futures",W33,2027-04-25
 2027-09-22,Wed,15 Structured,Worst-of baskets and the 2024 Korean ELS losses,W33,2027-04-25
-2027-09-22,Wed,10 Equity deriv,"Accumulators (""I kill you later"")",W33,2027-04-25
+2027-09-23,Thu,10 Equity deriv,"Accumulators (""I kill you later"")",W33,2027-04-25
 2027-09-23,Thu,08 Rates,Range accruals,W33,2027-04-25
-2027-09-23,Thu,08 Rates,Callable and snowball rate structures,W33,2027-04-25
 2027-09-24,Fri,Decoder,Mystery term sheet #30,,
-2027-09-27,Mon,11 FX,Risk reversals and butterflies,W34,2027-04-29
-2027-09-27,Mon,10 Equity deriv,Autocallables: the bank's side of the risk,W34,2027-04-29
-2027-09-28,Tue,15 Structured,Constant-leverage certificates,W34,2027-04-29
-2027-09-28,Tue,07 Funds,Leveraged and inverse ETFs: volatility decay,W34,2027-04-29
-2027-09-29,Wed,07 Funds,Covered-call and buffer (defined-outcome) ETFs,W34,2027-04-29
-2027-09-29,Wed,08 Rates,CMS spread options,W34,2027-04-29
-2027-09-30,Thu,10 Equity deriv,Variance and volatility swaps,W34,2027-04-29
-2027-09-30,Thu,10 Equity deriv,VIX futures and options,W34,2027-04-29
+2027-09-27,Mon,08 Rates,Callable and snowball rate structures,W33,2027-04-25
+2027-09-27,Mon,11 FX,Risk reversals and butterflies,W34,2027-04-30
+2027-09-28,Tue,10 Equity deriv,Autocallables: the bank's side of the risk,W34,2027-04-30
+2027-09-28,Tue,15 Structured,Constant-leverage certificates,W34,2027-04-30
+2027-09-29,Wed,07 Funds,Leveraged and inverse ETFs: volatility decay,W34,2027-04-30
+2027-09-29,Wed,07 Funds,Covered-call and buffer (defined-outcome) ETFs,W34,2027-04-30
+2027-09-30,Thu,08 Rates,CMS spread options,W34,2027-04-30
+2027-09-30,Thu,10 Equity deriv,Variance and volatility swaps,W34,2027-04-30
 2027-10-01,Fri,Decoder,Mystery term sheet #31,,
-2027-10-04,Mon,10 Equity deriv,[strategy] Correlation and dispersion trades,W34,2027-04-29
-2027-10-04,Mon,09 Credit,CDS index options,W34,2027-04-29
-2027-10-05,Tue,15 Structured,CPPI products,W35,2027-05-03
-2027-10-05,Tue,15 Structured,Fund-linked notes,W35,2027-05-03
+2027-10-04,Mon,10 Equity deriv,VIX futures and options,W34,2027-04-30
+2027-10-04,Mon,10 Equity deriv,[strategy] Correlation and dispersion trades,W34,2027-04-30
+2027-10-05,Tue,09 Credit,CDS index options,W34,2027-04-30
+2027-10-05,Tue,15 Structured,CPPI products,W35,2027-05-04
+2027-10-06,Wed,15 Structured,Fund-linked notes,W35,2027-05-04
 2027-10-06,Wed,16 Digital,Bitcoin,W36,2027-05-07
-2027-10-06,Wed,16 Digital,Ether and staking,W36,2027-05-07
+2027-10-07,Thu,16 Digital,Ether and staking,W36,2027-05-07
 2027-10-07,Thu,16 Digital,"Stablecoins: fiat, crypto-backed, algorithmic (Terra)",W36,2027-05-07
-2027-10-07,Thu,16 Digital,Spot crypto ETFs and ETPs,W36,2027-05-07
 2027-10-08,Fri,Decoder,Mystery term sheet #32,,
+2027-10-11,Mon,16 Digital,Spot crypto ETFs and ETPs,W36,2027-05-07
 2027-10-11,Mon,16 Digital,Crypto futures and perpetual swaps,W36,2027-05-07
-2027-10-11,Mon,16 Digital,Crypto options,W36,2027-05-07
+2027-10-12,Tue,16 Digital,Crypto options,W36,2027-05-07
 2027-10-12,Tue,16 Digital,Tokenised money market funds and bonds,W36,2027-05-07
-2027-10-12,Tue,16 Digital,DeFi lending,W36,2027-05-07
+2027-10-13,Wed,16 Digital,DeFi lending,W36,2027-05-07
 2027-10-13,Wed,16 Digital,Liquidity pools,W36,2027-05-07
-2027-10-13,Wed,16 Digital,NFTs,W36,2027-05-07
+2027-10-14,Thu,16 Digital,NFTs,W36,2027-05-07
 2027-10-14,Thu,16 Digital,[plumbing] CBDCs (context),W36,2027-05-07
-2027-10-14,Thu,16 Digital,Tokenised real-world assets and tokenised shares,W36,2027-05-07
 2027-10-15,Fri,Decoder,Mystery term sheet #33,,
+2027-10-18,Mon,16 Digital,Tokenised real-world assets and tokenised shares,W36,2027-05-07
 2027-10-18,Mon,07 Funds,"Private equity funds: buyout, growth, VC",W38,2027-05-13
-2027-10-18,Mon,07 Funds,Secondaries and co-investments,W38,2027-05-13
+2027-10-19,Tue,07 Funds,Secondaries and co-investments,W38,2027-05-13
 2027-10-19,Tue,07 Funds,Infrastructure funds,W38,2027-05-13
-2027-10-19,Tue,07 Funds,"Real estate funds: core, value-add, open-ended",W38,2027-05-13
+2027-10-20,Wed,07 Funds,"Real estate funds: core, value-add, open-ended",W38,2027-05-13
 2027-10-20,Wed,07 Funds,"Semi-liquid funds: ELTIF 2.0, interval, evergreen",W38,2027-05-13
-2027-10-20,Wed,04 Loans,Direct lending and unitranche,W38,2027-05-13
+2027-10-21,Thu,04 Loans,Direct lending and unitranche,W38,2027-05-13
 2027-10-21,Thu,04 Loans,Mezzanine,W38,2027-05-13
-2027-10-21,Thu,04 Loans,Venture debt,W38,2027-05-13
 2027-10-22,Fri,Decoder,Mystery term sheet #34,,
+2027-10-25,Mon,04 Loans,Venture debt,W38,2027-05-13
 2027-10-25,Mon,04 Loans,Asset-based lending,W38,2027-05-13
-2027-10-25,Mon,04 Loans,NAV loans,W38,2027-05-13
-2027-10-26,Tue,09 Credit,CDS index tranches,W47,2027-06-22
-2027-10-26,Tue,09 Credit,First-to-default baskets,W47,2027-06-22
-2027-10-27,Wed,09 Credit,Contingent CDS,W47,2027-06-22
+2027-10-26,Tue,04 Loans,NAV loans,W38,2027-05-13
+2027-10-26,Tue,09 Credit,CDS index tranches,W47,2027-06-23
+2027-10-27,Wed,09 Credit,First-to-default baskets,W47,2027-06-23
+2027-10-27,Wed,09 Credit,Contingent CDS,W47,2027-06-23

@@ -73,6 +73,9 @@ while d.year<2028:
 START_SWITCH = dt.date(2026,12,3)  # Ehsan 2 Dec 2026: v5 from Thu 3 Dec (was Mon 7 Dec)
 # Switch day Thu 3 Dec: C stays a main-course lesson (W5 #2 Diversification math, promised for Thursday in ep 020)
 TRANSITION_C_MAIN = {dt.date(2026,12,3)}
+# Practical deep dives in the Sunday C slot (Ehsan, 2 Dec 2026; briefs in DEEP_DIVES.md)
+DEEP_DIVE_C = {dt.date(2026,12,6):"DD-1 Monte Carlo at work: how asset managers use it",
+               dt.date(2026,12,13):"DD-2 Bootstrap at work: how asset managers use it"}
 # v4 until switch: Nov 30 .. Dec 2 -> 3 main lessons a day
 mi=0
 d=dt.date(2026,11,30)
@@ -118,6 +121,8 @@ while (mi<len(main) or any(ptr[k]<len(series[k]) for k in series)) and d<dt.date
                 opn=[k for k in fallback if is_open(k)]
                 if opn: take_series(max(opn,key=lambda k:len(series[k])-ptr[k]),d)
     # C slot
+    if d in DEEP_DIVE_C:
+        rows.append((d,'C','DD',DEEP_DIVE_C[d],2)); d+=dt.timedelta(days=1); continue
     if d in TRANSITION_C_MAIN:
         take_main(d,"C"); d+=dt.timedelta(days=1); continue
     if wd==6 and d.day<=7 and 'W25' in done_blocks and (mi<len(main)):
