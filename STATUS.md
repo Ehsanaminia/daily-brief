@@ -1,4 +1,4 @@
-# Daily Brief: status (2 Dec 2026)
+# Daily Brief: status (3 Dec 2026)
 
 | Ep | Date | Topic | Length | State |
 |---|---|---|---|---|
@@ -26,13 +26,18 @@
 | 022 | Wed 2 Dec (B) | Why most backtests lie: overfitting, survivorship, look-ahead (real moving-average test on the S&P 500) | ~10.5 min | Published by the writer. Critic: 6 FIX round 1, PASS round 2 |
 | 023 | Wed 2 Dec (C) | Percent vs percentage points vs basis points; reading charts honestly | ~10 min | Published by the writer. Critic: 2 FIX round 1, PASS round 2 |
 | 024 | Wed 2 Dec (D) | Review: what went in, how was it chosen, how is it shown (+ confidence interval vs simulation range, credit risk in basis points) | ~10 min | Published by the writer. Critic: 4 FIX round 1, PASS round 2 |
+| 025 | Thu 3 Dec (A) | Statistics on one page: eight questions for any number (+ fixing gap: t-distribution for ep 015's three-year range; markets: Tue 1 Dec closes, Wed 2 Dec European closes; the 1 Dec midday Brent "crash" never closed) | ~11.5 min | Published by the writer. Critic: 4 FIX + 4 FAIL round 1, 1 FIX round 2 (applied, critic's exact text; critic: passes with it) |
+| 026 | Thu 3 Dec (B) | The risk premium: why risky assets must promise more (credit spread re-taught FULL) | ~10 min | Published by the writer. Critic: 6 FIX + 5 FAIL round 1, PASS round 2 |
+| 027 | Thu 3 Dec (C) | Diversification math: the free lunch and its floor (switch-day exception: MM W5 #2 in slot C) | ~9.5 min | Published by the writer. Critic: 6 FIX round 1, PASS round 2 |
+| 028 | Thu 3 Dec (D) | Review: short records, the risk premium and diversification (+ ep 004 funds and ETFs from one week ago) | ~8.5 min | Published by the writer. Critic: 4 FIX round 1, PASS round 2 |
+| 029 | Thu 3 Dec (E) | Spaced review (eps 001 to 003) + Atlas card D1: how to decode any product | ~10 min | Published by the writer (first slot E; atlas_card D1). Critic: 4 FIX + 5 FAIL round 1, PASS round 2 |
 
 ## Curriculum v5 from Thu 3 Dec 2026 (Ehsan approved 29 Nov; start moved from Mon 7 Dec on 2 Dec)
 Six series in one feed (CURRICULUM.md, rules in WRITER.md section 2): 5 episodes Mon to Fri (new slot E = spaced review + Atlas card), 4 on Sat and Sun. Runs for dates up to Wed 2 Dec stayed on CURRICULUM_v4.md. Planned dates: SCHEDULE.csv (estimate; switch day Thu 3 Dec keeps C as W5 #2; first series lesson OD-01 on Fri 4 Dec, then FI-01 Sat 5, DC-01 Sun 6, DC-02 deal of the week Mon 7 Dec).
 
-Atlas progress (from Thu 3 Dec, slot E; `atlas/ATLAS_PLAN.md`): last card: none. Next card: D1 How to decode any product (Thu 3 Dec), then D2 (Fri 4 Dec); no card 7 to 16 Dec until W7 is taught. Next Mystery term sheet: #1 (first Friday after W21 is fully taught, about 26 Feb 2027).
+Atlas progress (from Thu 3 Dec, slot E; `atlas/ATLAS_PLAN.md`): last card: D1 How to decode any product (ep 029, Thu 3 Dec). Next card: D2 The Lego kit (Fri 4 Dec); no card 7 to 16 Dec until W7 is taught. Next Mystery term sheet: #1 (first Friday after W21 is fully taught, about 26 Feb 2027).
 
-### Series progress (writer updates every run from 3 Dec)
+### Series progress (writer updates every run from 3 Dec; checked 3 Dec: no series lesson yet, main course MM at W5 #2 done in ep 027, next MM W5 #3 Efficient frontier)
 | Series | Last taught | Next | Gate for next | Open? |
 |---|---|---|---|---|
 | DC Deals and Corporate Finance | none | DC-01 | open now | yes |
@@ -48,12 +53,14 @@ Atlas progress (from Thu 3 Dec, slot E; `atlas/ATLAS_PLAN.md`): last card: none.
 - Own project (own repo) for the podcast, and one thread (session) per episode.
 
 ## Next episodes
-- Next run (Thu 3 Dec, FIRST v5 day, 5 episodes): A = 025 W3 #8 Statistics review on one page (plus the markets; ep 024 teaser promises "the whole statistics block on one page ... plus the markets", and "later that day ... the risk premium"), B = 026 W5 #1 Risk premium (re-teach risk premium FULL; still LIGHT), C = 027 W5 #2 Diversification math (switch-day exception: ep 20 promised diversification maths on Thursday), D = 028 v5 review (today's lessons + one week ago, Thu 26 Nov ep 004), E = 029 spaced review (early-E rule: oldest lessons from ep 001) + Atlas card D1. The ep 015 t-distribution correction (Gap queue) goes in A or D. Then Fri 4 Dec (v5 Friday): A week review + vocabulary sprint, B Myth vs Math report + growth ideas, C OD-01 (On the Desk), D mock interview, E spaced review + Atlas D2. Sat 5: A W5 #3 Efficient frontier, B W5 #4, C FI-01, D week review. Sun 6: A W5 #5, B W5 #6, C = DD-1 Monte Carlo at work (deep dive, Ehsan 2 Dec; brief in DEEP_DIVES.md), D week review. Mon 7: C = DC-01 (first deal of the week). Sun 13 Dec: C = DD-2 Bootstrap at work (DEEP_DIVES.md).
+- Next run (Fri 4 Dec, v5 Friday, 5 episodes): A = 030 week review + vocabulary sprint (markets of the week; Mon 30 Nov to Thu 3 Dec lessons, eps 017 to 029), B = 031 weekly Myth vs Math report + growth ideas (mythvsmath main: tracker/, ideas/), C = 032 OD-01 (On the Desk, first series lesson), D = 033 mock interview (5 questions), E = 034 spaced review (early-E rule: continue with the oldest lessons not yet reviewed in E: ep 004 key concept not used in E yet (passive investing; ETF reviewed in D 028, so pick passive vs active), then eps 006, 007, 008...) + Atlas card D2 The Lego kit. Ep 029's teaser promises: "the week in review, with the markets and a vocabulary sprint". Sat 5: A W5 #3 Efficient frontier, B W5 #4 CAPM and beta, C FI-01, D week review. Sun 6: A W5 #5, B W5 #6, C = DD-1 Monte Carlo at work (deep dive, Ehsan 2 Dec; brief in DEEP_DIVES.md), D week review. Mon 7: C = DC-01 (first deal of the week). Sun 13 Dec: C = DD-2 Bootstrap at work (DEEP_DIVES.md).
 
 ## Open items
+- **3 Dec run:** started late (the 00:17 run was cut off by an error; restarted about 04:00 Berlin), so audio may be ready later than usual. Data: News Lab commit 4d75ca6 (2 Dec 17:43 UTC) replaced the 1 Dec midday snapshot with full closes (Brent 89.44 → 94.79) and added 2 Dec rows saved before the US close; ep 025 used Tue 1 Dec closes plus Wed 2 Dec European closes only.
+- **Early-E rule conflict (for Ehsan):** "never review a lesson from the last 14 days in E" cannot be met before Sat 5 Dec (ep 001 is from 21 Nov). Ep 029 followed the 2 Dec switch decision and reviewed eps 001 to 003 (8 to 12 days old). Same will apply Fri 4 Dec (ep 004 is 8 days old). Say if E should instead skip review until lessons are 14 days old.
+- **Audio check (3 Dec):** eps 021 to 024 all have an audio_url and no backup-voice field.
 - **News Lab data (2 Dec check):** updated again on 1 Dec (commit 42b2f05, Mon 30 Nov closes complete). But that run was committed at 11:05 UTC, so the rows dated 1 Dec are a midday snapshot, not closes (e.g. Brent 89.44, −6.5%; no US rows). Ep 021 used Mon 30 Nov and flagged the snapshot. Writers: check commit time before treating the newest date as a close. Earlier gap: no commits 29 and 30 Nov.
 - **Audio check (2 Dec):** eps 017 to 020 all have an audio_url and no backup-voice field.
-- **Gap queue (2 Dec):** one correction for Thu 3 Dec slot A or D: ep 015's three-year fund confidence range used the normal multiplier (about 2) with only 3 observations (CRITIC.md check 9); say in one or two sentences that with so few years the t-distribution gives a much wider range, so three years prove even less. Delete this item once done.
 - **Backup voice used (30 Nov check):** eps 009, 010 and 011 (29 Nov) have "voice": "backup" in meta.json, so Andrew's voice was refused for them and the last-resort voice was used; ep 012 is Andrew. Eps 001 to 012 all have an audio_url.
 - **Gap queue (audits of eps 1 to 8 on 28 Nov and eps 9 to 12 on 29 Nov; files AUDIT_questions_*.md and TAUGHT.md).** Teach each in a "Fixing gaps" segment, FULL standard (definition, mechanism, round-number example; no formulas), then upgrade its TAUGHT.md row and delete it here. Spread it so no episode gets more than about 3 minutes of fixes:
 - Publish workflow: 28 Nov run built 006 to 008 (audio_url set in meta.json); earlier Pages glitch resolved.

@@ -1,0 +1,71 @@
+Welcome back to your Daily Brief. This is episode twenty-six, on Thursday, the third of December. It is the second of today's five episodes. The markets were in episode twenty-five, this morning's first episode. Here is the short version: on Tuesday, American and European shares rose, and the ten-year Treasury yield went back above five percent. Today we start a new block: risk and return. First lesson: the risk premium. Then an interview question and a quiz. Let's go.
+
+[pause 1.2]
+
+Part one. Today's lesson. The risk premium.
+
+Start with a simple choice. You can lend one hundred euros to a strong government for a year and, in this example, get four euros back on top, almost for sure. Or you can put the same hundred euros into a young company's shares. Maybe you make twenty. Maybe you lose thirty. If the young company's shares were also expected to make only four euros, nobody would choose them. Why take the danger for the same reward? So the risky choice has to promise more on average. That extra is the risk premium.
+
+Here is the plain definition. A risk premium is the extra return investors expect, on average, for holding a risky asset instead of a safe one. The safe one is the yardstick from episode six: the risk-free rate, usually a short-term government rate. In the example, suppose the shares are expected to make about nine percent a year on average, while the safe rate is four. That gap, about five percentage points, is the risk premium.
+
+Notice one word: expected. The premium is what investors expect on average, before the fact. It is not a promise. In any one year, shares can do far worse than safe bonds. In two thousand and eight, the S and P 500 lost more than a third. In two thousand and twenty-two, it lost about a fifth. A risk premium is a reward for carrying risk exactly because the bad years are real. If it were guaranteed, it would not be a reward for risk at all.
+
+Now the mechanism, the most important part. Who pays the premium? Nobody hands it over. It comes from the price. Remember episode seven: the price of any asset is the present value of the cash it is expected to pay. And remember the discount rate, the return you need from an investment to make it worth holding. The discount rate is built in layers: a reward for waiting, a reward for expected inflation, and on top, a reward for risk. That top layer is the risk premium.
+
+So follow the chain. Suppose investors become more fearful, and they now demand a bigger risk premium from shares. The discount rate goes up. A higher discount rate means that the same future profits are worth less today. So share prices fall now. And because buyers now pay less for the same future profits, the return they can expect from here on is higher. Price down today, expected return up tomorrow. That is the see-saw again, the same one you know from bonds, where a higher rate means a lower price.
+
+And it works the other way too. When investors feel calm and demand only a small premium, prices rise, and the return you can expect from today's higher prices is lower. That is why professionals say that a market whose prices have risen much faster than its profits may offer less, not more, for the years ahead. Not because they can time it, but because the price you pay shapes the return you get.
+
+Now link this to today's markets. The risk premium sits on top of the safe rate. For long-lived assets like shares, many professionals use the ten-year government yield as that safe rate, instead of a short-term rate. In episode twenty, you learned that when rates rise, share prices are hit, partly because the discount rate goes up. The ten-year Treasury yield was about four point one percent a year ago, and about five point zero five percent on Tuesday. So the base layer under every risky asset is higher. To stay just as attractive, shares must offer more expected return on top of a higher floor. If the premium investors demand stays the same, and nothing else changes, higher safe rates push share prices down. We do not know why yields rose this year, and the price data does not tell us. The mechanism is what matters here.
+
+The risk premium has a version in every market. In shares it is called the equity risk premium. In bonds, the clearest version is the credit spread. You met credit risk in episode three: a weaker borrower may not pay back in full, so it must pay a higher rate than a strong government. The credit spread is the extra yield a company bond pays over a government bond of the same length. Not all of that extra is a reward. Part of it only pays for the defaults that investors expect on average. The rest is the true risk premium, the reward for carrying the uncertainty, plus a little because company bonds are harder to sell. Say a government pays four percent a year on a five-year bond. A company with a five-year bond might have to pay five and a half percent. The gap between them is the credit spread: one and a half percentage points, which professionals call one hundred and fifty basis points.
+
+And the spread follows the same see-saw. When investors fear defaults, they demand a wider spread. The company's yield goes up, so the price of its existing bonds goes down. Here is a real example. In early two thousand and seven, the safest group of American company bonds, called investment grade, paid only about one percentage point more than Treasuries. By the end of two thousand and eight, in the financial crisis, that gap was around six percentage points. Most of those companies did not default. But the price of carrying their risk jumped, and their bond prices fell hard. When fear faded in two thousand and nine, spreads narrowed and those bonds rose again.
+
+How big is the equity risk premium? This is one of the most argued questions in finance, and professionals use three ways to estimate it.
+
+The first is history. Look at what shares returned over the safe rate over a very long time. In nineteen eighty-five, the economists Rajnish Mehra and Edward Prescott published a famous study. It used American data from eighteen eighty-nine to nineteen seventy-eight. Shares returned about seven percent a year after inflation. Short-term safe assets returned less than one percent. So the premium was about six percentage points a year. They called it the equity premium puzzle, because standard economic models said it was far too large to be explained by how much people dislike risk. But remember episode fifteen. Even a century of data leaves a wide range around the true average, because share returns are so volatile.
+
+The second way is to start from today's prices. If you know what shares pay out today, and you assume how fast those payouts will grow, you can work out the return that today's price implies. Take away the safe rate, and you have a forward-looking premium. Here is the mechanism. When prices are high compared with what companies earn and pay out, the implied premium is low. When prices are low, it is high. In two thousand and two, Eugene Fama and Kenneth French used this kind of method. They found that the high returns of the second half of the twentieth century were mostly a one-off windfall. Investors came to demand a smaller premium, so prices rose much faster than dividends and profits. Investors should not expect that to repeat.
+
+The third way is simply to ask. Surveys of finance professors, company finance chiefs and fund managers ask what premium they expect. The answers are useful, but they move with the mood of the market.
+
+These three methods often disagree by a few percentage points. That sounds small. It is not. Two percentage points a year, kept up for decades, adds up to a very large difference for a pension fund deciding how much to hold in shares.
+
+Here is what a professional checks. Which safe rate is the premium measured against: short-term bills or long-term bonds? The premium over bills is usually larger, because long bonds already pay a little extra for their own risk. Is the number historical or forward-looking? And is it an average, with a range, or presented as a fact?
+
+The fair counter-view. Some researchers say the long American history overstates the premium, because America turned out to be the great success story of the twentieth century. Elroy Dimson, Paul Marsh and Mike Staunton collected returns for many countries back to nineteen hundred, including markets that were wiped out, like Russia after nineteen seventeen. Across the world, the premium was still positive, but smaller than in America. Their message: the premium is real, but do not plan on the best country's history.
+
+[pause 1.2]
+
+Part two. Interview corner. An interviewer asks: "What is the equity risk premium, and how would you estimate it?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. The equity risk premium is the extra return investors expect from shares over a safe asset, as a reward for carrying risk. It is expected, not guaranteed, and it comes through the price: when investors demand more, prices fall today and expected returns rise. I would use three estimates. History, which is long but has a wide range and may flatter the American record. Today's prices, meaning the return implied by current payouts and expected growth, minus the safe rate. And surveys. I would say which safe rate I measure against, and give a range rather than one number.
+
+[pause 1.2]
+
+Part three. The quiz. Four questions. Pause and answer out loud.
+
+Question one. In one sentence, what is a risk premium?
+
+[pause 6]
+
+The extra return investors expect, on average, for holding a risky asset instead of a safe one. Question two. Investors suddenly demand a bigger equity risk premium. What happens to share prices today, and to the return you can expect from here?
+
+[pause 6]
+
+Prices fall today, because the same future profits are discounted at a higher rate. And the expected return from the new, lower price goes up. Question three. A company bond's credit spread widens from one percentage point to three. What happens to the price of the bond you already own?
+
+[pause 6]
+
+It falls. If government rates stay the same, a wider spread means a higher yield on your bond, and on the see-saw, a higher yield means a lower price. Question four, an older idea. The safe rate is the yardstick from episode six: the return you can get almost without risk. If that safe rate rises, and investors still want the same premium on top, what must happen to the expected return of shares?
+
+[pause 6]
+
+It must rise by about the same amount. And with the same future profits, that usually means a lower share price today. Well done.
+
+[pause 1.2]
+
+Next, in episode twenty-seven: diversification math. Why does a mix of risky assets swing less than the average of its parts, and which risk can you never diversify away? See you there. Educational, not financial advice.

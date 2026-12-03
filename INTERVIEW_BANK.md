@@ -75,3 +75,23 @@ Model answer: 100 bp = one full percentage point, a big move. Existing bonds fal
 ## Ep 24 (Review)
 **Q: A provider shows a long backtest and a simulation giving a 90% chance of beating cash over ten years. How do you judge it?**
 Model answer: What went in, how was it chosen, how is it shown. Backtest: versions tried, out of sample, failures included, point-in-time data, costs. Simulation: where does its average come from (often the same backtest, so flattery is copied); ask for the range and a lower-return run. Presentation: percent vs bp, fair axis, log scale for long periods. Treat 90% as a scenario, not a promise.
+
+## Ep 25 (Statistics on one page)
+**Q: "This fund returned 12% a year over three years and beat its benchmark, so the manager is skilled." How do you respond?**
+Model answer: Three years is a tiny sample; the confidence range is very wide, wider still with the t-distribution. Test against no skill (signal vs noise). Check benchmark and beta: more market risk beats the market in a rising year. Ask how many funds the firm runs (best of many looks good by luck). Want a longer record or the same result on new data.
+
+## Ep 26 (Risk premium)
+**Q: What is the equity risk premium, and how would you estimate it?**
+Model answer: Extra return expected from shares over a safe asset, as a reward for risk; expected, not guaranteed; works through the price (more demanded, lower prices, higher expected returns). Three estimates: history (long, wide range, may flatter the US), today's prices (return implied by payouts and growth, minus the safe rate), surveys. Say which safe rate; give a range.
+
+## Ep 27 (Diversification math)
+**Q: Why does diversification fail in a crisis?** (fund-manager plan, lesson 66)
+Model answer: Diversification works because swings partly cancel, depending on correlation. In a crisis correlations rise (everyone sells to raise cash; one shock like rising rates or a recession hits all), so the cushion shrinks when needed. Diversification removes only specific risk; market risk remains. Check the portfolio with crisis-level correlations and hold assets with a reason to behave differently.
+
+## Ep 28 (Review)
+**Q: A client wants share-like returns but hates risk, so plans to hold one excellent company. What do you say?**
+Model answer: One company = market risk plus specific risk. Specific risk can be removed almost for free (e.g., an index fund), so the market pays no premium for it: more risk, no extra expected return. Keep a favourite as a smaller part of a diversified portfolio; no mix removes market risk.
+
+## Ep 29 (Atlas D1: decoder)
+**Q: A client brings a product with a complicated name and a thick document. How do you explain what it really is?**
+Model answer: Ignore the name; ask five questions: who pays whom, how much, when, linked to what, who carries which risk. Ask what it costs, what happens if the maker cannot pay, and whether the client can exit early. Turn it into one plain sentence the client can check; only then discuss fit.

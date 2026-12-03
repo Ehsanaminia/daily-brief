@@ -1,0 +1,105 @@
+Welcome back to your Daily Brief. This is episode twenty-eight, on Thursday, the third of December. It is the fourth of today's five episodes. For the markets, go back to episode twenty-five. This is a review episode. No new lesson today. Instead, we take today's three lessons, and one lesson from a week ago, and we join them up. For each one: a short reminder, then a question about how it works, with a pause for you to answer out loud. At the end, an interview question that needs all of them. Let's go.
+
+[pause 1.2]
+
+Part one. Today's three lessons, one idea each.
+
+First, from episode twenty-five, the statistics page. The one idea to keep: a short record proves very little. When a fund has only a few years of returns, the range around its true average is very wide. And with so few observations, we must also guess the volatility itself, so the honest range is wider still. Statisticians use the t-distribution for this: a bell curve with fatter sides. With thirty or more observations, it is almost the same as the normal bell curve. With three, it is much wider. And remember the square root rule from episode fifteen: four times as much data halves the noise around an average.
+
+Here is your question. Two funds both show an average of ten percent a year with the same volatility. One has three years of data, the other thirty. Which estimate do you trust more, and why is the gap between them bigger than the square root rule alone would suggest?
+
+[pause 7]
+
+The thirty-year one. More observations shrink the noise around the average, by the square root rule. And on top of that, with only three years, the t-distribution makes the range much wider, because even the volatility is a shaky estimate. So the three-year fund is far less certain than it looks.
+
+Second, from episode twenty-six, the risk premium. A risk premium is the extra return investors expect, on average, for holding a risky asset instead of a safe one. It is expected, not promised. And it works through the price. The discount rate has a top layer for risk. When investors demand a bigger premium, they discount future profits more, so prices fall today, and the return you can expect from the lower price rises. In bonds, the clearest version is the credit spread, the extra yield a company bond pays over a government bond of the same length.
+
+Here is your question. Fear of company defaults rises, and government bond yields stay about the same. Trace what happens to a company bond you already own, step by step.
+
+[pause 7]
+
+Investors want more reward for the risk of default, so the credit spread widens. The bond's yield rises. And on the see-saw, a higher yield means a lower price, so your bond falls. If you hold it and the company pays back in full, you still get your money at the end. But today it is worth less.
+
+Third, from episode twenty-seven, diversification math. When you mix assets, the mix keeps the average return, but it usually swings less than the average of the parts, because the bad days of one are often not the bad days of the other. The lower the correlation, the more the swings cancel. But there is a floor. Specific risk, the risk of one company alone, can be diversified away. Market risk, which hits nearly all companies at once, cannot.
+
+Here is your question. You hold one share. You add nine more, from very different industries. What happens to your risk, and what part of it stays however many shares you add?
+
+[pause 7]
+
+Your risk falls a lot, because company-specific shocks start to cancel. In our round-number example from episode twenty-seven, ten shares already gave most of the benefit. Some researchers say you need thirty or more. What stays is market risk: a recession or a jump in rates hits them all. That is the floor.
+
+Now join the last two. Why is the risk premium a reward for market risk, and not for all risk?
+
+[pause 7]
+
+Because specific risk can be removed almost for free by diversifying. Nobody needs to be paid for a risk they can easily avoid. Market risk cannot be removed, so investors demand a premium for carrying it. And beta is the measure of how much market risk one asset carries.
+
+Now a quick sprint, to lock in the new words. I say the word, you say what it means, then I give my version.
+
+The t-distribution.
+
+[pause 5]
+
+A wider version of the bell curve, used when we have few observations, because the volatility itself is only a rough estimate.
+
+The risk premium.
+
+[pause 5]
+
+The extra return investors expect, on average, for holding a risky asset instead of a safe one.
+
+The credit spread.
+
+[pause 5]
+
+The extra yield a company bond pays over a government bond of the same length, for the risk of default. One and a half percentage points is one hundred and fifty basis points.
+
+Specific risk.
+
+[pause 5]
+
+Risk that belongs to one company alone, like a failed product or a fraud. Diversification removes most of it.
+
+Market risk.
+
+[pause 5]
+
+Risk that hits nearly all companies at once, like a recession or a jump in rates. Also called systematic risk. Diversification cannot remove it.
+
+And one last link, to this week's markets. In episode twenty-five you heard that the ten-year Treasury yield went back above five percent. The risk premium sits on top of that safe rate. So here is a mechanism question. If the safe rate rises and investors still want the same premium from shares, what does that do to the return shares must offer, and to their price today?
+
+[pause 7]
+
+Shares must offer a higher expected return, on top of a higher floor. With the same future profits, the only way to offer that is a lower price today. That is one channel through which rising rates press on share prices. It explains a mechanism, not why any single day moved.
+
+[pause 1.2]
+
+Part two. One week ago: funds and E T Fs.
+
+A week ago, on Thursday the twenty-sixth of November, episode four taught funds. A fund is a basket. Many investors put money into one pot, an asset manager buys many investments with it, and each investor owns a slice. A mutual fund is priced once a day, after the markets close. An E T F, an exchange traded fund, trades on the exchange all day, like a share. And a passive fund simply copies an index, like the S and P 500, in the same proportions.
+
+Episode four also said: a fund is not magic. If the market falls, the fund falls. Today you can explain why.
+
+Here is your question. An S and P 500 index fund holds five hundred companies. One typical company in it collapses. And on another day, the whole market drops five percent. What happens to the fund in each case, and why?
+
+[pause 7]
+
+When a typical company collapses, the fund barely moves. That company is a small slice, and its specific risk is diluted among the five hundred. When the whole market drops five percent, the fund drops about five percent too. That is market risk, the floor that diversification cannot remove. A fund is diversification you can buy in one product. It removes specific risk, not market risk.
+
+And one more link. Remember the S and P 500 and the Nasdaq 100 from episode twenty-seven: they share many of the same big companies, and their correlation is about nine tenths. Here is your last question in this part. Someone owns an S and P 500 E T F and a Nasdaq 100 E T F, and says they are well diversified because they own two funds. What do you tell them?
+
+[pause 7]
+
+Two funds are not the same as two different baskets. These two hold many of the same companies and move almost in step, so very little cancels. Diversification depends on correlation, not on the number of funds.
+
+[pause 1.2]
+
+Part three. Interview corner. Here is a question that uses today's ideas together. "A client says: I want the high returns of shares, but I hate risk, so I will just hold one excellent company that I know well. What do you say?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. I would explain that holding one company means carrying two kinds of risk. Market risk, which every share carries and which is the risk the market pays a premium for. And specific risk, the risk of that one company alone: a failed product, a fraud, a bad boss. Specific risk can be removed almost for free by holding many companies, for example through an index fund, so the market does not pay extra for carrying it. In other words, one company means more risk, with no extra expected return for it. If the client still wants a favourite company, I would suggest keeping it as a smaller part of a diversified portfolio, and I would be clear that no mix removes market risk.
+
+[pause 1.2]
+
+That is today's review. Next, in episode twenty-nine, for your way to work: a spaced review of the very first lessons of this course, and the first card of a new feature, the Instrument Atlas, starting with how to decode any financial product. See you there. Educational, not financial advice.

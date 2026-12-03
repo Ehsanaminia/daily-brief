@@ -1,0 +1,73 @@
+Welcome back to your Daily Brief. This is episode twenty-seven, on Thursday, the third of December. It is the third of today's five episodes. For the markets, go back to episode twenty-five. Thirty-second recap of the last lesson. A risk premium is the extra return investors expect, on average, for holding a risky asset instead of a safe one. It is not a promise, and it comes through the price: when investors demand more, prices fall today and expected returns rise. Today: diversification math. Why does a mix of risky assets swing less than the average of its parts, and which risk can you never diversify away? Then an interview question and a quiz. Let's go.
+
+[pause 1.2]
+
+Part one. Today's lesson. Diversification math.
+
+You know the saying: don't put all your eggs in one basket. Today you learn exactly how much a second basket helps, and when it does not help at all. You need two ideas you already know. Volatility, from episode eleven, is how much a return swings around its average, stated per year. And correlation, from episode fourteen, measures how two returns move together, on a scale from minus one to plus one. Plus one means they move in perfect step. Zero means no link. Minus one means one zigs when the other zags.
+
+Here is the key fact of diversification. When you mix two assets half and half, the average return of the mix is simply the average of the two. But the volatility of the mix is usually less than the average of their volatilities. You keep the return, and you lose some of the swing. It is the closest thing to a free lunch in finance. Harry Markowitz showed this in nineteen fifty-two, and he later won a Nobel prize for it.
+
+Why does it work? Because the bad days of one asset are often not the bad days of the other. On a day when one falls, the other may be flat or rising, so part of the fall is cushioned. The ups and downs partly cancel. How much they cancel depends on the correlation.
+
+Take a simple example. Two assets, each with a volatility of twenty percent. You put half your money in each. If their correlation is plus one, they move in perfect step, nothing cancels, and the mix still swings twenty percent. If their correlation is zero, the mix swings only about fourteen percent. And if the correlation were minus one, the swings would cancel completely, and the mix would not swing at all. Real assets almost never get to minus one. But you can see the mechanism: the lower the correlation, the bigger the cut in risk.
+
+Now real data. I used weekly returns for the year to Tuesday's close, because weekly data avoids the problem from episode eighteen, where Europe closes in the middle of the American day. Here is what happened with a half-and-half mix.
+
+The S and P 500 and the Nasdaq 100 have a correlation of about nine tenths. They share many of the same big companies. Mix them, and the risk barely falls: the mix swings almost exactly as much as the average of the two. That is not real diversification. It is two baskets with the same eggs.
+
+The S and P 500 and gold had a correlation of about one half this year. Mix them half and half, and the mix swings about eighteen and a half percent. That is about three points less than the average of the two.
+
+The S and P 500 and Brent oil had a slightly negative correlation this year. Oil was very wild, with a volatility above fifty percent. Yet half and half, the mix swings about eight points less than the average of the two.
+
+And the most striking one. Take six very different assets in equal parts: the S and P 500, the DAX, emerging market shares, gold, Brent oil and Bitcoin. On their own, their volatilities average about thirty-one percent. Several of them are wild. But the equal mix swung only about seventeen percent. That is about half the average swing, and close to the S and P 500 on its own. Six noisy assets, partly cancelling each other.
+
+Now the second big idea: the limit. Imagine you keep adding shares to a portfolio. Each share has two kinds of risk. The first is risk that belongs to the company alone: a factory fire, a failed product, a fraud, a boss who leaves. This is called specific risk, or unsystematic risk. In a big portfolio, one company's bad news is balanced by another company's good news, so specific risk shrinks as you add shares, and almost disappears.
+
+The second kind is risk that hits nearly all companies at once: a recession, a jump in interest rates, a financial panic. This is called market risk, or systematic risk. Adding more shares cannot remove it, because all the shares share it. It is the floor under diversification.
+
+Here is a round-number picture. Suppose each share swings about thirty percent a year, and any two shares have a correlation of about three tenths. One share: a swing of thirty. Ten shares in equal parts: about eighteen. Thirty shares: about seventeen. A thousand shares: still about sixteen. Most of the benefit comes from the first ten or twenty shares. After that, you are pressing against the floor. That floor is the market risk.
+
+Researchers have argued about how many shares you need. In nineteen eighty-seven, Meir Statman asked a sharper question: when does one more share stop being worth its extra cost? His answer was at least thirty to forty shares. In two thousand and one, John Campbell and his co-authors found that single American shares had become more volatile on their own over the decades, so you needed more shares than before for the same effect.
+
+Now the link to the risk premium from episode twenty-six. Why should the market pay you for risk at all? Because some risk cannot be avoided. Specific risk can be diversified away almost for free, so investors who hold it are not paid extra for it. But market risk stays, however many shares you own, so investors demand a premium for carrying it. That is why the risk premium is a reward for market risk, not for every kind of risk. Picture an index fund with five hundred companies. One company's fraud barely touches it, so nobody needs to be paid for that risk. But in a recession, almost all five hundred fall together. That is the risk investors want to be paid for. And you already have a measure of how much market risk one asset carries: beta, from episode fourteen. Beta only sees the part of risk that moves with the market. That is exactly the part that diversification cannot remove.
+
+This also explains how the assets connect. When shares fall together in a recession, government bonds have often risen, because investors move money into safety and rates fall. Bonds usually swing much less than shares, and that low or negative correlation adds a cushion on top. That is why the classic mix of shares and bonds swings far less than shares alone. But the cushion only works while the correlation stays low.
+
+Here is what a professional checks. First, the correlation, not the number of assets. Ten technology funds are not diversified. Second, which period and which data frequency the correlation comes from. Third, what happens in a crisis.
+
+Because that is the fair counter-view. Correlations change, and they tend to rise in big falls. You heard this in episode fourteen: in a panic, investors sell almost everything at once, so assets that looked unlinked start falling together. In two thousand and twenty-two, both American shares and American government bonds lost money in the same year, because rising interest rates hurt both. The cushion disappeared exactly when people wanted it. And Warren Buffett has argued the other side for decades: he calls wide diversification protection against ignorance, and says that an investor who knows a few businesses really well does not need it. The honest answer for most investors is that diversification reduces risk in normal times and cuts it less in a crisis, but it rarely makes things worse.
+
+[pause 1.2]
+
+Part two. Interview corner. "Why does diversification fail in a crisis?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. Diversification works because assets do not all fall at the same time, so their swings partly cancel. How much they cancel depends on correlation. In a crisis, correlations tend to rise: investors sell everything to raise cash, and one big shock, like rising rates or a recession, hits all assets at once. So the cushion shrinks exactly when it is needed. Also, diversification only removes specific risk; the market risk that remains is the part that hurts in a crisis. I would check how a portfolio does if correlations jump to crisis levels, not only with normal ones, and hold assets that have a reason to behave differently, not just a low correlation in calm years.
+
+[pause 1.2]
+
+Part three. The quiz. Four questions. Pause and answer out loud.
+
+Question one. Two assets each swing twenty percent a year. You hold half of each. Roughly how much does the mix swing if their correlation is plus one, and if it is zero?
+
+[pause 6]
+
+With plus one, still twenty percent: nothing cancels. With zero, about fourteen percent. Question two. Which kind of risk cannot be removed by adding more shares, and why?
+
+[pause 6]
+
+Market risk, or systematic risk, like a recession or a jump in interest rates. It hits nearly all shares at once, so more shares cannot cancel it. Question three. Why did mixing the S and P 500 with the Nasdaq 100 barely reduce risk?
+
+[pause 6]
+
+Their correlation is about nine tenths, because they share many of the same companies. Nothing much cancels. Question four, an older idea. What tends to happen to correlations between markets in a big sell-off, and what does that do to diversification?
+
+[pause 6]
+
+They tend to rise, because investors sell almost everything at once. So diversification cushions less, just when it is needed. Well done.
+
+[pause 1.2]
+
+Next, in episode twenty-eight, we review today's three lessons together, and one from a week ago: funds and E T Fs, which turn out to be diversification in a single product. See you there. Educational, not financial advice.

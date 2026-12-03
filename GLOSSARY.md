@@ -120,3 +120,14 @@
 | 23 | Percentage point | The plain gap between two percentages (4% to 5% = one point) |
 | 23 | Basis point (bp, "bip") | One hundredth of a percentage point; 100 bp = 1 point |
 | 23 | Log scale | A chart scale where equal percent moves have equal heights |
+| 25 | t-distribution | A wider bell curve used when there are few observations, because the volatility itself is only an estimate |
+| 26 | Risk premium | The extra return investors expect, on average, for holding a risky asset instead of a safe one |
+| 26 | Equity risk premium | The risk premium of shares over a safe asset (say which safe rate: bills or bonds) |
+| 26 | Credit spread | The extra yield a company bond pays over a government bond of the same length (4% vs 5.5% = 150 bp) |
+| 26 | Equity premium puzzle | Mehra and Prescott (1985): the historical premium looked too large for standard models |
+| 27 | Diversification | Mixing assets so their swings partly cancel; the mix swings less than the average of its parts unless correlation is +1 |
+| 27 | Specific (unsystematic) risk | Risk of one company alone (fire, fraud, failed product); diversification removes most of it |
+| 27 | Market (systematic) risk | Risk that hits nearly all companies at once (recession, rate jump); diversification cannot remove it |
+| 29 | Decoder (five questions) | Who pays whom, how much, when, linked to what, who carries which risk |
+| 29 | Key Information Document (KID) | EU three-page summary for many packaged retail products since 2018, with a risk score from 1 to 7 |
+| 29 | Counterparty risk | The risk that the other side of a private contract does not pay |

@@ -1,0 +1,77 @@
+Welcome back to your Daily Brief. This is episode twenty-nine, on Thursday, the third of December. It is the last of today's five episodes, made for your way to work. For the markets, go back to episode twenty-five. This episode is new. It has two parts. First, a spaced review: we go back to the very first lessons of this course, because coming back to an idea after a gap is one of the best ways to keep it. No new teaching there, just a short reminder and a quick question each. Second, the first card of the Instrument Atlas, a new feature that will, card by card, take apart every kind of investment there is. Today's card is the tool for all the others: how to decode any financial product. Let's go.
+
+[pause 1.2]
+
+Part one. Spaced review. Six ideas from episodes one to three.
+
+One. From episode one. An asset is anything you own that has value, or that can make you money: a house, a share, a bond, cash in the bank. An asset manager looks after other people's assets, and does three jobs. One job is about where the money goes, one about what to buy, and one about what could go wrong. Quick question: what are the three jobs, in the professional's words?
+
+[pause 5]
+
+Decide where the money goes, which is asset allocation. Choose the specific investments. And watch the risk.
+
+Two. Also from episode one. How does an asset manager get paid? Usually through a fee: a small percentage of the money they manage, taken every year. Here is a mechanism question. Markets rise strongly for a year, and the firm's clients add no new money. What happens to the firm's fee income, and why?
+
+[pause 7]
+
+It rises. The fee is a percentage of the money managed, and rising markets make that money bigger. In episode one's example, a firm managing ten billion dollars earned about fifty million a year. If the money grows, so does the fee. It also falls when markets fall.
+
+Three. From episode two. A share is a small piece of ownership in a company. As a shareholder, you can earn in two ways. One way comes when you sell, the other while you still hold the share. Quick question: what are the two ways?
+
+[pause 5]
+
+A price gain, when you sell for more than you paid. And a dividend, a share of the profit that the company pays out to its owners. Not every company pays one.
+
+Four. Also from episode two, a mechanism. A share price is what people collectively think the company's future profits are worth. So the price can move even on a day when nothing changes inside the company. Here is your question. A company reports good profits for this year, but warns that next year will be much weaker. Why might its share price fall on good news?
+
+[pause 7]
+
+Because the price is about the future, not the past. Investors lower what they think the future profits are worth, so the price falls, even though this year was good.
+
+Five. Also from episode two, a habit. A professional reads market news in four steps. Step one, what moved, and by how much. Step two, did everything move together, or only one area? Step three, what is the evidence for why: a published report, not a guess. Step four, what do I still not know? Here is your question. This week, our data showed Brent oil down about six and a half percent at midday on Tuesday. Which two of the four steps should stop anyone from explaining it?
+
+[pause 7]
+
+Step one, what moved and by how much, done carefully: it was a midday snapshot, not a close, and the real close was down less than one percent. And step three: without a published source, there is no "why" to tell.
+
+Six. From episode three. Every bond has three words. The face value, the amount paid back at the end. The coupon, the yearly interest payment. And the maturity, the date the loan ends and you get your money back. Quick question: a bond has a face value of one thousand dollars and pays fifty dollars a year. It lasts ten years. Which number is the coupon, and what happens at maturity?
+
+[pause 5]
+
+The fifty dollars a year is the coupon. At maturity, after ten years, you get the one thousand dollars face value back.
+
+Well done. Those six ideas are the base of everything that follows, including the card that comes next.
+
+[pause 1.2]
+
+Part two. The Instrument Atlas. Card number one: how to decode any product.
+
+This card builds on episode three, bonds, and episode four, funds. Here is the idea of the Atlas. There are hundreds of financial products, with names that sound very different: notes, certificates, swaps, trackers, units. But almost all of them are built from a small set of building blocks, like Lego. A loan. A share. A coupon. A promise linked to an index. Once you can see the blocks, a new product stops being scary. Over the next months, each card takes one product apart. And every card starts with the same tool: the decoder. Five questions.
+
+Question one. Who pays whom? Who is the buyer, who is the seller, and who actually owes the money? Question two. How much? A fixed amount, or an amount that depends on something? Question three. When? Every month, every year, once at the end, or only if something happens? Question four. Linked to what? Is the payment fixed, or does it follow a share, an index, an interest rate, or the price of oil? Question five. Who carries which risk? If something goes wrong, who loses, and how much?
+
+Why do we need this? Because names are chosen to sell. A product can be called a "bond" or a "protected note" or a "fund" and still be something quite different inside. Regulators know this. In the European Union, since the start of two thousand and eighteen, and still as of today, many packaged products sold to ordinary savers must come with a short Key Information Document, of no more than three pages. Its headings are almost our five questions in plain words: What is this product? What are the risks, and what could I get in return? What happens if the maker cannot pay out? What are the costs? How long should I hold it, and can I take money out early? It even gives every product a risk score from one, the lowest, to seven, the highest.
+
+Now let's use the decoder. First, on the bond you just reviewed: one thousand dollars face value and fifty dollars a year. It runs for ten years. Who pays whom? The borrower pays you, the lender. How much? Fifty dollars a year, then one thousand at the end. When? Once a year, and at maturity. Linked to what? Nothing. The payments are fixed. Who carries which risk? You do. If the borrower fails, you may not get paid in full: that is credit risk. And if interest rates rise and you sell early, you get a lower price: the see-saw.
+
+Now a share, from episode two. Who pays whom? The company may pay you. How much? Nothing is promised. When? Only if the board decides to pay a dividend. Linked to what? The company's profits, and what investors expect about them. Who carries which risk? You, the owner, and you are last in line if the company fails. See how the five questions turn two familiar words into two very different deals? The bond is a contract. The share is a claim on whatever is left.
+
+And a fund, from episode four. Who pays whom? Nobody promises you anything. You own a slice of a basket. Linked to what? Whatever the basket holds. Who carries the risk? You do, for everything inside. And you pay the manager a yearly fee, whether the basket rises or falls.
+
+Who uses the decoder? Everyone who buys a product they did not design: savers reading a bank's offer, advisers checking what they sell, and fund managers buying complex bonds from banks. It helps most when a product has a clever name or a long document. And where is it the wrong tool? The decoder tells you what a product is. It does not tell you whether its price is fair, or whether it will do well. Those questions come later, with the cards and lessons that teach pricing.
+
+What are the main risks it reveals? Question five usually turns into a short list. Credit risk: can the payer fail? Market risk: can the price fall before I get my money back? Liquidity risk: can I sell before the end, and at what price? And counterparty risk: the risk that the other side of a private contract does not pay. Always ask that last one in plain words: if the bank that made this goes bust, what do I get?
+
+Now the real example. The American ten-year Treasury note, the bond whose yield you hear in every markets segment. Let's decode it, using the United States Treasury's own description, as of today. Who pays whom? The United States government pays the holder. How much? A fixed interest rate, set when the note is first sold at auction, and the face value back at the end. When? Interest every six months, and the face value at maturity, ten years after it is issued. Linked to what? Nothing: the rate is fixed. There is a cousin, the inflation-protected Treasury, whose face value is linked to the consumer price index, the official measure of inflation, so question four would give a different answer. Who carries which risk? The holder carries very little credit risk, because it is the American government. But the holder carries the risk that rates rise, which lowers the price if they sell early, and the risk that inflation eats the fixed payments. Five questions, and a famous name becomes a simple deal you can explain in thirty seconds.
+
+[pause 1.2]
+
+Interview corner. "A client brings you a product with a complicated name and a thick document. How do you explain to them what it really is?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. I would ignore the name and ask five questions. Who pays whom? How much? When? Linked to what? And who carries which risk? Then I would ask what it costs, what happens if the bank or company that made it cannot pay, and whether the client can get out early. That turns the product into a plain sentence the client can check, for example: the bank pays you a fixed amount each year, but at the end you get back less if this index falls a lot, and if the bank fails you may lose your money. Only then would we talk about whether it fits the client.
+
+[pause 1.2]
+
+That is today's five episodes. Tomorrow is Friday, and the first episode is the week in review, with the markets and a vocabulary sprint of the week's words. See you tomorrow. Educational, not financial advice.

@@ -1,0 +1,77 @@
+Welcome back to your Daily Brief. This is episode twenty-five, on Thursday, the third of December. From today there are five episodes on weekdays. This is the first one. Thirty-second recap of yesterday. A simulation is only as good as its inputs: garbage in, garbage out. A backtest is a story about the past told by someone who already knows how it ended, so ask how many versions were tried and whether it works out of sample. And moves in percentages need care. When a rate rises from four percent to five percent, the gap is called a percentage point. One percentage point is one hundred basis points. Today: first the markets, then the whole statistics block on one page. Then an interview question and a quiz. Let's go.
+
+[pause 1.2]
+
+Part one. The markets.
+
+Yesterday I promised to check the real close for Tuesday. Here it is. Our data file now has full closes for Tuesday, the first of December, and those are the closes we use today.
+
+On Tuesday, the S and P 500 rose about eight tenths of a percent, to about seven thousand four hundred. The Nasdaq 100 rose about one and seven tenths of a percent. In Europe, the DAX and the Euro Stoxx 50 both rose about seven tenths of a percent. Gold fell about one percent, to about three thousand six hundred and thirty dollars an ounce. The euro fell about half a percent, to about one dollar and nine cents. And Bitcoin was almost unchanged, near sixty thousand dollars.
+
+Now the bond market. The ten-year Treasury yield rose to about five point zero five percent. That is back above five percent for the first time since the nineteenth of November. Our file says the yield rose about two point seven percent. Remember yesterday's lesson. That is a percent change of the yield itself. In basis points, the move was about thirteen. For a single day, that is a big move.
+
+And Brent oil. On Wednesday I told you about a midday reading near eighty-nine dollars, about six and a half percent down. I said: treat it as a snapshot that can change. It did. Tuesday's real close was about ninety-four dollars and eighty cents, down less than one percent. So the dramatic number was never a close.
+
+One more thing. Our file also has rows for Wednesday, the second of December. They were saved in the early evening, Berlin time. By then the European markets had closed, so we can use them: the DAX rose about one percent, and the Euro Stoxx 50 about one and a fifth percent. But the American market was still open, so we wait for its close.
+
+What to notice: if we had explained Tuesday's oil "crash", we would have explained something that never happened. Price data tells us what happened, not why, and only a close is the final what.
+
+[pause 1.2]
+
+Part two. Today's lesson. The statistics block on one page.
+
+In the last three days you learned the tools that professionals use to judge any number. Today we put them on one page. Not as a list of words, but as one chain of questions, in the order you would ask them. Picture a fund that tells you: our strategy returned twelve percent a year and beat the market. And it has a ninety percent chance of beating cash over the next decade. Here is the page.
+
+Question one. Where did the number come from? This is samples, from episode fifteen. The years we observed are a sample. The true long-run average is the population we can never see. A small sample gives a noisy estimate. And a biased sample, like tasting soup only from the top, gives a wrong estimate, no matter how much of it you take. More data shrinks the noise. It does not fix the bias.
+
+Question two. How sure can we be? This is the confidence interval. It is a range around an estimate, built so that the range catches the true value most of the time. Three things make it wider: more volatility, fewer observations, and a higher level of certainty. And here I must correct something from episode fifteen. There I built a range for a fund with only three years of data, using the usual rule of about two times the noise of the average on each side. That rule is for large samples. With very few observations, we also have to estimate the volatility itself, and that estimate is shaky too. So statisticians use a wider curve, called the t-distribution. It looks like a bell curve with fatter sides. With thirty or more observations it is almost the same as the bell curve. But with only three years, the honest range is more than twice as wide as the one I gave. So three years of returns prove even less than I said. The lesson is the same, only stronger: a short record tells you almost nothing about the true average.
+
+Question three. Could it be luck? This is the hypothesis test, from episode seventeen. Start from the boring explanation, called the null hypothesis: the manager has no skill. Then compare the signal, the average result, with the noise, which shrinks as the record gets longer. Signal over noise is the test statistic. With a long record, a value of about two or more stands out. With a short record the bar is higher, for the same t-distribution reason. The P value is the chance of seeing a result at least this good if the boring explanation were true. A small P value is evidence. It is not proof. And the usual test lets about one in twenty through by luck. So if a thousand managers with no skill are tested, about fifty will pass anyway. That is multiple testing.
+
+Question four. What exactly was measured? This is regression, from episode eighteen. Regression draws the one straight line that fits a cloud of points best. Its slope is the beta, how strongly the fund follows the market. What is left over is the leftover return, the intercept. And R squared tells you how much of the fund's ups and downs the market line explains. Every one of these is an estimate from one window of time, with a range around it, and betas change over time.
+
+Question five. Does the link mean a cause? This is episode nineteen. Correlation is not causation. Check for a common cause that drives both, like hot weather behind both ice cream sales and drownings. Check the direction, because the arrow can point the other way. For prices, correlate the changes, never the levels, because two trending lines can look linked by chance. And test on new data.
+
+Question six. Was the test fair? This is episode twenty-two. A backtest tests a rule on past data. Ask how many versions were tried, because the best of many probably learned the accidents of the past. That is overfitting. Ask whether it was tested out of sample, on data it was never fitted on. Ask whether the companies and funds that failed are still in the data, or only the survivors. And ask whether it used only information known on each date, which is point-in-time data. Our Brent oil snapshot from Tuesday shows why the label matters too: a backtest must know whether each number was a close or a midday reading, and use it only as it was known on that date.
+
+Question seven. What could happen next? This is Monte Carlo and bootstrapping, from episode twenty-one. A simulation builds thousands of possible futures, either from a chosen model or by redrawing real past days. It shows a range, not one answer. But garbage in, garbage out: the average return you put in drives the result, and more paths cannot fix a wrong input. And if that average came from the same flattering backtest, the ninety percent chance is flattering too.
+
+Question eight. Is it shown honestly? This is episode twenty-three. Is the change in percent or in percentage points? Does the chart's axis start at zero, or is it cut to make a small move look huge? Was the start date chosen to tell a story? And for long periods, is it on a log scale, where equal percent moves have equal heights?
+
+Now look at the chain as a whole. The first two questions are about the data. The next three are about what the data can prove. The last three are about how the result was produced and shown. A professional runs this chain in about a minute, almost by habit. If a number survives all eight questions, it has earned some trust. If it fails one, you know exactly what to ask next.
+
+The fair counter-view. Some practitioners say statistics can make you too cautious. Markets change, so waiting for thirty years of data means acting too late, and good judgment often has to work with short records. That is fair. The answer is not to ignore short records, but to size your confidence to them: act, but act smaller, and keep checking as new data comes in. Bayesian thinkers make a similar point. Start from a sensible belief, and update it step by step as evidence arrives.
+
+[pause 1.2]
+
+Part three. Interview corner. A candidate says: "This fund returned twelve percent a year over three years and beat its benchmark, so the manager is skilled." A benchmark, remember, is the yardstick a fund is measured against. How do you respond? Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. Three years is a tiny sample. With so few observations, the confidence range around the average is very wide, wider still because of the t-distribution, so the true average could be far lower. I would test against the boring explanation, no skill: is the average large compared with its noise? I would check the benchmark and the beta, because a fund that simply took more market risk will beat the market in a rising year. And I would ask how many funds the firm runs, because the best of many will look good by luck. Then I would want a longer record, or the same result on new data, before calling it skill.
+
+[pause 1.2]
+
+Part four. The quiz. Four questions. Pause and answer out loud.
+
+Question one. A fund has only three years of returns. Why is the honest confidence range wider than the usual rule of about two times the noise of the average on each side?
+
+[pause 6]
+
+Because with so few observations we must also estimate the volatility, so we use the t-distribution, which has fatter sides. With three years, the range is more than twice as wide. Question two. Out of one thousand managers with no skill, about how many pass the usual significance test by luck?
+
+[pause 6]
+
+About fifty. The usual test lets about one in twenty through by luck. That is multiple testing. Question three. Our file says the ten-year yield rose about two point seven percent on Tuesday. What was the move in basis points?
+
+[pause 6]
+
+About thirteen basis points. The two point seven is a percent change of the yield itself. Question four. The price lines of two assets both trend up for ten years, and they look tightly linked. What should you correlate instead, and why?
+
+[pause 6]
+
+Their changes, the daily or weekly returns, not the price levels. Two lines that both trend can look linked by pure chance. Well done.
+
+[pause 1.2]
+
+Next, in episode twenty-six, we start a new block: risk and return. First lesson: the risk premium. Why do risky assets have to promise more, and what happens to prices when investors demand more? See you there. Educational, not financial advice.
