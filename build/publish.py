@@ -60,7 +60,7 @@ def publish(meta_path, meta):
         run("gh", "release", "upload", tag, str(mp3), "--clobber", "-R", REPO)
     else:
         run("gh", "release", "create", tag, str(mp3), "-R", REPO,
-            "--title", f"Daily Brief {n:03d}: {meta['title']}", "--notes", meta["description"])
+            "--title", f"Road to CIO {n:03d}: {meta['title']}", "--notes", meta["description"])
     meta.update(audio_url=f"https://github.com/{REPO}/releases/download/{tag}/{mp3.name}",
                 audio_bytes=mp3.stat().st_size, audio_seconds=secs)
     meta_path.write_text(json.dumps(meta, ensure_ascii=False) + "\n")

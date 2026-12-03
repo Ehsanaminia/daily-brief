@@ -110,7 +110,7 @@ async def main(ep):
     out.parent.mkdir(exist_ok=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
                     "-c:a", "libmp3lame", "-b:a", "48k", "-ac", "1",
-                    "-metadata", f"title=Daily Brief {meta['number']:03d}: {meta['title']}", "-metadata", "artist=Daily Brief",
+                    "-metadata", f"title=Road to CIO {meta['number']:03d}: {meta['title']}", "-metadata", "artist=Road to CIO",
                     str(out)], check=True)
     secs = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(out)]))
     words = sum(len(v.split()) for k, v in items if k == "s")

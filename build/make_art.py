@@ -46,6 +46,40 @@ def chart(d, size, color, top, bottom):
     d.ellipse([xs[-1] - r, ys[-1] - r, xs[-1] + r, ys[-1] + r], fill=WHITE, outline=color, width=r // 2)
 
 
+START = dt.date(2026, 11, 21)  # pilot day
+try:  # planned last lesson day from SCHEDULE.csv
+    FINISH = dt.date.fromisoformat((ROOT / "SCHEDULE.csv").read_text().strip().splitlines()[-1].split(",")[0])
+except Exception:
+    FINISH = dt.date(2027, 8, 10)
+NEW_LOOK_FROM = dt.date(2026, 12, 4)  # Ehsan, 3 Dec: "Road to CIO" design from this episode date on; older episodes keep their "Daily Brief" art
+STOPS = ["Basics", "Assets", "Risk", "Portfolio", "CIO"]
+
+
+def road(d, size, color, day, y):
+    """The road to CIO along the bottom: stations, and a marker for how far this episode is."""
+    x0, x1 = int(size * 0.08), int(size * 0.92)
+    w = max(4, size // 140)
+    d.line([(x0, y), (x1, y)], fill=(40, 75, 105), width=w)
+    t = min(1.0, max(0.0, (day - START).days / (FINISH - START).days))
+    xm = int(x0 + (x1 - x0) * t)
+    d.line([(x0, y), (xm, y)], fill=color, width=w)
+    sf = font("Medium", size // 40)
+    for i, name in enumerate(STOPS):
+        x = int(x0 + (x1 - x0) * i / (len(STOPS) - 1))
+        r = size // 90
+        d.ellipse([x - r, y - r, x + r, y + r], fill=color if x <= xm else (40, 75, 105))
+        tw = d.textlength(name, font=sf)
+        tx = min(max(x - tw / 2, x0 - r), x1 + r - tw)
+        d.text((tx, y + size // 45), name, font=sf, fill=MUTED if x > xm else WHITE)
+    r = size // 45
+    d.ellipse([xm - r, y - r, xm + r, y + r], fill=WHITE, outline=color, width=max(3, r // 3))
+    lab = f"Day {(day - START).days + 1}"
+    lf = font("Bold", size // 34)
+    lw = d.textlength(lab, font=lf)
+    lx = min(max(xm - lw / 2, x0), x1 - lw)
+    d.text((lx, y - size // 14), lab, font=lf, fill=color)
+
+
 def wrap(d, text, f, width):
     lines, line = [], ""
     for word in text.split():
@@ -61,20 +95,21 @@ def cover(path, size=3000):
     img, d = background(size)
     m = int(size * 0.08)
     d.rectangle([m, m, m + size // 6, m + size // 60], fill=GOLD)
-    d.text((m, m + size // 22), "DAILY", font=font("Black", size // 5), fill=WHITE)
-    d.text((m, m + size // 22 + int(size * 0.19)), "BRIEF", font=font("Black", size // 5), fill=GOLD)
-    d.text((m, int(size * 0.53)), "Markets · Lessons · Interviews", font=font("Medium", size // 26), fill=WHITE)
-    d.text((m, int(size * 0.53) + size // 18), "From beginner to asset manager", font=font("Medium", size // 30), fill=MUTED)
+    d.text((m, m + size // 22), "ROAD TO", font=font("Black", size // 6), fill=WHITE)
+    d.text((m, m + size // 22 + int(size * 0.17)), "CIO", font=font("Black", size // 4), fill=GOLD)
+    d.text((m, int(size * 0.575)), "Learn asset management,", font=font("Medium", size // 26), fill=WHITE)
+    d.text((m, int(size * 0.575) + size // 18), "10 minutes at a time", font=font("Medium", size // 26), fill=WHITE)
     chart(d, size, GOLD, int(size * 0.66), int(size * 0.94))
     img.save(path, optimize=True)
 
 
 def episode(meta, path, size=1400):
+    new = dt.date.fromisoformat(meta["date"]) >= NEW_LOOK_FROM
     slot = meta.get("slot", "")
     color = SLOT_COLOR.get(slot, GOLD)
     img, d = background(size)
     m = int(size * 0.08)
-    d.text((m, m), "DAILY BRIEF", font=font("Black", size // 18), fill=WHITE)
+    d.text((m, m), "ROAD TO CIO" if new else "DAILY BRIEF", font=font("Black", size // 18), fill=WHITE)
     day = dt.date.fromisoformat(meta["date"]).strftime("%a %-d %b %Y")
     label = f"{slot}  ·  {day}" if slot else day
     f = font("Bold", size // 30)
@@ -90,7 +125,10 @@ def episode(meta, path, size=1400):
     ty = int(size * 0.50)
     for line in lines:
         d.text((m, ty), line, font=tf, fill=WHITE); ty += int(tf.size * 1.15)
-    chart(d, size, color, int(size * 0.80), int(size * 0.95))
+    if new:
+        road(d, size, color, dt.date.fromisoformat(meta["date"]), int(size * 0.88))
+    else:
+        chart(d, size, color, int(size * 0.80), int(size * 0.95))
     img.save(path, optimize=True)
 
 
