@@ -1,0 +1,33 @@
+date,time_berlin,region,event,reference,call_it,confirmed,source
+2026-12-04,14:30,US,Employment Situation (jobs report),Nov 2026,yes,yes,https://www.bls.gov/schedule/news_release/empSit.htm
+2026-12-09,20:00,US,FOMC decision (with Summary of Economic Projections),Dec 8-9 meeting,yes,yes (date; time = usual 2:00 pm ET statement: confirm on the day),https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2026-12-10,14:30,US,Consumer Price Index,Nov 2026,yes,yes,https://www.bls.gov/schedule/news_release/cpi.htm
+2026-12-15,14:30,US,Producer Price Index,Nov 2026,no,yes,https://www.bls.gov/schedule/2026/12_sched.htm
+2026-12-17,14:15,Euro area,ECB monetary policy decision (press conference 14:45),Dec 16-17 meeting,yes,check,https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+2027-01-05,16:00,US,JOLTS job openings,Nov 2026,no,yes,https://www.bls.gov/schedule/2027/01_sched.htm
+2027-01-08,14:30,US,Employment Situation (jobs report),Dec 2026,yes,yes,https://www.bls.gov/schedule/news_release/empSit.htm
+2027-01-13,14:30,US,Consumer Price Index,Dec 2026,yes,yes,https://www.bls.gov/schedule/news_release/cpi.htm
+2027-01-14,14:30,US,Producer Price Index,Dec 2026,no,yes,https://www.bls.gov/schedule/2027/01_sched.htm
+2027-01-27,20:00,US,FOMC decision,Jan 26-27 meeting,yes,check,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2027-02-02,16:00,US,JOLTS job openings,Dec 2026,no,yes,https://www.bls.gov/schedule/2027/02_sched.htm
+2027-02-04,14:15,Euro area,ECB monetary policy decision (press conference 14:45),Feb 3-4 meeting,yes,check,https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+2027-02-05,14:30,US,Employment Situation (jobs report),Jan 2027,yes,yes,https://www.bls.gov/schedule/news_release/empSit.htm
+2027-02-11,14:30,US,Consumer Price Index,Jan 2027,yes,yes,https://www.bls.gov/schedule/news_release/cpi.htm
+2027-02-12,14:30,US,Producer Price Index,Jan 2027,no,yes,https://www.bls.gov/schedule/2027/02_sched.htm
+2027-03-05,14:30,US,Employment Situation (jobs report),Feb 2027,yes,yes,https://www.bls.gov/schedule/news_release/empSit.htm
+2027-03-09,16:00,US,JOLTS job openings,Jan 2027,no,yes,https://www.bls.gov/schedule/2027/03_sched.htm
+2027-03-10,14:30,US,Consumer Price Index,Feb 2027,yes,yes,https://www.bls.gov/schedule/news_release/cpi.htm
+2027-03-12,14:30,US,Producer Price Index,Feb 2027,no,yes,https://www.bls.gov/schedule/2027/03_sched.htm
+2027-03-17,19:00,US,FOMC decision,Mar 16-17 meeting,yes,check,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2027-03-18,14:15,Euro area,ECB monetary policy decision (press conference 14:45),Mar 17-18 meeting,yes,check,https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+2027-03-30,16:00,US,JOLTS job openings,Feb 2027,no,yes,https://www.bls.gov/schedule/2027/03_sched.htm
+2027-04-02,14:30,US,Employment Situation (jobs report),Mar 2027,yes,yes,https://www.bls.gov/schedule/news_release/empSit.htm
+2027-04-13,14:30,US,Consumer Price Index,Mar 2027,yes,yes,https://www.bls.gov/schedule/news_release/cpi.htm
+2027-04-28,20:00,US,FOMC decision,Apr 27-28 meeting,yes,check,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2027-04-29,14:15,Euro area,ECB monetary policy decision (press conference 14:45),Apr 28-29 meeting,yes,check,https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+2027-05-07,14:30,US,Employment Situation (jobs report),Apr 2027,yes,yes,https://www.bls.gov/schedule/news_release/empSit.htm
+2027-05-12,14:30,US,Consumer Price Index,Apr 2027,yes,yes,https://www.bls.gov/schedule/news_release/cpi.htm
+2027-06-04,14:30,US,Employment Situation (jobs report),May 2027,yes,yes,https://www.bls.gov/schedule/news_release/empSit.htm
+2027-06-09,20:00,US,FOMC decision,Jun 8-9 meeting,yes,check,https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+2027-06-10,14:15,Euro area,ECB monetary policy decision (press conference 14:45),Jun 9-10 meeting,yes,check,https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+2027-06-10,14:30,US,Consumer Price Index,May 2027,yes,yes,https://www.bls.gov/schedule/news_release/cpi.htm

@@ -6,6 +6,9 @@ import asyncio, json, os, pathlib, re, subprocess, sys, tempfile
 
 import edge_tts
 
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from names import label, mp3_name
+
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 # Andrew is the voice (Ehsan, 29 Nov). publish.py may pick a last-resort voice through these settings.
@@ -106,11 +109,11 @@ async def main(ep):
             silence(wav, val); files.append(wav)
     lst = work / "list.txt"
     lst.write_text("".join(f"file '{f}'\n" for f in files))
-    out = ROOT / "audio" / f"daily-brief-{meta['number']:03d}.mp3"
+    out = ROOT / "audio" / mp3_name(meta)
     out.parent.mkdir(exist_ok=True)
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(lst),
                     "-c:a", "libmp3lame", "-b:a", "48k", "-ac", "1",
-                    "-metadata", f"title=Road to CIO {meta['number']:03d}: {meta['title']}", "-metadata", "artist=Road to CIO",
+                    "-metadata", f"title=Road to CIO {label(meta)}: {meta['title']}", "-metadata", "artist=Road to CIO",
                     str(out)], check=True)
     secs = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(out)]))
     words = sum(len(v.split()) for k, v in items if k == "s")
