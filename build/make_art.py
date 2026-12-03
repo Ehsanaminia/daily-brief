@@ -1,5 +1,5 @@
 """Podcast artwork (free: Pillow + the Inter font, SIL Open Font License, in assets/fonts).
-make_art.py <out_dir>  -> cover.png (3000x3000) and art/NNN.png (1400x1400) for every episode in episodes/*/meta.json"""
+make_art.py <out_dir>  -> cover-rtc.png + cover.png (3000x3000) and art/rtc-NNN.png (1400x1400) for every episode in episodes/*/meta.json"""
 import datetime as dt, json, pathlib, sys
 from PIL import Image, ImageDraw, ImageFont
 
@@ -51,7 +51,6 @@ try:  # planned last lesson day from SCHEDULE.csv
     FINISH = dt.date.fromisoformat((ROOT / "SCHEDULE.csv").read_text().strip().splitlines()[-1].split(",")[0])
 except Exception:
     FINISH = dt.date(2027, 8, 10)
-NEW_LOOK_FROM = dt.date(2026, 12, 4)  # Ehsan, 3 Dec: "Road to CIO" design from this episode date on; older episodes keep their "Daily Brief" art
 STOPS = ["Basics", "Assets", "Risk", "Portfolio", "CIO"]
 
 
@@ -104,12 +103,11 @@ def cover(path, size=3000):
 
 
 def episode(meta, path, size=1400):
-    new = dt.date.fromisoformat(meta["date"]) >= NEW_LOOK_FROM
     slot = meta.get("slot", "")
     color = SLOT_COLOR.get(slot, GOLD)
     img, d = background(size)
     m = int(size * 0.08)
-    d.text((m, m), "ROAD TO CIO" if new else "DAILY BRIEF", font=font("Black", size // 18), fill=WHITE)
+    d.text((m, m), "ROAD TO CIO", font=font("Black", size // 18), fill=WHITE)
     day = dt.date.fromisoformat(meta["date"]).strftime("%a %-d %b %Y")
     label = f"{slot}  ·  {day}" if slot else day
     f = font("Bold", size // 30)
@@ -125,18 +123,17 @@ def episode(meta, path, size=1400):
     ty = int(size * 0.50)
     for line in lines:
         d.text((m, ty), line, font=tf, fill=WHITE); ty += int(tf.size * 1.15)
-    if new:
-        road(d, size, color, dt.date.fromisoformat(meta["date"]), int(size * 0.88))
-    else:
-        chart(d, size, color, int(size * 0.80), int(size * 0.95))
+    road(d, size, color, dt.date.fromisoformat(meta["date"]), int(size * 0.88))
     img.save(path, optimize=True)
 
 
 if __name__ == "__main__":
     out = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ROOT / "_site")
     (out / "art").mkdir(parents=True, exist_ok=True)
+    cover(out / "cover-rtc.png")  # new file name so podcast apps drop the cached Daily Brief cover
     cover(out / "cover.png")
     for p in sorted((ROOT / "episodes").glob("*/meta.json")):
         meta = json.loads(p.read_text())
-        episode(meta, out / "art" / f"{meta['number']:03d}.png")
+        episode(meta, out / "art" / f"rtc-{meta['number']:03d}.png")
+        episode(meta, out / "art" / f"{meta['number']:03d}.png")  # old name kept for links already cached
     print(f"artwork written to {out}")

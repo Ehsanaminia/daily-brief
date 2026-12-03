@@ -1,6 +1,6 @@
 # Daily Brief: a daily podcast to become a professional asset manager
 
-**Public name (Ehsan, 3 Dec 2026): "Road to CIO"**, subtitle "Learn asset management, 10 minutes at a time". The repo, feed URL and internal docs keep the name daily-brief so subscriptions keep working. Episode art in the new design from episodes dated 4 Dec 2026 on; older episodes keep their Daily Brief art.
+**Public name (Ehsan, 3 Dec 2026): "Road to CIO"**, subtitle "Learn asset management, 10 minutes at a time". The repo, feed URL and internal docs keep the name daily-brief so subscriptions keep working. All episode art uses the Road to CIO design (Ehsan, 3 Dec: old episodes too, for consistency; art only, audio unchanged). Files: cover-rtc.png, art/rtc-NNN.png.
 
 Standing instructions (Ehsan, 23 and 27 Nov 2026). Read this, CURRICULUM.md, GLOSSARY.md and STATUS.md before making an episode.
 
