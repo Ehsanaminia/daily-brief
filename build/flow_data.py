@@ -2,7 +2,8 @@
 work from the same computed table. Free, offline: reads the News Lab CSVs only.
 
 usage: flow_data.py <market-news-lab dir> [--asof YYYY-MM-DD] [--week]
-  --asof  replay as of this date (default: now). The as-of date is the newest stock-market day on or before it.
+  --asof  replay a run made on this UTC date (default: today UTC). Data up to the day before it is used; the as-of
+          date is the newest stock-market day in that range. Crypto = finished UTC days up to the same day.
   --week  also print the change since the previous Friday (Sunday CIO memo), the same start date for every row.
 
 For each market it prints: the close and its date, the daily change in %, and "size" = today's move divided by the
@@ -75,7 +76,12 @@ def line(name, series, asof, base):
     wk = ""
     if base:
         start = [d for d in days if d <= base]
-        wk = f" | {chg(start[-1], d1):+.2f} {unit} since {start[-1]}" if start else " | n/a"
+        if not start:
+            wk = " | n/a"
+        elif start[-1] == d1:
+            wk = " | n/a (no value after Friday)"
+        else:
+            wk = f" | {chg(start[-1], d1):+.2f} {unit} since {start[-1]}"
     flag = " (UTC day)" if crypto else (" BEHIND" if d1 < asof else "")
     return (f"| {NAMES.get(name, name)} | {fmt(v1)} on {d1}{flag} | {today:+.2f} {unit} vs {d0} | "
             f"{sd:.2f} {unit} ({len(moves)} {'days' if crypto else 'trading days'}) | {size:+.1f}{' BIG' if abs(size) >= 2 else ''}{wk} |")
@@ -92,10 +98,10 @@ def main():
     macro = load(lab / "macro.csv", "date", "series", "value", rename={"US10Y": "US10Y_FRED"})
     global CRYPTO_CUT
     today_utc = dt.datetime.now(dt.timezone.utc).date().isoformat()
-    limit = a.asof or today_utc
-    asof = max(d for sym in STOCKS for d in prices.get(sym, {}) if d <= limit)
-    # crypto: newest finished UTC day (a row dated today UTC is a running snapshot)
-    CRYPTO_CUT = a.asof or (dt.date.fromisoformat(today_utc) - dt.timedelta(days=1)).isoformat()
+    run_date = a.asof or today_utc
+    # everything up to the day before the run date: a row dated the run day itself is a running snapshot
+    CRYPTO_CUT = (dt.date.fromisoformat(run_date) - dt.timedelta(days=1)).isoformat()
+    asof = max(d for sym in STOCKS for d in prices.get(sym, {}) if d <= CRYPTO_CUT)
     base = None
     if a.week:  # last value on or before the previous Friday, the same start for every row
         d = dt.date.fromisoformat(asof) - dt.timedelta(days=1)
@@ -122,7 +128,7 @@ def main():
     if cot.exists():
         rows = list(csv.DictReader(cot.open()))
         # a report is usually public the Friday after its Tuesday: hide later ones (no look-ahead when replaying --asof)
-        seen = a.asof or today_utc
+        seen = run_date
         dates = sorted({r["report_date"] for r in rows
                         if (dt.date.fromisoformat(r["report_date"]) + dt.timedelta(days=3)).isoformat() <= seen})
         if len(dates) >= 2:

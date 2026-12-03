@@ -66,3 +66,50 @@ Result: **19 PASS, 28 FIX, 0 FAIL.** No FAIL because nothing has been spoken yet
 - Apple Podcasts and other apps may briefly re-sort existing items after the +1 minute pubDate shift (row 33); guids are unchanged, so no duplicates are expected.
 
 Educational, not financial advice.
+
+## Round 2 (re-check of changed lines only; daily-brief c9d4b68, News Lab 4ba003f)
+Method: re-ran `flow_data.py --week` (run 2026-12-03 23:18 UTC) and a replay with `--asof 2026-11-29 --week`, then recomputed with my own pandas script: SPX week +1.487 % (printed +1.49 %), BTC on 12-02 −1.264 % with a 365-day sd of 2.309 % and size −0.55 (printed −1.26 %, 2.31 %, −0.5), BTC week −1.668 % (printed −1.67 %), US2Y week +17 bp, HY_OAS week −20 bp, gold week +3.275 % (printed +3.28 %). All match. Tested names.slot_rank with None, "", "G", "F", "E" and "AB": no crash; unknown slots rank with A. CALENDAR.csv parses to 32 rows with confirmed only "yes" or "check".
+
+Result: **28 PASS, 3 FIX (new), 0 FAIL.** All 28 round-1 FIX rows are resolved.
+
+| # | Result | Exact fix |
+|---|---|---|
+| 2 | PASS (box 2 now "counts of futures positions and of money into and out of funds") | none |
+| 3 | PASS ("usually published that Friday", holidays/shutdowns, real release date in notes.md; the COT header line says the same) | none |
+| 4 | PASS (hedge / paired trade, basis trade, cash equitization) | none |
+| 5 | PASS (ICI estimated long-term flows on Wednesdays for the week to the previous Wednesday; money market *assets* on Thursdays, "assets rose" not "flowed in") | none |
+| 6 | PASS for credit spread, VIX, DXY, Bund, futures position, size; breakeven: see R2-2 | see R2-2 |
+| 9 | PASS (jobs: stocks told, not scored; Boyd, Hu and Jagannathan 2005) | none |
+| 10 | PASS (separate hawkish/dovish question vs a published report of market pricing; ECB: Bund, EURUSD, Euro Stoxx 50, DXY flip noted) | none |
+| 11 | PASS (CALLS.md: surprise definition, in-line = not counted, scored markets, release-day close vs previous close, held/partly/not held) | none |
+| 12 | PASS (Saturday for a Friday release, in two places) | none |
+| 13 | PASS (same-day patterns only; also in F2) | none |
+| 14 | PASS (autumn gap 31 Oct to 6 Nov 2027 added; dates correct: EU ends last Sunday of Oct = 31 Oct 2027, US first Sunday of Nov = 7 Nov 2027) | none |
+| 17 | PASS (confirmed = yes; time note moved to the event text, no extra commas) | none |
+| 18 | PASS ("never say no events"; BoJ, BoE, PCE, GDP added to the Sunday list; gap logged in FLOW_STATUS.md) | none |
+| 20 | PASS (as-of = newest SPX/NDX/SX5E/DAX day; crypto cut = yesterday UTC; output shows BTC on 2026-12-02, not the 23:07 UTC snapshot) | none |
+| 21 | PASS (crypto window 365 days, window length printed in every row) | none |
+| 22 | PASS (one start date for every row: last value on or before the previous Friday; replay 11-29 gives Friday 11-27 vs Friday 11-20) | none |
+| 23 | PASS (News Lab cron "5 0 * * *" every day; FLOW: FRED "as of Thursday" on Sundays) | none |
+| 24 | PASS (BEHIND on any value older than the as-of date: Nikkei, Hang Seng, FRED rows) | none |
+| 25 | PASS ("n/a" when there is no prior week) | none |
+| 26 | PASS (COT shown only if report date + 3 days ≤ run or as-of date) | none |
+| 27 | PASS (front-month future labels; roll check in step 2) | none |
+| 31 | PASS (null, empty, unknown slot: no crash, ranks with A; make_art also `or ""`) | none |
+| 32 | PASS (description fixed: "Every day: The Flow …, then short lessons …") | none |
+| 35 | PASS (cause phrases only with a named published report of that day; PM sentence never recommends) | none |
+| 36 | PASS (only text actually read; a headline or snippet is not a source; F1 updated) | none |
+| 38 | PASS (Flow writer edits only CALLS.md, DESK_TALK.md, CALENDAR.csv, FLOW_STATUS.md; never STATUS.md/TAUGHT.md) | none |
+| 39 | PASS (existing folder with publish false: keep, refresh, re-critic) | none |
+| 42 | PASS (no personal calls in CALLS.md; "before an interview" removed from the memo line) | none |
+| R2-1 | FIX (new, flow_data.py `--week`) | Broad dollar index prints "+0.00 % since 2026-11-27" because its newest value *is* the Friday value: that reads as "flat this week" but means "no new data". In `line()`: `if start and start[-1] == d1: wk = " \| n/a (no value after Friday)"`. |
+| R2-2 | FIX (new, FLOW.md fixed definitions) | Breakeven "inflation expectation plus a small risk premium" leaves out the TIPS liquidity premium, which pushes the breakeven *below* expectations (D'Amico, Kim and Wei 2018), so the gap can go either way. Replace with: "read it as the bond market's rough inflation expectation, blurred by risk and liquidity effects (it can sit above or below the true expectation)". |
+| R2-3 | FIX (new, minor, flow_data.py `--asof` replay) | A live run uses crypto up to yesterday UTC, but a replay uses crypto up to the `--asof` day itself, so a replay of the same night shows one more crypto day than the live run did. Set `CRYPTO_CUT = (date(limit) − 1 day)` in both cases. |
+
+Not proven (round 2): the ECB Call it scores the Bund *10-year*, which reacts less reliably to an ECB surprise than the 2-year (FLOW says it is our only German yield); acceptable, but a German 2-year series would make the score cleaner.
+
+## Writer's response to round 2
+- R2-1 fixed: `--week` prints "n/a (no value after Friday)" when the newest value is the Friday value.
+- R2-2 fixed: breakeven reworded to "a rough market inflation expectation, blurred by risk and liquidity effects, so it can sit above or below what investors really expect" (critic's wording).
+- R2-3 fixed: `--asof` now means the run date (UTC); live and replay both use data up to the day before it, for stocks and crypto alike.
+Two rounds done (CRITIC.md limit). These three fixes follow the critic's exact proposals.

@@ -19,7 +19,7 @@ Every statement about markets belongs to exactly one box, and the script says wh
 
 ## Fixed plain definitions (use these words, so every episode says the same)
 - **Credit spread:** the extra yield a company pays over a government bond of the same length, for the risk of not being paid back. Wider spread = lenders want more for that risk. Investment grade = safer borrowers, high yield = riskier ones.
-- **Breakeven inflation:** the inflation rate at which an ordinary Treasury and an inflation-protected Treasury pay the same; read it as the bond market's inflation expectation plus a small risk premium.
+- **Breakeven inflation:** the inflation rate at which an ordinary Treasury and an inflation-protected Treasury pay the same; read it as a rough market inflation expectation, blurred by risk and liquidity effects, so it can sit above or below what investors really expect.
 - **VIX:** how big a swing in the S&P 500 option buyers are paying to protect against over the next month; it usually jumps when stocks fall.
 - **Dollar index (DXY):** the dollar against six currencies, more than half of it the euro, so a stronger euro pulls it down.
 - **Bund:** a German government bond, the benchmark safe bond for the euro area.
