@@ -60,7 +60,7 @@ feed = f"""<?xml version="1.0" encoding="UTF-8"?>
     <language>en</language>
     <image><url>{BASE}/cover-rtc.png</url><title>Road to CIO</title><link>{BASE}/</link></image>
     <itunes:image href="{BASE}/cover-rtc.png"/>
-    <description>Learn asset management, 10 minutes at a time. Six short episodes a day: The Flow (where money moved, from real data),: markets news from real data, lessons from the basics to CFA and FRM level, quizzes and interview practice, on the road from beginner to CIO. Educational, not financial advice.</description>
+    <description>Learn asset management, 10 minutes at a time. Every day: The Flow (where money moved, from real data), then short lessons from the basics to CFA and FRM level, quizzes and interview practice, on the road from beginner to CIO. Educational, not financial advice.</description>
     <itunes:author>Road to CIO</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"/>

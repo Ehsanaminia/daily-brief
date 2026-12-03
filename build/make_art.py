@@ -106,7 +106,7 @@ def cover(path, size=3000):
 
 
 def episode(meta, path, size=1400):
-    slot = meta.get("slot", "")
+    slot = meta.get("slot") or ""
     color = SLOT_COLOR.get(slot, GOLD)
     img, d = background(size)
     m = int(size * 0.08)

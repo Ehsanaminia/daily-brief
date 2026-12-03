@@ -4,7 +4,7 @@ written by the 00:17 writer. Everything else keeps the old names."""
 
 
 def is_flow(meta):
-    return meta.get("slot") == "F"
+    return (meta.get("slot") or "") == "F"
 
 
 def label(meta):
@@ -34,4 +34,6 @@ SLOT_ORDER = "FABCDE"
 
 
 def slot_rank(meta):
-    return max(0, SLOT_ORDER.find(meta.get("slot", "A")))
+    """F=0, A=1 ... E=5; a missing or unknown slot sorts with A."""
+    slot = meta.get("slot") or "A"
+    return SLOT_ORDER.find(slot) if slot in SLOT_ORDER else 1
