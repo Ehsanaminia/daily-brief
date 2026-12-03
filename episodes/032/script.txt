@@ -1,0 +1,91 @@
+Welcome back to your Daily Brief. This is episode thirty-two, on Friday, the fourth of December. For the markets, go back to episode thirty. Today a new series begins: On the Desk. It is about the tools and platforms of the trade: screens, data, brokers and real trades. It teaches you how to judge a tool, never which one to pick. Lesson one: what a market screen shows.
+
+[pause 1.2]
+
+First, a thirty-second primer of the ideas this lesson uses. A share is a small piece of ownership in a company. Its price is what people collectively think the company's future profits are worth, so it moves whenever those views change. And volatility is how much and how fast a price swings up and down. Today we look at the screen where all of that becomes visible, second by second.
+
+[pause 1]
+
+Part one. Where the price comes from. A stock exchange is a marketplace where orders to buy and orders to sell a share meet. In Germany the main one is Xetra, the electronic trading system of Deutsche Börse in Frankfurt. There is no trading floor with shouting people. A computer collects every order and matches a buyer with a seller when their prices meet.
+
+Our real example is SAP, the German software company, one of the biggest companies in the DAX, Germany's main share index of forty large companies. If you open its page on Deutsche Börse's own website and choose Xetra, you see a screen full of fields. Let's walk through them, top to bottom, the way a professional reads them.
+
+[pause 1]
+
+Part two. Which share, and where? Before any price, check the identity. SAP's page shows three labels. The symbol, S A P, a short name for screens. The W K N, a six-character German securities number. And the I S I N, a twelve-character code that is unique worldwide. SAP's starts with D E, for Germany. Why does this matter? Because the same share trades in many places: on Xetra, on other German exchanges, on trading venues run by banks and brokers, and abroad, sometimes in another currency. Each place has its own price at each moment. Names can look alike, but the I S I N tells you exactly which security it is. So a professional checks three things before reading a price: the I S I N, the venue, and the currency.
+
+Then the time. Deutsche Börse's page shows Xetra's regular trading hours, from nine in the morning to half past five in the afternoon, Berlin time. It also shows longer hours, from eight in the morning to ten at night, for private investors whose bank or broker takes part. That offer started in December two thousand twenty-five. As of the fourth of December two thousand twenty-six, it still runs. And many free websites show prices with a delay, often fifteen minutes. So always look for the time stamp, or a word like "delayed". A price without a time is a rumour.
+
+[pause 1]
+
+Part three. Last price, bid and ask. The biggest number on the screen is usually the last price: the price of the most recent trade. Most beginners think that is the price. It is not quite. It is history. It tells you what someone paid a moment ago, or an hour ago if the share is rarely traded.
+
+What matters if you want to trade now are two other numbers. The bid is the highest price that any buyer is offering right now. The ask, sometimes called the offer, is the lowest price at which any seller will sell right now. Next to each you see a size: how many shares are waiting at that price.
+
+The gap between them is the bid-ask spread. Think of a currency exchange booth at an airport. It buys euros from you at one price and sells them to you at a higher price. The gap is how the booth gets paid for always being there. A market works the same way. If you want to buy at once, you pay the ask. If you want to sell at once, you get the bid. So the spread is the price of trading immediately.
+
+A made-up round example. A share shows a bid of ninety-nine euros and ninety cents. The ask is one hundred euros and ten cents. If you buy and then sell at once, you lose twenty cents a share. That is about a fifth of a percent, gone before the price has even moved. On one trade it looks tiny. For someone who trades every day, it adds up fast.
+
+[pause 1]
+
+Part four. Why spreads are narrow or wide. Here is the mechanism. The spread comes from all the waiting orders. Every buyer who says "I will pay up to this much", and every seller who says "I will sell at no less than this", sits in a list called the order book. The best buyer and the best seller set the bid and the ask.
+
+So when many people trade a share, the best buyer and the best seller sit very close together, and the spread is narrow. A big, busy share like SAP usually has a very small spread, a tiny fraction of its price. A small company that trades rarely has fewer orders waiting, so the gap is wider. For such shares, Xetra uses firms called designated sponsors, which promise to show a buy price and a sell price for most of the trading day, so there is nearly always someone to trade with. Deutsche Börse's quote pages, SAP's included, have a field for them.
+
+What makes spreads wider? Fewer traders, for example outside the main hours. Uncertainty, for example just before company results, because the people quoting prices fear being caught on the wrong side. And stress. When volatility jumps, spreads usually widen too, so trading costs rise exactly when people most want to trade. That link matters: wild markets are expensive markets.
+
+And the sizes matter as well. If the ask shows only a hundred shares and you want ten thousand, you will not get them all at that price. You will eat through the order book, and pay more for each layer. For a big fund, this is often a bigger cost than the spread itself.
+
+[pause 1]
+
+Part five. Volume. The page shows how many shares changed hands today, and their value in euros. Deutsche Börse calls it turnover. Why does a professional look at it? Because volume tells you how much trading stands behind a move. A share that rises three percent while ten times its normal volume trades has been pushed up by many trades, not a handful. Careful, though: every share bought was also sold, so volume shows activity, not that everyone agrees. A share that rises three percent on a tiny volume may reflect only a few trades, and it can reverse just as easily. Volume also tells you whether you can get in and out without moving the price yourself. Two caution points. Compare today's volume with the share's own normal volume, not with another company. And remember that volume tells you how many traded, not why.
+
+Next to volume you usually see the day's range, the lowest and highest price today, the closing price of the previous trading day, and the change since then, in euros and in percent. That change is usually measured from the previous close. And further down, fields about the company itself, such as the dividend and the market value. Those describe the business, not the trading.
+
+[pause 1]
+
+Part six. The chart. The simplest chart is a line through the closing prices. Many screens show candlesticks instead. Each candle covers one period, for example a day. Its thick body runs from the opening price to the closing price. It is usually green or white if the price closed higher, and red or black if it closed lower. Thin lines above and below, called wicks, show the highest and lowest prices of that period. So one candle tells you the whole day's story: where it started, how far it travelled, and where it ended. A long wick means the price went far, then came back. For example, a share opens at one hundred euros and closes at one hundred and one, so the body is small and green. But during the day it touched one hundred and ten, so a long wick sticks out on top: the price went far up, then came back. Under the chart, many screens add bars for volume. And remember the chart tricks from earlier in this course: check the time frame, the start date and the scale before you believe the shape.
+
+[pause 1]
+
+What a pro checks: a five-step screen check. One, the right security: I S I N, venue and currency. Two, the time: live or delayed? Three, the bid, the ask and the sizes, not just the last price. Four, today's volume against the share's normal volume. Five, the chart's time frame and scale. It takes ten seconds, and it prevents most screen mistakes.
+
+[pause 1.2]
+
+Interview corner. "A share's screen shows a last price of one hundred euros. If you bought now, is that what you would pay?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. Not necessarily. The last price is the most recent trade, and it may be old. If I buy now, I pay the ask, which is above the bid by the spread. And if I want more shares than the size shown at the ask, I move up through the order book and pay more. So I would check the time stamp, the bid and ask with their sizes, and the volume. For a big order, I would think about how to trade it without pushing the price.
+
+[pause 1.2]
+
+Quiz. Four questions.
+
+Question one. A share shows a bid of forty-nine euros and ninety-five cents, an ask of fifty euros and five cents. You want to buy right now. Which price do you pay, and what is the gap between the two prices called?
+
+[pause 5]
+
+You pay the ask, fifty euros and five cents. The gap is the bid-ask spread.
+
+Question two. Why does a small, rarely traded company usually have a wider spread than SAP?
+
+[pause 7]
+
+Because fewer buy and sell orders are waiting in its order book, so the best buyer and the best seller are further apart. Busy shares have many orders close together.
+
+Question three. A share jumps three percent, but on very low volume compared with its normal day. Why be careful?
+
+[pause 7]
+
+Because only a few trades made the move, so little trading stands behind it, and it can reverse easily. A move on high volume rests on many trades, not a handful.
+
+Question four, an older idea. Cue, from episode twenty-three. On a normal chart, every step of a hundred points looks the same size, even though such a step matters far more when the price is low. On a long chart of a share that grew a lot, why does a log scale give a fairer picture?
+
+[pause 7]
+
+On a log scale, equal percentage moves have equal heights. On a normal scale, old moves look tiny and recent ones huge, just because the price level is higher.
+
+[pause 1.2]
+
+That's the first On the Desk lesson. Next episode: the Friday mock interview, five questions on this week's lessons, with a pause to answer each out loud. See you there. Educational, not financial advice.

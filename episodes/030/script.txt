@@ -1,0 +1,157 @@
+Good morning, and welcome to your Daily Brief. This is episode thirty, on Friday, the fourth of December. Friday is review day. Today there are five episodes. This first one looks back: the markets of the week, then a vocabulary sprint of the words you learned since Monday. Next comes the weekly Myth versus Math report, then a new series about market screens, then a mock interview, and finally a review for your way to work.
+
+Thirty-second recap. Yesterday you learned why risky assets must promise more, the risk premium, and why mixing assets cuts risk, but only down to a floor: the market risk that no mix can remove. And the Instrument Atlas started, with five questions to decode any product. Let's go.
+
+[pause 1.2]
+
+Part one. The markets, the week in review. I compare last Friday's close, the twenty-seventh of November, with yesterday's close, Thursday the third of December. A note on the data first. Our file was updated on Thursday at about eleven at night, Berlin time, after the American close. So every number today is a close. And one more thing. On Wednesday evening, the file saved some rows before New York had closed. On Thursday those rows were replaced with the real closes. For example, Wednesday's Brent oil first showed about ninety-two dollars, and the final close was about ninety-five. That is why we always re-check the data, and why we never use a number that was saved too early.
+
+Shares first. The S and P 500 rose about one and a half percent over the week. It ended at about seven thousand four hundred and six. The Nasdaq 100, the technology-heavy index, did better, up about three and a third percent. In Europe, the Euro Stoxx 50 rose about two percent. The DAX rose about one and a half percent, to about twenty-five thousand eight hundred. And the emerging markets fund in our data rose about four percent. So shares rose almost everywhere.
+
+Bonds. The American ten-year Treasury rate rose from about four point nine four to about five point oh eight percent. That is a rise of about fourteen basis points, and the rate is now above five percent. Remember the see-saw: when rates rise, existing bond prices fall. One honest note. Our file shows the ten-year rate exactly unchanged on Thursday. That can happen, but it can also mean a value was not refreshed. So I treat Thursday's rate with some care, and I will check it again next week.
+
+Currencies. The dollar got stronger. The dollar index rose about one percent. One euro now buys about one point oh eight dollars, down from about one point one oh a week ago. That is a fall of almost one and a half percent for the euro.
+
+Gold rose almost three and a half percent over the week, to about three thousand seven hundred and sixty-three dollars an ounce. Brent oil fell about five and a half percent, to about ninety dollars a barrel, and almost all of that came on Thursday alone. And Bitcoin fell about ten percent over the week, to about fifty-three thousand six hundred dollars. Most of that fall also came on Thursday, almost nine percent in one day. Crypto trades all day and all night, so this is its value when our file was saved on Thursday night.
+
+Why did oil and Bitcoin fall so much on Thursday? I have no published source that explains it, so I will not guess. Price data tells us what moved, not why.
+
+[pause 1]
+
+Now, what to notice. Use this week's lessons on this week's prices. In episode twenty, you learned that higher rates push share prices down, all else being equal. This week, rates rose and shares rose too. Does that break the rule? No. "All else being equal" is doing the work. Many things move at once, and one week is a tiny sample. In episode nineteen you learned that two things moving together, or apart, is at most a clue about cause, not proof. And a few days is far too short to test anything. The same goes for gold and the dollar, which both rose this week, even though people often say they move in opposite directions. One week shows what happened. It does not test a rule.
+
+[pause 1.2]
+
+Part two. The vocabulary sprint. Twenty words from this week's episodes. For each word I give a short cue, so you know where it came from. You say the meaning out loud in the pause, then I give the answer. Forgetting and then checking is how memory is built. Ready?
+
+Word one. Lognormal distribution. Cue: the shape of prices after many years of compounding.
+
+[pause 5]
+
+A shape of outcomes with a floor at zero and a long tail to the right. A price can at most lose everything, but it can grow many times over.
+
+Word two. Fat tails. Cue: the extreme days.
+
+[pause 5]
+
+Extreme moves happen far more often than the bell curve says.
+
+Word three. Correlation. Cue: the dog on a lead.
+
+[pause 5]
+
+A number from minus one to plus one that says how closely two things move together, or in opposite directions.
+
+Word four. Beta. Cue: how a share moves with the market.
+
+[pause 5]
+
+How much an asset tends to move when the market moves. A beta of one and a half means it tends to move about one and a half times as much.
+
+Word five. Central limit theorem. Cue: the dice.
+
+[pause 5]
+
+Averages of many independent draws tend toward a bell curve, even when single draws do not look like one.
+
+Word six. Confidence interval. Cue: how sure is an average?
+
+[pause 5]
+
+A range built so that, most of the time, it catches the true value. It is wider with more noise and fewer observations.
+
+Word seven. Null hypothesis. Cue: the boring explanation we try to reject.
+
+[pause 5]
+
+The starting assumption, for example: this manager has no skill. We only drop it if the evidence is strong.
+
+Word eight. P value. Cue: skill or luck?
+
+[pause 5]
+
+If there were really no skill, how likely is a result at least this good, just by luck? Small means luck is a poor explanation.
+
+Word nine. Multiple testing. Cue: one thousand managers with no skill.
+
+[pause 5]
+
+Test enough things and some look significant by pure luck. Test a thousand managers with no skill, and about fifty still pass the usual test.
+
+Word ten. R squared. Cue: the regression line.
+
+[pause 5]
+
+The share of an asset's swings that the market explains. High for the Nasdaq against the S and P, low for gold.
+
+Word eleven. Common cause, or confounder. Cue: ice cream and drowning.
+
+[pause 5]
+
+A third factor that drives both things, so they move together without one causing the other.
+
+Word twelve. Reverse causation. Cue: firefighters and fund flows.
+
+[pause 5]
+
+The arrow runs the other way. Research mainly finds that money flows into funds because they did well, not that new money made them do well.
+
+Word thirteen. Monte Carlo simulation. Cue: the casino.
+
+[pause 5]
+
+Thousands of random futures drawn from a model you choose, to see the range of outcomes.
+
+Word fourteen. Bootstrapping. Cue: slips of paper in a hat.
+
+[pause 5]
+
+Building possible futures by redrawing real past days at random. It cannot produce a day worse than the worst day it has.
+
+Word fifteen. Overfitting. Cue: the best of ninety-six rules.
+
+[pause 5]
+
+Tuning a rule so closely to past data that it fits the noise, and then fails on new data.
+
+Word sixteen. Look-ahead bias. Cue: results published weeks later.
+
+[pause 5]
+
+Using information in a test that nobody could have known at the time.
+
+Word seventeen. Percentage point. Cue: a rate going from four to five percent.
+
+[pause 5]
+
+The simple difference between two percentages. The move in the cue is one percentage point. Measured against the starting rate, the same move is a rise of twenty-five percent.
+
+Word eighteen. The t-distribution. Cue: a fund with only three years of history.
+
+[pause 5]
+
+A wider version of the bell curve for few observations, because the volatility itself is only estimated. Close to normal from about thirty observations.
+
+Word nineteen. Risk premium. Cue: why risky assets must promise more.
+
+[pause 5]
+
+The extra return investors demand for carrying risk. When fear rises, they demand more, so prices fall today and expected returns rise.
+
+Word twenty. Specific risk versus market risk. Cue: a factory fire versus a recession.
+
+[pause 5]
+
+Specific risk hits one company and diversification removes most of it. Market risk hits nearly everything and no mix removes it. In the standard theory, only market risk earns a premium.
+
+Well done. Count how many you got. If it was fifteen or more, this week's ideas are sticking. If fewer, play this sprint again on your way home. The mock interview later today uses many of these words.
+
+[pause 1.2]
+
+Part three. The week in one chain. Twenty words can feel like twenty separate facts, so here is how they link. Monday was about shapes. Returns are not neat bell curves: the tails are fat, and the shape you assume sets the risk you see. Then came links between assets, with correlation and beta. Tuesday asked the hardest question in our job: is a good result skill or luck? The null hypothesis, the P value and multiple testing are the tools, and correlation is not causation is the warning. Wednesday showed how numbers get dressed up. Simulations are only as good as their inputs, backtests flatter, and charts can mislead. Thursday turned all of this toward investing. Risky assets must promise more, and diversification is the one free lunch, up to the floor of market risk.
+
+Put together, the chain is the job of a sceptical professional. When someone shows you a return, you ask what shape of risk sits behind it, how it links to the market, whether luck explains it, and whether the test and the chart were fair. Then you ask whether the reward is for market risk, which is paid, or specific risk, which is not. That is a lot for one week. This weekend, the main course builds on it: the efficient frontier and the capital asset pricing model, which tie risk and return into one picture.
+
+[pause 1.2]
+
+That's the week in review. Next episode: the weekly Myth versus Math report. How the channel did, what the numbers can and cannot tell us, and three growth ideas you can test. See you there. Educational, not financial advice.

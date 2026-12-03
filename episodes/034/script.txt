@@ -1,0 +1,83 @@
+Welcome back to your Daily Brief. This is episode thirty-four, on Friday, the fourth of December. It is the last of today's five episodes, made for your way to work. For the markets, go back to episode thirty. This episode has two parts. First, a spaced review of six ideas from the early lessons, each with a short reminder and a quick question. They come from episodes four to ten. No new teaching there. Second, card number two of the Instrument Atlas: the Lego kit, the small set of building blocks that almost every financial product is made of. Let's go.
+
+[pause 1.2]
+
+Part one. Spaced review. Six ideas.
+
+One. From episode four, and re-taught in episode thirteen. The expense ratio is a fund's yearly fee, as a percentage of your money. It is taken every year, whether the fund rose or fell. Here is a mechanism question. Why does a yearly fee cost you more and more, the longer you stay invested?
+
+[pause 7]
+
+Because the fee money is gone for good, and it never earns anything for you again. Every year you lose the fee and all the growth it would have made. That is compounding running in reverse. Take a one percent fee. Over thirty years, it can leave you with about a quarter less money at the end.
+
+Two. From episode six. Your nominal return is the number on your statement. Your real return is what is left after inflation, which is the general rise in prices. Say your savings earn five percent, and prices rise three percent. Only about two percent of that is real growth in what you can buy. Quick question: a savings account pays three percent, and prices rise three percent a year. What is your real return, roughly, and what does it mean for what you can buy?
+
+[pause 5]
+
+About zero. Your money grows, but prices grow just as fast, so you can buy about the same as before. No real progress.
+
+Three. From episode seven. Opportunity cost is the return you give up by not putting the money into the best alternative with the same risk. The safe government rate is the starting point, and anything riskier must also pay extra for its risk. If a safe bond pays four percent, a riskier project must beat that, and then some. Quick question: a friend offers you a deal that returns three percent a year, with some risk. Safe government bonds pay four. What is the problem?
+
+[pause 5]
+
+The deal pays less than your opportunity cost. You could earn more from the safe bond, with less risk. A risky deal must beat the safe rate, plus extra for its risk, not just be positive.
+
+Four. From episode eight. A mortgage is paid back in equal monthly payments. Each payment has two parts: interest, and a bit of the loan itself, the principal. Paying the loan back bit by bit like this is called amortization. Here is a mechanism question. Why are the early payments mostly interest, and the late payments mostly principal?
+
+[pause 7]
+
+Because interest is charged on what you still owe. At the start you owe the most, so most of the payment is interest. As the loan shrinks, the interest part shrinks, and more of the same payment goes to paying down the loan. Keep this mortgage in mind. It comes back in the card in a minute.
+
+Five. From episode nine. Losses need bigger gains to recover. If you lose half, you need to double just to get back to where you started. Quick question: a fund falls twenty percent. Does a twenty percent rise bring it back to where it started?
+
+[pause 5]
+
+No. It ends below where it started, because the rise is measured on a smaller amount than the fall was. To get all the way back, it needs a rise of about a quarter.
+
+Six. From episode ten. When you invest abroad without protecting the currency, your return has two parts: the asset's return in its own currency, and the change in the currency. Here is a mechanism question. You live in the euro area and own American shares. The shares are flat for a year, but the dollar rises against the euro. Did you gain or lose, in euros, and why?
+
+[pause 7]
+
+You gained. Your shares are worth the same number of dollars, but each dollar now buys more euros. So, in euros, your investment is worth more. If the dollar had fallen, you would have lost, even with flat shares.
+
+Well done. Six ideas, from fees to currencies. Now let's build something with them.
+
+[pause 1.2]
+
+Part two. The Instrument Atlas. Card number two: the Lego kit.
+
+This card builds on the first Atlas card, the decoder, and on the early lessons on bonds, funds and mortgages. On the first card you learned five questions to take any product apart. Who pays whom, how much, when, linked to what, and who carries which risk. Today's card gives you the pieces you will find when you do. About twenty-five of them, in six families. Don't try to memorise every one today. Just listen for the families. Every future card names its pieces, so you will meet each one again.
+
+Family one. Claims that pay you money: loans in all their forms. A cash deposit, which is a loan to a bank. A loan. A zero-coupon bond, which pays no interest along the way, but is bought below its face value and pays the full face value at the end. Then the ways interest can be paid. A fixed coupon, the same every year. A floating coupon, which resets with a market rate. And amortisation, paying the loan back bit by bit, like your mortgage. Finally two pieces that decide who gets paid if things go wrong. Seniority, which is the place in the queue. And collateral, something pledged that the lender can take, like a house.
+
+Family two. Claims on what is left. A share, ownership of a company. And a fund unit, ownership of a slice of a basket.
+
+Family three. Fixed promises about the future. A forward is a private deal to buy or sell something later, at a price agreed today. A future is the same deal, but standardised and traded on an exchange, with gains and losses settled every day. And a swap is a deal to exchange one stream of payments for another. The classic one swaps a fixed interest rate for a floating one.
+
+Family four. Rights, not duties. These are options. A call is the right to buy something at a set price, until or on a set date. A put is the right to sell. The buyer pays a price for that right. Then come the twists. A digital pays a fixed amount if a condition is met, and nothing if not. A barrier switches the option on or off if a price touches a set level. An averaging option uses the average price over a period. And a look-back uses the best price over the period.
+
+Family five. Claims that pay out when something bad happens, a bit like insurance. Credit protection pays if a borrower fails to pay. And a volatility claim pays more when markets swing more.
+
+Family six. Features and packaging. An embedded call or put is an option hidden inside a bond or a loan. For example, the borrower's right to repay early. A conversion right lets a bondholder swap the bond into shares. Tranching slices the losses of a pool into layers: the first slice takes the first losses, the top slice is hit last. Securitisation pools many loans and sells claims on the pool. And a wrapper is the legal box around it all: a fund, a note, an insurance policy, a savings account. The wrapper changes the tax, the rules and the protection. It does not change what is inside.
+
+Why does this matter? Because new products are mostly new combinations of old pieces. Here is a simple, made-up example. A bank sells a five-year note that promises you your money back, plus a share of any rise in a stock index. Inside, it is two pieces. Most of your money, about ninety out of every hundred, buys a zero-coupon bond. Over the five years, that bond grows back to the full hundred. The rest, about ten, pays for a call option on the index, and for the bank's margin. If the index falls, the call expires worthless, and at the end the zero gives you back your hundred, but no interest on top. If it rises, the call pays. Now see the mechanism. When interest rates are low, the zero costs more, because it must grow by less. So less money is left for the call, and your share of the upside is smaller. Same product name, different deal, just because rates moved.
+
+Who uses the kit? Anyone who designs, sells, buys or checks a product. It helps most with long documents and clever names. And where is it the wrong tool? It tells you what a product is made of. It does not tell you whether its price is fair. A bank can build that note well, and still charge a lot for building it. That margin is part of the price.
+
+The risks come with the pieces. Claims carry credit risk: can the payer fail? And in that note, the promise of your money back is only as good as the bank that issued it. Promises between two parties carry counterparty risk. Options depend on prices and on how much markets swing. And packaging can hide who takes the first loss. So, for every piece you find, ask: who stands behind this promise?
+
+Now the real example: a standard German fixed-rate mortgage, on a home. Let's take it apart. It is a loan. It has a fixed coupon for an agreed period. It is paid back by amortisation, as you just reviewed. It has collateral: the home, through a charge registered on the property. If the borrower stops paying, the bank can have the home sold and pay itself back first. That is one reason a home loan usually costs less than a loan with no collateral. And it has one more piece that most borrowers never notice: an embedded call. The rule is in German civil law, section four hundred and eighty-nine of the Civil Code. It lets the borrower end a fixed-rate loan ten years after receiving the money in full, with six months' notice, and without paying the bank a fee for ending it early. That holds even if the fixed period was agreed for fifteen or twenty years. This is the law as of today.
+
+Why is that an option, and who holds it? The borrower decides whether to use it. If rates have fallen after ten years, the borrower can repay and borrow again more cheaply. If rates have risen, the borrower keeps the old, cheap loan. So the borrower always gets the better of the two outcomes, and the bank carries the risk of falling rates. Banks know this, and they take it into account when they set the rate for long fixed periods. A free-looking feature has a price after all. It is just hidden inside the rate.
+
+[pause 1.2]
+
+Interview corner. "Break a fixed-rate mortgage into its building blocks. Where is the hidden option, and who holds it?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. A fixed-rate mortgage is a loan with a fixed coupon, paid back by amortisation, and backed by collateral, the home. The hidden piece is an option to repay early. In Germany, the law lets a borrower end a fixed-rate loan after ten years, with six months' notice, without a fee for ending it early. The borrower holds that option. If rates fall, they repay and borrow more cheaply. If rates rise, they keep the old loan. So the bank is the one that carries that risk, and it builds the cost into the rate for long fixed periods.
+
+[pause 1.2]
+
+That is today's five episodes, and your week. Tomorrow is Saturday, and the main course moves on: the efficient frontier, the mixes that give the most expected return for each level of risk. See you tomorrow. Educational, not financial advice.

@@ -131,3 +131,13 @@
 | 29 | Decoder (five questions) | Who pays whom, how much, when, linked to what, who carries which risk |
 | 29 | Key Information Document (KID) | EU three-page summary for many packaged retail products since 2018, with a risk score from 1 to 7 |
 | 29 | Counterparty risk | The risk that the other side of a private contract does not pay |
+| 32 | ISIN | 12-character international code that identifies one security (SAP: starts with DE) |
+| 32 | WKN | Six-character German securities identification number |
+| 32 | Bid / ask | Highest price a buyer offers now / lowest price a seller accepts now |
+| 32 | Bid-ask spread | Gap between bid and ask: the price of trading immediately; wider when trading is thin or markets are stressed |
+| 32 | Order book | List of all waiting buy and sell orders; the best ones set the bid and ask |
+| 32 | Volume (turnover) | How many shares (or euros) traded; shows how much trading stands behind a move (activity, not agreement) |
+| 32 | Candlestick | Chart bar for one period: body open to close, wicks high and low |
+| 34 | Lego kit | About 25 building blocks that most financial products combine |
+| 34 | Embedded option | An option hidden inside a bond or loan, e.g. a borrower's right to repay early |
+| 34 | Capital-protected note | Zero-coupon bond plus a call option; promise only as good as the issuer |

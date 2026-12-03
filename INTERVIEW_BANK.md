@@ -95,3 +95,18 @@ Model answer: One company = market risk plus specific risk. Specific risk can be
 ## Ep 29 (Atlas D1: decoder)
 **Q: A client brings a product with a complicated name and a thick document. How do you explain what it really is?**
 Model answer: Ignore the name; ask five questions: who pays whom, how much, when, linked to what, who carries which risk. Ask what it costs, what happens if the maker cannot pay, and whether the client can exit early. Turn it into one plain sentence the client can check; only then discuss fit.
+
+## Ep 32 (On the Desk 1: market screen)
+**Q: A share's screen shows a last price of 100 euros. If you bought now, is that what you would pay?**
+Model answer: Not necessarily. The last price is the latest trade and may be old. Buying now you pay the ask (above the bid by the spread); if you want more than the size shown, you move up the order book. Check time stamp, bid/ask with sizes, volume; plan big orders to avoid pushing the price.
+
+## Ep 33 (Mock interview)
+**Q: A fund beat its benchmark three years in a row. Is the manager skilled?** Null of no skill; three years = tiny sample, wide (t) range; check extra market risk (beta), selection among many managers (about 50 of 1,000 by luck), survivorship; believe only with more years and the right benchmark.
+**Q: What is beta, and what does one beta number hide?** Slope vs the market; hides its range, change over time, R squared (only market risk; same beta, different total risk), data frequency and period.
+**Q: A backtest beats the index by 2% a year over 20 years. Would you invest?** How many rules tried (overfitting), look-ahead, survivorship, costs; test out of sample; small trial only with a sensible reason.
+**Q: Why must risky assets offer more, and why isn't all risk rewarded?** Risk premium works through the price; specific risk diversifiable almost free so unpaid; only market risk earns the premium.
+**Q: A Monte Carlo says only a 1 in 20 chance of a loss next year. What do you ask?** Inputs (assumed average drives it), shape (fat tails), crisis correlations; compare with bootstrap and its limits; show a range under several input sets.
+
+## Ep 34 (Atlas D2: Lego kit)
+**Q: Break a fixed-rate mortgage into its building blocks. Where is the hidden option, and who holds it?**
+Model answer: Loan + fixed coupon + amortisation + collateral (the home) + an embedded option to repay early. In Germany § 489 BGB lets the borrower end a fixed-rate loan after 10 years with 6 months' notice, no fee. The borrower holds it (repay if rates fall, keep if they rise); the bank carries the risk and prices it into long fixed rates.

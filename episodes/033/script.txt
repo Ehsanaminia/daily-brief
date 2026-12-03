@@ -1,0 +1,63 @@
+Welcome back to your Daily Brief. This is episode thirty-three, on Friday, the fourth of December. For the markets, go back to episode thirty. This is the Friday mock interview. Five questions, the kind an asset management interviewer really asks, all built on this week's lessons. For each one I give a short cue, then the question. You answer out loud in the pause, as if you were in the room. Then I give a model answer. Yours can be different and still be good.
+
+One tip before we start. A strong answer has four parts. Answer first, in one sentence. Then the mechanism: why it works. Then a quick example. And finally the limit: when it would be wrong. Interviewers listen for that last part most, because it shows judgment. Let's go.
+
+[pause 1.2]
+
+Question one. Cue: this week you learned to start from the boring explanation, luck, and to drop it only with strong evidence. A benchmark is the yardstick a fund is measured against.
+
+Here is the question. "A fund beat its benchmark three years in a row. Is the manager skilled?"
+
+[pause 45]
+
+Here is a model answer. Not necessarily, and three years cannot prove it. I would start with the null hypothesis that the manager has no skill, and ask how likely three good years are by luck alone. With only three yearly results, the range of uncertainty is very wide, wider still because we have to estimate the volatility from so few numbers. That is the t-distribution point. Then I would check three traps. First, risk: did the fund simply take more market risk, a higher beta, in years when markets rose? Taking more risk is not skill. Second, selection: out of a thousand managers with no skill, about fifty will look significant by luck, so if this fund was picked because it did well, the test is biased. Third, survivorship: were the funds that did badly closed and dropped from the comparison? If the result survives all of that, over more years and against the right benchmark, I start to believe it.
+
+[pause 1.2]
+
+Question two. Cue: beta measures how much an asset tends to move when the market moves, and we estimate it by fitting a line through a cloud of daily returns.
+
+Here is the question. "What is beta, and what does a single beta number hide?"
+
+[pause 45]
+
+Here is a model answer. Beta is how strongly an asset tends to move with the market. A beta of one and a half means it tends to move about one and a half times as much, in both directions. It is the slope of a regression line through the asset's returns against the market's. But one number hides four things. First, it is an estimate with a range. For the Nasdaq 100 against the S and P 500 the range is tight, for gold it is very wide. Second, it changes over time. Over the year to late November, the Nasdaq's quarterly beta moved roughly between one point three and one point seven. Third, it only sees market risk. R squared tells you how much of the asset's swings the market explains. Over the same year, Bitcoin had a beta of about one point four, but the market explained only about a quarter of its swings. So two assets with the same beta can have very different total risk. And fourth, it depends on how you measure it. Europe closes while America is still trading, so the DAX's beta looks smaller with daily data than with weekly data. The period you pick changes it too. So I always ask for the range, the R squared and the period, not just the number.
+
+[pause 1.2]
+
+Question three. Cue: this week you learned why most backtests lie. Overfitting, information from the future, and testing only on today's survivors.
+
+Here is the question. "A backtest shows a trading rule beating the index by two percent a year over twenty years. Would you invest?"
+
+[pause 45]
+
+Here is a model answer. Not on that evidence alone. My first question is: how many rules were tried before this one? If many were tested and the best is shown, a good result is expected by luck. That is overfitting, the same multiple testing problem. Second, I would ask whether the rule used any information that was not available at the time, for example company results that are dated the end of the quarter but published weeks later. That is look-ahead bias. Third, which shares were in the test? If it used today's index members, it quietly removed the companies that failed. That is survivorship bias. And fourth, costs: does the two percent survive trading costs, like the bid-ask spread, paid every time the rule buys or sells? Then the real test: does the rule work on data it never saw, a period or a market kept aside? If it does, and there is a sensible reason why it should work, I would consider a small trial, and keep measuring.
+
+[pause 1.2]
+
+Question four. Cue: yesterday you learned that investors demand extra return for carrying risk, and that diversification removes some risks but not others.
+
+Here is the question. "Why must risky assets offer higher expected returns? And why isn't every kind of risk rewarded?"
+
+[pause 45]
+
+Here is a model answer. Because most investors dislike risk, they will only hold a risky asset if they expect to be paid for it. That extra expected return is the risk premium, and it works through the price. If investors become more afraid, they demand a bigger premium, so they pay less today, and the expected return from that lower price is higher. But not every risk is paid. Specific risk, like a factory fire or a fraud at one company, can be diversified away almost for free, for example with an index fund. Since anyone can remove it at no cost, the market pays no premium for carrying it. Market risk, like a recession or a jump in rates, hits nearly everything at once, and no mix removes it. So the premium is paid for market risk only. That is why holding just one company adds risk that earns no extra expected return. One limit: the premium is expected, not promised. In any one year, risky assets can do far worse than safe ones.
+
+[pause 1.2]
+
+Question five. Cue: a Monte Carlo simulation draws thousands of random futures from a model you choose. Bootstrapping redraws real past days instead.
+
+Here is the question. "A colleague runs a Monte Carlo simulation and says there is only a one in twenty chance that the portfolio loses money over the next year. What do you ask?"
+
+[pause 45]
+
+Here is a model answer. I ask what went in, because a simulation can only show the world its inputs describe. Garbage in, garbage out. First, the average return they assumed. That single input drives the answer more than anything else. If they assumed a high average, the chance of a loss looks small. Change it to zero and the chance of a loss jumps to about half. More paths cannot fix a wrong input. Second, the shape. If they drew from a bell curve, they assumed away fat tails, so extreme days are too rare. Third, the links between assets. Correlations tend to rise in a crisis, when one shock hits everything and everyone sells at once. Did the model allow for that? I would also compare with a bootstrap from real history. But a bootstrap has its own limits: it cannot produce a day worse than the worst day in its data, and because it shuffles single days, it breaks up the storms, when big days come in clusters. So I would present the answer as a range of outcomes under several sets of inputs, not as one comforting number.
+
+[pause 1.2]
+
+That's the five. How did it go? Here is a simple self-check for each answer. Did you answer first, in one sentence? Did you explain the mechanism, the why? Did you give an example? And did you name a limit? If you hit all four on three questions or more, that is a strong interview. If not, pick one question and answer it again on your way home, out loud. Saying it twice is how it becomes yours.
+
+One more thing interviewers notice. In most model answers today, a key move was a question back: how many rules were tried, which benchmark, which inputs, which period. A good asset manager does not accept a number until they know where it came from. That habit is worth more than any formula.
+
+[pause 1.2]
+
+Next episode: your review for the way to work. Six ideas from the early lessons, then Instrument Atlas card number two, the Lego kit: the building blocks that almost every financial product is made of. See you there. Educational, not financial advice.
