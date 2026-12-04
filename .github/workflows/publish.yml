@@ -25,6 +25,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 330   # the run may wait and retry until 04:40 Berlin
     steps:
       - uses: actions/checkout@v4
         with:
