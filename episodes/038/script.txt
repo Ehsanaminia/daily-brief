@@ -1,0 +1,93 @@
+Welcome back to your Daily Brief. This is episode thirty-eight, on Saturday, the fifth of December. It is the last of today's four episodes. Markets are closed today; for the week's markets, and a correction, go back to episode thirty-five. This is the review of the week. No new lesson. First, one idea from each of today's three lessons. Then five ideas from this week that the Friday review and mock interview did not cover, each chosen because it feeds today's lessons. Then the whole week in one chain, and one interview question. For each idea: a short reminder, then a question about how it works, with a pause for you to answer out loud. Let's go.
+
+[pause 1.2]
+
+Part one. Today's three lessons, one idea each.
+
+First, from episode thirty-five, the efficient frontier. Picture a map, with expected return going up and risk going across. When you mix two assets whose swings partly cancel, the mixes bend toward lower risk. The point furthest to the left is the minimum-variance mix, the calmest mix of all. In the long American history you heard this morning, the calmest mix was not all bonds. It held a small slice of shares.
+
+Here is your question. Shares swing much more than bonds. So why can adding a little of them to an all-bond portfolio make it calmer, not wilder?
+
+[pause 6]
+
+Because shares and bonds do not move in step. Some of the shares' bad days fall on the bonds' good days, so a small slice partly cancels the bonds' own swings. The lower the correlation, the stronger that effect. Add too much, and the shares' own big swings take over again.
+
+Second, from episode thirty-six, the capital asset pricing model, C A P M. It says a share's expected return is the safe rate plus a reward for its market risk, measured by beta. Plot expected return against beta and you get a straight line, the security market line. The safe rate sets where the line starts. The market's risk premium sets how steep it is.
+
+Here is your question. Investors get scared and demand a bigger premium for holding shares. The safe rate stays the same. Which shares fall most today, high-beta or low-beta, and why?
+
+[pause 6]
+
+High-beta shares. The line gets steeper, so a share with a high beta now needs much more expected return, while a low-beta share needs only a little more. With the same future profits, the only way to offer more expected return is a lower price today. So the high-beta shares fall furthest.
+
+Third, from episode thirty-seven, business models. Recurring revenue, like a monthly subscription, is worth more per euro than one-off sales: more of it is likely to arrive, and it tends to hold up better when the economy slows. And churn means customers leaving. A subscription business must replace the ones who leave before it can grow at all.
+
+Here is your question. A subscription company's churn starts to climb. Why does each euro of its revenue become worth less to an investor, even before sales fall?
+
+[pause 6]
+
+Because less of next month's revenue is now likely to arrive: more customers leave before they pay again. Fewer expected payments mean a lower present value. So the same euro of revenue today is worth less, even before sales fall.
+
+[pause 1.2]
+
+Part two. Five ideas from this week, each linked to today.
+
+One. From episode nineteen: correlate returns, not levels. Two prices that both trend over a year can look strongly linked, or strongly opposed, by pure accident. In episode nineteen, gold and the S and P 500 showed a negative correlation of their price levels, but a positive correlation of their daily returns. Opposite signs. So professionals measure correlation on changes, the daily or weekly returns, never on the price levels.
+
+Here is your question. You build an efficient frontier, and for one pair of assets you feed in the correlation of their price levels by mistake. Why could the map be badly wrong?
+
+[pause 6]
+
+Because the frontier's bend depends on correlation. A level correlation can even have the wrong sign. Feed in a strong negative number that is really an accident of two trends, and the optimiser thinks the pair cancels beautifully. It then piles into a mix whose risk is much higher than the map shows.
+
+Two. From episode twenty-six: the equity risk premium, the extra return investors expect from shares over a safe asset. Professionals estimate it three ways. History: what shares really earned above the safe rate over a long time. In nineteen eighty-five, Rajnish Mehra and Edward Prescott found about six points a year in long American data. Today's prices: the return that current prices and payouts imply. And surveys: simply asking professionals. The three often disagree.
+
+Here is your question. The equity risk premium is one input to C A P M. If one analyst uses a higher estimate than another, what changes in the security market line, and in the value they put on a share?
+
+[pause 6]
+
+A higher premium makes the line steeper. Every share with a positive beta then needs a higher expected return, so its future profits are discounted more and its value today comes out lower. The higher the beta, the bigger the gap. Same company, same profits, different value, just because of one estimate.
+
+Three. From episode thirty-two: the bid-ask spread. The bid is the best price a buyer offers now, the ask is the best price a seller accepts now, and the gap between them is the price of trading immediately. Spreads widen when fewer people trade, before big news, and in stress, when volatility jumps. Wild markets are expensive markets.
+
+Here is your question. A fund rebalances back to its target mix after a sudden sell-off. Why might that trade cost more than the same trade on a calm day?
+
+[pause 6]
+
+Because in a sell-off, volatility jumps and the people quoting prices fear being caught on the wrong side, so spreads widen. Every share or bond the fund buys or sells costs more to trade. The map in episode thirty-five ignores trading costs. Real portfolios pay them, often exactly when markets are wildest.
+
+Four. From episode seventeen: two kinds of mistakes. A type one error is a false alarm: calling a lucky manager skilled. A type two error is a miss: calling a skilled manager lucky. With the same data, you can only lower one by raising the other. More data is the way to lower both.
+
+Here is your question. In episode thirty-six, alpha was the return above what C A P M predicts for a fund's beta. A board says: from now on, we fire any manager whose alpha is not clearly positive after three years. Which mistake does that rule make more often, and why?
+
+[pause 6]
+
+More type two errors, more misses. Three years is a short, noisy record, so even a truly skilled manager often cannot show a clearly positive alpha in that time. A strict test on little data means few false alarms, but many skilled managers fired as unlucky.
+
+Five. From episode twenty-three: the chosen start date. One chart can start in a crash, another at a peak, and both are accurate. Whoever picks the start date picks the story.
+
+Here is your question. This morning, the calmest stock and bond mix held almost no shares in one long period, and more than a quarter in shares in a later one. How is that like the start-date trick?
+
+[pause 6]
+
+The answer depends on the period chosen, just as a chart's story depends on its start date. Pick the window, and you partly pick the result. So a professional asks which period went in, and checks how much the answer moves with another one.
+
+[pause 1.2]
+
+Part three. The week in one chain. No new teaching, just the links.
+
+Monday to Wednesday were statistics. Returns have a shape, with fat tails. Two assets have links, measured by correlation and beta. And every number is an estimate, with a range, a sample and a risk of luck. On Thursday, risk got a price: investors demand a premium for carrying it, and it works through the price today. Then diversification: mixing cuts risk because swings cancel, down to the floor of market risk. On Friday, the first On the Desk lesson took you to a real market screen, where every trade pays the bid-ask spread, and the spread widens when markets are wild. Today, the frontier turned diversification into a map of the best mixes. And C A P M said that, if everyone can diversify, only market risk, measured by beta, earns a reward.
+
+So the chain runs: statistics, risk premium, diversification, frontier, C A P M. And this week's warning runs through every link. The inputs, a correlation, a beta, a premium, are estimates from a sample. A model built on them is only as good as they are. That is why, at every step this week, the professional move was the same: ask where the number came from, how sure we are, and what happens to the answer if it is a little wrong.
+
+[pause 1.2]
+
+Part four. Interview corner. Here is a question that uses the whole week. "Two analysts use C A P M to estimate the cost of equity for the same company, and get different answers. How is that possible?" The cost of equity is the return shareholders expect for their risk. Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. C A P M has three inputs, and every one of them is a choice. First, the safe rate: a short bill or a long bond, and in which currency. Second, the market risk premium: from history, from today's prices, or from surveys, and they often disagree. Third, the beta. It is an estimate with a range, and it changes with the period, the index, and daily or weekly data. Some analysts also adjust it toward one, because measured betas drift there. Small differences in each input add up. In episode thirty-six, Vonovia's own inputs all moved in a single year. So I would ask for each input and its source, test a range of values, and treat the answer as a range, not one exact number.
+
+[pause 1.2]
+
+That is the week. Tomorrow is Sunday, and the main course continues. In episode thirty-nine: the Sharpe ratio, the Treynor ratio, the Sortino ratio and M squared, the main ways to measure return per unit of risk. Then in episode forty: factor models, which add more sources of risk than the market alone. And in episode forty-one, a practical deep dive: Monte Carlo at work, how asset managers really use it. See you tomorrow. Educational, not financial advice.

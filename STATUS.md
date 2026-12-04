@@ -1,4 +1,4 @@
-# Daily Brief: status (4 Dec 2026)
+# Daily Brief: status (5 Dec 2026)
 
 | Ep | Date | Topic | Length | State |
 |---|---|---|---|---|
@@ -36,17 +36,21 @@
 | 032 | Fri 4 Dec (C) | OD-01 On the Desk: what a market screen shows (SAP on Xetra) | ~11 min | Published by the writer (first series lesson). Critic: 5 FIX + 1 FAIL round 1, 1 FAIL round 2 (applied, critic's exact split; critic: passes with it) |
 | 033 | Fri 4 Dec (D) | Mock interview: skill, beta, backtests, risk premium, simulations | ~10.5 min | Published by the writer. Critic: 6 FIX + 2 FAIL round 1, PASS round 2 |
 | 034 | Fri 4 Dec (E) | Spaced review (eps 004 to 010) + Atlas card D2: the Lego kit (German fixed-rate mortgage decoded, § 489 BGB) | ~13 min | Published by the writer (atlas_card D2). Critic: 6 FIX + 7 FAIL round 1, PASS round 2 |
+| 035 | Sat 5 Dec (A) | W5 #3 The efficient frontier (Damodaran US stocks/bonds 1928-2025; Michaud; 1/N) + weekend markets (Thu 3 Dec closes) and a correction of ep 030 (revised Thu rows: Brent, Bitcoin, gold, euro) | ~11 min | Published by the writer. Critic: 3 FIX + 3 FAIL round 1, PASS round 2 |
+| 036 | Sat 5 Dec (B) | W5 #4 CAPM and beta (capital market line, security market line, Jensen's alpha; Vonovia 2025 goodwill-test inputs; IDW FAUB Oct 2026; flat SML counter-view) | ~11 min | Published by the writer. Critic: 2 FAIL (spoken formula) round 1, PASS round 2 |
+| 037 | Sat 5 Dec (C) | FI-01 Founder to Investor: business models (Spotify free vs Premium, Q3 2026) | ~11 min | Published by the writer (first FI lesson). Critic: 4 FIX + 1 FAIL round 1, PASS round 2 |
+| 038 | Sat 5 Dec (D) | Review of the week: from statistics to CAPM | ~10 min | Published by the writer. Critic: 1 FIX round 1, PASS round 2 |
 
 ## Curriculum v5 from Thu 3 Dec 2026 (Ehsan approved 29 Nov; start moved from Mon 7 Dec on 2 Dec)
 Six series in one feed (CURRICULUM.md, rules in WRITER.md section 2): 5 episodes Mon to Fri (new slot E = spaced review + Atlas card), 4 on Sat and Sun. Runs for dates up to Wed 2 Dec stayed on CURRICULUM_v4.md. Planned dates: SCHEDULE.csv (estimate; switch day Thu 3 Dec keeps C as W5 #2; first series lesson OD-01 on Fri 4 Dec, then FI-01 Sat 5, DC-01 Sun 6, DC-02 deal of the week Mon 7 Dec).
 
 Atlas progress (from Thu 3 Dec, slot E; `atlas/ATLAS_PLAN.md`): last card: D2 The Lego kit (ep 034, Fri 4 Dec). Next card: the next card in ATLAS_SCHEDULE.csv whose gate is W7 (none open until W7 is taught; CSV estimate: no card 7 to 16 Dec, E is review only). Next Mystery term sheet: #1 (first Friday after W21 is fully taught, about 26 Feb 2027).
 
-### Series progress (writer updates every run from 3 Dec; checked 4 Dec: OD-01 done in ep 032 (OD 1 of 3 this week); main course MM at W5 #2 (ep 027), next MM W5 #3 Efficient frontier on Sat 5 Dec)
+### Series progress (writer updates every run from 3 Dec; checked 5 Dec: FI-01 done in ep 037 (Sat rotation SP closed, so next open in order: FI; FI 1 of 3 this week, OD 1 of 3); main course MM at W5 #4 (ep 036), next MM W5 #5 Sharpe, Treynor, Sortino, M-squared on Sun 6 Dec)
 | Series | Last taught | Next | Gate for next | Open? |
 |---|---|---|---|---|
 | DC Deals and Corporate Finance | none | DC-01 | open now | yes |
-| FI Founder to Investor | none | FI-01 | open now | yes |
+| FI Founder to Investor | FI-01 (ep 037, 5 Dec) | FI-02 Consultant's case 1: market sizing (Tuesdays only) | open now (level 1) | yes |
 | OD On the Desk | OD-01 (ep 032, 4 Dec) | OD-02 Free tools pros use | open now (level 1) | yes |
 | SP Sector Passport | none | SP-01 | after W11 | no |
 | RI Risk and Insurance | none | RI-01 | after W9 | no |
@@ -58,9 +62,12 @@ Atlas progress (from Thu 3 Dec, slot E; `atlas/ATLAS_PLAN.md`): last card: D2 Th
 - Own project (own repo) for the podcast, and one thread (session) per episode.
 
 ## Next episodes
-- Next run (Sat 5 Dec, v5 weekend, 4 episodes, markets closed: use Thu 3 Dec closes, or Fri 4 Dec closes if News Lab has them with a post-close commit time): A = 035 W5 #3 Efficient frontier (ep 034's teaser promises "the efficient frontier, the mixes that give the most expected return for each level of risk"), B = 036 W5 #4 CAPM and beta, C = 037 FI-01 (Founder to Investor; Sat rotation is SP but SP is closed until W11, so next open in order FI, OD...), D = 038 review of the week. Sun 6: A W5 #5, B W5 #6, C = DD-1 Monte Carlo at work (DEEP_DIVES.md), D week review. Mon 7: C = DC-01; E review only (no Atlas card until W7); early-E continues from ep 011 (eps 004 to 010 reviewed in ep 034). Sun 13 Dec: C = DD-2 Bootstrap at work.
+- Next run (Sun 6 Dec, v5 weekend, 4 episodes, markets closed: use Thu 3 Dec closes, or Fri 4 Dec closes if News Lab has them with a post-close commit time; check the 4 Dec rows, saved at 11:10 UTC, are replaced): A = 039 W5 #5 Sharpe, Treynor, Sortino, M-squared (ep 038's teaser: "ways to measure return per unit of risk"; ep 036 promised "Sunday we give that reward per unit of risk a name"), B = 040 W5 #6 Factor models and APT, C = 041 DD-1 Monte Carlo at work (DEEP_DIVES.md), D = 042 review of the week. Mon 7: A W5 #7, B W5 #8, C = DC-01; E review only (no Atlas card until W7); early-E continues from ep 011 (eps 004 to 010 reviewed in ep 034). Tue 8 Dec C: FI-02 consultant's case 1 (FI cap: 1 used this week Mon 30 Nov to Sun 6 Dec; new week from Mon 7). Sun 13 Dec: C = DD-2 Bootstrap at work.
 
 ## Open items
+- **5 Dec run:** pushed about 00:45 Berlin. Data: News Lab commit 76ee8e8 (4 Dec 11:10 UTC) revised the 3 Dec rows for markets still trading at the 21:42 UTC save (Brent 90.10 → 92.94, Thursday −5.5% → −2.5%; Bitcoin 53,625 → 52,761; gold 3,763 → 3,771; EUR/USD 1.0821 → 1.0844) and added 4 Dec rows that are a midday snapshot (no US rows). Ep 035 used Thu 3 Dec closes and told the correction of ep 030's Brent, Bitcoin, gold and euro numbers. US 10-year 3 Dec still 5.076, same as 2 Dec. A test branch in News Lab has different 3 Dec values; main is the source.
+- **Audio check (5 Dec):** eps 030 to 034 all have an audio_url and no backup-voice field.
+- **Voice check:** "Michaud" (ep 035), "Vonovia" (ep 036): listen for pronunciation.
 - **4 Dec run:** pushed about 00:31 Berlin. Data: News Lab commit 91616c6 (3 Dec 21:42 UTC, after the US close) also replaced the early-saved 2 Dec rows (Brent 92.24 → 95.33; the 92.24 equalled the 26 Nov close, so it was probably stale). Ep 025 used only 2 Dec DAX/SX5E, unchanged, so no correction. US 10-year 3 Dec = 5.076, identical to 2 Dec (change 0.0): flagged in ep 030 as possibly not refreshed; check next run.
 - **Week review scope:** STATUS said eps 017 to 029; ep 030 used the whole Mon to Thu week, eps 013 to 029.
 - **Myth vs Math (from ep 031):** newest channel check is 29 Nov; no new comments since 22 Nov (the three are still unanswered); Buffer/Instagram stats still missing (API scope); as of 29 Nov two rendered videos (#024, #025) awaited Ehsan's check and no video was planned for Fri 4 Dec.

@@ -141,3 +141,25 @@
 | 34 | Lego kit | About 25 building blocks that most financial products combine |
 | 34 | Embedded option | An option hidden inside a bond or loan, e.g. a borrower's right to repay early |
 | 34 | Capital-protected note | Zero-coupon bond plus a call option; promise only as good as the issuer |
+| 35 | Expected return | Best estimate of the average yearly return; not a promise |
+| 35 | Minimum-variance mix | The mix of assets with the least risk of all |
+| 35 | Inefficient portfolio | A mix for which another mix has the same risk and more expected return (or less risk for the same return) |
+| 35 | Efficient frontier | Top edge of all possible risky mixes: no more expected return without more risk (Markowitz 1952) |
+| 35 | Optimiser / "error maximiser" | Program that finds the "best" mix; piles into assets whose estimates look too good (Michaud 1989) |
+| 35 | 1/N (equal weights) | Same amount in every asset; hard to beat out of sample (DeMiguel, Garlappi, Uppal 2009) |
+| 35 | Constraint (portfolio) | A limit on the mix, such as a cap on any one asset |
+| 36 | Treasury bill | Short loan to the US government (weeks up to a year); its rate is the usual safe rate |
+| 36 | Capital market line | Straight line from the safe rate through the market portfolio: every mix of cash and the market |
+| 36 | Separation (Tobin) | Everyone holds the same risky mix; caution only decides how much sits in cash (or is borrowed) |
+| 36 | Market portfolio | Every risky asset held in proportion to its market value; in practice a broad index stands in |
+| 36 | CAPM | Expected return = safe rate + beta × market risk premium; only market risk is paid |
+| 36 | Security market line | Expected return against beta; lifts when the safe rate rises, steepens when the premium rises |
+| 36 | Jensen's alpha | Return above what CAPM predicts for a fund's beta, measured on returns above the safe rate |
+| 36 | Cost of equity | The return shareholders expect for their risk; used to value companies and projects |
+| 37 | Business model | Who pays, for what, and how often |
+| 37 | Recurring revenue (subscription) | Revenue paid again and again, e.g. monthly, as long as the customer stays; more predictable, so worth more per euro |
+| 37 | Advertising model | Users get the service free; advertisers pay for their attention, so the user is not the customer; moves with the economy |
+| 37 | Freemium / funnel | Basic version free, better version paid; the free tier brings people in and some convert to paying |
+| 37 | Gross margin | Share of each euro of sales left after the direct cost of delivering the product |
+| 37 | Royalties | Fees paid to the owners of songs, brands or patents for using them |
+| 37 | Churn | Customers leaving; a subscription business must replace them before it grows |

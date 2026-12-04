@@ -1,0 +1,89 @@
+Welcome back to your Daily Brief. This is episode thirty-six, on Saturday, the fifth of December. Markets are closed today; for the week's markets, go back to episode thirty-five. Thirty-second recap of the last lesson. Every portfolio sits on a map of risk against return. Mixing two assets traces a curve that bends to the left, because their correlation is below one. The point furthest left is the minimum-variance mix, the calmest one. Any mix below the top edge is inefficient: another mix pays more for the same risk. That top edge is the efficient frontier, from Harry Markowitz in nineteen fifty-two. But its inputs are estimates, and optimisers magnify their errors. And it ended with a promise: add a safe asset, and the picture changes. Today we keep it. Let's go.
+
+[pause 1.2]
+
+Part one. Today's lesson. C A P M and beta.
+
+Start with the safe asset. A Treasury bill is a short loan to the American government, for a few weeks up to a year. Its rate is the safe rate, the yardstick from episode six.
+
+Now mix the safe asset with any risky mix from the last lesson's map. The line is straight, not curved. Why? The safe asset does not swing at all, so it cannot cancel anything. Half in bills and half in a risky mix simply lands halfway on both. Picture a risky mix that expects about eight percent while the safe rate is about three. Half and half expects about five and a half, with half the swing.
+
+So from the safe rate you can draw a straight line to every risky mix on the map. The best line is the steepest one, because it gives the most extra return for each unit of risk. Tilt it up until it just touches the efficient frontier. That touching point is the best risky portfolio. On Sunday we give that reward per unit of risk a name. And if everyone shares the same estimates, everyone wants the same touching mix.
+
+Then each investor makes only one choice: how much in the safe asset, and how much in that mix. More caution, more cash. A very bold investor borrows to buy even more, moving further along the same line, with more risk and more expected return. James Tobin described this in nineteen fifty-eight. It is called separation: the choice of risky mix is separate from the choice of how much risk to take.
+
+If everyone holds the same risky mix, it must be the whole market, because every share is held by someone. So it contains every share in proportion to its market value. That is the market portfolio. The line from the safe rate through it is called the capital market line. In practice, a broad index, like a world index, stands in for it.
+
+[pause 1]
+
+That leads to the main idea, built by William Sharpe, John Lintner and Jan Mossin in the mid nineteen sixties. Sharpe shared the nineteen ninety Nobel prize with Markowitz and Merton Miller. It is the capital asset pricing model, or C A P M.
+
+Remember episode twenty-seven. Specific risk belongs to one company, like a factory fire. Market risk hits nearly all companies at once, like a recession. Specific risk can be diversified away almost for free, so the market does not pay you for carrying it. Only market risk earns a premium. And one share's market risk is measured by its beta, from episodes fourteen and eighteen: how strongly it tends to move with the market, in size.
+
+So C A P M says this. A share's expected return starts at the safe rate, and on top it earns a reward for market risk that grows in step with its beta. In plain words: a share with twice the market's beta should, in this model, expect twice the market's extra return. Half the beta, half the extra.
+
+Round numbers. Say the safe rate is about three percent, and the market is expected to earn about five points more. A share with a beta of one should then expect about eight percent, like the market. With a beta of two, about thirteen. With a beta of one half, about five and a half. Notice what is missing: specific risk, however large, adds nothing.
+
+Draw expected return against beta, and you get a straight line. It starts at the safe rate, at a beta of zero, and passes through the market, at a beta of one. That is the security market line. In this model, every share sits on it.
+
+What moves the line? First, the safe rate. When bond yields rise, the whole line lifts, and every share needs a higher expected return. From episode seven, a higher required return means a lower present value. So rising rates push share prices down today, the discount-rate channel from episode twenty.
+
+Second, the market's risk premium. When investors get scared, as in episode twenty-six, they demand more extra return for holding shares, and the line gets steeper. High-beta shares now need much more return, low-beta shares only a little more. So high-beta shares fall most today.
+
+[pause 1]
+
+Now alpha. In episode eighteen, alpha was the leftover return of a line fitted on plain returns. In C A P M, it is sharper: the return above what the security market line predicts for that beta, measured on returns above the safe rate. Michael Jensen defined it in nineteen sixty-eight, so it is called Jensen's alpha.
+
+Take a fund with a beta of one and a half. Say the safe rate was about three, and the market returned about eleven. The line then predicts about fifteen percent for that fund, just for its extra market risk. If the fund made thirteen, it beat the market, but its alpha is about minus two. It was paid for risk, not skill. And from episode seventeen: even a positive alpha over a few years can be luck.
+
+[pause 1]
+
+Where is C A P M used? Wherever someone needs the cost of equity: the return shareholders expect for their risk. Companies use it to value businesses and projects, and to test past purchases.
+
+A real example. Vonovia, the big German housing company, tests every year whether the goodwill on its balance sheet is still worth its book value. Goodwill is the extra it paid for companies above their net assets. Its annual report for two thousand and twenty-five lists the inputs. A safe rate of three and a quarter percent, from the government bond yield curve. A market risk premium of five and a quarter percent. And a beta of about one, taken from similar companies. In C A P M, that gives a cost of equity of roughly eight and a half percent.
+
+The year before, the safe rate was two and a half percent. The premium was six and three quarters. Beta was about eight tenths. So all three inputs moved in one year, and that cost of equity rose from roughly eight to roughly eight and a half percent.
+
+And in October two thousand and twenty-six, the valuation committee of Germany's institute of auditors, the I D W, lowered its recommended range for the premium again. Its reason: the safe rate had risen, and the old premium would have pushed total required returns above what history shows is plausible. So professionals watch the safe rate and the premium together.
+
+What a professional checks. First, which beta: which period, which index, daily or weekly data. And raw or adjusted: from episode eighteen, measured betas drift toward one, so data services often pull them part of the way there. Second, which safe rate: a short bill or a long bond, in which currency. Third, which premium: from history, today's prices or surveys, as in episode twenty-six. Small changes in any of them move the answer a lot.
+
+[pause 1]
+
+Now the strongest counter-view. The real security market line is flatter than C A P M says. In nineteen seventy-two, Fischer Black, Michael Jensen and Myron Scholes found that low-beta shares earned more than predicted, and high-beta shares less. In nineteen ninety-two, Eugene Fama and Kenneth French found almost no link between beta and average returns among American shares. In a two thousand and four review, they called the model's record poor, and gave several possible reasons: risks the model leaves out, and a market index that is a poor stand-in for all wealth. That second point is Richard Roll's critique from nineteen seventy-seven: the true market portfolio includes houses, private firms, even people's skills, so it can never be observed.
+
+And yet it survives. In two thousand and one, John Graham and Campbell Harvey published a survey of almost four hundred finance chiefs. About three quarters of their firms always or almost always used C A P M. Other models add more factors; that comes later. The fair view: C A P M's idea is right, that only risk you cannot diversify away should be paid. As a measuring tool, it is rough.
+
+[pause 1.2]
+
+Part two. Interview corner. "A stock has a beta of one and a half. What does C A P M say about its expected return, and why might that be wrong?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. C A P M says it should expect more than the market, because it carries one and a half times the market's risk, and only market risk is paid. Say the safe rate is about three percent and the premium about five points. Then it should expect roughly ten and a half percent. Why it might be wrong: beta is an estimate with a range, and it changes over time. The premium is an estimate too. And in the data, the line is flatter: high-beta shares have earned less than predicted. So I treat it as a starting point, and test other inputs.
+
+[pause 1.2]
+
+Part three. The quiz. Four questions. Pause and answer out loud.
+
+Question one. In C A P M, a share has huge specific risk but a beta of one. Should it expect more than the market?
+
+[pause 6]
+
+No. Specific risk can be diversified away almost for free, so it is not paid. With a beta of one, it should expect about the market's return. Question two. The safe rate rises and the risk premium stays the same. What happens to the security market line, and to share prices today?
+
+[pause 6]
+
+The whole line lifts, so every share needs a higher expected return. A higher required return means a lower present value, so prices fall today. Question three. A fund beat the market last year but had a negative alpha. How?
+
+[pause 6]
+
+It had a high beta, so in a rising market the line predicted even more than it earned. Alpha is measured against what its beta predicts. Question four, an older idea. Cue: beta measures how strongly a share moves with the market, and measured betas are only estimates. Do high measured betas tend to stay high, or drift, and toward what?
+
+[pause 6]
+
+They tend to drift toward one. Part of a high measured beta is noise, and firms tend to become more ordinary over time. Well done.
+
+[pause 1.2]
+
+Next, in episode thirty-seven, a new series begins: Founder to Investor. Lesson one is about business models: who pays, for what, and how often, using Spotify's free and paid tiers. See you there. Educational, not financial advice.

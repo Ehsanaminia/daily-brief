@@ -110,3 +110,19 @@ Model answer: Not necessarily. The last price is the latest trade and may be old
 ## Ep 34 (Atlas D2: Lego kit)
 **Q: Break a fixed-rate mortgage into its building blocks. Where is the hidden option, and who holds it?**
 Model answer: Loan + fixed coupon + amortisation + collateral (the home) + an embedded option to repay early. In Germany § 489 BGB lets the borrower end a fixed-rate loan after 10 years with 6 months' notice, no fee. The borrower holds it (repay if rates fall, keep if they rise); the bank carries the risk and prices it into long fixed rates.
+
+## Ep 35 (MM W5-3: efficient frontier)
+**Q: What is the efficient frontier, and why don't professionals simply hold the optimiser's answer?**
+Model answer: Plot every mix of risky assets by expected return and volatility; correlations below one make the mixes bend toward lower risk; the top edge, where more expected return needs more risk, is the efficient frontier, and mixes below it are inefficient. But it is built from estimates: the optimiser piles into assets whose estimates look best, often by luck (Michaud 1989, "error maximiser"), so the answer is unstable and can fail out of sample, where equal weights are hard to beat (DeMiguel, Garlappi, Uppal 2009). Set limits on each asset, check how much the mix moves when inputs change, test out of sample.
+
+## Ep 36 (MM W5-4: CAPM and beta)
+**Q: A stock has a beta of 1.5. What does CAPM say about its expected return, and why might it be wrong?**
+Model answer: Safe rate plus 1.5 × the market risk premium (safe 3%, premium 5 points → about 10.5%), because specific risk can be diversified away and only market risk (beta) is paid. Might be wrong: beta is an estimate with a range and changes over time; the premium is an estimate; empirically the SML is flatter (high-beta shares earned less than predicted: Black-Jensen-Scholes 1972, Fama-French 1992/2004). Treat it as a starting point and test other inputs.
+
+## Ep 37 (Founder to Investor 1: business models)
+**Q: Walk me through Spotify's business model. Who is the customer?**
+Model answer: Two customers. Free tier: the advertiser pays for listeners' attention, so the user is not the customer. Premium: the listener pays a monthly subscription. Most users are free, but about 90% of revenue is Premium (Q3 2026), and Premium keeps more of each euro after music costs (gross margin about 35% vs about 19%). The free tier is the funnel into paid. Watch subscriber growth, revenue per subscriber, churn, music costs and the ad market, which moves with the economy. Pattern: who pays, for what, how often, then what drives value and risk.
+
+## Ep 38 (Review of the week)
+**Q: Two analysts use CAPM to estimate the cost of equity for the same company and get different answers. How is that possible?** (fund-manager plan, lesson 22)
+Model answer: Every CAPM input is a choice. Safe rate: short bill or long bond, which currency. Market risk premium: history, implied by today's prices, or surveys, and they disagree. Beta: an estimate with a range that changes with period, index and data frequency; some adjust it toward one. Small differences add up (Vonovia's own inputs all moved in one year). Ask for each input and its source, test a range, and give the answer as a range.
