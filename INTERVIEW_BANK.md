@@ -126,3 +126,19 @@ Model answer: Two customers. Free tier: the advertiser pays for listeners' atten
 ## Ep 38 (Review of the week)
 **Q: Two analysts use CAPM to estimate the cost of equity for the same company and get different answers. How is that possible?** (fund-manager plan, lesson 22)
 Model answer: Every CAPM input is a choice. Safe rate: short bill or long bond, which currency. Market risk premium: history, implied by today's prices, or surveys, and they disagree. Beta: an estimate with a range that changes with period, index and data frequency; some adjust it toward one. Small differences add up (Vonovia's own inputs all moved in one year). Ask for each input and its source, test a range, and give the answer as a range.
+
+## Ep 39 (MM W5-5: Sharpe, Treynor, Sortino, M-squared)
+**Q: What does a Sharpe ratio of 0.5 mean, and when would you not trust it?** (fund-manager plan, lesson 62)
+Model answer: For each unit of volatility, half a unit of return above the safe rate, on excess returns (US shares 1928-2025: a little over 0.4). Don't trust it alone with a short record (wide range), smoothed prices (appraised assets hide risk), or strategies selling rare disasters (calm until the crash). Also look at worst losses and downside measures like Sortino.
+
+## Ep 40 (MM W5-6: factor models and APT)
+**Q: What is the difference between CAPM and APT?**
+Model answer: CAPM has one factor, the market; expected return = safe rate plus a reward for market risk that grows with beta. APT allows several factors (growth, inflation, rates), each with its own exposure and premium, and rests on no-arbitrage: same exposures, same expected return. Fewer assumptions than CAPM, but it does not say which factors, so it depends on the data and risks false factors.
+
+## Ep 41 (DD-1: Monte Carlo at work)
+**Q: A pension fund asks whether its assets will cover its payments for the next 20 years. How would you use Monte Carlo, and what would you warn about?**
+Model answer: Simulate thousands of paths for returns, rates and inflation together from today's conditions, subtract payments each year; report middle, a bad band and the share of paths that run out, as a fan chart. Warn: result driven by the assumed average return; needs fat tails and crisis correlations; order of returns matters for a fund that pays out. Show how the answer moves with each input.
+
+## Ep 42 (Review of the week)
+**Q: A fund manager shows five years of strong returns. How would you judge whether it reflects skill?**
+Model answer: Risk-adjust (Sharpe on excess returns, worst losses; beware rare-disaster selling and smoothed prices); explain returns with a factor model, not just market alpha (Buffett's Alpha); five years is short, so wide range, and among many managers some shine by luck; check the period was not chosen to flatter. Skill only if alpha survives all that.

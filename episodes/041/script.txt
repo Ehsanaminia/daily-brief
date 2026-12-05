@@ -1,0 +1,93 @@
+Welcome back to your Daily Brief. This is episode forty-one, on Sunday, the sixth of December. Markets are closed today; for Friday's closes, go back to episode thirty-nine. This is a practical deep dive: Monte Carlo at work, how asset managers really use simulation.
+
+Thirty-second recap, from episode twenty-one. A Monte Carlo simulation draws random returns from a model you choose, builds one possible future, and repeats it thousands of times. Bootstrapping instead redraws real past days, like slips from a hat. Both give a range of outcomes, not one forecast. And both obey one rule: garbage in, garbage out. More paths never fix a wrong input. Today we skip the basics and look at the jobs simulation does in real firms. Let's go.
+
+[pause 1.2]
+
+Part one. Five futures for one fund.
+
+Meet our example, a made-up pension fund. It holds one billion euros. About sixty percent is in shares, the rest in bonds. Every year it pays fifty million euros in pensions. The board asks one question: will the money last for the next twenty years? Before any statistic, here are five possible futures, five paths.
+
+Path one, calm. Returns stay close to their average every year. The fund pays every pension and ends at about one point four billion, more than it started with. Boring, and rare.
+
+Path two, an early crash. In year one, shares fall hard, and the whole portfolio loses about thirty percent. The pensions still have to be paid, so the fund sells assets at low prices to pay them. Good years follow, but they now grow a much smaller pot. In my example, the fund ends at about seven hundred million.
+
+Path three, the same crash, but in the last year. Every yearly return is the same as in path two, only in a different order. For nineteen years, the good returns grow the full pot. Then the crash. The fund still ends at about one and a half billion, roughly twice as much as the early-crash path. Same returns, different order, very different result. A fund that pays money out is hurt most by losses that come early.
+
+Path four, inflation. Prices rise fast, and suppose the fund has promised to raise pensions with prices. So the money going out grows. At the same time, interest rates rise, and from episode three you know that when rates rise, bond prices fall. Both sides of the fund are hit at once.
+
+Path five, a boom. Shares do well for years. The fund ends above three billion, and the board could raise pensions.
+
+Now let the computer draw ten thousand paths like these. In my made-up model, the yearly return averages six percent and swings about eleven. After twenty years, the middle path ends at about one point one billion. In the worst five percent of paths, less than a hundred million is left. And about three percent of paths run out of money completely. Draw all the paths on one chart, and they spread out over time like an open hand of cards. That picture is called a fan chart: a middle line, and bands that widen the further you look ahead. The show notes have a short free Python script that draws it, so you can change the inputs yourself.
+
+[pause 1.2]
+
+Part two. Five jobs simulation does at work.
+
+Job one: pension planning. This is not a classroom exercise. In the Netherlands, pension funds must use a set of simulated economies published by the central bank, De Nederlandsche Bank, or D N B. It is called the uniform scenario set, and it simulates interest rates, inflation and share returns together. Since twenty twenty, funds in the old system have run ten thousand of these scenarios in a yearly feasibility test. Funds about to move to the new system may now skip it. The test asks whether the pension a fund aims for is still realistic, both in the expected case and in a bad scenario. The fund, together with the employers and unions, sets its own lower limits, and must explain the results to its members' representatives.
+
+Under the new Dutch pension law, D N B publishes new sets every quarter, based on the advice of an expert committee. For some legal calculations, funds need at least ten thousand scenarios. For showing members their range of outcomes, at least two thousand.
+
+Why uniform? Because then no fund can choose its own, rosier inputs. Garbage in, garbage out is exactly the danger, so the regulator fixes the inputs for everyone. The flip side: if the shared set is wrong, every fund is wrong in the same way. D N B also publishes two kinds of sets. One shows how the world might really go, and is used for planning. The other is built only for pricing, to put a value on promises today. Keep that second kind in mind for job four.
+
+Job two: ranges instead of single forecasts. Vanguard, the big fund company, runs its own model, the Vanguard Capital Markets Model. Its paper from September twenty twenty-six says it runs ten thousand simulations for each asset class. Every simulation starts from today's conditions, such as interest rates and how expensive shares are. So when shares are expensive, the whole range of future share returns shifts down. And it publishes ranges of ten-year returns, not one number. Vanguard also says its simulated returns have fatter tails than the bell curve, so extreme years get more weight, as in episode eleven. Even so, it warns that its model may underestimate extreme losses that never happened in the history it learned from.
+
+Advisers turn ranges like these into a fan chart for a client. Instead of "you will have half a million at sixty-five," they say: "in the middle future, about this much; in a bad future, about that much." The idea is that a client who has seen the bad band in advance is better prepared when it comes.
+
+[pause 1]
+
+Job three: cash planning for private equity. From episode twenty, a private equity fund buys whole companies that are not on the stock market. Our pension fund promises, say, one hundred million to such funds. It does not hand the money over on day one. The private equity managers ask for it in pieces over several years, when they find companies to buy. These requests are called capital calls. The money comes back later, often years later, when the companies are sold. Those payments back are called distributions.
+
+So the pension fund must always have cash ready for calls it cannot time. Here is the danger. In a crash, calls can keep coming while distributions dry up, because few companies get sold in a crash. At the same time, the rest of the portfolio has shrunk. So the fund may have to sell shares at low prices to meet the calls, just like path two.
+
+A well-known planning model from Yale's endowment, by Dean Takahashi and Seth Alexander in two thousand and two, gives one expected path for calls and distributions. Simulation adds the randomness. It asks: across thousands of futures, how bad can the cash squeeze get, and how much should we keep liquid?
+
+Job four: pricing a product whose payout depends on the path. Picture a product that pays according to the average price of a share over a whole year, not its price on the last day. There is often no neat formula for that. So the bank simulates thousands of price paths in a pricing world, like D N B's second kind of set, works out the payout on each path, averages them, and takes the present value of that average. Phelim Boyle showed this method for pricing in nineteen seventy-seven. Today, banks and insurers price many complex products this way.
+
+[pause 1]
+
+Job five is knowing what goes wrong. Three traps.
+
+First, garbage in. In my made-up fund, lower the average return from six percent to four, and change nothing else. The middle path no longer ends at about one point one billion, but at about half a billion. And the share of paths that run out rises from about three percent to about thirteen percent. The assumed average is the most powerful input, and the hardest to know.
+
+Second, calm-weather links. A model often uses correlations measured in normal times. But from episode fourteen, correlations between risky assets rise in crashes. A model that keeps them low makes the bad paths too mild, just where the board needs them most. A bell curve has the same problem: real returns have fat tails.
+
+Third, false precision. A computer will happily print that the fund runs out in three point one percent of paths. That decimal is an illusion. With uncertain inputs, the true number could easily be half or double. Professionals round, show bands, and test what happens when each input moves.
+
+One more input matters too: how wild returns are. Raise the swing in my model from eleven percent to sixteen, with the same average. The middle path falls to below a billion. That is volatility drag, from episode eleven: big swings eat into compound growth.
+
+What a professional checks. First, where the inputs came from, and whether they start from today's conditions. Second, whether the model has fat tails and crisis correlations. Third, which input moves the answer most. And fourth, what decision the simulation is for: how much to keep in cash, how much risk to take, what to tell members. A simulation is a tool for a decision, not a prophecy.
+
+[pause 1.2]
+
+Part three. Interview corner. "A pension fund asks whether its assets will cover its payments for the next twenty years. How would you use Monte Carlo simulation, and what would you warn them about?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. I would simulate thousands of paths for returns, rates and inflation together, starting from today's conditions, and subtract the payments each year. Then I would report the middle outcome, a bad band, and the share of paths where the money runs out, as a fan chart, not one number. My warnings: the result depends most on the assumed average return; the model must allow fat tails and higher correlations in crises; and the order of returns matters, because early losses hurt a fund that pays out. So I would show how the answer moves when each input changes.
+
+[pause 1.2]
+
+Part four. The quiz. Four questions. Pause and answer out loud.
+
+Question one. Two paths have exactly the same yearly returns, but in one the crash comes first, in the other last. The fund pays out money every year. Which ends with less, and why?
+
+[pause 6]
+
+The one with the early crash. It sells assets at low prices to pay pensions, so the later good years grow a smaller pot. Question two. Why does the Dutch central bank make every pension fund use the same scenario set?
+
+[pause 6]
+
+So that no fund can choose its own rosier inputs. That stops cherry-picking, but if the shared set is wrong, every fund is wrong together. Question three. Why can a crash squeeze a pension fund's cash when it has promised money to private equity funds?
+
+[pause 6]
+
+Capital calls can keep coming while distributions dry up, and the rest of the portfolio has shrunk. So it may have to sell at low prices to pay the calls. Question four, an older idea. Cue: a simulation only knows the inputs you give it. In our fund, the average return was lowered from six percent to four. What happened to the middle path and to the chance of running out?
+
+[pause 6]
+
+The middle path fell from about one point one billion to about half a billion. And the share of paths that ran out rose from about three percent to about thirteen percent. Well done.
+
+[pause 1.2]
+
+Next, in episode forty-two: the review of the week, from statistics to factor models, with one idea from each of today's lessons. See you there. Educational, not financial advice.

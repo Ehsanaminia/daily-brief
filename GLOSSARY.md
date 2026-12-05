@@ -163,3 +163,15 @@
 | 37 | Gross margin | Share of each euro of sales left after the direct cost of delivering the product |
 | 37 | Royalties | Fees paid to the owners of songs, brands or patents for using them |
 | 37 | Churn | Customers leaving; a subscription business must replace them before it grows |
+| 39 | Sharpe ratio | Extra return above the safe rate per unit of swing (on excess returns); the slope of the line from the safe rate; borrowing does not change it |
+| 39 | Sortino ratio | Like the Sharpe ratio, but counts only the bad swings below a target |
+| 39 | Treynor ratio | Extra return per unit of beta; for one piece of a diversified portfolio; useless when beta is near zero |
+| 39 | M-squared | A portfolio scaled to swing like the market, compared in percent with the market's return |
+| 39 | Smoothed prices | Values from appraisals that move slowly, so the measured swing understates the real risk |
+| 40 | Factor / factor exposure | A common force that moves many assets at once (oil, rates, growth); exposure = how strongly an asset reacts to it |
+| 40 | Value factor / book value | Cheap shares (low price vs book value = assets minus everything owed) minus expensive ones |
+| 40 | Arbitrage | A riskless profit from a price mismatch; trading on it closes the gap |
+| 40 | Arbitrage pricing theory (APT) | Same factor exposures must mean the same expected return; each factor has its own premium (Ross 1976) |
+| 41 | Fan chart | Simulated outcomes shown as a middle line with bands that widen over time |
+| 41 | Capital call / distribution | Private equity money asked for in pieces over years / money paid back when companies are sold |
+| 41 | Uniform scenario set | The Dutch central bank's shared set of simulated economies that pension funds must use |
