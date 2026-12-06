@@ -142,3 +142,19 @@ Model answer: Simulate thousands of paths for returns, rates and inflation toget
 ## Ep 42 (Review of the week)
 **Q: A fund manager shows five years of strong returns. How would you judge whether it reflects skill?**
 Model answer: Risk-adjust (Sharpe on excess returns, worst losses; beware rare-disaster selling and smoothed prices); explain returns with a factor model, not just market alpha (Buffett's Alpha); five years is short, so wide range, and among many managers some shine by luck; check the period was not chosen to flatter. Skill only if alpha survives all that.
+
+## Ep 43 (Market efficiency)
+**Q: Why should a client pay for active management?**
+Model answer: Mostly not much in big, well-researched markets: prices include public information and long-run scorecards (SPIVA, as of 30 Jun 2026) show most active large-cap funds lag the index after fees. Markets are only nearly efficient (Grossman-Stiglitz), so pay where markets are less crowded or harder to trade, the edge is clear and explainable, fees are fair, and the edge held up out of sample.
+
+## Ep 44 (VaR and expected shortfall)
+**Q: What does a daily 95% VaR of five million dollars tell you, and what doesn't it?**
+Model answer: Losses should exceed five million on about one day in twenty (roughly once a month). It doesn't say how much more: use expected shortfall. Calm-period data understates (clustering); a bell curve understates the rarest days (fat tails). Add stress tests and a backtest of crossings.
+
+## Ep 45 (DC-01 Disney buys Pixar)
+**Q: Why would a company buy another company instead of building the business itself?**
+Model answer: Faster and surer than building; secures a partner a rival could take; keeps all the profit. Disney-Pixar 2006 (contract could end; paid 2.3 Disney shares per Pixar share). But buyers often overpay and, added up across deals, buyers' shareholders lost around announcements (Moeller et al. 2005); only worth it if price < value to the buyer incl. synergy, and key people stay.
+
+## Ep 46 (Review)
+**Q: A company you hold announces it will buy a rival and pay with its own shares. What do you check?**
+Model answer: Why buy vs build or rent; price vs value of the rival's future profits incl. synergy; payment form (shares share risk, but dilute); will key people stay; the market's first reaction already includes the public news.

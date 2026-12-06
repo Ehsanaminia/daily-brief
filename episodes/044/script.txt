@@ -1,0 +1,107 @@
+Welcome back to your Daily Brief. This is episode forty-four, on Monday, the seventh of December. For the markets, go back to episode forty-three. This is the second main-course lesson of the day: value at risk and expected shortfall. How big is a bad day, and what happens beyond it?
+
+Thirty-second recap of the last lesson, episode forty-three. In an efficient market, prices already include what is known, so only surprises move them, and surprises are hard to predict. Patterns like value and momentum seemed to beat the market, and the argument is whether they pay for risk or for mistakes. Many shrank after they were published. And most active funds lag the index over long periods, after costs. Today we switch from return to danger: how risk managers put one number on a bad day. Let's go.
+
+[pause 1.2]
+
+Part one. Today's lesson. Value at risk and expected shortfall.
+
+Today has three ideas. One: value at risk, a line that tells you how often a loss is crossed. Two: expected shortfall, which tells you how deep you go beyond that line. Three: where these numbers come from, and why they can be too low.
+
+Idea one. Value at risk.
+
+Start with a picture. Next to a river, a town paints a line on a wall: the hundred-year flood line. The water should rise above that line only about once in a hundred years. That line is useful. It tells you how often the water gets this high. But notice what it doesn't tell you: how far above the line the water goes, when it does.
+
+Value at risk, or V A R, is that line, for money. It is a loss that should be exceeded only rarely, over a set period, with a set level of confidence. So every value at risk has three parts: an amount of money, a period of time, and a confidence level.
+
+First round-number example. A fund holds one hundred million dollars. Its risk manager says: our daily value at risk at ninety-nine percent is two million. In plain words: on about ninety-nine days out of a hundred, we expect to lose less than that. On about one day in a hundred, we expect to lose more. A year has about two hundred and fifty trading days. So even if the model is right, the fund should expect two or three days a year worse than that line. That is not a failure of the model. That is what the number says.
+
+Second example, with real history. Professor Aswath Damodaran publishes yearly returns of American shares, including dividends, from nineteen twenty-eight to twenty twenty-five. That is ninety-eight years. I sorted them from worst to best. Take the worst one year in twenty. Each of those years lost about a quarter or more. So the yearly value at risk at ninety-five percent, from history, is about a quarter of your money.
+
+Why do professionals like this number? Because it is one number, in money, that a board can understand. And it is measured the same way across shares, bonds and currencies, so a bank can compare its desks. Banks have used it for decades to set limits for their traders.
+
+[pause 1]
+
+Checkpoint. A fund has a daily value at risk of one million, at ninety-nine percent. Does that mean you can never lose more than one million in a day? No. It means you should lose more on about one day in a hundred.
+
+[pause 1.2]
+
+Idea two. Expected shortfall: what happens beyond the line.
+
+Back to the river. Two rivers each cross their flood line about once in a hundred years. On the first river, the water rises a few centimetres above the line, and the cellars get wet. On the second, it rises two metres, and it floods the town. Same line, very different danger. Value at risk can't see the difference, because it only marks where the bad days start.
+
+Expected shortfall answers the missing question. It is the average loss on the bad days beyond the value at risk line. Value at risk says how often. Expected shortfall says how deep, on average, when it happens.
+
+First round-number example. Two funds, each with a daily value at risk of two million. On fund A's worst days, beyond that line, it loses about two and a half million on average. Fund B is the strategy from episode thirty-nine that sells insurance against crashes. Most days it is calm, so its value at risk looks the same. But on its worst days it loses about ten million on average. Same value at risk. Expected shortfall shows fund B is four times as dangerous in the tail. The tail means the far, rare end of the outcomes.
+
+Second example, back to Damodaran's ninety-eight years. That worst group of years started at a loss of about a quarter. But the average of those worst years was a loss of about a third. That third is the yearly expected shortfall at ninety-five percent, from history. The deepest was nineteen thirty-one. Two thousand and eight and nineteen thirty-seven came next. Each of those three lost more than a third.
+
+Here is the mechanism that matters for real money. Value at risk can be gamed. A trader who is judged only on value at risk can take on more and more risk beyond the line, where the number doesn't look, without changing it. Expected shortfall looks beyond the line, so that trick shows up.
+
+That is one reason why banking regulators changed their rules. The Basel Committee, which sets global standards for banks, moved its rules for bank trading risk from value at risk to expected shortfall. The rules were published in twenty sixteen and revised in twenty nineteen. They use expected shortfall at a confidence level of ninety-seven and a half percent, measured over stressed market conditions. As of today, countries are putting these rules into force on different timetables.
+
+[pause 1]
+
+Checkpoint. Two funds have the same value at risk. Which one is more dangerous? The one with the bigger expected shortfall, because its bad days are worse on average.
+
+[pause 1.2]
+
+Idea three. Where the numbers come from, and why they can be too low.
+
+There are three common ways to build them. One: history. Take real past days, apply them to today's portfolio, and read off the bad end. It is like the bootstrap from episode twenty-one: it uses what really happened, but it can't imagine a day worse than the worst day it has seen. Two: the bell curve. Take the average and the volatility, and assume returns follow the normal shape. Three: simulation, the Monte Carlo method from episode twenty-one, which draws thousands of random futures from a chosen model.
+
+Now the danger. Remember fat tails, from episode thirteen: real markets have more very big days than the neat bell curve predicts. So for the rare bad days, at high confidence levels like ninety-nine percent, a bell curve puts its loss line too close to the middle, and it underestimates the average loss beyond that line.
+
+Damodaran's yearly data points the same way. Take the same average and the same swing as American shares, and use the bell curve. Again take the worst one year in twenty. The bell curve says they start at a loss of about a fifth. History said about a quarter, because the worst years were deeper than the bell curve allows. But ninety-eight years is a small sample for rare events, so take this as a hint, not proof. The strong evidence for fat tails comes from daily data, as you heard in episode thirteen.
+
+There is a second trap, from the same lesson: volatility clustering. Calm spells and storms come in clusters. So if the numbers are built from the last calm year, they are smallest just before the storm. Regulators drew this lesson after two thousand and eight: before the crisis, the trading risk that banks measured and held capital for was far too low.
+
+So risk managers add two things. Stress tests: pick a bad scenario, like a replay of two thousand and eight or a sudden jump in rates, and work out what this portfolio would lose. A stress test doesn't depend on how calm the recent data was, so it can show a storm that the value at risk line misses. And backtests: they count how often real losses crossed the line. Take a daily line at ninety-nine percent. Over a year, it should be crossed two or three times. If it is crossed ten times, the model is too optimistic.
+
+The strongest counter-view. Some practitioners, especially the former options trader and writer Nassim Taleb, have argued since the nineteen nineties that value at risk gives a false feeling of safety, and can be worse than no number at all. Defenders answer that any single number can be misused, and that the fix is to show the tail and the stress tests next to it, not to have no measure at all.
+
+What a professional checks. First, which period and which confidence level. A longer period or a higher confidence level gives a bigger number, so two figures can only be compared when both match. Second, which method, and from which data: a calm year, or a period with a storm in it. Third, the expected shortfall next to it. Fourth, the stress tests. And fifth, the backtest: how often was the line really crossed?
+
+[pause 1]
+
+Quick recap of today. One: value at risk is a loss line, with a period and a confidence level, that tells you how often a loss should be crossed. Two: expected shortfall is the average loss beyond that line, so it shows how deep the bad days go. Three: both are only as good as their data and shape; a calm year makes them too low, and a bell curve misses how bad the rarest days can be.
+
+[pause 1.2]
+
+Part two. Interview corner. "What does a daily ninety-five percent value at risk of five million dollars tell you, and what doesn't it?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. It says the daily loss should stay below five million, with ninety-five percent confidence. So on about one day in twenty, it should lose more. That is roughly once a month. It doesn't say how much more. For that I want the expected shortfall, the average loss on those worst days. It also depends on the method and the data: if it comes from a calm period, it is probably too low, because storms cluster. And a bell curve tends to understate the rare, extreme days, because real markets have fat tails. So I would also look at stress tests, and at a backtest of how often the line was crossed.
+
+[pause 1.2]
+
+Part three. The quiz. Four questions. Pause and answer out loud.
+
+Question one. A fund's daily value at risk at ninety-nine percent is one million. Over a year of about two hundred and fifty trading days, about how many days should lose more than one million, if the model is right?
+
+[pause 6]
+
+About two or three. One day in a hundred is expected to be worse than the line.
+
+Question two. Two funds have the same value at risk, but fund B's expected shortfall is much larger. What does that tell you?
+
+[pause 6]
+
+That fund B's bad days are much worse on average, beyond the line. It has more tail risk, even though its value at risk looks the same.
+
+Question three. Why does a ninety-nine percent value at risk built from a bell curve tend to be too low for real markets?
+
+[pause 6]
+
+Because real markets have fat tails: more very big days than the bell curve predicts. So for the rare bad days, the bell curve puts the loss line too close to the middle.
+
+Question four, from episode thirty-nine. A strategy sells insurance against crashes: small steady gains, and once in many years a huge loss. Why might its value at risk look small while its expected shortfall is large?
+
+[pause 6]
+
+Because the huge loss is rare, so on most days, and even at the value at risk line, it looks calm. The disaster sits beyond the line, where only expected shortfall looks. Well done.
+
+[pause 1.2]
+
+Next, in episode forty-five: the first deal of the week. Why did Disney buy Pixar in two thousand and six, and how do you pay for a company with your own shares? See you there. Educational, not financial advice.

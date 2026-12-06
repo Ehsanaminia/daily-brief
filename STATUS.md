@@ -1,4 +1,4 @@
-# Daily Brief: status (6 Dec 2026)
+# Daily Brief: status (7 Dec 2026)
 
 | Ep | Date | Topic | Length | State |
 |---|---|---|---|---|
@@ -44,16 +44,21 @@
 | 040 | Sun 6 Dec (B) | W5 #6 Factor models and APT (Chen-Roll-Ross 1986, Fama-French, Carhart; "Buffett's Alpha" 2018; factor zoo) | ~10 min | Published by the writer. Critic: 8 FIX + 2 FAIL round 1, PASS round 2 (2 TAUGHT grade fixes applied) |
 | 041 | Sun 6 Dec (C) | DD-1 Monte Carlo at work (made-up 1 bn pension fund, five paths, fan chart; DNB uniform scenario set; Vanguard VCMM; private equity cash planning; Boyle 1977; free script episodes/041/fan_chart.py) | ~11 min | Published by the writer. Critic: 5 FIX round 1, PASS round 2 |
 | 042 | Sun 6 Dec (D) | Review of the week: measure, link, price, mix, judge | ~9.5 min | Published by the writer. Critic: 4 FIX + 2 FAIL round 1, PASS round 2 |
+| 043 | Mon 7 Dec (A) | W5 #7 Market efficiency: can anyone beat the market? (supermarket queue; Fama 1970 three forms; value and momentum; risk or mistake, McLean-Pontiff 2016; SPIVA as of 30 Jun 2026; Grossman-Stiglitz) + markets (no new data since Sat 5 Dec: Friday closes in brief) | ~11.5 min | Published by the writer. Critic: 7 FIX + 2 FAIL round 1, 1 FAIL round 2 (number count; fixed) + ledger/notes fixes |
+| 044 | Mon 7 Dec (B) | W5 #8 Value at risk and expected shortfall (flood line; Damodaran 1928-2025: worst one year in twenty lost about a quarter or more, those years averaged about a third; Basel move to ES at 97.5%; stress tests and backtests; Taleb counter-view) | ~11 min | Published by the writer. Critic: 6 FIX + 10 FAIL (mostly numbers per sentence) round 1, script PASS round 2 (1 ledger fix applied) |
+| 045 | Mon 7 Dec (C) | DC-01 Deal of the week: why Disney bought Pixar (2.3 shares, about 7.4 bn dollars; build, rent or buy; synergy; dilution; Moeller-Schlingemann-Stulz counter-view) | ~11 min | Published by the writer (first DC lesson). Critic: 7 FIX + 2 FAIL round 1, PASS round 2 (1 notes fix applied) |
+| 046 | Mon 7 Dec (D) | Review: today's lessons, Fri to Sun lessons, last Monday's | ~9 min | Published by the writer. Critic: 8 FIX round 1, PASS round 2 |
+| 047 | Mon 7 Dec (E) | Spaced review (eps 011 to 023, plus second ideas from eps 002 and 003); no Atlas card (gate W7) | ~8 min | Published by the writer. Critic: 7 FIX + 8 FAIL round 1, 2 FIX + 2 FAIL round 2 (all applied, critic's exact text) |
 
 ## Curriculum v5 from Thu 3 Dec 2026 (Ehsan approved 29 Nov; start moved from Mon 7 Dec on 2 Dec)
 Six series in one feed (CURRICULUM.md, rules in WRITER.md section 2): 5 episodes Mon to Fri (new slot E = spaced review + Atlas card), 4 on Sat and Sun. Runs for dates up to Wed 2 Dec stayed on CURRICULUM_v4.md. Planned dates: SCHEDULE.csv (estimate; switch day Thu 3 Dec keeps C as W5 #2; first series lesson OD-01 on Fri 4 Dec, then FI-01 Sat 5, DC-01 Sun 6, DC-02 deal of the week Mon 7 Dec).
 
-Atlas progress (from Thu 3 Dec, slot E; `atlas/ATLAS_PLAN.md`): last card: D2 The Lego kit (ep 034, Fri 4 Dec). Next card: the next card in ATLAS_SCHEDULE.csv whose gate is W7 (none open until W7 is taught; CSV estimate: no card 7 to 16 Dec, E is review only). Next Mystery term sheet: #1 (first Friday after W21 is fully taught, about 26 Feb 2027).
+Atlas progress (from Thu 3 Dec, slot E; `atlas/ATLAS_PLAN.md`): last card: D2 The Lego kit (ep 034, Fri 4 Dec). Next card: the next card in ATLAS_SCHEDULE.csv whose gate is W7 (none open until W7 is taught; CSV estimate: no card 7 to 16 Dec, E is review only). 7 Dec: no card (ep 047 review only). Next Mystery term sheet: #1 (first Friday after W21 is fully taught, about 26 Feb 2027).
 
-### Series progress (writer updates every run from 3 Dec; checked 6 Dec: Sun C was DD-1 deep dive (DEEP_DIVES.md), not a series lesson, so no series lesson this Sunday; week Mon 30 Nov to Sun 6 Dec used FI 1 of 3, OD 1 of 3; main course MM at W5 #6 (ep 040), next MM W5 #7 Market efficiency on Mon 7 Dec)
+### Series progress (writer updates every run from 3 Dec; checked 7 Dec: Mon C = DC-01 (ep 045); week Mon 7 to Sun 13 Dec used DC 1 of 3; main course MM at W5 #8 (ep 044), W5 fully taught, next MM W6 #1 on Tue 8 Dec. Earlier, 6 Dec: Sun C was DD-1 deep dive (DEEP_DIVES.md), not a series lesson, so no series lesson this Sunday; week Mon 30 Nov to Sun 6 Dec used FI 1 of 3, OD 1 of 3; main course MM at W5 #6 (ep 040), next MM W5 #7 Market efficiency on Mon 7 Dec)
 | Series | Last taught | Next | Gate for next | Open? |
 |---|---|---|---|---|
-| DC Deals and Corporate Finance | none | DC-01 | open now | yes |
+| DC Deals and Corporate Finance | DC-01 (ep 045, 7 Dec) | DC-02 An IPO: Saudi Aramco (2019) (Mondays) | open now (level 1) | yes |
 | FI Founder to Investor | FI-01 (ep 037, 5 Dec) | FI-02 Consultant's case 1: market sizing (Tuesdays only) | open now (level 1) | yes |
 | OD On the Desk | OD-01 (ep 032, 4 Dec) | OD-02 Free tools pros use | open now (level 1) | yes |
 | SP Sector Passport | none | SP-01 | after W11 | no |
@@ -66,9 +71,14 @@ Atlas progress (from Thu 3 Dec, slot E; `atlas/ATLAS_PLAN.md`): last card: D2 Th
 - Own project (own repo) for the podcast, and one thread (session) per episode.
 
 ## Next episodes
-- Next run (Mon 7 Dec, v5 weekday, 5 episodes): A = 043 markets (Fri 4 Dec closes plus any Mon rows only if saved after the close; Bitcoin weekend) + W5 #7 Market efficiency: EMH and anomalies (ep 042's teaser: "If prices already include what everyone knows, can anyone beat the market?"; ep 040 left the risk-vs-mistake debate and the factor zoo LIGHT for it), B = 044 W5 #8 VaR and expected shortfall: first look (VaR row 126 still MENTIONED), C = 045 DC-01 What a deal is, and why companies buy companies (Monday deal of the week; series primer), D = 046 review (today's lessons + Fri 4 to Sun 6 Dec lessons + one week ago, Mon 30 Nov eps 013-016), E = 047 spaced review only (no Atlas card until W7); early-E continues from ep 011. Tue 8 Dec C: FI-02 consultant's case 1. Sun 13 Dec: C = DD-2 Bootstrap at work (sequence risk was only shown as a story in ep 041 paths two and three; DD-2 can build on it).
+- Next run (Tue 8 Dec, v5 weekday, 5 episodes): A = 048 markets (check News Lab for Mon 7 Dec closes; check commit time) + W6 #1 Behavioral biases I: loss aversion, overconfidence (ep 046 teaser), B = 049 W6 #2 Biases II: herding, anchoring, mental accounting, C = 050 FI-02 Consultant's case 1: market sizing (Tuesday; unless PR 7 "slow replays" is merged by then, which moves FI-02 to Tue 15 Dec and puts a slow replay in C), D = 051 review (today's lessons + Tue 1 Dec lessons, eps 017-019), E = 052 spaced review (eps 021, 022, 025, 026, 027 ... with concepts not asked in D in the last 4 days; no Atlas card until W7). Sun 13 Dec: C = DD-2 Bootstrap at work. Mon 14 Dec C: DC-02.
 
 ## Open items
+- **7 Dec run:** started 00:17 Berlin. Data: no News Lab commit after 4110294 (5 Dec 03:44 UTC); no Sunday crypto row. Ep 043 used Friday 4 Dec closes and the Saturday Bitcoin snapshot (told as such). Audio check: eps 039 to 042 all have an audio_url and no backup-voice field.
+- **For Ehsan: slot E and the 14-day rule.** STATUS said the "review lessons under 14 days old" exception ends in practice on Mon 7 Dec, but also that early-E continues from ep 011. Under the strict rule only ep 001 qualifies, which can't fill an episode, so ep 047 kept the early-E order (eps 011 to 023, plus second ideas from eps 002 and 003). It ran about 8 minutes (no Atlas card until W7). Please confirm: keep this order until 21 Dec?
+- **Gap queue: correction for ep 040.** Ep 040 (and ep 042) said Buffett's alpha "shrank by about half" after the low-risk and quality factors; the paper's Table 4 gives about 8.5% → about 5.4% a year (about a third lower) and no longer significant. Say this in a lesson slot this week (one or two sentences).
+- **Voice check:** "Iger", "Pixar", "Shiller", "Taleb" (eps 043 to 045): listen for pronunciation.
+- **Ehsan's 6 Dec feedback applied in eps 043 and 044** (three ideas, everyday picture, two examples each, checkpoints, recap) although PR 7 is not merged yet.
 - **6 Dec run:** started 00:17 Berlin, pushed about 00:36 Berlin (main f2055a3). Data: News Lab commit 4110294 (5 Dec 03:44 UTC) replaced the 4 Dec midday snapshot with full Friday closes (incl. US rows; US 10-year 5.022, first change since 2 Dec, so the flat 3 Dec value may have been stale) and added Saturday crypto snapshot rows (Bitcoin 43,962, −14.1% vs Fri; told as a snapshot). No correction needed: ep 035 reported the week only to Thursday.
 - **Audio check (6 Dec):** eps 035 to 038 all have an audio_url and no backup-voice field.
 - **Voice check (6 Dec):** "Goetzmann", "Sortino", "Treynor", "Modigliani" (ep 039), "Frazzini", "Kabiller" (ep 040), "Phelim" (FAY-lim), "Takahashi", "De Nederlandsche Bank" (ep 041): listen for pronunciation.

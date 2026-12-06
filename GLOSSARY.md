@@ -175,3 +175,14 @@
 | 41 | Fan chart | Simulated outcomes shown as a middle line with bands that widen over time |
 | 41 | Capital call / distribution | Private equity money asked for in pieces over years / money paid back when companies are sold |
 | 41 | Uniform scenario set | The Dutch central bank's shared set of simulated economies that pension funds must use |
+| 43 | Efficient market | Prices already include the available information, so only surprises move them (weak, semi-strong, strong forms; Fama 1970) |
+| 43 | Anomaly | A pattern in returns the standard theory does not expect, like value or momentum |
+| 43 | Momentum | Recent winners tend to keep beating other shares for a few months |
+| 43 | SPIVA | S&P Dow Jones Indices scorecard comparing active funds with their index, counting closed funds |
+| 44 | Value at risk (VaR) | A loss that should be exceeded only rarely, over a set period, at a set confidence level |
+| 44 | Expected shortfall | The average loss on the bad days beyond the VaR line |
+| 44 | Tail | The far, rare end of the outcomes |
+| 44 | Stress test | Work out what a portfolio would lose in a chosen bad scenario, like a 2008 replay |
+| 45 | Acquisition / acquirer / target | One company buys another; the buyer; the company being bought |
+| 45 | Synergy | Extra value a buyer expects from combining two companies |
+| 45 | Dilution | New shares make each existing share own a smaller slice of the company |

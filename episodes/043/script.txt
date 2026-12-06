@@ -1,0 +1,119 @@
+Good morning, and welcome back to your Daily Brief. This is episode forty-three, on Monday, the seventh of December. Today there are five episodes. This first one has the markets, then the main course: market efficiency. If prices already include what everyone knows, can anyone beat the market?
+
+Thirty-second recap of the last main-course lesson, episode forty. A factor is a common force that moves many assets at once, like oil or interest rates. A share's exposure to a factor works like a beta for that force. Arbitrage pricing theory says that two portfolios with the same exposures should promise the same expected return. And episode forty left one question open: are factor rewards a payment for risk, or a sign of investor mistakes? Today we take that question on. Let's go.
+
+[pause 1.2]
+
+Part one. The markets.
+
+Our News Lab file has no new rows since early Saturday morning. So the newest closes are still Friday's, the fourth of December, and you heard them in full yesterday. A short reminder. On Friday, the S and P 500 fell about one and a half percent, to about seven thousand three hundred. Over the week, it ended almost where it started. Gold closed the week at about three thousand eight hundred and twenty dollars, up about five percent on the week. And the ten-year American Treasury rate closed at about five point oh two percent.
+
+Bitcoin's newest value in our file is still the snapshot from early Saturday: about forty-four thousand dollars. We have no Sunday value, so I can't tell you where it is now.
+
+Why did any of this move? I have no published source. Price data tells us what moved, not why.
+
+What to notice. On Friday, American shares fell one and a half percent in a single day, and I cannot name a reason. That is normal. Prices often move without a reason anyone can point to on the day. Keep that in mind, because today's lesson is about what prices know.
+
+[pause 1.2]
+
+Part two. Today's lesson. Market efficiency.
+
+Today has three ideas, and only three. One: what an efficient market is. Two: the patterns that seem to break it, and the big argument about them. Three: what this means for anyone who manages money.
+
+Idea one. What an efficient market is.
+
+Start with a picture from everyday life. You are in a supermarket with ten checkout lines. One line looks much shorter. What happens? People see it and move over. Within a minute, it is about as long as the others. So you almost never find a line that is clearly faster, not because nobody looks, but because everybody looks.
+
+A market works the same way. A market is efficient when prices already include the information that is available. If a share is clearly too cheap, buyers jump in, and the price rises until it is no longer a bargain. The bargain disappears because people hunt for it.
+
+Here is the mechanism. Prices only move a lot when something new arrives, something that was not expected. And news, by its nature, is a surprise. So in an efficient market, price changes are hard to predict.
+
+Two round-number examples. First, a company reports profits that are much better than expected. The price jumps within minutes. If you read the story at noon and buy, you pay the new, higher price. The good news is already in it. Second, suppose everyone was sure that a share would rise ten percent next month. Nobody would sell it today at the old price. Buyers would bid it up today, so the rise would happen now, not next month. A known future gain cannot sit in the price waiting for you.
+
+The economist Eugene Fama gave the classic summary in nineteen seventy. He described three strengths of the idea. The weak form says past prices can't help you predict future prices, so chart patterns alone should not beat the market. The semi-strong form says all public information is already in the price: reports, news, forecasts. And the strong form says even private, inside information is in the price. Almost nobody believes the strong form. People who trade on inside information can make money, which is exactly why it is illegal.
+
+[pause 1]
+
+Checkpoint. If a market is efficient, why is buying after good news too late? Because the price already jumped when the news came out. You pay for the good news.
+
+[pause 1.2]
+
+Idea two. The patterns that seem to break it.
+
+Researchers have found patterns that seemed to earn more than the market, after allowing for beta. They are called anomalies. An anomaly is a pattern in returns that the standard theory does not expect. You met one in episode forty: value, meaning shares that are cheap compared with the company's accounting value tended to earn more. Here is a second one, called momentum. Shares that rose most over the last year tended to keep doing better than other shares for a few more months, and the biggest losers tended to keep doing worse than other shares.
+
+Picture a crowd that reacts too slowly. A company's news is good, but investors only half believe it. The price rises a little today, a little more next month, as the doubters come round. That slow drift is what momentum would look like if it came from people's habits.
+
+So now the big argument, the one episode forty left open. There are two ways to explain an anomaly.
+
+Explanation one: hidden risk. Fama's side says these shares earn more because they carry a risk that investors dislike. Cheap shares are often troubled companies that can suffer badly in a recession. If so, the extra return is fair pay for risk, and the market is still efficient. It should last.
+
+Explanation two: mistakes. The behavioural side, with the economist Robert Shiller as one leading voice, says investors overreact and underreact, follow the crowd, and sometimes push prices far from value. If so, the extra return is a reward for spotting other people's mistakes. And it can shrink, once enough people trade against it.
+
+Interesting fact: in twenty thirteen, Fama and Shiller shared the Nobel prize in economics, together with a third economist. The prize committee rewarded both sides of the argument in the same year.
+
+How can you tell the two apart? Here is one clever test. A study from twenty sixteen took ninety-seven patterns that published studies had found. Then it asked: what happened after each study? Two results. First, after the end of the period each study looked at, the patterns earned about a quarter less. That later period is new data the study never used, what episode twenty-two called out of sample. A drop there points to some luck in the original studies, the danger of testing many ideas. Second, after the study was published, the patterns earned more than half less than in the original studies. Luck explains only part of that drop. The researchers read the extra fall after publication as mistakes being corrected: once investors read about a bargain, they trade it away. But the patterns did not vanish completely. So the honest answer is: some of each. Part luck, part mistakes that got corrected, and part may be a lasting reward for risk.
+
+[pause 1]
+
+Checkpoint. If an anomaly is a reward for risk, should it survive being published? Yes, because publishing does not remove the risk. If it is a mistake, it should shrink, because others trade it away.
+
+[pause 1.2]
+
+Idea three. What this means for managing money.
+
+Even if markets are not perfectly efficient, beating them is hard. Here is why. First, the bargains are small and they close fast. Second, a simple piece of arithmetic. Take the whole market and set aside what index funds hold. What is left is held by active investors. So, together and before costs, active investors earn about the market's return: one's gain over the index is another's shortfall. Third, after fees and trading costs, active investors as a group should fall behind a cheap index fund, and so the typical active fund usually does.
+
+Real data. S and P Dow Jones Indices publishes a scorecard twice a year, called SPIVA. The newest one is as of the thirtieth of June, twenty twenty-six. Over the last fifteen years, about nine in ten actively managed large American share funds fell behind the S and P 500. Over twenty years, the share was a little higher. And only about one fund in three that existed twenty years ago still exists. The scorecard counts the funds that closed, so the missing losers are not hidden.
+
+But here is the strongest counter-view, and it matters for your career. In nineteen eighty, two economists pointed out a puzzle. If prices were perfectly efficient, nobody would pay for research, because it would earn nothing. But if nobody did research, prices would stop being efficient. So markets can only be nearly efficient: just inefficient enough to pay the people who do the costly work of keeping them honest.
+
+Two round-number examples of what that means. A big share that hundreds of analysts follow is like the shortest supermarket line: any bargain is gone in seconds. A small company that nobody covers, or a market that is hard to trade, is more like a line nobody has noticed yet. There, careful work has a better chance of paying off, but costs are higher too.
+
+So a professional does not ask, are markets efficient, yes or no? A professional asks: how efficient is this market, and what is my edge here, after costs?
+
+What a professional checks. First, is the pattern a reward for risk, or a mistake that others may already be trading away? Second, has it survived out of sample and after publication? Third, does it still pay after fees and trading costs? And fourth, is the market crowded with researchers, or neglected?
+
+[pause 1]
+
+Quick recap of today. One: an efficient market already includes known information, so only surprises move prices, and they are hard to predict. Two: anomalies like value and momentum exist, and the argument is whether they pay for risk or for mistakes; the evidence says some of each, and many shrank after they were published. Three: most active funds lag the index over long periods after costs, but markets are only nearly efficient, because someone has to be paid to do the work.
+
+[pause 1.2]
+
+Part three. Interview corner. "Why should a client pay for active management?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. Mostly, they shouldn't pay much for it in big, well-researched markets. There, prices already include public information, and long-run scorecards show most active funds lagging the index after fees. But markets are only nearly efficient: someone must be paid to do the research. So I would pay for active management where the market is less crowded or harder to trade, where the manager has a clear, explainable edge, where fees are fair, and where the edge has held up out of sample, in new data, not just in the past data where it was found.
+
+[pause 1.2]
+
+Part four. The quiz. Four questions. Pause and answer out loud.
+
+Question one. A company reports surprise good profits before the market opens. In an efficient market, when does the share price move, and can you profit by buying at noon?
+
+[pause 6]
+
+It moves almost at once: in early trading, or at the latest when the market opens. By noon, the good news is already in the price, so buying then gives you no easy gain.
+
+Question two. A pattern earned extra returns in a study, and kept earning them in the years after the study period. Then the study was published, and the extra return shrank by about half. Does that point more to a reward for risk, or to a mistake, and why?
+
+[pause 6]
+
+More to a mistake. It held up in new data, so luck is a weak explanation. Publishing doesn't remove a risk, so a reward for risk should survive. A mistake shrinks once investors read about it and trade it away.
+
+Question three. Why should active investors as a group fall behind a cheap index fund after costs, even if the market isn't perfectly efficient?
+
+[pause 6]
+
+Because, before costs, active investors together hold what is left of the market after the index funds, so on average they earn about the market's return. Then they pay higher fees and trading costs, so after costs the group falls behind, and the typical active fund usually does too.
+
+Question four, an older idea. Cue: survivorship bias means looking only at the funds that are still alive, because the losers were closed or merged away. Why does it matter that the scorecard counts funds that closed?
+
+[pause 6]
+
+Because closed funds are mostly losers. Leave them out, and the surviving funds look better than active funds really did. Counting them gives an honest picture. Well done.
+
+[pause 1.2]
+
+Next, in episode forty-four: value at risk and expected shortfall. How big is a bad day, and what happens beyond it? See you there. Educational, not financial advice.
