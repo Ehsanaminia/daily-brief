@@ -66,6 +66,7 @@ Atlas progress (from Thu 3 Dec, slot E; `atlas/ATLAS_PLAN.md`): last card: D2 Th
 - Own project (own repo) for the podcast, and one thread (session) per episode.
 
 ## Next episodes
+- **Slow replays (Ehsan, 6 Dec):** Tue 8 Dec C = Replay 1 (ep 039, Sharpe and friends), Wed 9 Dec C = Replay 2 (ep 040 factor models + ep 041 Monte Carlo); FI-02 moves to Tue 15 Dec, other C series lessons back one slot. From the 7 Dec run, the hard-lesson rule in WRITER.md section 3 applies (Mon 7 Dec W5 #7 market efficiency and W5 #8 VaR are both hard).
 - Next run (Mon 7 Dec, v5 weekday, 5 episodes): A = 043 markets (Fri 4 Dec closes plus any Mon rows only if saved after the close; Bitcoin weekend) + W5 #7 Market efficiency: EMH and anomalies (ep 042's teaser: "If prices already include what everyone knows, can anyone beat the market?"; ep 040 left the risk-vs-mistake debate and the factor zoo LIGHT for it), B = 044 W5 #8 VaR and expected shortfall: first look (VaR row 126 still MENTIONED), C = 045 DC-01 What a deal is, and why companies buy companies (Monday deal of the week; series primer), D = 046 review (today's lessons + Fri 4 to Sun 6 Dec lessons + one week ago, Mon 30 Nov eps 013-016), E = 047 spaced review only (no Atlas card until W7); early-E continues from ep 011. Tue 8 Dec C: FI-02 consultant's case 1. Sun 13 Dec: C = DD-2 Bootstrap at work (sequence risk was only shown as a story in ep 041 paths two and three; DD-2 can build on it).
 
 ## Open items
