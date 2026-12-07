@@ -78,6 +78,6 @@ OUT.mkdir(parents=True, exist_ok=True)
     '.ep img{width:88px;height:88px;border-radius:8px;flex:none}.ep b,.ep small{display:block}'
     '.ep small{color:#96afc6}footer{color:#96afc6;padding:24px 0}</style><main>'
     f'<header><img src="cover-rtc.png" alt="Road to CIO cover"><div><h1>Road to CIO</h1>'
-    f'<p>Learn asset management, 10 minutes at a time.<br><a href="feed.xml">Podcast feed (paste into AntennaPod)</a></p></div></header>'
+    f'<p>Learn asset management, 10 minutes at a time.<br><a href="feed.xml">Podcast feed (paste into AntennaPod)</a><br><a href="desk-talk.html">Desk Talk: trading-desk phrases</a></p></div></header>'
     f'{"".join(rows)}<footer>Educational, not financial advice.</footer></main>')
 print(f"feed.xml: {len(eps)} episodes in {OUT}")
