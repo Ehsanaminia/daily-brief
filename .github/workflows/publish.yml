@@ -56,6 +56,7 @@ jobs:
         run: |
           python build/make_feed.py _site
           python build/make_art.py _site
+          python build/make_desk_talk.py _site
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
