@@ -31,7 +31,7 @@ Read first: PROJECT.md, CURRICULUM.md (format and order), SOURCES.md, CRITIC.md,
 *Both versions:*
 - Corrections: work through the "Gap queue" in STATUS.md Open items on the dates and slots it names (any day of the week), upgrade TAUGHT.md, and delete each item once taught.
 - Next lessons: the "Next episodes" list in STATUS.md, else the next untaught lessons in curriculum order (v5: per slot, as above).
-- Numbers continue from the highest existing episode number. One folder per episode: `episodes/NNN/`. Folders `episodes/flow-NNN/` belong to The Flow (slot F, its own writer at 01:30 Berlin, FLOW.md): never count, edit or review them here, and `git pull --rebase` before pushing because that writer pushes to `main` too.
+- Numbers continue from the highest existing episode number. One folder per episode: `episodes/NNN/`. Folders `episodes/flow-NNN/` belong to The Flow (slot F, its own writer at 03:15 Berlin, FLOW.md): never count, edit or review them here, and `git pull --rebase` before pushing because that writer pushes to `main` too.
 - **The Flow (slot F, from Sat 5 Dec 2026, FLOW.md):** a separate daily markets episode now plays first in the feed. Slot A keeps its markets news **until STATUS.md says Ehsan approved The Flow pilot**; from the date given there, A drops the news part (one line pointing to The Flow instead) and uses the time for the lesson.
 - If a folder for today already exists **without** `"publish": true`, it is one of today's slots: keep its content, refresh every market number from today's data, and send it through the critic like a new episode. Never touch an episode that already has `"publish": true`.
 
