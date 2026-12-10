@@ -1,0 +1,93 @@
+Hello, and welcome to Road to CIO Stories. This is story number two, for Tuesday, the fifteenth of December. Tuesday is a company story. We follow one company from the day it was founded to today, using only what it told its investors in its own reports. You hear the milestones in round numbers. The full year-by-year table is in the show notes.
+
+Today: Amazon. An online bookstore that lost money for years, saw its shares crash in the dot-com bust, and then became one of the biggest companies on earth. The question running through the whole story is a simple one: when is it smart for a company to lose money?
+
+[pause 1]
+
+Part one. The bookstore, nineteen ninety-four to ninety-seven.
+
+Amazon was founded in July nineteen ninety-four by Jeff Bezos, in Washington State, with its home in Seattle. A year later, in July nineteen ninety-five, its website opened as an online bookstore. Its pitch was choice. Its first prospectus pointed out that even the largest real-world bookshop could only stock a small minority of the books in print. Amazon listed more than two and a half million titles, because it didn't need shelves in a shop to list a book. It kept very little stock itself and relied on fast delivery from book wholesalers.
+
+In May nineteen ninety-seven, Amazon sold shares to the public for the first time, an I P O, at eighteen dollars a share. It sold three million shares and raised about fifty-four million dollars before fees.
+
+Here's what makes this interesting. The prospectus, the official document every investor gets before an I P O, said very clearly that the company had never made a profit. It said it expected large losses for the foreseeable future. Investors bought anyway. Why? Because they were not buying last year's profit. They were buying a bet on future cash.
+
+[pause 1]
+
+Part two. The letter, nineteen ninety-seven.
+
+At the end of its first year as a listed company, Bezos wrote a letter to shareholders. Sales had grown from about sixteen million dollars in nineteen ninety-six to almost a hundred and fifty million in ninety-seven. That's about nine times as much in one year.
+
+The letter had a heading that became famous: "It's all about the long term." Amazon told its owners, in writing, how it would make decisions. It would focus on customers. It would make bold investments when it saw a real chance to lead a market. And if it had to choose between making the accounts look good and making cash flow grow, it would choose cash flow.
+
+Notice what that letter does. It sets expectations. It asks shareholders to check that this approach matches their own way of investing. The ones who stayed knew the deal.
+
+[pause 1]
+
+Part three. The crash, two thousand and two thousand one.
+
+Then came the dot-com crash. In two thousand, the prices of internet shares fell hard.
+
+Bezos's letter for two thousand begins with one word: "Ouch." He wrote that it had been a brutal year, and that Amazon's shares were down more than eighty percent since his last letter. Think about that. An investor who had a thousand dollars in Amazon shares had less than two hundred.
+
+But look at the business, not the share price. Sales had grown again, from about one point six billion dollars in ninety-nine to almost two point eight billion in two thousand. Customers went from fourteen million to twenty million.
+
+In the same letter, Bezos quoted the investor Benjamin Graham, the man you'll meet in tomorrow's story: in the short term, the stock market is a voting machine; in the long term, it's a weighing machine. Votes are moods. Weight is cash.
+
+And the weight did arrive, slowly. In the last three months of two thousand one, Amazon made its first quarterly profit, five million dollars. Tiny, but a profit. In two thousand three, it made its first profit for a full year: about thirty-five million dollars, on sales above five billion. Nine years after it was founded.
+
+Here's a quiet mechanism that, by Amazon's own account, brought it cash as it grew. Amazon's annual reports describe it plainly: because its stock of goods sells quickly, it generally collects the money from customers before its payments to suppliers are due. Think of a market stall where the customer pays today, but the farmer who supplied the apples is paid next month. For a few weeks, the stall is holding cash that isn't really its own yet. Now make that stall bigger every year. The faster it grows, the more of that waiting cash it holds at any moment, and that cash can pay for new warehouses. It's like a free loan from suppliers. Analysts call this a negative cash conversion cycle. It also works in reverse: if sales ever shrink, that free loan shrinks too, and the cash goes back out.
+
+[pause 1]
+
+Part four. The second business, two thousand six.
+
+Now the twist that changed the company. To run a giant online shop, Amazon had built huge computer systems: storage, servers, software. In March two thousand six, it began selling that computing power to other businesses, starting with a storage service called S3. This became Amazon Web Services, or A W S, the cloud business.
+
+Think of it like this. A restaurant chain builds a superb central kitchen for its own restaurants. Then it starts renting that kitchen to other restaurants by the hour. That is the cloud: other companies rent Amazon's computers instead of buying their own.
+
+For years, investors couldn't see how big A W S was, because Amazon didn't report it separately. From twenty fifteen, it did. That year, A W S had sales of about eight billion dollars, against total company sales of about a hundred and seven billion. Small, well under a tenth of sales. But it already earned about two fifths of the operating profit that Amazon's segments reported, that is, the profit from running the business, before interest and taxes.
+
+[pause 1]
+
+Part five. The giant, twenty twenty to twenty twenty-five.
+
+In twenty twenty, the year the pandemic began, Amazon's sales reached about three hundred and eighty-six billion dollars.
+
+By twenty twenty-five, the latest full year in its annual report as of today, sales were about seven hundred and seventeen billion dollars. Net income, the profit left after all costs and taxes, was about seventy-eight billion.
+
+And here's the surprise in the numbers. A W S brought in less than a fifth of Amazon's sales in twenty twenty-five. But it earned well over half of Amazon's operating profit. The shop is huge but keeps only a few cents of each dollar of sales as operating profit. The cloud is smaller but keeps about a third.
+
+So the company that the world knows as a shop makes most of its operating profit from renting computers.
+
+And the long-term habit hasn't changed. In twenty twenty-five, Amazon raised its spending on buildings and equipment by about fifty billion dollars in one year, mainly, it said, for artificial intelligence. So the cash left over after that spending, its free cash flow, fell from about thirty-eight billion to about eleven. That is the nineteen ninety-seven letter again: spend now, and hope the weighing machine agrees later. Whether this bet works, nobody knows yet.
+
+[pause 1]
+
+Part six. What it teaches.
+
+Three mechanisms to take away.
+
+One. Losses can be investment, or they can be just losses. Amazon lost money for years while sales grew many times over and customers kept coming back. The losses were paying for warehouses, software and growth. One test an investor can use is: if this company stopped growing tomorrow, would the existing business make money? A company that can only survive by raising new money every year is not investing; it's burning cash.
+
+Two. Be careful with this story. It's the most famous survivor of the dot-com crash, and survivorship bias, which you met in the backtesting lesson, says you only hear the winners' stories. Many internet companies told investors a similar story about the long term, and many of them ran out of cash and closed. Bezos's own letter for two thousand names two that Amazon had invested in: Pets dot com and living dot com. The story of Amazon doesn't prove that losing money is smart. It shows what it looks like when the bet works.
+
+Three. Read the segments. A company's total profit can hide two very different businesses inside it. Amazon's annual report splits the numbers into segments, and that's where the cloud's fat margins became visible. As an analyst, the first thing you do with a big company is ask: which part really makes the money?
+
+[pause 1]
+
+Now it's your turn. The sixty-second tell it back.
+
+Tell Amazon's story out loud, in three parts. One: the situation. What did Amazon sell at the start, and what did it tell investors about profits? Two: the problem. What happened to the share price in two thousand, and what did Bezos say? Three: what happened next, and what it teaches. Mention A W S, and say in one sentence which part earns most of the operating profit. Go.
+
+[pause 60]
+
+Here's one way to tell it. Amazon started in the mid-nineties as an online bookstore with far more titles than any shop. When it listed in nineteen ninety-seven, it told investors it expected losses for years. In the dot-com crash its shares fell more than eighty percent, but sales and customers kept growing, and it made its first full-year profit in two thousand three. Then it rented out its own computers as A W S. Today that cloud business has less than a fifth of the sales but earns most of the operating profit. The lesson: losses can be investment, but remember all the companies that told the same story and failed.
+
+[pause 1]
+
+Tomorrow is Wednesday, so it's an investor portrait: Benjamin Graham, the man Bezos quoted. He lost most of his clients' money in the crash of nineteen twenty-nine and the years after, and then wrote the books that taught Warren Buffett how to invest.
+
+All of today's numbers come from Amazon's own documents: the nineteen ninety-seven prospectus, the shareholder letters of nineteen ninety-seven and two thousand, its results releases and annual reports, filed with the U S Securities and Exchange Commission. The full table is in the show notes. This is a story about a company, not a view on its shares today.
+
+Educational, not financial advice.

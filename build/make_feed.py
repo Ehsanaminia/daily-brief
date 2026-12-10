@@ -1,12 +1,18 @@
 """Rebuild feed.xml and index.html from episodes/*/meta.json (newest 30 episodes). usage: make_feed.py [out_dir]
 Audio comes from meta.json (audio_url/audio_bytes/audio_seconds, set by publish.py) or, for old episodes, audio/*.mp3.
-Optional meta "slot": "A" to "E" orders the episodes of one day (A first; E, the spaced review, last)."""
+Optional meta "slot" orders the episodes of one day: F (The Flow) first, then A to E, then S (Stories) last.
+Slots F and S have their own numbers and file names (build/names.py).
+Episodes dated after today (Berlin) stay out of the feed until their day: Stories are written a week ahead (STORIES.md)."""
 import datetime as dt, email.utils, json, pathlib, subprocess, sys
+from zoneinfo import ZoneInfo
 from xml.sax.saxutils import escape
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "build"))
+from names import art_name, guid, label, mp3_name, slot_rank
 BASE = "https://ehsanaminia.github.io/daily-brief"
-KEEP = 30
+KEEP = 45   # about a week at 6 to 7 episodes a day
+TODAY = dt.datetime.now(ZoneInfo("Europe/Berlin")).date().isoformat()
 
 
 OUT = pathlib.Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else ROOT
@@ -16,7 +22,7 @@ def info(meta):
     """(url, bytes, seconds) or None if the episode has no audio yet."""
     if meta.get("audio_url"):
         return meta["audio_url"], meta["audio_bytes"], meta["audio_seconds"]
-    mp3 = ROOT / "audio" / f"daily-brief-{meta['number']:03d}.mp3"
+    mp3 = ROOT / "audio" / mp3_name(meta)
     if not mp3.exists():
         return None
     secs = int(float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(mp3)])))
@@ -26,28 +32,29 @@ def info(meta):
 eps = []
 for p in sorted((ROOT / "episodes").glob("*/meta.json")):
     m = json.loads(p.read_text())
+    if m["date"] > TODAY:
+        continue   # written ahead: appears on its own day
     got = info(m)
     if got:
         eps.append((m, *got))
-eps.sort(key=lambda e: e[0]["number"], reverse=True)
+eps.sort(key=lambda e: (e[0]["date"], slot_rank(e[0]), e[0]["number"]), reverse=True)  # newest day first
 eps, old = eps[:KEEP], eps[KEEP:]   # older episodes stay in GitHub Releases, just not in the feed
 
 items, rows = [], []
 for m, url, size, secs in eps:
-    # 03:00 UTC on the episode date; slots A to E one minute apart so AntennaPod plays A, B, C, D, then E
-    when = dt.datetime.fromisoformat(m["date"]).replace(hour=3, minute=max(0, "ABCDE".find(m.get("slot", "A"))), tzinfo=dt.timezone.utc)
-    title = f"{m['number']:03d}: {m['title']}"
+    # 03:00 UTC on the episode date; slots one minute apart so AntennaPod plays F, A, B, C, D, E, then S
+    when = dt.datetime.fromisoformat(m["date"]).replace(hour=3, minute=slot_rank(m), tzinfo=dt.timezone.utc)
+    title = f"{label(m)}: {m['title']}"
     items.append(f"""    <item>
       <title>{escape(title)}</title>
       <description>{escape(m['description'])}</description>
       <pubDate>{email.utils.format_datetime(when)}</pubDate>
-      <guid isPermaLink="false">daily-brief-{m['number']:03d}</guid>
+      <guid isPermaLink="false">{guid(m)}</guid>
       <enclosure url="{url}" length="{size}" type="audio/mpeg"/>
       <itunes:duration>{secs}</itunes:duration>
-      <itunes:episode>{m['number']}</itunes:episode>
-      <itunes:image href="{BASE}/art/rtc-{m['number']:03d}.png"/>
+      <itunes:image href="{BASE}/art/{art_name(m)}"/>
     </item>""")
-    rows.append(f'<a class="ep" href="{url}"><img src="art/rtc-{m["number"]:03d}.png" alt="" loading="lazy">'
+    rows.append(f'<a class="ep" href="{url}"><img src="art/{art_name(m)}" alt="" loading="lazy">'
                 f'<span><b>{escape(title)}</b><small>{escape(m["date"])} · {secs // 60} min</small>{escape(m["description"])}</span></a>')
 
 feed = f"""<?xml version="1.0" encoding="UTF-8"?>
