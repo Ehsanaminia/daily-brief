@@ -158,3 +158,19 @@ Model answer: Faster and surer than building; secures a partner a rival could ta
 ## Ep 46 (Review)
 **Q: A company you hold announces it will buy a rival and pay with its own shares. What do you check?**
 Model answer: Why buy vs build or rent; price vs value of the rival's future profits incl. synergy; payment form (shares share risk, but dilute); will key people stay; the market's first reaction already includes the public news.
+
+## Ep 48 (MM W6-1 Behavioral biases I: loss aversion, overconfidence)
+**Q: Which behavioural biases do you watch for in your own investment decisions, and what do you do about them?**
+Model answer: Loss aversion, which shows up as the disposition effect (holding a loser to get back to the purchase price; Odean 1998: winners sold beat losers kept by about 3.4 points the next year): write sell reasons before buying, sell when the reason breaks, ask "would I buy it today with fresh money?". Overconfidence (too much trading, too-precise forecasts; Barber and Odean 2000: the most active fifth of households earned about 11% a year vs the market's about 18%, mainly costs): keep a decision journal and score forecasts, track turnover and trading costs. (Adapted from fund-manager lesson 70 "Tell me about an investment mistake you made"; public feed, so no personal mistakes.)
+
+## Ep 49 (Biases II: herding, anchoring, mental accounting)
+**Q: Tell me about an investment mistake, and which bias was behind it.**
+Model answer: Use a real example; shape: the mistake, the bias by name, the rule that fixed it. Made-up example: held a share that fell from 100 to 60, waiting to get back to the purchase price: anchoring. Fix: every quarter, for each holding, ask "would I buy it today at today's price?" and sell where the answer is no.
+
+## Ep 50 (OD-02 Free tools that pros also use)
+**Q: Your manager asks for the German ten-year yield for a report. Where do you get it, and what do you check?**
+Model answer: From the primary source: the Bundesbank's daily series of yields on listed Federal securities with 10.0 years residual maturity, estimated from a curve through those bonds. Note the date and the definition (a monthly value, e.g. FRED's OECD series, or a single bond's yield gives a different number). For a chart site or FRED, check where the data comes from and how fresh it is (live or delayed). Keep the download, because values can be revised.
+
+## Ep 51 (Review)
+**Q: A client says: shares have done brilliantly for three years and everyone I know is buying; I want to move all my savings into shares now. How do you respond?**
+Model answer: Don't tell the client what to buy; help them check the decision. (1) Herding: own analysis or the crowd's? (2) Price: when prices have risen much faster than profits, the premium demanded is lower, so the return ahead may be lower (Fama-French 2002 windfall; not a timing tool). (3) Record: three years is a very short sample and proves little. (4) Mix: all savings in one asset class leaves no cushion; in a crash shares tend to fall together. (5) Agree a written plan made while calm: how much, why, and what would change it.

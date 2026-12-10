@@ -1,0 +1,117 @@
+Good morning, and welcome back to your Daily Brief. This is episode forty-eight, on Thursday, the tenth of December. There were no episodes on Tuesday or Wednesday, so we pick up where we stopped: the markets, a short correction, then a new block on how our own minds trip us up. Today, loss aversion and overconfidence.
+
+Thirty-second recap of the last two main-course lessons. Episode forty-three: in an efficient market, prices already include what is known, so only surprises move them, and most active funds lag the index after costs. Episode forty-four: value at risk is a loss line, crossed on a set share of days. Expected shortfall is the average loss beyond that line. Now, the people in markets. Let's go.
+
+[pause 1.2]
+
+Part one. The markets.
+
+Our News Lab file now has full closes for Monday and Tuesday, the seventh and eighth of December, saved after the American close. Its Wednesday rows are only an early-morning snapshot of round-the-clock markets, not closes. So today's newest closes are Tuesday's.
+
+American shares. On Monday, the S and P 500 fell about one percent, to about seven thousand two hundred and twenty. The Nasdaq 100 fell about one and a half percent. On Tuesday, both won back part of that. The S and P ended Tuesday at about seven thousand two hundred and sixty, about half a percent below Friday.
+
+Europe slipped a little on both days. The DAX and the Euro Stoxx 50 each ended Tuesday about half a percent below Friday.
+
+Gold edged up on both days, to about three thousand eight hundred dollars on Tuesday. Brent oil fell almost two percent on Monday, to about ninety dollars. On Tuesday it rose about one percent. The ten-year American Treasury rate was about five percent on Monday, and our file shows no change on Tuesday. And Bitcoin was about forty-seven thousand six hundred on Tuesday, about five percent above Friday.
+
+Why did any of this move? I have no published source. Price data tells us what moved, not why.
+
+Now, a correction, because data can be revised. On Tuesday our file changed some of last Friday's numbers. On Sunday and Monday, in episodes thirty-nine and forty-three, I gave gold's Friday close. I said about three thousand eight hundred and twenty dollars, up about five percent on the week. The data now says about three thousand seven hundred and eighty, up about four percent. For Bitcoin, I said it fell about three percent on Friday, then about fourteen percent more by early Saturday. The data now puts the big drop on Friday itself: down about fourteen percent, to about forty-five thousand. The Saturday snapshot is about forty-three thousand, about five percent lower. Over the week to that snapshot, Bitcoin lost a little more than a quarter. A number is only as good as its date and its version.
+
+What to notice. After a week like Bitcoin's, many holders are sitting on a loss. What does that do to their next decision? That is today's lesson.
+
+[pause 1.2]
+
+Part two. Today's lesson. Behavioural biases, part one: loss aversion and overconfidence.
+
+A bias is a mistake in thinking that is not random: it pushes many people the same way, again and again. Three ideas today. One: loss aversion, which makes investors hold their losers. Two: overconfidence, which makes them trade too much. Three: what professionals do about both.
+
+Idea one. Loss aversion.
+
+Start with a picture. You find a fifty-euro note on the street. Now imagine you lose one instead. For most people, the loss stings more than the find pleases.
+
+That is loss aversion: a loss hurts more than a gain of the same size feels good. The psychologists Daniel Kahneman and Amos Tversky built it into their prospect theory in nineteen seventy-nine. Two key points. First, people judge outcomes as gains and losses from a starting point, called a reference point, not by their total wealth. Second, the pain from losses rises faster than the pleasure from gains.
+
+First round-number example. I offer you a coin toss. Heads, you win one hundred and fifty euros. Tails, you lose one hundred. On average that bet pays you, yet most people refuse it. Many want a win of about twice the loss. A large review of studies, published in twenty twenty-four, put the typical ratio at about two, though it varies a lot from person to person.
+
+Now the mechanism in markets. For an investor, the reference point is usually the price they paid. A share above that price feels like a gain. A share below it feels like a loss, and selling it makes that loss real. So people tend to sell their winners too early and hold their losers too long, hoping to get back to even. This is called the disposition effect.
+
+Second example, with real data. A finance professor studied ten thousand accounts at an American discount broker. The data ended in nineteen ninety-three. On a typical day, a share that was up was more than fifty percent more likely to be sold than a share that was down. Was that smart? No. Over the next year, the winners people sold beat the losers they kept, by about three and a half percentage points. Only in December did people sell more losers, to cut their taxes.
+
+So here is the professional's question. Two shares, both bought at one hundred. One is now at one hundred and twenty, the other at eighty. You need cash. The price you paid tells you nothing about where either goes next. So ask of each: with fresh money today, would I buy it at this price? The answer can point to either one.
+
+[pause 1]
+
+Checkpoint. Why do people hold losing shares too long? Because the purchase price is their reference point, and selling makes a loss real, and losses hurt about twice as much as gains please.
+
+[pause 1.2]
+
+Idea two. Overconfidence.
+
+The picture. Ask a room of drivers whether they drive better than the middle driver in the room. A classic study from nineteen eighty-one, since repeated, found that most say yes. But at most half of a room can be above the middle.
+
+Overconfidence means believing we know more, or are more skilled, than we really are. It has two common forms. We rate our own skill too highly. And our forecasts are too precise: when we say we are ninety percent sure of a range, the answer falls outside far more often than one time in ten. A habit feeds it: we credit wins to skill and blame losses on bad luck.
+
+The mechanism in markets. An overconfident investor believes they know better than the price. Remember episode forty-three: in a nearly efficient market, that is rarely true. So they trade more, and every trade has costs: fees, and the bid-ask spread, the gap between the price to buy and the price to sell. Even with no fee, you pay the spread.
+
+First example, with real data. Two finance professors studied more than sixty-six thousand American households at a discount broker. The data came from the nineteen nineties. The average household replaced about three quarters of its portfolio each year. That is called portfolio turnover. Before costs, the busiest traders' picks were nothing special. After costs, they fell far behind. The market returned about eighteen percent a year. The fifth of households that traded most earned about eleven. The paper's title says it plainly: trading is hazardous to your wealth.
+
+Second example. In a follow-up, the same two professors compared men and women, because psychology research finds men tend to be more overconfident. Men traded about forty-five percent more, and lost more of their return to it.
+
+The strongest counter-view: not all trading is overconfidence. A study from Finland found that thrill seekers, measured partly by speeding tickets, also trade more. And some trading has good reasons, like raising cash. But the cost evidence stands.
+
+[pause 1]
+
+Checkpoint. Why does overconfidence usually lower returns? Because it leads to more trades, each trade costs money, and the trades on average don't add enough to pay for those costs.
+
+[pause 1.2]
+
+Idea three. What professionals do about both.
+
+Knowing about a bias does not switch it off, because these two come from feelings, and feelings are hard to correct. So professionals build guard rails: rules made in advance, while calm.
+
+Four guard rails. One: before you buy, write down why, and what would make you sell. Then sell when the reason breaks, not when the price gets back to what you paid. Two: keep a decision journal: write each forecast and how sure you are, then score it later. Three: ask the fresh-money question at every review. Four: watch turnover and trading costs like any other expense.
+
+[pause 1]
+
+Quick recap. One: loss aversion means losses hurt about twice as much as gains please; it leads to the disposition effect, selling winners too early and holding losers too long. Two: overconfidence leads to too much trading, and costs eat the returns. Three: professionals use rules made in advance, a decision journal, and the fresh-money question.
+
+[pause 1.2]
+
+Part three. Interview corner. "Which behavioural biases do you watch for in your own investment decisions, and what do you do about them?" Say a thirty-second answer out loud now.
+
+[pause 10]
+
+Here is a model answer, and yours can be different. Two above all. First, loss aversion, which shows up as holding a loser to get back to the purchase price. So I write my sell reasons before I buy, and ask whether I would buy each position today with fresh money. Second, overconfidence: too much trading and too-precise forecasts. So I keep a decision journal, score my forecasts, and track turnover and costs.
+
+[pause 1.2]
+
+Part four. The quiz. Four questions. Pause and answer out loud.
+
+Question one. I offer you a coin toss: win one hundred and fifty, or lose one hundred. Most people refuse. Which bias explains that, and why is it strange?
+
+[pause 6]
+
+Loss aversion. The loss of one hundred hurts more than the gain of one hundred and fifty pleases, even though the bet pays on average.
+
+Question two. You hold two shares, both bought at one hundred. One is at one hundred and twenty, one at eighty. You need cash. What do most people do, and what question should decide it instead?
+
+[pause 6]
+
+Most sell the winner and keep the loser: the disposition effect. Instead, ask of each one: would I buy it today with fresh money? The purchase price says nothing about the future.
+
+Question three. Why do overconfident investors tend to earn less?
+
+[pause 6]
+
+They trade more, because they think they know better than the price. Their picks are usually nothing special, but every trade costs money, so after costs they fall behind.
+
+Question four, an older idea. Cue: the bid-ask spread is the gap between the higher price at which you can buy right now and the lower price at which you can sell. An investor buys and sells the same share twenty times in a year, and the price ends where it started. Why are they poorer?
+
+[pause 6]
+
+Every round trip pays the spread, plus any fees. Twenty of them add up, even though the price went nowhere. Well done.
+
+[pause 1.2]
+
+Next, in episode forty-nine: biases, part two. Herding, anchoring and mental accounting: why we follow the crowd, why the first number we hear sticks, and why money feels different in different pockets. See you there. Educational, not financial advice.

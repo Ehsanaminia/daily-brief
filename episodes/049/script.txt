@@ -1,0 +1,109 @@
+Welcome back to your Daily Brief. This is episode forty-nine, on Thursday, the tenth of December. Today's markets update is in the first episode of the day, episode forty-eight. This is the second main-course lesson of the day: three more mental traps that cost investors money.
+
+Thirty-second recap of the last lesson, episode forty-eight. Loss aversion: a loss hurts about twice as much as a gain of the same size feels good, so people hold on to losers and run from small risks. Overconfidence: people think they know more than they do, so they trade too much, and trading costs eat into their returns.
+
+[pause 1.2]
+
+Part one. Today's lesson.
+
+Today has three ideas. One: herding, following the crowd. Two: anchoring, getting stuck on a number. Three: mental accounting, putting money into mental jars.
+
+Idea one. Herding.
+
+Start with a picture. You are in a strange town, hungry. Two restaurants side by side. One is full, one is empty. You pick the full one. Often sensible: the crowd may know something. But imagine the first two diners chose by pure chance, and everyone after them copied the queue, not the food. Now the crowd looks like a hundred opinions. Really it is two guesses, copied ninety-eight times.
+
+Herding means following what others do, instead of your own analysis. In markets, it works as a loop. People buy because others are buying. Their buying pushes the price up. The higher price looks like proof, and pulls in more buyers. So prices can drift far from what the business is worth. When the loop turns, the selling feeds on itself.
+
+First example, round numbers. A fund goes up forty percent in one year, and money pours in. Most of the new money arrives after the big gain. If the next years are ordinary, the fund's record still shows a great average. But the typical investor, who came late, earned much less. As you heard in episode nineteen, money chases past returns.
+
+Second example, real data. The Nasdaq, the American market full of technology companies, peaked in March two thousand. By October two thousand and two it had lost more than three quarters of its value. A University of Michigan researcher later measured what investors really earned, counting when their money went in and out. The study covered the Nasdaq from nineteen seventy-three to two thousand and two. Over that time, investors earned about five percentage points a year less than the index itself. A gap like that appears when money tends to arrive after the good years and before the bad ones. The study doesn't prove that herding caused it. But it shows what arriving late with the crowd can cost.
+
+Professionals herd too, because of career risk. Losing money with everyone else is forgiven. Losing money alone can cost you the client. An economist wrote in the nineteen thirties that worldly wisdom teaches it is better for reputation to fail conventionally than to succeed unconventionally.
+
+[pause 1]
+
+Checkpoint. A share has doubled, and everyone you know is buying it. Is that a reason to buy? Not on its own. Ask what the business is worth, not how many people own it.
+
+[pause 1.2]
+
+Idea two. Anchoring.
+
+The picture: a jacket tag says, "Was four hundred, now two hundred." Two hundred feels like a bargain, though you never planned to pay four hundred. That first number shaped your judgement anyway. It is an anchor.
+
+Anchoring means starting from a number you happened to see first, and then adjusting too little away from it. Surprisingly, it works even when the number is clearly meaningless.
+
+The real evidence comes from two psychologists, Amos Tversky and Daniel Kahneman, in a famous paper in nineteen seventy-four. They spun a wheel of fortune, with numbers from zero to one hundred, in front of the people in their study. Then they asked: what percentage of the countries in the United Nations are African? A group that saw the wheel land on ten gave a typical answer of twenty-five percent. A group that saw sixty-five gave forty-five percent. A number that only looked random moved the answers by twenty points. Paying people for accurate answers did not remove the effect.
+
+First example. You buy a share at one hundred. It falls to sixty. You tell yourself: I'll sell when it gets back to what I paid. But the market doesn't know or care what you paid. The only question is: is this share worth more or less than sixty today? Getting back to one hundred needs a rise of about two thirds. Waiting for that is a bet, not a plan.
+
+Second example. A share falls from two hundred to one hundred, and looks like half price. But the old high is just another anchor. If the company's profits have halved, one hundred may be fair, or even too high.
+
+Even experts anchor. A study at the Federal Reserve found that expert forecasts of monthly economic data leaned toward the previous months' numbers, so their errors were partly predictable. And here is the link to episode forty-three: bond yields reacted only to the part of the surprise that could not be predicted. The market seemed to see through the experts' anchor.
+
+[pause 1]
+
+Checkpoint. Which number should drop out of your thinking when you decide whether to keep a share? The price you paid. Ask instead: would I buy it today, at today's price?
+
+[pause 1.2]
+
+Idea three. Mental accounting.
+
+The picture: jam jars on a kitchen shelf, labelled rent, holiday and fun. Money in the fun jar gets spent easily. Money in the rent jar is untouchable. But a euro is a euro, whichever jar it sits in.
+
+Mental accounting means sorting money into separate mental accounts, each with its own rules. An American economist gave it its name, and in twenty seventeen he won the Nobel prize in economics, partly for this work.
+
+The same two psychologists showed the classic version in nineteen eighty-one. A theatre ticket costs ten dollars. At the door, you find you have lost a ten-dollar bill. Would you still buy a ticket? Almost nine in ten people said yes. But if you had lost the ticket itself, would you buy another? Fewer than half said yes. The loss is the same. But a lost ticket sits in the theatre jar, so a second one feels like paying twice.
+
+First example. Profits feel like play money. You put in a thousand, and it grows to two thousand. The second thousand feels like the house's money, so you bet it on a risky tip. But it is yours, exactly as much as your salary.
+
+Second example. Someone keeps ten thousand in savings paying about one percent, because that jar is "for emergencies". Meanwhile, they owe five thousand on a credit card at about twenty percent. Paying off the card is like earning a sure twenty percent. The jars hide it.
+
+In a portfolio, the costliest jar is the single holding, judged alone. Remember from episode twenty-seven: mixing assets that don't move together keeps the return but cuts the swing. So a holding can look like a loser on its own, and still be doing its job inside the whole portfolio. A professional judges each position by what it adds to the whole.
+
+The fair counter-view. First, defenders of efficient markets say individual biases need not move prices, because professionals can bet against them, as the bond market did against the forecasters. The reply: betting against a crowd costs money, and the crowd can stay wrong for longer than you can wait. Second, some jars help. Separate buckets for a house deposit and for retirement can stop people spending their long-term money. So the aim is not to ban jars, only to stop them costing you.
+
+What a professional checks. Is this my analysis, or the crowd's? Which number am I anchored on? And am I judging this holding alone, or as part of the whole?
+
+[pause 1]
+
+Quick recap of today. One: herding is following the crowd instead of your own analysis; buying lifts prices, which pulls in more buyers, so prices can drift far from value. Two: anchoring is starting from a number you happened to see first, like the price you paid, and adjusting too little. Three: mental accounting is putting money in mental jars with different rules, even though a euro is a euro.
+
+[pause 1.2]
+
+Part two. Interview corner. A classic question: "Tell me about an investment mistake, and which bias was behind it." Think about a thirty-second answer. Say it out loud now.
+
+[pause 10]
+
+A model answer, with a made-up example; yours should use a real one. "I once held a share that had fallen from one hundred to sixty. I kept it, waiting to get back to what I paid. That was anchoring on my purchase price. The market didn't care what I paid. What I changed: I now have a rule. Every quarter, for each holding, I ask whether I would buy it today at today's price, and I sell the ones where the answer is no." The shape matters: the mistake, the bias by name, and the rule that fixed it.
+
+[pause 1.2]
+
+Part three. The quiz. Four questions. Pause and answer out loud.
+
+Question one. You bought a share at one hundred, and it now trades at sixty. A friend says: wait until it gets back to one hundred, then sell. Which bias is this, and what question should you ask instead?
+
+[pause 6]
+
+Anchoring, on the purchase price. Ask instead: would I buy this share today, at sixty, with what I know now?
+
+Question two. Why can herding push a price far above what a company is worth, even when each buyer's choice seems sensible?
+
+[pause 6]
+
+Because buyers copy each other instead of adding their own information. Their buying lifts the price, which pulls in more buyers, until the loop turns.
+
+Question three. You get a surprise bonus of a thousand euros and treat it as play money for a risky bet you would never make with your salary. Which bias is this, and why is it a mistake?
+
+[pause 6]
+
+Mental accounting. A euro from a bonus is worth exactly as much as a euro from your salary, so it deserves the same care.
+
+Question four, from episode twenty-seven. Remember: mixing assets that don't move together keeps the return but cuts the swing. If you judge each holding in its own mental jar, why might you sell the very holding that protects your portfolio?
+
+[pause 6]
+
+Because a holding that tends to rise when the rest falls looks weak in a good year for the rest. Alone, it looks like a loser. As part of the whole, it cuts the swing when the rest falls. Well done.
+
+[pause 1.2]
+
+Tomorrow is Friday: the week in review, the Myth versus Math report, and a mock interview. The next main-course lesson, the investment policy statement, comes on Saturday. See you there. Educational, not financial advice.

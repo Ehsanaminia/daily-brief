@@ -186,3 +186,23 @@
 | 45 | Acquisition / acquirer / target | One company buys another; the buyer; the company being bought |
 | 45 | Synergy | Extra value a buyer expects from combining two companies |
 | 45 | Dilution | New shares make each existing share own a smaller slice of the company |
+| 48 | Behavioural bias | A thinking mistake that is not random: it pushes many people the same way, again and again |
+| 48 | Loss aversion | A loss hurts more than a gain of the same size pleases (typically about twice) |
+| 48 | Reference point | The starting point we judge gains and losses from; for investors usually the price paid |
+| 48 | Prospect theory | Kahneman and Tversky's 1979 theory of choices under risk: gains and losses from a reference point, losses weigh more |
+| 48 | Disposition effect | Selling winners too early and holding losers too long, hoping to get back to even |
+| 48 | Overconfidence | Believing we know more, or are more skilled, than we really are; also forecasts that are too precise |
+| 48 | Portfolio turnover | How much of a portfolio is replaced in a year |
+| 48 | Decision journal | A written record of each decision's reasons, forecast and confidence, scored later |
+| 49 | Herding | Following what others do instead of your own analysis; buying lifts prices, which pulls in more buyers |
+| 49 | Anchoring | Starting from a number you saw first (like the price you paid) and adjusting too little |
+| 49 | Mental accounting | Sorting money into mental jars with different rules, although a euro is a euro |
+| 49 | House money | Treating profits as play money and taking risks you would not take with your salary |
+| 50 | Primary source | The organisation that collects or calculates a number first, like the council's own notice instead of a neighbour's rumour |
+| 50 | Data revision | A past value is corrected; the source changes first, copies catch up later or never |
+| 50 | Real-time vs delayed price | The price right now vs the price from some minutes ago; free sites often delay because exchanges sell live data |
+| 50 | Bund | A German federal government bond; its ten-year yield is the euro area's benchmark safe rate |
+| 50 | Residual maturity | The time left until a bond pays back |
+| 50 | FRED | Free economic database run by the Federal Reserve Bank of St. Louis; often copies data from other sources |
+| 50 | ECB Data Portal | The European Central Bank's free data website (its main one since June 2023) |
+| 50 | Open source | Software whose code is public, so anyone can use and change it (e.g. OpenBB, Apache licence as of 10 Dec 2026) |
