@@ -1,0 +1,83 @@
+Good morning, and welcome back to your Daily Brief. This is episode thirty-five, on Saturday, the fifth of December. Today there are four episodes. This first one has the markets, with a correction, then the main course: the efficient frontier.
+
+Thirty-second recap of the last main-course lesson, episode twenty-seven. When you mix two risky assets, the mix keeps the average of their returns, but it swings less than the average of their swings. The lower the correlation between them, the bigger that cut in risk. But there is a floor: market risk, like a recession, hits almost everything at once, and no mix removes it. Let's go.
+
+[pause 1.2]
+
+Part one. The markets, and a correction.
+
+First, the data. The newest full closes in our file are from Thursday, the third of December. The rows dated Friday were saved at about noon, Berlin time, before the markets closed, and there are none for American shares. Friday's closes are not in our data yet, and I will not guess them.
+
+Now a correction to episode thirty. The numbers I gave there were what the file showed at the time. The next day, the file corrected its Thursday rows. Brent oil closed on Thursday at about ninety-three dollars, not about ninety. So over the week, oil fell about two and a half percent, not five and a half. Most of that still came on Thursday, but it was a much smaller fall than I said. Bitcoin's Thursday value is now about fifty-two thousand eight hundred dollars. Over the week it fell about twelve percent, and on Thursday alone about ten. Gold closed on Thursday at about three thousand seven hundred and seventy dollars, up about three and a half percent on the week. And one euro buys about one point oh eight dollars. That is a fall of about one percent on the week, a little smaller than the almost one and a half I said.
+
+This is point-in-time data, from episode twenty-two. Our Thursday rows were saved after the American share close, but oil, gold, the euro and Bitcoin were still trading, so their numbers changed the next day. So a careful analyst notes when data was taken, and checks it again before use.
+
+The rest of the week stands as told. The S and P 500 rose about one and a half percent, to about seven thousand four hundred and six. The ten-year Treasury rate in our file is still exactly unchanged on Thursday, so I still treat it with care. Why did any of this move? I have no published source: price data tells us what moved, not why.
+
+What to notice. This week, American shares, gold and the dollar all rose together. Does that mean they are closely linked? No. One week tells us almost nothing about correlation. Today's tool is built from long-run estimates, not from one week.
+
+[pause 1.2]
+
+Part two. Today's lesson. The efficient frontier.
+
+Start with a map. Going up is expected return: your best estimate of the average yearly return, not a promise. Going across, to the right, is risk, measured by volatility, how much the return swings around its average. Every investment is one dot on this map. Government bonds sit low and to the left. Shares sit higher and further right. Investors want to be up and to the left: more return for less risk.
+
+Now take two assets and try every mix, from all of one to all of the other. If the two assets moved in perfect step, a correlation of plus one, the dots would lie on a straight line between them. But real assets do not move in perfect step. So, from episode twenty-seven, the mixes swing less than the average of the parts. That pulls every dot to the left. The straight line bends into a curve that bulges toward lower risk. The lower the correlation, the deeper the bend.
+
+The point furthest to the left is the mix with the least risk of all, called the minimum-variance mix. Often it is not all in the calmer asset: a little of the wilder one can lower the risk, because its swings partly cancel.
+
+Here is a real example. Professor Aswath Damodaran at New York University publishes yearly returns for American shares, the S and P 500 with dividends, and for ten-year American government bonds. His data runs from nineteen twenty-eight to twenty twenty-five. I mixed the two, and reset the mix to the same split at the start of every year, which is called rebalancing. Over those ninety-eight years, shares returned about twelve percent a year on average. They swung about nineteen percent. The bonds returned about five percent on average, and swung about eight. Their correlation was close to zero.
+
+Now the surprise. A mix with about a fifth in shares and the rest in bonds earned about six percent a year. That is more than all bonds. And it swung about seven and a half percent, a little less than all bonds. The calmest mix of all held only about a seventh in shares. Take the classic mix, with sixty percent in shares. It earned about nine percent a year, and swung about twelve. Remember, this is American data and history. It is an estimate of the future, not a promise.
+
+Next to the all-bond dot sits a mix with a little in shares, with less risk and more return. If these estimates were true, nobody should want all bonds. A mix like that is called inefficient: for the same risk you could have more return, or for the same return less risk. The efficient mixes are the ones on the top edge of the curve, from the calmest mix upward. That top edge is the efficient frontier. On it, you cannot get more expected return without taking more risk.
+
+With many assets, the mixes fill a whole area, shaped a bit like the front of an umbrella. Only its top-left edge is efficient. Harry Markowitz described this in nineteen fifty-two, in a paper called "Portfolio Selection", in the Journal of Finance. He shared the Nobel prize in economics in nineteen ninety.
+
+What moves the frontier? Three things. First, correlations. In a sell-off, correlations between risky assets, such as share markets, tend to rise, as you learned in episode fourteen. Higher correlation means less cancelling, so the bend flattens, and the gain from mixing shrinks, just when you want it. Second, expected returns: lower your estimate for shares, and the top of the curve sinks. Third, interest rates. When rates rise, bond prices fall today, but bonds bought now promise more from here. So the bond end of the map moves up. That is the see-saw from episode three. Currencies matter too. For a euro investor, American shares carry the dollar's swings as well, so the same mix has a different dot.
+
+Now the biggest professional caveat. Every input on this map is an estimate from a sample, so it carries error, just like the betas in episode eighteen. And the computer program that searches for the best mix, called an optimiser, does not know which numbers are wrong. It simply loves assets that look like high return, low risk and low correlation. But the assets that look best are often the ones whose estimates came out too good by luck. So the optimiser piles into the wrong places. In nineteen eighty-nine, Richard Michaud wrote in the Financial Analysts Journal that the main problem of this method is its tendency to maximise the effects of errors in the inputs. His point is often summed up as: optimisers are error maximisers. It is the same trap as overfitting from episode twenty-two: the answer fits the accidents of the past.
+
+Our own data shows how fragile it is. Using only nineteen twenty-eight to nineteen seventy-five, the calmest mix held almost no shares. Using nineteen seventy-six onward, it held more than a quarter in shares. Same two assets, different period, very different answer.
+
+And here is the strongest test. In two thousand and nine, Victor DeMiguel, Lorenzo Garlappi and Raman Uppal compared fourteen optimised methods with the simplest rule of all: equal amounts in every asset, called one over N. They tested them out of sample, on data the methods had not seen when they were built, as in episode twenty-two. On seven sets of data, none of the clever methods beat equal weights consistently, on return for the risk taken, or on how much trading they needed. The errors in the estimates ate the gains. They estimated that, for twenty-five assets, you would need about two hundred and fifty years of monthly data before the optimiser reliably wins.
+
+The fair counter-view comes from Michaud himself: used with care, the method still beats guessing, because it combines the client's limits and your beliefs in one clear way.
+
+So here is what a professional checks. First, which inputs, and where they came from. Second, which period, because the answer changes with it. Third, the constraints, such as a cap on any one asset. A cap works because it stops the optimiser piling into the one asset whose estimate looked too good. For example, a rule that no single asset may take more than a quarter of the money. Fourth, how sensitive the mix is: change an input a little, and see whether the answer jumps. If it does, blend with simple rules like equal weights, and test out of sample.
+
+Today we used only risky assets. Add a safe asset and the picture changes: that is the next episode.
+
+[pause 1.2]
+
+Part three. Interview corner. "What is the efficient frontier, and why don't professionals simply hold the optimiser's answer?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. Plot every mix of risky assets by expected return and volatility. Because correlations are below one, mixing cuts risk, so the mixes bend toward lower risk. The top edge, where you cannot get more expected return without more risk, is the efficient frontier. But it is built from estimates, and those carry error. An optimiser piles into the assets whose estimates look best, often by luck, so its answer is unstable and can fail out of sample. So I would set limits on each asset, check how much the mix moves when inputs change, and test it out of sample.
+
+[pause 1.2]
+
+Part four. The quiz. Four questions. Pause and answer out loud.
+
+Question one. Why does the line of mixes between two assets bend into a curve, and what makes the bend deeper?
+
+[pause 6]
+
+Because their swings partly cancel, so a mix swings less than the average of its parts. The lower the correlation, the deeper the bend. Question two. A portfolio sits below the top edge of the map. Why is it called inefficient?
+
+[pause 6]
+
+Because another mix has the same risk and more expected return, or the same return and less risk. Question three. Correlations between risky assets, how closely they move together, tend to rise in a sell-off. What does that do to the frontier?
+
+[pause 6]
+
+The bend flattens, so mixing cuts less risk, just when it is needed. Question four, an older idea. Overfitting, from episode twenty-two, is a rule tuned so closely to past data that it learns the accidents, not the pattern. How is an optimiser's best mix like an overfitted rule?
+
+[pause 6]
+
+It fits the errors in past estimates. It piles into the assets that looked best by luck, so it can fail out of sample. Well done.
+
+[pause 1.2]
+
+Next, in episode thirty-six: the capital asset pricing model. Add a safe asset, everyone's best risky mix becomes the market, and only market risk, measured by beta, earns a reward. See you there. Educational, not financial advice.

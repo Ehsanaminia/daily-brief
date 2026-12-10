@@ -4,13 +4,13 @@ For every episode whose meta.json says "publish": true and has no "audio_url" ye
   2. upload it to a GitHub Release named ep-NNN (keeps big files out of the repo),
   3. write audio_url, audio_bytes and audio_seconds back into meta.json.
 Voice: Andrew (Ehsan, 29 Nov). If the voice service refuses, the episode waits for the next run.
-Last resort (env LAST_RESORT=1, set by the workflow only for scheduled runs from 04:40 Berlin): try Andrew briefly,
+Night runs retry Andrew every 10 minutes until 04:40 Berlin. Last resort (from 04:40 Berlin, or env LAST_RESORT=1): try Andrew briefly,
 then a female voice (edge Ava, then Piper lessac), then Piper ryan ("Brian"), so Ehsan has audio at 05:30.
 Ehsan, 29 Nov: "use Brian or someone else only as last resort; instead of Brian try a girl first".
 One failing episode does not stop the others; failures are listed in failed.txt and the next run retries them.
 Episodes without "publish": true are never built (a draft stays a draft).
 Needs: GH_TOKEN and GITHUB_REPOSITORY (both set automatically inside Actions), ffmpeg, edge-tts."""
-import json, os, pathlib, subprocess, sys
+import json, os, pathlib, subprocess, sys, time
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "build"))
@@ -19,9 +19,19 @@ REPO = os.environ["GITHUB_REPOSITORY"]
 
 
 ANDREW = "en-US-AndrewMultilingualNeural"
-LAST_RESORT = os.environ.get("LAST_RESORT") == "1"
-VOICES = [("edge", ANDREW, "4"), ("edge", "en-US-AvaMultilingualNeural", "4"),
-          ("piper", "en_US-lessac-high", "1"), ("piper", "en_US-ryan-high", "1")] if LAST_RESORT else [("edge", ANDREW, "15")]
+BACKUPS = [("edge", ANDREW, "4"), ("edge", "en-US-AvaMultilingualNeural", "4"),
+           ("piper", "en_US-lessac-high", "1"), ("piper", "en_US-ryan-high", "1")]
+
+
+def berlin_hhmm():
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    return int(datetime.now(ZoneInfo("Europe/Berlin")).strftime("%H%M"))
+
+
+def last_resort():
+    """Backup voices only near the deadline: 04:40-11:59 Berlin (or LAST_RESORT=1)."""
+    return os.environ.get("LAST_RESORT") == "1" or 440 <= berlin_hhmm() < 1200
 
 
 def run(*cmd, env=None):
@@ -31,7 +41,7 @@ def run(*cmd, env=None):
 def build(meta_path, meta):
     """Build the MP3 with Andrew; in last-resort mode fall through the backup voices. Returns the voice used."""
     err = None
-    for engine, voice, tries in VOICES:
+    for engine, voice, tries in (BACKUPS if last_resort() else [("edge", ANDREW, "15")]):
         env = dict(os.environ, VOICE_ENGINE=engine, VOICE_NAME=voice, TTS_TRIES=tries)
         try:
             run(sys.executable, str(ROOT / "build" / "build_episode.py"), str(meta_path.parent), env=env)
@@ -68,16 +78,35 @@ def publish(meta_path, meta):
     print(f"published {tag}: {secs // 60} min, {mp3.stat().st_size / 1e6:.1f} MB", flush=True)
 
 
-done, failed = 0, []
-for meta_path in sorted((ROOT / "episodes").glob("*/meta.json")):
-    meta = json.loads(meta_path.read_text())
-    if not meta.get("publish") or meta.get("audio_url"):
-        continue
-    try:
-        publish(meta_path, meta)
-        done += 1
-    except Exception as e:  # keep going: the other episodes still get published
-        failed.append(f"{label(meta)} {meta['title']}: {e}")
-        print(f"FAILED {label(meta)}: {e}", flush=True)
-print(f"{done} episode(s) published, {len(failed)} failed")
+def pending():
+    out = []
+    for meta_path in sorted((ROOT / "episodes").glob("*/meta.json")):
+        meta = json.loads(meta_path.read_text())
+        if meta.get("publish") and not meta.get("audio_url"):
+            out.append((meta_path, meta))
+    return out
+
+
+def attempt():
+    done, failed = 0, []
+    for meta_path, meta in pending():
+        try:
+            publish(meta_path, meta)
+            done += 1
+        except Exception as e:  # keep going: the other episodes still get published
+            failed.append(f"{label(meta)} {meta['title']}: {e}")
+            print(f"FAILED {label(meta)}: {e}", flush=True)
+    print(f"{done} episode(s) published, {len(failed)} failed", flush=True)
+    return failed
+
+
+# GitHub's timed runs proved unreliable here, so the run itself keeps retrying at night:
+# every 10 minutes until 04:40 Berlin, then one last round with the backup voices.
+failed = attempt()
+while failed and (berlin_hhmm() >= 2200 or berlin_hhmm() < 440) and os.environ.get("GITHUB_ACTIONS"):
+    print("waiting 10 minutes before retrying with Andrew", flush=True)
+    time.sleep(600)
+    failed = attempt()
+if failed and 440 <= berlin_hhmm() < 500 and os.environ.get("GITHUB_ACTIONS"):
+    failed = attempt()  # last resort round (backup voices)
 (ROOT / "failed.txt").write_text("".join(f + "\n" for f in failed))

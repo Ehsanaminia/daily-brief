@@ -1,0 +1,87 @@
+Welcome back to your Daily Brief. This is episode forty, on Sunday, the sixth of December. Markets are closed today; for Friday's closes, go back to episode thirty-nine. Thirty-second recap of the last lesson. A return alone says nothing until you divide it by the risk taken. The Sharpe ratio is extra return above the safe rate per unit of swing, and borrowing does not change it. The Sortino ratio counts only the bad swings. The Treynor ratio divides by beta, so it fits one piece of a diversified portfolio. And M-squared turns the Sharpe ratio into a percent. Today: beta to the market is only one force. Let's go.
+
+[pause 1.2]
+
+Part one. Today's lesson. Factor models and arbitrage pricing theory.
+
+Start with a question. In C A P M, from episode thirty-six, one force drives all shares together: the market. A share's beta says how strongly it moves with it. But think of an airline. When oil jumps, airline shares tend to fall, even on a day when the market is calm, because fuel is one of an airline's biggest costs. Think of a power company, which borrows a lot and pays a steady dividend. When interest rates jump, it tends to fall, a bit like a bond. So more than one common force is at work.
+
+A factor is a common force that moves many assets at the same time. Oil, interest rates, economic growth and inflation are examples. A share's exposure to a factor is how strongly it reacts to it. It works like beta, but there is one for each factor. The airline has a large negative exposure to oil: oil up, airline down. An oil producer has a positive one: oil up, it earns more on every barrel.
+
+A factor model splits every return into three parts. First, what was expected. Second, the reactions to surprises in each factor, each one sized by the share's exposure. And third, a leftover that belongs only to that company, like a strike or a new product. That leftover is specific risk, from episode twenty-seven, and in a wide portfolio it largely washes out. The factors do not wash out, because they hit many shares at once.
+
+[pause 1]
+
+There are three families of factor models.
+
+The first uses the economy. In nineteen eighty-six, Nai-Fu Chen, Richard Roll and Stephen Ross tested surprises in the economy on American shares. Surprises in industrial production, in inflation, in the gap between risky and safe bond yields, and in the gap between long and short rates helped explain average returns.
+
+The second uses features of the companies themselves. In nineteen ninety-three, Eugene Fama and Kenneth French added two factors to the market. Size: small companies minus big ones. And value: cheap shares minus expensive ones. Here, cheap means a low price compared with the company's accounting value, its assets minus everything it owes, called book value. In American data, small and cheap shares had earned more on average than C A P M predicted. Later work added momentum, shares that rose over the past year tending to keep rising for a while, from Mark Carhart in nineteen ninety-seven. And in twenty fifteen, Fama and French added profitability and investment.
+
+The third family lets the computer find the common patterns in the data. These factors fit well, but they often have no clear name.
+
+[pause 1]
+
+Now the theory that says why each factor can carry its own price. It is called arbitrage pricing theory, or A P T, from Stephen Ross in nineteen seventy-six.
+
+First, a new word. Arbitrage means profiting from a price mismatch without taking any risk. A simple case, from episode thirty-two: the same share can trade on several exchanges. Say it costs ten euros on one and twelve on another. Buy on the first and sell on the second at the same moment, and you make two euros with no risk. If many people do this, the cheap price rises and the dear price falls, until the gap closes.
+
+Ross applied that idea to portfolios. Take two well-spread portfolios with exactly the same exposures to every factor. Their specific risk has washed out. So they carry the same risk. Now suppose one is priced to return about eight percent a year, and the other about six. Investors sell the six percent one and buy the eight. Buying pushes the cheaper portfolio's price up, so its expected return falls. Selling pushes the dearer one's price down, so its expected return rises. That is the price link from episode twenty-six: a lower price today means a higher expected return. It stops when both promise the same.
+
+So in A P T, expected return is the safe rate plus a reward for each factor exposure. Each factor has its own premium, its price per unit of exposure. A share with a large exposure to a factor that investors fear must offer more.
+
+How does this compare with C A P M? C A P M is a special case with one factor, the market. A P T needs fewer assumptions. It does not need the whole market portfolio, which Roll said can never be observed. But it has a big gap: it does not say which factors, or how many. That is left to the data.
+
+[pause 1]
+
+What do professionals use factor models for?
+
+First, to see hidden bets. A risk model shows a fund's exposures to dozens of factors. A manager may think a portfolio is well spread across forty shares, then see that most of them are cheap shares of the same kind. That is one big bet on the value factor, not forty small ones.
+
+Second, to test skill. If a manager's extra return comes from factor exposures that anyone can buy cheaply, it is not rare skill. This is where Jensen's alpha, from episode thirty-six, grows up: measure the leftover return after all the known factors, not only after the market.
+
+Here is a real example. In two thousand and eighteen, Andrea Frazzini, David Kabiller and Lasse Pedersen published a study called "Buffett's Alpha" in the Financial Analysts Journal. They studied Berkshire Hathaway's shares from nineteen seventy-six to twenty seventeen. Over that time, its Sharpe ratio was about eight tenths, measured on returns above the safe rate. Among American shares and mutual funds with a history of at least forty years, that was the highest. Against the classic factors, Berkshire showed a large alpha. Then they added two more factors. One holds safe, low-beta shares, the pattern behind the flat security market line from episode thirty-six. The other holds quality shares: profitable, stable, well-run companies. With those factors added, the alpha shrank by about half, and was no longer clearly different from zero. Much of the result came from owning cheap, safe, quality companies, with borrowed money on top, about one point seven times on average.
+
+Does that mean Buffett had no skill? The authors say no. He found those factors and stuck with them for decades, long before researchers wrote most of them up, and he found cheap ways to borrow. But it shows what a factor model does. It turns "magic" into exposures you can name.
+
+Third, factor models drive products. Funds that hold a rules-based tilt to value, low volatility or quality are often called smart beta. They sell factor exposure, usually for lower fees than active funds, but higher fees than a plain index fund.
+
+[pause 1]
+
+Now the strongest counter-view. Are factor premiums a reward for risk, as A P T says, or the result of investor mistakes that may fade? Fama and French lean toward risk. Others see behaviour. The answer matters: a reward for risk should last, a mistake can be traded away. And there are hundreds of claimed factors. In twenty sixteen, Campbell Harvey, Yan Liu and Heqing Zhu counted more than three hundred, and argued that many are probably false discoveries, the multiple-testing trap from episode seventeen. Factors can also have long dry spells: in American data, value lagged growth shares for much of the decade after the financial crisis.
+
+What a professional checks. First, which factors, and is each one backed by an economic story, not just a good fit? Second, are the exposures stable, or do they drift? Third, does the factor still work after costs, and after it became famous? And fourth, is a manager's alpha still there after the known factors?
+
+[pause 1.2]
+
+Part two. Interview corner. "What is the difference between C A P M and arbitrage pricing theory?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. C A P M has one factor: the market. Expected return starts at the safe rate, and on top comes a reward for market risk that grows in step with beta. A P T allows several factors, like growth, inflation or rates, each with its own exposure and its own premium. It rests on no-arbitrage: two portfolios with the same exposures must offer the same expected return, or investors trade until they do. It needs fewer assumptions than C A P M. But it does not say which factors to use, so that is left to the data, and that brings the risk of false factors.
+
+[pause 1.2]
+
+Part three. The quiz. Four questions. Pause and answer out loud.
+
+Question one. Oil jumps by surprise. What tends to happen to an airline's shares, compared with a share with no oil exposure, and why?
+
+[pause 6]
+
+The airline tends to fall, because it has a large negative exposure to oil: its costs rise. The other share does not react to that factor. Question two. Two well-spread portfolios have exactly the same factor exposures, but one is priced to return more. What do investors do, and when does it stop?
+
+[pause 6]
+
+They sell the one that returns less and buy the one that returns more. Buying lifts its price and lowers its expected return, selling does the opposite, until both promise the same. Question three. A manager shows a large alpha against the market. After adding value, low-beta and quality factors, it is no longer clearly different from zero. What does that tell you?
+
+[pause 6]
+
+The extra return came mostly from factor exposures that can be named, and often bought cheaply, not from rare skill. Question four, an older idea. Cue: in C A P M, only market risk, measured by beta, earns a premium. How is C A P M a special case of a factor model?
+
+[pause 6]
+
+It is a factor model with just one factor, the market, and beta is the exposure to it. Well done.
+
+[pause 1.2]
+
+Next, in episode forty-one, a practical deep dive: Monte Carlo at work, how asset managers really use simulation, with a pension fund as the example. See you there. Educational, not financial advice.

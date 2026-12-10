@@ -1,0 +1,99 @@
+Good morning, and welcome back to your Daily Brief. This is episode thirty-nine, on Sunday, the sixth of December. Today there are four episodes. This first one has the markets, with Friday's closes, then the main course: four ways to measure return for the risk taken.
+
+Thirty-second recap of the last main-course lesson, episode thirty-six. Mix a safe asset with a risky mix, and you get a straight line. The steepest line from the safe rate touches the best risky mix. In the capital asset pricing model, C A P M, only market risk, measured by beta, earns a reward. And Jensen's alpha is the return above what that model predicts for a fund's beta. Episode thirty-six promised that today the slope of that line gets its name. Let's go.
+
+[pause 1.2]
+
+Part one. The markets.
+
+Markets are closed today. Yesterday I said Friday's closes were not in our data yet. Now they are. Our file was updated early on Saturday morning, after the week's trading had ended for everything except crypto, and it replaced the Friday rows that were saved at noon. So today's numbers are Friday's closes, the fourth of December.
+
+On Friday, American shares fell. The S and P 500 lost about one and a half percent, to about seven thousand two hundred and ninety-seven. The Nasdaq 100, the big technology companies, lost about two and a half percent. Yesterday you heard that the S and P was up about one and a half percent for the week, to Thursday. Friday took all of that back. From one Friday to the next, it ended almost exactly where it started.
+
+Europe did better. The DAX rose a little on Friday, and over the week it gained almost two percent. The Euro Stoxx 50 also gained almost two percent on the week.
+
+The ten-year American Treasury rate closed at about five point oh two percent. That is the first change in our file since Wednesday, when it was about five point oh eight. Over the week it rose by about nine basis points, nine hundredths of a percentage point.
+
+Gold closed at about three thousand eight hundred and twenty dollars. That is up about five percent on the week. Brent oil closed at about ninety-one dollars, down about four percent on the week. And one euro buys about one point oh eight dollars.
+
+Then Bitcoin. On Friday it fell about three percent, to about fifty-one thousand dollars. Bitcoin trades all weekend, and our file also has a value from early Saturday morning: about forty-four thousand. That is about fourteen percent below Friday's value. It is a snapshot, not a close. Since the Friday before, it has lost about a quarter.
+
+Why did any of this move? I have no published source. Price data tells us what moved, not why.
+
+What to notice. Over the week, gold earned about five percent and American shares about nothing. Does that make gold the better investment? Not from one week. A return alone says nothing about the risk taken to earn it, and one week is far too short. That is today's lesson.
+
+[pause 1.2]
+
+Part two. Today's lesson. Return for the risk taken.
+
+Start with a simple problem. Fund A returned ten percent last year, fund B eight. Which manager did better? You cannot say yet. If fund A swung twice as wildly, it may simply have taken more risk. So professionals divide the reward by the risk. There are four common ways to do it.
+
+The first, and most used, is the Sharpe ratio, from William Sharpe in nineteen sixty-six. The reward is the extra return: the return above the safe rate, like a Treasury bill. The risk is how much those extra returns swing, their volatility. So the Sharpe ratio is extra return per unit of swing. Professionals compute it on excess returns, meaning returns minus the safe rate, never on plain returns.
+
+Take a fund that earns six points a year above the safe rate, and swings twelve. Its Sharpe ratio is one half. In plain words: for each point of swing, it earns half a point of extra return a year.
+
+Now link it to the last lesson. On the risk-return map, the Sharpe ratio is the slope of the straight line from the safe rate to the portfolio. A steeper line means more reward for each unit of risk. So the best risky mix, the one the steepest line touches, is the mix with the highest Sharpe ratio.
+
+Here is the key mechanism. Borrowing does not change the Sharpe ratio. Say you borrow at the safe rate and hold twice as much of the same mix. Your extra return doubles, but so does your swing. You move further along the same line, so the slope stays the same. That is why professionals compare strategies by their Sharpe ratio first, and set the size of the bet second.
+
+A real example. Professor Aswath Damodaran at New York University publishes yearly returns for American shares, government bonds and Treasury bills, from nineteen twenty-eight to twenty twenty-five. I used the bills as the safe rate. Over those ninety-eight years, shares earned about eight and a half points a year above bills. Their extra returns swung about twenty points. So their Sharpe ratio was a little over four tenths.
+
+Bonds earned less than one and a half points above bills, with a swing of almost eight. Their Sharpe ratio was below two tenths. And the classic mix, sixty percent shares and forty percent bonds, rebalanced every year? Its Sharpe ratio was a bit higher than shares alone, close to one half. That is diversification at work: mixing cut the swing more than it cut the reward. In my check, a mix at twice the size, paid for with money borrowed at the bill rate, kept that same Sharpe ratio, as the mechanism says. Remember, this is American history, an estimate, not a promise.
+
+[pause 1]
+
+The Sharpe ratio has two well-known weaknesses. First, it treats a surprise gain and a surprise loss the same way. Investors don't. Second, a low swing can hide risk.
+
+Picture a strategy that sells a kind of insurance against a crash. It collects a small fee every month, so it earns steadily, with tiny swings. Then, once in many years, the crash comes, and it pays out a huge loss. Before that day, its Sharpe ratio looks wonderful. In two thousand and seven, William Goetzmann and three co-authors showed that a manager can raise a Sharpe ratio this way, by taking on the risk of rare disasters in return for steady small gains, without any skill.
+
+Smoothed prices do the same. Assets that trade rarely, like property or private companies, are valued from appraisals, not from daily trades. Their reported values move slowly, so their swing looks smaller than the real risk, and the Sharpe ratio looks too high. Andrew Lo and colleagues showed this for hedge funds in two thousand and four. So a professional asks: is this calm real, or only measured that way?
+
+[pause 1]
+
+The second measure answers the first weakness. The Sortino ratio, named after Frank Sortino, counts only the bad swings: returns below a target, here the safe rate. Good surprises are not punished. In Damodaran's data, the Sortino ratio was about eight tenths for shares, a bit higher for the classic mix, and about three tenths for bonds. Notice that these are bigger than the Sharpe numbers. That is just a different scale, so only compare a Sortino ratio with another Sortino ratio. The catch: only the years below the target feed its measure of risk, about one year in three for shares, so it rests on fewer data points, and it is noisier.
+
+The third is the Treynor ratio, from Jack Treynor in nineteen sixty-five. Here the risk is beta, not total swing. Why? Remember episode twenty-seven: specific risk, like one factory fire, can be diversified away. If a fund is only one piece of a large, well-spread portfolio, its specific risk washes out in the whole. Then only its market risk, its beta, adds risk to the owner. So Treynor asks: how much extra return per unit of beta?
+
+That is also its trap. In Damodaran's data, the bonds' beta to shares was almost zero. Divide by almost zero, and the Treynor ratio explodes to about eighty, which is nonsense. So Treynor only makes sense for diversified portfolios with a clear beta, such as share funds compared with each other.
+
+The fourth turns the Sharpe ratio into a percent. It is called M-squared, after Franco Modigliani, a Nobel prize winner, and his granddaughter Leah, in nineteen ninety-seven. Take a portfolio, and add borrowing or cash until it swings exactly as much as the market. Then compare its return with the market's. Because borrowing doesn't change the Sharpe ratio, the order is the same as Sharpe. But clients understand percent. In Damodaran's data, the classic mix, scaled up to swing like shares, would have earned about half a point a year more than shares. Half a point a year, for the same swing.
+
+[pause 1]
+
+So which one, when? The Sharpe ratio for a whole portfolio, where all its risk counts. Treynor for one piece of a diversified whole. Sortino when losses matter much more than gains, or returns are lopsided. And M-squared to explain the answer in percent.
+
+What a professional checks. First, excess over which safe rate, and is it really computed on excess returns. Second, which period and how many years: a Sharpe ratio from three years is an estimate with a very wide range. Third, are the prices smoothed? Fourth, could the strategy be selling rare disasters? And fifth, are all funds measured over the same period? A ratio from a calm decade cannot be compared with one from a crash.
+
+[pause 1.2]
+
+Part three. Interview corner. "What does a Sharpe ratio of zero point five mean, and when would you not trust it?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. It means that for each unit of volatility, the portfolio earned half a unit of return above the safe rate, measured on excess returns. American shares, over almost a century, scored a little over four tenths. I would not trust it alone when the record is short, because the estimate is very uncertain. Or when prices are smoothed, like appraised property, which hides risk. Or when the strategy is selling insurance against rare crashes, which looks calm until the crash. Then I would also look at the worst losses and at downside measures like the Sortino ratio.
+
+[pause 1.2]
+
+Part four. The quiz. Four questions. Pause and answer out loud.
+
+Question one. A fund borrows at the safe rate and doubles the size of its portfolio. What happens to its Sharpe ratio, and why?
+
+[pause 6]
+
+Nothing. Its extra return doubles, and so does its swing, so the slope stays the same. Question two. A strategy collects a small fee every month and has tiny swings, but once in many years it loses a fortune. Why can its Sharpe ratio look excellent?
+
+[pause 6]
+
+Because the measured swing is small until the rare disaster arrives. The ratio sees the steady gains, not the hidden risk. Question three. Why does the Treynor ratio give nonsense for a bond fund with a beta close to zero?
+
+[pause 6]
+
+Because Treynor divides the extra return by beta. Divide by almost zero, and the ratio explodes. Treynor only works for diversified portfolios with a clear beta. Question four, an older idea. Cue: specific risk belongs to one company and can be diversified away. Why does the Sharpe ratio punish a portfolio of one single share for its specific risk, while the Treynor ratio does not?
+
+[pause 6]
+
+The Sharpe ratio uses the total swing, which includes specific risk. The Treynor ratio uses only beta, which is market risk. Well done.
+
+[pause 1.2]
+
+Next, in episode forty: beta to the market is only one force. Factor models add more, like company size and cheap versus expensive shares, and arbitrage pricing theory explains why each force can carry its own price. See you there. Educational, not financial advice.

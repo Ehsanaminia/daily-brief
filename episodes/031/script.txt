@@ -1,0 +1,63 @@
+Welcome back to your Daily Brief. This is episode thirty-one, on Friday, the fourth of December. For the markets, go back to episode thirty. This episode is the weekly Myth versus Math report: how the channel did, what the numbers can and cannot tell us, and three growth ideas to test. It is also a good place to use this week's statistics lessons on real data of our own. Let's go.
+
+[pause 1.2]
+
+Part one. The numbers. They come from the channel's weekly YouTube check, made on Sunday, the twenty-ninth of November. That is the newest check, so everything here is as of that Sunday.
+
+The channel had twenty-two videos, three more than a week earlier. Together they had about one thousand seven hundred views, up by about one hundred and thirty in the week. And the channel had four subscribers, the same as a week before.
+
+The three new videos of that week were about rising interest rates, about whether the market always bounces back within a few years, and about whether a ten percent drop means a crash is coming. Each got between forty and fifty views in its first days.
+
+The biggest video is still the one asking whether the S and P 500 beats a world portfolio. It had about four hundred and eighty views. Here is the interesting part. It had the same number a week earlier. So all of its views came in its first few days, and then they stopped.
+
+Instagram. The last follower count we have is forty-nine, from the twenty-second of November. The tool that should send Instagram and LinkedIn numbers every week did not deliver them, so there is no new Instagram data this week. A fresh profile screenshot would fix that.
+
+Comments. None new this week. The same three are still waiting for a reply: one viewer found the dollar video very helpful, one reacted to the gold video's forty-five years, and one asked for a video on how an ageing society could affect house prices. That request has already become a video, planned for Monday, the fourteenth of December. That is the best kind of growth: a viewer asks, and the channel answers.
+
+The plan as of that Sunday: two finished videos were waiting for their final check. They were for Monday the thirtieth and Wednesday the second. And no video was planned for today, Friday. Worth checking whether those two went out.
+
+[pause 1.2]
+
+Part two. What these numbers can and cannot tell us. This is where this week's lessons earn their keep.
+
+First, small samples. Of the three new videos, the one about rising rates had the best like rate, almost five percent. That sounds like a winner. But it is two likes out of about forty views. From episode fifteen: with so few observations, the range around that number is huge. One more like, or one fewer, would change the rate a lot. So no ranking of videos by like rate means much yet.
+
+Second, what is measured. The weekly table shows views per day, averaged over the whole life of each video. But our Shorts get almost all their views in the first few days. This week, nearly all the new views went to the three new videos. So an older video's average falls every week, even if nothing changed. Comparing a two-day-old video with a forty-day-old one on that number is not a fair test. It is like comparing runners who ran different distances.
+
+Third, skill or luck. The S and P video got about ten times the views of a typical video. Was it the topic, the title, the first second, or luck in how the app showed it to people? From episode seventeen, start with the boring explanation, luck, and only drop it with strong evidence. With twenty-two videos, one big hit cannot tell us which. And if we try ten changes and one video does well, we must not credit the change we happen to like. That is multiple testing, also from episode seventeen.
+
+So the honest summary of this week is short. The channel grew slowly, new videos get a similar small start, one early hit has faded, and the numbers are too few to rank topics. That is not bad news. It tells us what the next tests need: the same measure for every video, and more videos before we judge.
+
+Why spend time on this in a course about asset management? Because a fund manager's report to clients has exactly the same traps. A fund with a short record is a small sample. A great first year proves little: with so few observations the range is wide, and the t-distribution makes it wider still. A number like "return since launch" changes meaning with the fund's age, just like views per day, so professionals compare funds over the same periods, such as the same three or five calendar years. And a manager who launches ten funds and markets only the best one is running multiple tests and showing you the winner. That is survivorship bias too: the funds that did badly are quietly closed. So reading your own channel's numbers honestly is practice for reading a fund's factsheet honestly. The questions are the same: how many observations, measured how, compared with what, and could luck explain it?
+
+[pause 1.2]
+
+Part three. Three growth ideas you can test.
+
+Idea one. Measure every video at the same age. Instead of views per day over a whole life, record each video's views after two days and after seven days. Then a new video can be compared fairly with an old one. This costs nothing: it is one extra column in the weekly check. After about ten videos, we will have a first fair picture of which topics start strong. That is a question from episode twenty-five, was the test fair, applied to our own channel: compare like with like.
+
+Idea two. Pick topics with signs of demand and strong data. Every week the channel ranks myths by how many views the most-viewed Shorts on that topic got in the last twelve months. In the newest ranking, from the thirtieth of November, the top myth was "you can get rich day trading". The top ten Shorts on it had a middle value of almost nine hundred thousand views. And there are published academic studies of what happens to day traders, by Brad Barber and his colleagues. That is the kind of source our two-source check needs. So it passes two tests: people watch Shorts on it, and the data exists. Same for the third-ranked myth: that most professional fund managers beat the market. Its top Shorts had a middle value of about two hundred and sixty thousand views. Our own video on it, from October, got fewer than twenty. And there is a published source, the S and P SPIVA scorecard. One caution. The ranking only matches key words in video titles. The top Short in the fund manager group is a list of funds to buy, not a test of the myth. So the ranking is a rough sign of interest, not proof. Here is a concrete test, then. Remake the fund manager topic under the new video rules: the myth and one big number on screen in the very first frame, and between thirty-five and forty-five seconds long. Then compare its two-day views with the old version. One remake proves little on its own, but it starts the record. As always, the verdict comes only after the two-source check, never from the ranking.
+
+Idea three. Close the loop with commenters. When the ageing-society video goes out on the fourteenth, reply to the viewer who asked for it, with the link. Then pin one comment under each new video that asks, in plain words, "Which money myth should we test next?" People who see their idea become a video may share it, and that is worth testing. Track one simple number: comments per hundred views. It is small now, so even a few more comments will show.
+
+And one housekeeping point. The video rules from late November say Instagram is the main channel, yet we have no Instagram numbers newer than the twenty-second of November. Fresh numbers would make next Friday's report much better.
+
+[pause 1.2]
+
+Part four. Two quick questions, using this week's words.
+
+Question one. A video has a like rate of five percent, but from only forty views. Another has a like rate of one percent, from five hundred views. Can we say the first video's style works better? Why, or why not?
+
+[pause 7]
+
+Not yet. Forty views is a tiny sample, so the range around five percent is very wide. A single extra like changes the rate a lot. We need more views, or more videos, before the difference means anything.
+
+Question two. We try ten different title styles, each on its own video, and a single video does much better than the rest. Why should we be careful before calling that style the winner?
+
+[pause 7]
+
+Multiple testing. If you try ten things, one will often look best just by luck. Test the winning style again on new videos. If it keeps winning, then believe it.
+
+[pause 1.2]
+
+That is the Myth versus Math report. Next episode: a brand-new series, On the Desk, about the tools of the trade. The first lesson: what a market screen shows, from the price to the bid, the ask, the volume and the chart, with a real German share as the example. See you there. Educational, not financial advice.

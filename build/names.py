@@ -1,39 +1,63 @@
-"""File and tag names per episode. Slot F (The Flow, from 5 Dec 2026) has its own numbering
-(meta "number" 1, 2, 3 ... in folders episodes/flow-NNN), so it never collides with the course episodes
-written by the 00:17 writer. Everything else keeps the old names."""
+"""File and tag names per episode.
+Two slots have their own numbering (meta "number" 1, 2, 3 ...), so they never collide with the course
+episodes written by the 00:17 writer:
+  F = The Flow (FLOW.md, folders episodes/flow-NNN), S = Stories (STORIES.md, from 14 Dec 2026, folders episodes/story-NNN).
+Everything else keeps the old names (episodes/NNN, ep-NNN, daily-brief-NNN.mp3)."""
+
+# slot -> (file prefix, label letter, art tagline)
+OWN = {"F": ("flow", "F", "THE FLOW"), "S": ("story", "S", "STORIES")}
+
+
+def own(meta):
+    return OWN.get(meta.get("slot") or "")
 
 
 def is_flow(meta):
     return (meta.get("slot") or "") == "F"
 
 
+def is_story(meta):
+    return (meta.get("slot") or "") == "S"
+
+
 def label(meta):
-    """Number as shown in titles and art: 042 or F003."""
-    return f"F{meta['number']:03d}" if is_flow(meta) else f"{meta['number']:03d}"
+    """Number as shown in titles and art: 042, F003 or S003."""
+    o = own(meta)
+    return f"{o[1]}{meta['number']:03d}" if o else f"{meta['number']:03d}"
 
 
 def tag(meta):
     """GitHub Release tag."""
-    return f"flow-{meta['number']:03d}" if is_flow(meta) else f"ep-{meta['number']:03d}"
+    o = own(meta)
+    return f"{o[0]}-{meta['number']:03d}" if o else f"ep-{meta['number']:03d}"
 
 
 def mp3_name(meta):
-    return f"road-to-cio-flow-{meta['number']:03d}.mp3" if is_flow(meta) else f"daily-brief-{meta['number']:03d}.mp3"
+    o = own(meta)
+    return f"road-to-cio-{o[0]}-{meta['number']:03d}.mp3" if o else f"daily-brief-{meta['number']:03d}.mp3"
 
 
 def art_name(meta):
-    return f"rtc-flow-{meta['number']:03d}.png" if is_flow(meta) else f"rtc-{meta['number']:03d}.png"
+    o = own(meta)
+    return f"rtc-{o[0]}-{meta['number']:03d}.png" if o else f"rtc-{meta['number']:03d}.png"
 
 
 def guid(meta):
-    return f"road-to-cio-flow-{meta['number']:03d}" if is_flow(meta) else f"daily-brief-{meta['number']:03d}"
+    o = own(meta)
+    return f"road-to-cio-{o[0]}-{meta['number']:03d}" if o else f"daily-brief-{meta['number']:03d}"
 
 
-# order inside one day: The Flow first, then A to E (E, the spaced review, last)
-SLOT_ORDER = "FABCDE"
+def tagline(meta):
+    """Word on the art badge instead of the slot letter (None: use the slot letter)."""
+    o = own(meta)
+    return o[2] if o else None
+
+
+# order inside one day: The Flow first, then A to E (E, the spaced review), then the Story last
+SLOT_ORDER = "FABCDES"
 
 
 def slot_rank(meta):
-    """F=0, A=1 ... E=5; a missing or unknown slot sorts with A."""
+    """F=0, A=1 ... E=5, S=6; a missing or unknown slot sorts with A."""
     slot = meta.get("slot") or "A"
     return SLOT_ORDER.find(slot) if slot in SLOT_ORDER else 1

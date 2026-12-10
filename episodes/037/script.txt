@@ -1,0 +1,105 @@
+Welcome back to your Daily Brief. This is episode thirty-seven, on Saturday, the fifth of December. Markets are closed today; for the last close, go back to episode thirty-five. Today a new series begins: Founder to Investor. It is about how a business is built, sold and funded, and how an investor judges it. Lesson one: business models. Who pays, for what, and how often.
+
+[pause 1.2]
+
+First, a thirty-second primer of the ideas this lesson uses. Present value: a euro you get later is worth less than a euro today, because you wait and because it might not arrive. So the more uncertain a future payment is, the less it is worth today. Risk premium: the extra return investors demand for holding something risky instead of something safe. It works through the price. When investors demand a bigger premium, they pay a lower price today. And a share price is what people collectively think the company's future profits are worth. Today they meet the real world of selling things.
+
+[pause 1]
+
+Part one. What a business model is. A business model is the answer to three short questions. Who pays? For what? And how often? Every company has an answer, even if it never writes it down. And the answer decides almost everything an investor cares about: how steady the money is, how fast it can grow, and what can break it.
+
+Here are the main types, each with an everyday example.
+
+One-off sale. You buy a kitchen table, you pay once, and the company has to find a new buyer for the next table.
+
+Subscription, also called recurring revenue. You pay every month for as long as you stay, like a gym membership or a phone contract. The company has to win you once, and then keep you.
+
+Usage. You pay for how much you use, like electricity or a taxi ride. More use, more revenue.
+
+Advertising. You use the service for free, and someone else pays to reach you. Here is the twist. The user is not the customer. The advertiser is the customer, and your attention is what is being sold.
+
+Commission, or marketplace. A platform brings buyers and sellers together and keeps a small cut of each sale, like an agent who takes a fee when a flat is rented.
+
+Licensing. A company rents out something it owns, a brand, a song, a patent, and gets a fee for each use. Think of a cartoon character printed on a T-shirt made by someone else.
+
+And freemium. A basic version is free, and a better version costs money. The free version is there to bring people in, and to turn some of them into payers.
+
+Many companies mix several. Our real example mixes two.
+
+[pause 1]
+
+Part two. The real example: Spotify. Spotify, the music and podcast service, has two ways to make money. A free tier, paid for by advertising. And Premium, a monthly subscription with no ads. All the numbers I use come from Spotify's own report for the third quarter of twenty twenty-six. It was published on the twenty-second of October, and the numbers are as of the end of September.
+
+Who uses it? Almost eight hundred million people a month. Who pays? About three hundred million Premium subscribers. So most users do not pay. But look at where the money comes from. In that quarter, Spotify's revenue was almost five billion euros. About ninety percent came from Premium. Only about ten percent came from advertising.
+
+Why such a gap? Because a paying subscriber brings in far more than a free listener. On average, across all plans and countries, a Premium subscriber paid about five euros a month. A free listener brought in roughly a third of a euro a month in advertising. So one paying user brings in about fifteen times as much.
+
+So why keep the free tier at all? Because it is the funnel. A funnel is wide at the top and narrow at the bottom. Many people come in for free, and some of them later pay. Spotify says this itself in its annual report: its Premium subscribers come mainly from converting users of the free, ad-supported service. The free tier is the shop window, and it earns a little from ads on the way.
+
+[pause 1]
+
+Part three. What it costs to serve. Revenue is only half the story. The next question is what it costs to deliver the service. That is measured by the gross margin. The gross margin is the share of each euro of sales that is left after paying the direct cost of delivering the product. A bakery's direct costs are flour, butter and the oven's electricity. For Spotify, the main direct cost is paying for the music: royalties, which are fees paid to the record labels, music publishers and other owners of the songs it streams. Its annual report says it must pay those royalties to stream the content, and its quarterly report says the Premium margin improved because revenue grew faster than music and other content costs.
+
+Spotify reports a gross margin for each part. Premium kept about thirty-five cents of each euro of sales. The ad-supported side kept only about nineteen cents. So Premium is not only most of the revenue. It is also the more profitable part of each euro. Free listeners cost money to serve, because the songs still have to be paid for, but they bring in little.
+
+[pause 1]
+
+Part four. The mechanisms. Why does any of this matter for an investor? Four links.
+
+Link one: recurring revenue is worth more per euro. A subscriber who paid last month will probably pay next month. So the company can forecast its sales with more confidence. Now bring in the primer. First, more of that money is likely to actually arrive. Second, subscription revenue tends to hold up better when the whole economy slows, and that is the kind of risk investors cannot spread away. So they demand a smaller risk premium for it, discount it less, and its present value is higher. That is why investors usually pay more for a euro of steady subscription revenue than for a euro of one-off sales. A table maker must win every sale again. A subscription business starts each month with most of its revenue already there.
+
+Link two: who pays decides whose problem the company solves. On the free tier, the advertiser pays, so the service must deliver attention that advertisers want. On Premium, the listener pays, so the service must keep the listener happy enough to stay. When you see a company, ask who signs the cheque. That tells you who it really works for.
+
+Link three: advertising moves with the economy. When the economy slows, companies often cut their marketing budgets, so ad prices and ad volumes can fall quickly. Spotify's own annual report lists the economic environment's effect on advertisers as a factor for its ad revenue. In its third-quarter report, it said music ad pricing was soft, even as it sold more ad slots. Compared with the same quarter a year earlier, Premium revenue grew about seventeen percent, and ad revenue about ten percent. So in a slowdown, subscription revenue tends to be steadier. Tends to, not always.
+
+Link four: price rises and churn. Churn means customers leaving. Every subscription business loses some customers every month. A made-up round example: lose two percent of your customers each month, and over a year you lose about a fifth. Those have to be replaced before you grow at all. A price rise brings more money from everyone who stays, but it can push more people to leave. The balance between the two is pricing power. Spotify says price increases helped lift what each subscriber paid in the past year, and its subscribers still grew. Spotify does not publish its churn rate, so an investor has to judge it from how the numbers move.
+
+[pause 1]
+
+Now a quick contrast with a one-off sale. A made-up example: a company that sells good kitchen tables. A great year does not carry into the next one. If a recession comes, people put off buying furniture, and sales can drop sharply. Nothing is locked in. That does not make it a bad business. It just means the investor needs more confidence in next year's buyers.
+
+And the fair counter-view. Recurring revenue is not automatically safe. Customers can cancel a monthly plan at any time, and Spotify's own report says so. If a company keeps raising prices, or a rival offers something better, churn can climb. And investors sometimes pay too much for anything with a subscription label. The label is not the value. The value is how many stay, how much they pay, and what they cost to serve.
+
+[pause 1]
+
+What a pro checks. Whether you sit with an investor or a consultant, five questions. One: who pays, and is the payer also the user? Two: how often do they pay, once, every month, or with each use? Three: what share of revenue is recurring? Four: how many customers leave each year? Five: what does it cost to serve each customer, which the gross margin shows? Answer those five, and you understand most of a business before you open a single spreadsheet.
+
+[pause 1.2]
+
+Interview corner. "Walk me through Spotify's business model. Who is the customer?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. Spotify has two customers. On the free tier, the customer is the advertiser, and the listener's attention is what is sold. On Premium, the listener is the customer and pays a monthly subscription. Most users are free, but about ninety percent of revenue comes from Premium, and Premium keeps more of each euro after music costs. The free tier works as a funnel into paid plans. So I would watch subscriber growth, what each subscriber pays, how many leave, what the music costs it, and the ad market, which moves with the economy.
+
+[pause 1.2]
+
+Quiz. Four questions.
+
+Question one. In an advertising business where the service is free, who is the customer, and what is being sold?
+
+[pause 6]
+
+The advertiser is the customer. What is sold is the users' attention. The user is not the customer.
+
+Question two. Why do investors usually pay more for a euro of subscription revenue than for a euro of one-off sales?
+
+[pause 6]
+
+Because recurring revenue is more predictable: more of it is likely to arrive, and it holds up better when the economy slows, so investors demand a smaller premium, discount it less, and its present value is higher.
+
+Question three. The economy slows. Which of Spotify's two revenue streams would you expect to feel it first, and why?
+
+[pause 6]
+
+Advertising. Companies often cut marketing budgets in a slowdown, so ad prices and volumes can fall quickly. Subscription revenue usually holds up better.
+
+Question four, an older idea. Cue, from episode twenty-six. A risk premium is the extra return investors demand for holding something risky, and it works through the price. A company's revenue suddenly becomes much more tied to the ups and downs of the economy. What happens to the premium investors demand, and to the price they will pay today?
+
+[pause 6]
+
+The premium they demand goes up, so the price they will pay today goes down. Lower price today, higher expected return from here.
+
+[pause 1.2]
+
+That's the first Founder to Investor lesson. Next episode: the review of the week, this week's lessons, and one key idea from each of today's three. See you there. Educational, not financial advice.

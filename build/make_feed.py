@@ -1,15 +1,18 @@
 """Rebuild feed.xml and index.html from episodes/*/meta.json (newest 30 episodes). usage: make_feed.py [out_dir]
 Audio comes from meta.json (audio_url/audio_bytes/audio_seconds, set by publish.py) or, for old episodes, audio/*.mp3.
-Optional meta "slot" orders the episodes of one day: F (The Flow) first, then A to E (E, the spaced review, last).
-Slot F episodes have their own numbers and file names (build/names.py)."""
+Optional meta "slot" orders the episodes of one day: F (The Flow) first, then A to E, then S (Stories) last.
+Slots F and S have their own numbers and file names (build/names.py).
+Episodes dated after today (Berlin) stay out of the feed until their day: Stories are written a week ahead (STORIES.md)."""
 import datetime as dt, email.utils, json, pathlib, subprocess, sys
+from zoneinfo import ZoneInfo
 from xml.sax.saxutils import escape
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "build"))
 from names import art_name, guid, label, mp3_name, slot_rank
 BASE = "https://ehsanaminia.github.io/daily-brief"
-KEEP = 40   # about a week at 6 episodes a day
+KEEP = 45   # about a week at 6 to 7 episodes a day
+TODAY = dt.datetime.now(ZoneInfo("Europe/Berlin")).date().isoformat()
 
 
 OUT = pathlib.Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else ROOT
@@ -29,6 +32,8 @@ def info(meta):
 eps = []
 for p in sorted((ROOT / "episodes").glob("*/meta.json")):
     m = json.loads(p.read_text())
+    if m["date"] > TODAY:
+        continue   # written ahead: appears on its own day
     got = info(m)
     if got:
         eps.append((m, *got))
@@ -37,7 +42,7 @@ eps, old = eps[:KEEP], eps[KEEP:]   # older episodes stay in GitHub Releases, ju
 
 items, rows = [], []
 for m, url, size, secs in eps:
-    # 03:00 UTC on the episode date; slots one minute apart so AntennaPod plays F (The Flow), A, B, C, D, then E
+    # 03:00 UTC on the episode date; slots one minute apart so AntennaPod plays F, A, B, C, D, E, then S
     when = dt.datetime.fromisoformat(m["date"]).replace(hour=3, minute=slot_rank(m), tzinfo=dt.timezone.utc)
     title = f"{label(m)}: {m['title']}"
     items.append(f"""    <item>
@@ -60,7 +65,7 @@ feed = f"""<?xml version="1.0" encoding="UTF-8"?>
     <language>en</language>
     <image><url>{BASE}/cover-rtc.png</url><title>Road to CIO</title><link>{BASE}/</link></image>
     <itunes:image href="{BASE}/cover-rtc.png"/>
-    <description>Learn asset management, 10 minutes at a time. Every day: The Flow (where money moved, from real data), then short lessons from the basics to CFA and FRM level, quizzes and interview practice, on the road from beginner to CIO. Educational, not financial advice.</description>
+    <description>Learn asset management, 10 minutes at a time. Five short episodes a day: markets news from real data, lessons from the basics to CFA and FRM level, quizzes and interview practice, on the road from beginner to CIO. Educational, not financial advice.</description>
     <itunes:author>Road to CIO</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Business"/>

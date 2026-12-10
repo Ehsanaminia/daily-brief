@@ -4,13 +4,13 @@ import datetime as dt, json, pathlib, sys
 from PIL import Image, ImageDraw, ImageFont
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
-from names import art_name, is_flow, label
+from names import art_name, label, own, tagline
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 FONTS = ROOT / "assets" / "fonts"
 NAVY_TOP, NAVY_BOTTOM = (8, 22, 38), (16, 52, 78)
 WHITE, MUTED, GOLD = (245, 247, 250), (150, 175, 198), (242, 184, 75)
-SLOT_COLOR = {"A": GOLD, "B": (64, 200, 180), "C": (240, 120, 100), "D": (150, 130, 230), "E": (120, 170, 240), "F": (90, 210, 120)}
+SLOT_COLOR = {"A": GOLD, "B": (64, 200, 180), "C": (240, 120, 100), "D": (150, 130, 230), "E": (120, 170, 240), "F": (90, 210, 120), "S": (235, 150, 200)}
 # a fixed, made-up price path used only as decoration (not market data)
 PATH = [0.30, 0.34, 0.31, 0.38, 0.36, 0.44, 0.41, 0.50, 0.47, 0.56, 0.53, 0.62, 0.66, 0.61, 0.72, 0.70, 0.80, 0.86]
 
@@ -112,12 +112,12 @@ def episode(meta, path, size=1400):
     m = int(size * 0.08)
     d.text((m, m), "ROAD TO CIO", font=font("Black", size // 18), fill=WHITE)
     day = dt.date.fromisoformat(meta["date"]).strftime("%a %-d %b %Y")
-    tagline = f"THE FLOW  ·  {day}" if is_flow(meta) else (f"{slot}  ·  {day}" if slot else day)
+    badge = f"{tagline(meta) or slot}  ·  {day}" if slot else day
     f = font("Bold", size // 30)
-    tw = d.textlength(tagline, font=f)
+    tw = d.textlength(badge, font=f)
     y = m + size // 10
     d.rounded_rectangle([m, y, m + tw + size // 20, y + size // 17], radius=size // 34, fill=color)
-    d.text((m + size // 40, y + size // 90), tagline, font=f, fill=NAVY_TOP)
+    d.text((m + size // 40, y + size // 90), badge, font=f, fill=NAVY_TOP)
     d.text((m - size // 80, y + size // 14), label(meta), font=font("Black", size // 4), fill=color)
     tf = font("Bold", size // 13)
     lines = wrap(d, meta["title"], tf, size - 2 * m)
@@ -138,6 +138,6 @@ if __name__ == "__main__":
     for p in sorted((ROOT / "episodes").glob("*/meta.json")):
         meta = json.loads(p.read_text())
         episode(meta, out / "art" / art_name(meta))
-        if not is_flow(meta):
+        if not own(meta):
             episode(meta, out / "art" / f"{meta['number']:03d}.png")  # old name kept for links already cached
     print(f"artwork written to {out}")

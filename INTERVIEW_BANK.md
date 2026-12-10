@@ -95,3 +95,82 @@ Model answer: One company = market risk plus specific risk. Specific risk can be
 ## Ep 29 (Atlas D1: decoder)
 **Q: A client brings a product with a complicated name and a thick document. How do you explain what it really is?**
 Model answer: Ignore the name; ask five questions: who pays whom, how much, when, linked to what, who carries which risk. Ask what it costs, what happens if the maker cannot pay, and whether the client can exit early. Turn it into one plain sentence the client can check; only then discuss fit.
+
+## Ep 32 (On the Desk 1: market screen)
+**Q: A share's screen shows a last price of 100 euros. If you bought now, is that what you would pay?**
+Model answer: Not necessarily. The last price is the latest trade and may be old. Buying now you pay the ask (above the bid by the spread); if you want more than the size shown, you move up the order book. Check time stamp, bid/ask with sizes, volume; plan big orders to avoid pushing the price.
+
+## Ep 33 (Mock interview)
+**Q: A fund beat its benchmark three years in a row. Is the manager skilled?** Null of no skill; three years = tiny sample, wide (t) range; check extra market risk (beta), selection among many managers (about 50 of 1,000 by luck), survivorship; believe only with more years and the right benchmark.
+**Q: What is beta, and what does one beta number hide?** Slope vs the market; hides its range, change over time, R squared (only market risk; same beta, different total risk), data frequency and period.
+**Q: A backtest beats the index by 2% a year over 20 years. Would you invest?** How many rules tried (overfitting), look-ahead, survivorship, costs; test out of sample; small trial only with a sensible reason.
+**Q: Why must risky assets offer more, and why isn't all risk rewarded?** Risk premium works through the price; specific risk diversifiable almost free so unpaid; only market risk earns the premium.
+**Q: A Monte Carlo says only a 1 in 20 chance of a loss next year. What do you ask?** Inputs (assumed average drives it), shape (fat tails), crisis correlations; compare with bootstrap and its limits; show a range under several input sets.
+
+## Ep 34 (Atlas D2: Lego kit)
+**Q: Break a fixed-rate mortgage into its building blocks. Where is the hidden option, and who holds it?**
+Model answer: Loan + fixed coupon + amortisation + collateral (the home) + an embedded option to repay early. In Germany § 489 BGB lets the borrower end a fixed-rate loan after 10 years with 6 months' notice, no fee. The borrower holds it (repay if rates fall, keep if they rise); the bank carries the risk and prices it into long fixed rates.
+
+## Ep 35 (MM W5-3: efficient frontier)
+**Q: What is the efficient frontier, and why don't professionals simply hold the optimiser's answer?**
+Model answer: Plot every mix of risky assets by expected return and volatility; correlations below one make the mixes bend toward lower risk; the top edge, where more expected return needs more risk, is the efficient frontier, and mixes below it are inefficient. But it is built from estimates: the optimiser piles into assets whose estimates look best, often by luck (Michaud 1989, "error maximiser"), so the answer is unstable and can fail out of sample, where equal weights are hard to beat (DeMiguel, Garlappi, Uppal 2009). Set limits on each asset, check how much the mix moves when inputs change, test out of sample.
+
+## Ep 36 (MM W5-4: CAPM and beta)
+**Q: A stock has a beta of 1.5. What does CAPM say about its expected return, and why might it be wrong?**
+Model answer: Safe rate plus 1.5 × the market risk premium (safe 3%, premium 5 points → about 10.5%), because specific risk can be diversified away and only market risk (beta) is paid. Might be wrong: beta is an estimate with a range and changes over time; the premium is an estimate; empirically the SML is flatter (high-beta shares earned less than predicted: Black-Jensen-Scholes 1972, Fama-French 1992/2004). Treat it as a starting point and test other inputs.
+
+## Ep 37 (Founder to Investor 1: business models)
+**Q: Walk me through Spotify's business model. Who is the customer?**
+Model answer: Two customers. Free tier: the advertiser pays for listeners' attention, so the user is not the customer. Premium: the listener pays a monthly subscription. Most users are free, but about 90% of revenue is Premium (Q3 2026), and Premium keeps more of each euro after music costs (gross margin about 35% vs about 19%). The free tier is the funnel into paid. Watch subscriber growth, revenue per subscriber, churn, music costs and the ad market, which moves with the economy. Pattern: who pays, for what, how often, then what drives value and risk.
+
+## Ep 38 (Review of the week)
+**Q: Two analysts use CAPM to estimate the cost of equity for the same company and get different answers. How is that possible?** (fund-manager plan, lesson 22)
+Model answer: Every CAPM input is a choice. Safe rate: short bill or long bond, which currency. Market risk premium: history, implied by today's prices, or surveys, and they disagree. Beta: an estimate with a range that changes with period, index and data frequency; some adjust it toward one. Small differences add up (Vonovia's own inputs all moved in one year). Ask for each input and its source, test a range, and give the answer as a range.
+
+## Ep 39 (MM W5-5: Sharpe, Treynor, Sortino, M-squared)
+**Q: What does a Sharpe ratio of 0.5 mean, and when would you not trust it?** (fund-manager plan, lesson 62)
+Model answer: For each unit of volatility, half a unit of return above the safe rate, on excess returns (US shares 1928-2025: a little over 0.4). Don't trust it alone with a short record (wide range), smoothed prices (appraised assets hide risk), or strategies selling rare disasters (calm until the crash). Also look at worst losses and downside measures like Sortino.
+
+## Ep 40 (MM W5-6: factor models and APT)
+**Q: What is the difference between CAPM and APT?**
+Model answer: CAPM has one factor, the market; expected return = safe rate plus a reward for market risk that grows with beta. APT allows several factors (growth, inflation, rates), each with its own exposure and premium, and rests on no-arbitrage: same exposures, same expected return. Fewer assumptions than CAPM, but it does not say which factors, so it depends on the data and risks false factors.
+
+## Ep 41 (DD-1: Monte Carlo at work)
+**Q: A pension fund asks whether its assets will cover its payments for the next 20 years. How would you use Monte Carlo, and what would you warn about?**
+Model answer: Simulate thousands of paths for returns, rates and inflation together from today's conditions, subtract payments each year; report middle, a bad band and the share of paths that run out, as a fan chart. Warn: result driven by the assumed average return; needs fat tails and crisis correlations; order of returns matters for a fund that pays out. Show how the answer moves with each input.
+
+## Ep 42 (Review of the week)
+**Q: A fund manager shows five years of strong returns. How would you judge whether it reflects skill?**
+Model answer: Risk-adjust (Sharpe on excess returns, worst losses; beware rare-disaster selling and smoothed prices); explain returns with a factor model, not just market alpha (Buffett's Alpha); five years is short, so wide range, and among many managers some shine by luck; check the period was not chosen to flatter. Skill only if alpha survives all that.
+
+## Ep 43 (Market efficiency)
+**Q: Why should a client pay for active management?**
+Model answer: Mostly not much in big, well-researched markets: prices include public information and long-run scorecards (SPIVA, as of 30 Jun 2026) show most active large-cap funds lag the index after fees. Markets are only nearly efficient (Grossman-Stiglitz), so pay where markets are less crowded or harder to trade, the edge is clear and explainable, fees are fair, and the edge held up out of sample.
+
+## Ep 44 (VaR and expected shortfall)
+**Q: What does a daily 95% VaR of five million dollars tell you, and what doesn't it?**
+Model answer: Losses should exceed five million on about one day in twenty (roughly once a month). It doesn't say how much more: use expected shortfall. Calm-period data understates (clustering); a bell curve understates the rarest days (fat tails). Add stress tests and a backtest of crossings.
+
+## Ep 45 (DC-01 Disney buys Pixar)
+**Q: Why would a company buy another company instead of building the business itself?**
+Model answer: Faster and surer than building; secures a partner a rival could take; keeps all the profit. Disney-Pixar 2006 (contract could end; paid 2.3 Disney shares per Pixar share). But buyers often overpay and, added up across deals, buyers' shareholders lost around announcements (Moeller et al. 2005); only worth it if price < value to the buyer incl. synergy, and key people stay.
+
+## Ep 46 (Review)
+**Q: A company you hold announces it will buy a rival and pay with its own shares. What do you check?**
+Model answer: Why buy vs build or rent; price vs value of the rival's future profits incl. synergy; payment form (shares share risk, but dilute); will key people stay; the market's first reaction already includes the public news.
+
+## Ep 48 (MM W6-1 Behavioral biases I: loss aversion, overconfidence)
+**Q: Which behavioural biases do you watch for in your own investment decisions, and what do you do about them?**
+Model answer: Loss aversion, which shows up as the disposition effect (holding a loser to get back to the purchase price; Odean 1998: winners sold beat losers kept by about 3.4 points the next year): write sell reasons before buying, sell when the reason breaks, ask "would I buy it today with fresh money?". Overconfidence (too much trading, too-precise forecasts; Barber and Odean 2000: the most active fifth of households earned about 11% a year vs the market's about 18%, mainly costs): keep a decision journal and score forecasts, track turnover and trading costs. (Adapted from fund-manager lesson 70 "Tell me about an investment mistake you made"; public feed, so no personal mistakes.)
+
+## Ep 49 (Biases II: herding, anchoring, mental accounting)
+**Q: Tell me about an investment mistake, and which bias was behind it.**
+Model answer: Use a real example; shape: the mistake, the bias by name, the rule that fixed it. Made-up example: held a share that fell from 100 to 60, waiting to get back to the purchase price: anchoring. Fix: every quarter, for each holding, ask "would I buy it today at today's price?" and sell where the answer is no.
+
+## Ep 50 (OD-02 Free tools that pros also use)
+**Q: Your manager asks for the German ten-year yield for a report. Where do you get it, and what do you check?**
+Model answer: From the primary source: the Bundesbank's daily series of yields on listed Federal securities with 10.0 years residual maturity, estimated from a curve through those bonds. Note the date and the definition (a monthly value, e.g. FRED's OECD series, or a single bond's yield gives a different number). For a chart site or FRED, check where the data comes from and how fresh it is (live or delayed). Keep the download, because values can be revised.
+
+## Ep 51 (Review)
+**Q: A client says: shares have done brilliantly for three years and everyone I know is buying; I want to move all my savings into shares now. How do you respond?**
+Model answer: Don't tell the client what to buy; help them check the decision. (1) Herding: own analysis or the crowd's? (2) Price: when prices have risen much faster than profits, the premium demanded is lower, so the return ahead may be lower (Fama-French 2002 windfall; not a timing tool). (3) Record: three years is a very short sample and proves little. (4) Mix: all savings in one asset class leaves no cushion; in a crash shares tend to fall together. (5) Agree a written plan made while calm: how much, why, and what would change it.

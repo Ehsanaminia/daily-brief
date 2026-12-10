@@ -1,0 +1,129 @@
+Welcome back to your Daily Brief. This is episode forty-six, on Monday, the seventh of December. For the markets, go back to episode forty-three. This is today's review. No new lesson. First, one idea from each of today's three lessons. Then one idea from each lesson of Friday to Sunday, chosen so that it is not the one yesterday's review asked about. Then three ideas from one week ago, last Monday. For each idea: a short reminder, then a question, with a pause for you to answer out loud. Then one interview question. Let's go.
+
+[pause 1.2]
+
+Part one. Today's three lessons.
+
+First, from episode forty-three, market efficiency. A market is efficient when prices already include the information that is available. Like a supermarket line that looks shorter: people move over, and the advantage disappears.
+
+Here is your question. Suppose everyone was sure that a share would rise ten percent next month. Why can't that gain still be waiting for you next month?
+
+[pause 6]
+
+Because nobody would sell at the old price, and buyers would bid the price up today. The rise happens now, not next month. A known future gain cannot sit in the price waiting for you.
+
+Second, from episode forty-four, value at risk. It is a loss line, with a period and a confidence level, that should be crossed only rarely. Remember volatility clustering from episode thirteen: calm spells and storms come in clusters.
+
+Here is your question. A bank builds its value at risk only from the last calm year. Why might the number be at its lowest just before a storm?
+
+[pause 6]
+
+Because a calm year has small swings, so the loss line it draws is small. Storms come in clusters, and the calm period has none of them. So the number looks smallest just when the next storm may be coming.
+
+Third, from episode forty-five, the deal of the week. Disney paid for Pixar with its own shares, two point three Disney shares for each Pixar share. New shares make each existing share own a smaller slice of the company. That is dilution.
+
+Here is your question. A company with one hundred shares issues ten new ones to buy another company. When is that still good for its existing owners?
+
+[pause 6]
+
+When what it bought is worth more than the slice it gave away. A slightly smaller slice of a much bigger cake can be worth more.
+
+[pause 1.2]
+
+Part two. Friday to Sunday.
+
+From episode thirty-two, On the Desk, the market screen. Volume is how much trading stands behind a move. It shows activity, not agreement, and you compare it with the share's own normal volume.
+
+Here is your question. A share rises three percent on ten times its normal volume. Another rises three percent on almost no trading. Which move tells you more, and why?
+
+[pause 6]
+
+The first. Many shares changed hands at the new prices, so lots of trading stands behind the move. On almost no volume, a few small trades can move the price, and it says little.
+
+From episode thirty-five, the limits of the map. An optimiser, the program that searches for the best mix, leans hardest on the estimates that came out too good by luck. In a large test, none of fourteen clever methods consistently beat simply splitting the money equally.
+
+Here is your question. Why can a clever optimiser lose to equal weights on new data?
+
+[pause 6]
+
+Because its inputs are estimates with errors, and it piles into the assets whose estimates look best, often by luck. On new data, that luck doesn't repeat. Equal weights make no estimates, so there are no errors to chase.
+
+From episode thirty-six, the security market line. In C A P M, a share's expected return is the safe rate plus a reward for its beta. The line starts at the safe rate.
+
+Here is your question. The safe rate rises, and nothing else changes. What happens to the line, and to share prices today?
+
+[pause 6]
+
+The whole line lifts, so every share must promise more. For the same future profits, a higher required return means a lower price today. So share prices fall.
+
+From episode thirty-seven, Founder to Investor. Gross margin is the share of each euro of sales left after paying the direct cost of delivering the product. Spotify keeps more of each euro from paying subscribers than from listeners who get ads.
+
+Here is your question. Two companies each sell one hundred million euros a year. One keeps sixty cents of each euro after direct costs, the other ten. Which one gains more from each extra euro of sales, and why?
+
+[pause 6]
+
+The first. Each extra euro of sales leaves sixty cents to pay for everything else and for profit. The second keeps only ten cents, so growth helps it much less.
+
+From episode thirty-nine, the Sortino ratio. It is like the Sharpe ratio, but it counts only the bad swings, the returns below a target. Good surprises are not punished.
+
+Here is your question. Two funds have the same Sharpe ratio. One has big upside surprises and small losses. The other has the opposite. Which one has the better Sortino ratio, and why?
+
+[pause 6]
+
+The first. Its big swings are mostly gains, and the Sortino ratio ignores those. It counts only the small losses, so its measure of risk is lower.
+
+From episode forty, alpha after factors. Extra return that comes from cheap, nameable factor exposures, like value or quality, is not rare skill. A study of Warren Buffett's record found that his alpha shrank a lot, and was no longer clearly different from zero, once factors like low-risk and high-quality shares were counted.
+
+Here is your question. A manager's alpha against the market looks large, but nearly vanishes after adding a value factor. What does that tell a client?
+
+[pause 6]
+
+That most of the extra return came from a value exposure, which the client could get much more cheaply. It is a factor bet, not rare skill.
+
+From episode forty-one, Monte Carlo at work. A private equity commitment works through capital calls, when the fund asks for the promised money, and distributions, when it pays money back.
+
+Here is your question. In a crash, why can a pension fund with private equity commitments get squeezed for cash?
+
+[pause 6]
+
+Because calls can keep coming while distributions dry up, since funds sell fewer companies in a crash. So the pension fund must pay in just when little comes back, and when its other assets are down.
+
+[pause 1.2]
+
+Part three. One week ago, last Monday.
+
+From episode thirteen, the lognormal shape. A share price can't fall below zero, but it can rise many times over. Compounding stretches the good side into a long tail to the right.
+
+Here is your question. Why does compounding give share prices a hard floor on one side and a long tail on the other?
+
+[pause 6]
+
+Because the worst a share can do is fall to zero, a loss of everything, but no further. Gains, though, build on gains, so a winner can double, and double again. That stretches the good side far out to the right.
+
+From episode fourteen, correlation in crises. Correlations between markets tend to rise in big falls. Things that usually move apart fall together.
+
+Here is your question. Why does that make a value at risk built from calm-time correlations too low?
+
+[pause 6]
+
+Because the calm-time numbers assume the assets partly cancel each other. In a crash they fall together, so the real loss is bigger than the model expected.
+
+From episode fifteen, sampling error and sampling bias. Sampling error is the random wobble from looking at only part of the data; more data shrinks it. Sampling bias comes from looking at the wrong part, like tasting soup only from the top; more data does not help at all.
+
+Here is your question. A study of active funds looks only at funds that still exist today. Is that a problem of error or of bias, and does adding more years fix it?
+
+[pause 6]
+
+Bias. The closed funds, mostly losers, are missing, so the sample tilts toward winners. Adding more years of the same survivors does not fix it. You must bring the closed funds back in, as the scorecard in episode forty-three does.
+
+[pause 1.2]
+
+Part four. Interview corner. Here is a question that links today's lessons. "A company you hold announces it will buy a rival and pay with its own shares. What do you check?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. First, why buy: is it faster or safer than building or renting, and does it secure something a rival could take? Second, the price against the value of the rival's future profits, including any synergy, because buyers often pay too much. Third, the payment: with shares, the sellers share the risk, but my slice is diluted, so what we buy must be worth more than what we give away. Fourth, if the value is in people, will they stay? And finally, I remember that in a big, well-followed company, the market's first reaction already includes the public news, so I focus on whether the price fits the value.
+
+[pause 1.2]
+
+That is today's review. Next, in episode forty-seven, for your way to work: a spaced review of early lessons. And tomorrow, Tuesday, episode forty-eight starts with the markets, and then a new main-course block on clients and minds: the first lesson is on two mental traps, loss aversion and overconfidence. See you there. Educational, not financial advice.

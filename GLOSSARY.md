@@ -131,3 +131,78 @@
 | 29 | Decoder (five questions) | Who pays whom, how much, when, linked to what, who carries which risk |
 | 29 | Key Information Document (KID) | EU three-page summary for many packaged retail products since 2018, with a risk score from 1 to 7 |
 | 29 | Counterparty risk | The risk that the other side of a private contract does not pay |
+| 32 | ISIN | 12-character international code that identifies one security (SAP: starts with DE) |
+| 32 | WKN | Six-character German securities identification number |
+| 32 | Bid / ask | Highest price a buyer offers now / lowest price a seller accepts now |
+| 32 | Bid-ask spread | Gap between bid and ask: the price of trading immediately; wider when trading is thin or markets are stressed |
+| 32 | Order book | List of all waiting buy and sell orders; the best ones set the bid and ask |
+| 32 | Volume (turnover) | How many shares (or euros) traded; shows how much trading stands behind a move (activity, not agreement) |
+| 32 | Candlestick | Chart bar for one period: body open to close, wicks high and low |
+| 34 | Lego kit | About 25 building blocks that most financial products combine |
+| 34 | Embedded option | An option hidden inside a bond or loan, e.g. a borrower's right to repay early |
+| 34 | Capital-protected note | Zero-coupon bond plus a call option; promise only as good as the issuer |
+| 35 | Expected return | Best estimate of the average yearly return; not a promise |
+| 35 | Minimum-variance mix | The mix of assets with the least risk of all |
+| 35 | Inefficient portfolio | A mix for which another mix has the same risk and more expected return (or less risk for the same return) |
+| 35 | Efficient frontier | Top edge of all possible risky mixes: no more expected return without more risk (Markowitz 1952) |
+| 35 | Optimiser / "error maximiser" | Program that finds the "best" mix; piles into assets whose estimates look too good (Michaud 1989) |
+| 35 | 1/N (equal weights) | Same amount in every asset; hard to beat out of sample (DeMiguel, Garlappi, Uppal 2009) |
+| 35 | Constraint (portfolio) | A limit on the mix, such as a cap on any one asset |
+| 36 | Treasury bill | Short loan to the US government (weeks up to a year); its rate is the usual safe rate |
+| 36 | Capital market line | Straight line from the safe rate through the market portfolio: every mix of cash and the market |
+| 36 | Separation (Tobin) | Everyone holds the same risky mix; caution only decides how much sits in cash (or is borrowed) |
+| 36 | Market portfolio | Every risky asset held in proportion to its market value; in practice a broad index stands in |
+| 36 | CAPM | Expected return = safe rate + beta × market risk premium; only market risk is paid |
+| 36 | Security market line | Expected return against beta; lifts when the safe rate rises, steepens when the premium rises |
+| 36 | Jensen's alpha | Return above what CAPM predicts for a fund's beta, measured on returns above the safe rate |
+| 36 | Cost of equity | The return shareholders expect for their risk; used to value companies and projects |
+| 37 | Business model | Who pays, for what, and how often |
+| 37 | Recurring revenue (subscription) | Revenue paid again and again, e.g. monthly, as long as the customer stays; more predictable, so worth more per euro |
+| 37 | Advertising model | Users get the service free; advertisers pay for their attention, so the user is not the customer; moves with the economy |
+| 37 | Freemium / funnel | Basic version free, better version paid; the free tier brings people in and some convert to paying |
+| 37 | Gross margin | Share of each euro of sales left after the direct cost of delivering the product |
+| 37 | Royalties | Fees paid to the owners of songs, brands or patents for using them |
+| 37 | Churn | Customers leaving; a subscription business must replace them before it grows |
+| 39 | Sharpe ratio | Extra return above the safe rate per unit of swing (on excess returns); the slope of the line from the safe rate; borrowing does not change it |
+| 39 | Sortino ratio | Like the Sharpe ratio, but counts only the bad swings below a target |
+| 39 | Treynor ratio | Extra return per unit of beta; for one piece of a diversified portfolio; useless when beta is near zero |
+| 39 | M-squared | A portfolio scaled to swing like the market, compared in percent with the market's return |
+| 39 | Smoothed prices | Values from appraisals that move slowly, so the measured swing understates the real risk |
+| 40 | Factor / factor exposure | A common force that moves many assets at once (oil, rates, growth); exposure = how strongly an asset reacts to it |
+| 40 | Value factor / book value | Cheap shares (low price vs book value = assets minus everything owed) minus expensive ones |
+| 40 | Arbitrage | A riskless profit from a price mismatch; trading on it closes the gap |
+| 40 | Arbitrage pricing theory (APT) | Same factor exposures must mean the same expected return; each factor has its own premium (Ross 1976) |
+| 41 | Fan chart | Simulated outcomes shown as a middle line with bands that widen over time |
+| 41 | Capital call / distribution | Private equity money asked for in pieces over years / money paid back when companies are sold |
+| 41 | Uniform scenario set | The Dutch central bank's shared set of simulated economies that pension funds must use |
+| 43 | Efficient market | Prices already include the available information, so only surprises move them (weak, semi-strong, strong forms; Fama 1970) |
+| 43 | Anomaly | A pattern in returns the standard theory does not expect, like value or momentum |
+| 43 | Momentum | Recent winners tend to keep beating other shares for a few months |
+| 43 | SPIVA | S&P Dow Jones Indices scorecard comparing active funds with their index, counting closed funds |
+| 44 | Value at risk (VaR) | A loss that should be exceeded only rarely, over a set period, at a set confidence level |
+| 44 | Expected shortfall | The average loss on the bad days beyond the VaR line |
+| 44 | Tail | The far, rare end of the outcomes |
+| 44 | Stress test | Work out what a portfolio would lose in a chosen bad scenario, like a 2008 replay |
+| 45 | Acquisition / acquirer / target | One company buys another; the buyer; the company being bought |
+| 45 | Synergy | Extra value a buyer expects from combining two companies |
+| 45 | Dilution | New shares make each existing share own a smaller slice of the company |
+| 48 | Behavioural bias | A thinking mistake that is not random: it pushes many people the same way, again and again |
+| 48 | Loss aversion | A loss hurts more than a gain of the same size pleases (typically about twice) |
+| 48 | Reference point | The starting point we judge gains and losses from; for investors usually the price paid |
+| 48 | Prospect theory | Kahneman and Tversky's 1979 theory of choices under risk: gains and losses from a reference point, losses weigh more |
+| 48 | Disposition effect | Selling winners too early and holding losers too long, hoping to get back to even |
+| 48 | Overconfidence | Believing we know more, or are more skilled, than we really are; also forecasts that are too precise |
+| 48 | Portfolio turnover | How much of a portfolio is replaced in a year |
+| 48 | Decision journal | A written record of each decision's reasons, forecast and confidence, scored later |
+| 49 | Herding | Following what others do instead of your own analysis; buying lifts prices, which pulls in more buyers |
+| 49 | Anchoring | Starting from a number you saw first (like the price you paid) and adjusting too little |
+| 49 | Mental accounting | Sorting money into mental jars with different rules, although a euro is a euro |
+| 49 | House money | Treating profits as play money and taking risks you would not take with your salary |
+| 50 | Primary source | The organisation that collects or calculates a number first, like the council's own notice instead of a neighbour's rumour |
+| 50 | Data revision | A past value is corrected; the source changes first, copies catch up later or never |
+| 50 | Real-time vs delayed price | The price right now vs the price from some minutes ago; free sites often delay because exchanges sell live data |
+| 50 | Bund | A German federal government bond; its ten-year yield is the euro area's benchmark safe rate |
+| 50 | Residual maturity | The time left until a bond pays back |
+| 50 | FRED | Free economic database run by the Federal Reserve Bank of St. Louis; often copies data from other sources |
+| 50 | ECB Data Portal | The European Central Bank's free data website (its main one since June 2023) |
+| 50 | Open source | Software whose code is public, so anyone can use and change it (e.g. OpenBB, Apache licence as of 10 Dec 2026) |
