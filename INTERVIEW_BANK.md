@@ -174,3 +174,7 @@ Model answer: From the primary source: the Bundesbank's daily series of yields o
 ## Ep 51 (Review)
 **Q: A client says: shares have done brilliantly for three years and everyone I know is buying; I want to move all my savings into shares now. How do you respond?**
 Model answer: Don't tell the client what to buy; help them check the decision. (1) Herding: own analysis or the crowd's? (2) Price: when prices have risen much faster than profits, the premium demanded is lower, so the return ahead may be lower (Fama-French 2002 windfall; not a timing tool). (3) Record: three years is a very short sample and proves little. (4) Mix: all savings in one asset class leaves no cushion; in a crash shares tend to fall together. (5) Agree a written plan made while calm: how much, why, and what would change it.
+
+## Ep 55 (OD-03 Terminals)
+**Q: Have you used a Bloomberg terminal?**
+Model answer: Be honest ("Not yet"). Show you know what it gives a desk: live prices across markets, news, long data histories, and the chat network many traders use (a big reason firms pay). Say you work with free primary sources (Bundesbank, ECB) and check where a number comes from and how fresh it is. Commands take weeks to learn; the value you bring is knowing which numbers answer the question.

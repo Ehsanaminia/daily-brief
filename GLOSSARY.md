@@ -206,3 +206,8 @@
 | 50 | FRED | Free economic database run by the Federal Reserve Bank of St. Louis; often copies data from other sources |
 | 50 | ECB Data Portal | The European Central Bank's free data website (its main one since June 2023) |
 | 50 | Open source | Software whose code is public, so anyone can use and change it (e.g. OpenBB, Apache licence as of 10 Dec 2026) |
+| 53 | Rate hike | A central bank raises its key short-term interest rate, which pulls other rates up (Fed, 9 Dec 2026: to 4 to 4.25%) |
+| 53 | Dot plot | A Fed chart where each official marks where they think the key rate should be at the end of each coming year |
+| 53 | Core inflation | Inflation without food and energy, whose prices jump around; shows the underlying trend |
+| 55 | Terminal | A paid service with live prices, news, data history, tools and a professional chat network in one place (Bloomberg, LSEG Workspace) |
+| 55 | Network effect | A product becomes more valuable to each user as more people use it (phone; Instant Bloomberg chat) |

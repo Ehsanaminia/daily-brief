@@ -1,0 +1,135 @@
+Welcome back to your Daily Brief. This is episode fifty-three, on Friday, the eleventh of December. Today is a short Friday with three episodes: this week in review, the Myth versus Math report, and an On the Desk lesson. The mock interview and the spaced review move to tomorrow, Saturday.
+
+A thirty-second recap of yesterday. Herding means following the crowd instead of your own analysis. Anchoring means starting from the first number you saw and adjusting too little. And when you need a number, go to the primary source, the organisation that made it first, like the Bundesbank for German bond yields.
+
+[pause 1.2]
+
+Part one. The markets this week.
+
+Our data comes from the News Lab file, checked just after midnight, Berlin time. Its newest closes are from Wednesday, the ninth of December. The rows dated Thursday were saved in the middle of the European trading day, so they are a snapshot, not closes, and I won't use them. For Thursday in America, I will use the closing numbers published by the Associated Press, a news agency, and say so.
+
+So first, Friday's close to Wednesday's close.
+
+The S and P 500 fell a little, about half a percent, to about seven thousand two hundred and sixty. The Nasdaq 100, the big technology shares, ended almost exactly where it started. Monday was the weak day, and Tuesday and Wednesday won some of it back.
+
+Europe was calm. The DAX and the Euro Stoxx 50 were both a fraction higher by Wednesday.
+
+Bonds. The US ten-year Treasury yield fell from about five point zero two percent to about four point nine four percent. That is a fall of between eight and nine basis points. Remember the see-saw: when yields fall, the prices of existing bonds rise.
+
+Gold edged up, about half a percent, to about three thousand eight hundred dollars an ounce. Brent oil fell about two percent, to about ninety dollars a barrel. The euro gained about half a cent against the dollar.
+
+And Bitcoin bounced. From Friday's close to Wednesday's, it rose about eleven percent, to about fifty thousand dollars. But remember last week: it had fallen about fourteen percent on Friday alone.
+
+Then came Thursday. The Associated Press reports that the S and P 500 fell about three percent on Thursday, to about seven thousand and fifty. The Dow Jones and the Nasdaq composite, a wider Nasdaq index, fell about three percent too. With that day, the S and P 500 lost nearly three and a half percent over the week, by the agency's count. Our own file will add Thursday's closes later, and I will check them against these numbers next time.
+
+[pause 1.2]
+
+Part two. The headlines that moved markets this week. For each one, I name who reported it. Where no published source gives a reason, I don't give one.
+
+Headline one, last Friday: a weak American jobs report. Saxo Bank's market note of the seventh of December says American employers cut about six thousand jobs in November, when a gain had been expected. The unemployment rate edged down to four percent, but only because fewer people were in the labour force. The same note says Treasury yields fell on the jobs data.
+
+Headline two: Nvidia, the biggest maker of chips for artificial intelligence. Saxo Bank reported that Nvidia had warned its quarterly report would be late, citing weaknesses in its internal controls. Those are a company's own checks on how it records its numbers. Reuters reported on Tuesday that Nvidia's shares had fallen more than sixteen percent over four trading days. Yahoo Finance reported on Thursday that the delayed report was now out.
+
+Headline three, the big one: the Federal Reserve raised interest rates on Wednesday. J P Morgan's wealth management news page reports that the Fed lifted its key rate by a quarter of a percentage point. The new range is four to four and a quarter percent. All twelve voting members agreed. It was the second rise this year, after September. The Fed's statement said, quote, "Inflation remains elevated." And its officials now expect two more rises in twenty twenty-seven, more than they expected in September.
+
+What did markets do? According to J P Morgan's page, the big American indexes fell almost one percent right after the decision. Yet our file shows that the S and P 500 closed Wednesday almost unchanged. So the first move was not the last word.
+
+Headline four, Thursday: American inflation. CBS News reports that consumer prices in November were three point seven percent higher than a year earlier, as economists had expected. Over the month, prices actually fell a little, mostly because petrol, or gasoline as Americans say, fell almost nine percent from October. Core inflation, which leaves out food and energy, was two point nine percent.
+
+Headline five, Thursday's fall. Yahoo Finance's live report says shares fell as investors weighed sticky inflation and new worries about the artificial intelligence boom, including higher borrowing costs for the companies building data centres. That is their published reading of the day. I can't test it with price data. Price data tells us what moved, not why.
+
+[pause 1.2]
+
+What to notice this week. Episode forty-three taught that in a nearly efficient market, prices already include what is expected, so mainly surprises move them. Markets had fully expected the Fed's rise, said Saxo Bank on Monday. So the rise itself was not the news. The news was the path: more rises next year than before. And look at the order of the week. The jobs report came first, then the rate decision, then inflation. A single number rarely settles anything. Professionals watch how each new number changes the expected path of interest rates.
+
+And one more link. Remember the security market line from episode thirty-six. When the safe rate goes up, investors demand more from every risky asset, so prices fall, and the shares whose profits lie far in the future are hit hardest. That is one reason technology shares are so sensitive to the expected path of rates. It is a mechanism, not this week's proof.
+
+The week in one chain, then, as a map of links, not a list of causes. Expected interest rates go up. Bond yields tend to follow, so existing bond prices fall, the see-saw. Investors then demand more from shares too, so share prices come under pressure, and the far-future profits of growth companies most of all. Higher American rates can also make the dollar more attractive to savers. And for a euro investor, a stronger dollar means dollar assets are worth more euros, which cushions some of a fall in American shares, as episode ten showed.
+
+But this week also shows why the chain is only a map. On Wednesday the Fed raised rates, and the ten-year yield in our file still fell. Short-term rates and long-term rates do not always move together, and many things move on the same day. So read each link as "tends to", never as "must".
+
+[pause 1.2]
+
+Part three. In plain English: three words from this week's headlines.
+
+First word: rate hike. A central bank raises its key short-term interest rate, the rate that pulls all the others along. Real-life example: when the Fed hikes, American banks soon charge more on credit cards and new loans, and pay a little more on savings accounts.
+
+Second word: dot plot. Each Fed official marks with a dot where they think the key rate should be at the end of each coming year, and the chart shows all the dots together. Real-life example: it is like asking every member of a family to write down next year's holiday budget, then looking at the middle answer.
+
+Third word: core inflation. It is inflation without food and energy, because those two prices jump around a lot. Real-life example: this November, cheaper petrol pulled the monthly price change below zero, but core inflation was still rising. So core shows the underlying trend better.
+
+[pause 1.2]
+
+Part four. A short vocabulary sprint, from this week's lessons. I say a word. You explain it out loud in one sentence before I do.
+
+Loss aversion.
+
+[pause 4]
+
+A loss hurts more than a gain of the same size feels good, typically about twice as much.
+
+Disposition effect. A cue: it is about which shares we sell first, the winners or the losers.
+
+[pause 4]
+
+Selling winners too early and holding losers too long.
+
+Overconfidence.
+
+[pause 4]
+
+Believing we know more, or are more skilled, than we really are. It leads to too much trading, and costs eat the return.
+
+Herding.
+
+[pause 4]
+
+Following what others do, instead of your own analysis.
+
+Anchoring.
+
+[pause 4]
+
+Starting from a number you happened to see first, and adjusting too little away from it.
+
+Mental accounting.
+
+[pause 4]
+
+Sorting money into separate mental accounts, each with its own rules, although a euro is a euro.
+
+Primary source.
+
+[pause 4]
+
+The organisation that collects or calculates a number first. Copies can differ, and numbers get revised.
+
+And four from Monday.
+
+Efficient market.
+
+[pause 4]
+
+A market where prices already include the information that is available, so mainly surprises move them.
+
+Expected shortfall. A cue: it looks past the value at risk line.
+
+[pause 4]
+
+The average loss in the bad cases beyond the value at risk line. Value at risk says how often; expected shortfall says how deep.
+
+Synergy. A cue: Disney and Pixar.
+
+[pause 4]
+
+When two combined companies are worth more than the two parts. It is why a buyer can pay more, and a buyer has overpaid if it never appears.
+
+Dilution. A cue: a company issues new shares.
+
+[pause 4]
+
+New shares mean each old share owns a smaller slice. It is fine only if what the company gets is worth more than the slice it gives away.
+
+[pause 1.2]
+
+That's the week in review. Next episode: the weekly Myth versus Math report, with this week's channel numbers and three growth ideas. Then On the Desk, lesson three: terminals, the expensive screens professionals use, Bloomberg and L S E G Workspace. See you there. Educational, not financial advice.

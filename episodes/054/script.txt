@@ -1,0 +1,67 @@
+Welcome back to your Daily Brief. This is episode fifty-four, on Friday, the eleventh of December. For the markets, go back to episode fifty-three. This is the weekly Myth versus Math report: how the channel did, what the numbers can and cannot tell us, and three growth ideas to test. And this week we can read our own numbers with a new set of tools: the biases from this week's lessons.
+
+[pause 1.2]
+
+Part one. The numbers. They come from the channel's weekly check, made on Sunday, the sixth of December. That is the newest check, so everything here is as of that Sunday.
+
+YouTube first. The channel had twenty-five videos, three more than a week earlier. Together they had about one thousand seven hundred and seventy views, up by about eighty in the week. Subscribers: four, the same as before.
+
+The three new videos asked whether artificial intelligence is a bubble, whether most single stocks go up over time, and whether six up days in a row mean a fall is coming. The six-up-days video had the best start. It got about forty views in its first two days. The video about single stocks had only three views in four days.
+
+The biggest YouTube video is still the one asking whether the S and P 500 beats a world portfolio, with about four hundred and eighty-five views. That is only two more than a week earlier. Its views came early, and then they stopped.
+
+Now the big news of the week: for the first time since late October, we have Instagram numbers for every reel. Instagram had fifty followers. That is one more than on the twenty-second of November. Its twenty-five reels had a little more than seven thousand six hundred views in total.
+
+One reel stands out, the one about "sell in May and go away", with almost two thousand views. But that reel had paid promotion, an advert. So its views can't be compared with the others. The tracker's own rule says it plainly: judge topics on unpaid views only. One more reel, the ten percent drop video, is marked as possibly promoted, so I leave it out too. Without those two, the typical reel had about two hundred views. The top unpaid reel was, again, the S and P 500 against a world portfolio, with about seven hundred views.
+
+Then a comparison that matters. Twenty-two videos have clearly unpaid numbers on both apps. Twenty-one of them had more views on Instagram than on YouTube. In total, Instagram gave them about three and a half times as many views. The one exception was the October crash video, which did better on YouTube.
+
+Comments. Nothing new on YouTube. On Instagram, one viewer wrote under the video about ten percent drops: "My guess is standard deviation has gone up recently." A reply has been drafted. And the viewer who asked for a video on how an ageing society could affect house prices will get it: that video is finished and planned for Monday, the fourteenth of December.
+
+The plan, as of that Sunday. Two finished videos were waiting for a final check and a slot. High inflation and stocks was planned for Monday the seventh, and the Christmas rally for Wednesday the ninth. No video was planned for today, or for next Wednesday and Friday. And the Instagram and LinkedIn statistics from the scheduling tool, Buffer, still did not arrive, because its access key lacks one permission.
+
+[pause 1.2]
+
+Part two. What these numbers can and cannot tell us, read through this week's lessons on biases.
+
+First, anchoring. The S and P video sits at the top with four hundred and eighty-five views. Every new video gets measured against it, and forty views feels like a flop. But that big number is an anchor: a number we keep starting from, and then we adjust too little away from it. The typical YouTube video has about forty views. Measured against the typical video, a forty-view start is normal, and the six-up-days video was the best start of the week. Before you call a video good or bad, pick the yardstick first, the way episode ten taught: the benchmark is chosen in advance, not after the result.
+
+Second, the paid reel. Almost two thousand views looks like a winning topic. But it is like a fund that borrowed money to boost its return and then compares itself with funds that didn't. Different rules, so no fair comparison. A good benchmark is something you could have achieved the same way. So the "sell in May" topic may be good, but this number cannot show it.
+
+Third, overconfidence and small numbers. Twenty-one out of twenty-two is a strong pattern, and it is the most useful finding of the week. But it still deserves one check: how was each number collected? The YouTube numbers come from YouTube's own data feed, every week. The Instagram numbers are one snapshot, taken on one day, because the feed from the scheduling tool still isn't working. Ask the primary source question from episode fifty: who made the number, when, and how? Here, a second snapshot next week would confirm it. The pattern is large, so it will probably hold. That "probably" is exactly where overconfidence lives, so we check.
+
+Fourth, herding. The weekly topic ranking says the most watched myth in Shorts is still "you can get rich day trading", with a typical top Short near nine hundred thousand views. The fund-manager myth climbed to second place, with about four hundred thousand. Following where the crowd is watching is herding, and it isn't always wrong: the crowd may know something, here what people want to see. The danger is copying the topic without the thing that makes our channel different, the data. And notice that the ranking itself moves a lot from week to week, because it rests on only ten videos per topic. Last week the fund-manager myth was third, with about two hundred and sixty thousand. A small sample swings.
+
+And the commenter who guessed that standard deviation has gone up? That is a sharp question. In episode thirteen we saw that markets have calm spells and storms, and big moves come in clusters. So after a ten percent drop, recent swings usually are bigger. A reply that says so, in one plain sentence, is exactly what the channel stands for.
+
+Why does this matter for a future asset manager? Because every one of these traps appears in fund reports too: a famous fund anchors expectations, one strategy is quietly leveraged, a single snapshot is treated as a trend, and money herds into last year's winners. Reading our own numbers honestly is practice for reading theirs.
+
+[pause 1.2]
+
+Part three. Three growth ideas to test.
+
+Idea one. Instagram first, and measure it properly. The numbers say Instagram is where the audience is, about three and a half times YouTube for the same videos. So the weekly check should record each new reel's Instagram views at the same ages, after two days and after seven days. It costs two minutes with a screenshot each Sunday. After ten reels, we can compare topics fairly. YouTube stays as the archive and the search engine, not the scoreboard.
+
+Idea two. Keep paid and unpaid apart, always. The tracker already has a column for paid. Keep using it, and never let a promoted reel into a topic ranking. If a promotion is tried again, write down in advance what it should achieve: for example, new followers per hundred views. Then we judge the promotion by that, not by total views.
+
+Idea three. Use the news, but with our data. This week the Fed raised rates, and its officials now expect more rises next year. The channel already has a video asking whether rising interest rates are bad for stocks, from the twenty-third of November. It had fewer than a hundred views on each app. So repost it with a new first frame that names this week's news, or record a short follow-up. The verdict stays the one already checked. Only the hook changes, which tests the hook, not the topic. And fill the three empty slots, today, next Wednesday and next Friday, from the ranking's top topics with strong data, after the usual two-source check.
+
+[pause 1.2]
+
+Part four. Two quick questions, with this week's words.
+
+Question one. A new video gets forty views in two days. Someone says, "That's a flop, our best video has almost five hundred." Which bias is at work, and what is the fairer comparison?
+
+[pause 7]
+
+Anchoring: the best video's number is the anchor. Compare it with the typical video, which has about forty views in total, so it is a normal start, and better still, with other videos at the same age.
+
+Question two. The topic ranking puts a myth first, and three channels you follow make the same video this week. Name the bias in simply copying them, and one reason the crowd may still be right.
+
+[pause 7]
+
+Herding: following others instead of your own analysis. But the crowd may know something, here what people want to watch. So use it as a hint, and keep your own data check.
+
+[pause 1.2]
+
+That's the Myth versus Math report. Next episode: On the Desk, lesson three. Terminals: what the Bloomberg Terminal and L S E G Workspace are, who uses them, and what they cost. See you there. Educational, not financial advice.
