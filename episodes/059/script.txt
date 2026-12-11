@@ -1,0 +1,107 @@
+Welcome back to your Daily Brief. This is episode fifty-nine, on Saturday, the twelfth of December. Markets are closed today; for the latest closes, go back to episode fifty-six. This is the review of the week. No new lesson. One idea from each of today's three lessons, then one from each lesson earlier in the week, then the week in one chain and an interview question. For each idea: a short reminder, then a question, with a pause for you to answer out loud. Let's go.
+
+[pause 1.2]
+
+Part one. Today's three lessons, one idea each.
+
+First, from episode fifty-six, the investment policy statement. It is the written plan between a client and the manager: the objectives, meaning return and risk, and the constraints, such as time horizon and liquidity. It often holds a reset rule too. Putting the mix back to its target is called rebalancing. The plan is written while everyone is calm, so it works as a guard rail.
+
+Here is your question. Today's quiz asked about a fall. Now take a boom. The plan says sixty percent shares, but after a great year shares have grown to seventy. What does the reset rule tell the manager to do, and which bias from this week does it guard against?
+
+[pause 6]
+
+It says: trim the shares back to sixty, and put the money into bonds. That means selling some of what has just done well, which feels wrong in a boom. It guards against herding, following the crowd into what everyone is buying. The rule was agreed in advance, so the manager follows the plan, not the mood.
+
+Second, from episode fifty-seven, risk tolerance. Ability to take risk is the objective part: horizon, wealth against needs, a steady income, and cash needs. Willingness is the psychological part. When they disagree, the lower one usually rules.
+
+Here is your question. A client has high ability, but low willingness. The manager is sure the client could carry more risk. Why not just build the riskier portfolio anyway?
+
+[pause 6]
+
+Because a portfolio the client can't sleep with will be sold at the worst moment, in the next fall. That turns a paper loss into a real one. So the manager explains, shows the trade-off and teaches, but does not push. Willingness may rise over time as the client learns, and the plan can be reviewed then.
+
+Third, from episode fifty-eight, choosing a broker. Shares in custody stay the client's property, like a coat in a theatre cloakroom. Cash is different: it is a claim, protected only up to set limits. At a securities firm that is not a bank, the German investor compensation scheme, E D W, pays ninety percent of a claim, up to twenty thousand euros. Those limits are as of December twenty twenty-six.
+
+Here is your question. Your broker, a securities firm, fails. While you wait to move your shares, their price falls by a fifth. Which safety net pays for that fall?
+
+[pause 6]
+
+None. The shares are still yours, so the fall in price is yours too. The compensation scheme only steps in when the firm cannot return money or securities it owes you. Protection is about the broker failing, never about the market falling.
+
+[pause 1.2]
+
+Part two. Earlier this week, one idea from each lesson.
+
+From episode forty-three, market efficiency. A market is efficient when prices already include the information that is available, so only surprises move them. But two economists pointed out a puzzle in nineteen eighty. If prices were perfectly efficient, research would earn nothing, so nobody would do it. But if nobody did research, prices would stop being efficient. So markets can only be nearly efficient: just inefficient enough to pay the people who do the costly work.
+
+Here is your question. One share is followed by hundreds of analysts. Another is a small company that nobody covers. Where does careful research have a better chance of paying off, and what is the catch?
+
+[pause 6]
+
+In the small, neglected company. Where few people look, prices can stay wrong for longer, so careful work has a better chance. The catch: costs are higher there, and the share is harder to trade. So the professional question is not "is the market efficient, yes or no?" It is: how efficient is this market, and what is my edge after costs?
+
+From episode forty-four, value at risk. It is a loss line with a period and a confidence level. A daily line at ninety-nine percent says: on about one day in a hundred, the loss should cross it. A backtest checks the model by counting how often real losses really did cross the line.
+
+Here is your question. A bank's daily ninety-nine percent line was crossed ten times last year. What does that tell you?
+
+[pause 6]
+
+That the model is too optimistic. At ninety-nine percent, you would expect only a few crossings. That is about two or three a year. Ten crossings mean the real risk is bigger than the number says. Maybe the model was built on calm data, or a bell curve that misses fat tails.
+
+From episode forty-five, the Disney and Pixar deal. A company that wants something has three choices: build it, rent it through a contract with a partner, or buy it. Disney and Pixar first worked under a film contract. In two thousand and six, Disney bought Pixar.
+
+Here is your question. This time, the other side. Disney bought because the contract could end. When is renting through a contract still the better choice?
+
+[pause 6]
+
+When the partner is likely to stay. Renting is the cheapest choice, as long as the partner stays. Buying is worth its higher cost only when losing the partner is a real risk, and even then the price must still be below what the target is worth to the buyer.
+
+From episode forty-eight, the disposition effect. For most investors, the reference point is the price they paid. Above it feels like a gain, below it like a loss. Because losses hurt more, people tend to sell their winners too early and hold their losers too long.
+
+Here is your question. This time, a twist. You own two shares, both bought at one hundred. One is at one hundred and twenty, the other at eighty. A friend says: always sell the loser first, to cut your losses. Is that rule any better than the disposition effect?
+
+[pause 6]
+
+Not really. It is the same mistake in reverse: it still lets the purchase price decide. The price you paid tells you nothing about where either share goes next. The better question for each one is the fresh-money question: with new money today, would I buy it at this price? The answer can point to either share.
+
+From episode forty-nine, mental accounting. It means sorting money into separate mental jars, each with its own rules, although a euro is a euro.
+
+Here is your question. Someone keeps savings in an emergency jar that pays very little interest. At the same time, they owe money on a credit card at a high rate. What do the jars hide?
+
+[pause 6]
+
+That paying off the card is like earning that high rate, for sure. A euro in the savings jar is worth exactly as much as a euro owed on the card, but the jars make them feel separate. A small buffer for emergencies can still make sense; the point is to choose it, not to let a jar hide the cost.
+
+From episode fifty, the ten-year Bund yield. A Bund is a German federal government bond, and its ten-year yield is the euro area's safe yardstick. A bank that lends for ten years compares the loan with what it could earn on a ten-year Bund instead.
+
+Here is your question. Now the other direction from the lesson's quiz. Over a few months, the Bund yield falls by half a point. What tends to happen to new ten-year fixed mortgage rates in Germany, and why?
+
+[pause 6]
+
+They usually fall too, with a lag, and not by exactly the same amount. The safe alternative now pays the bank less, so it can offer cheaper fixed-rate loans and still earn its extra. It works like the price of flour: when flour gets cheaper, bread tends to follow, with each baker's extra on top.
+
+From episode fifty-five, terminals and the network effect. A network effect means a product becomes more valuable to each user as more people use it. Bloomberg's chat links traders and dealers, so if your partners are on it, you need it too.
+
+Here is your question. A big bank moves its whole trading floor to a rival terminal. What happens to everyone who stays, and why do vendors fight so hard for big clients?
+
+[pause 6]
+
+The network gets a little less useful for everyone who stays, because there are fewer partners to talk to. The effect works in reverse. That is why each big client matters so much to a vendor.
+
+Now the week in one chain. Markets are nearly efficient, so a headline alone is rarely an edge, and the edge is judgment, not the screen. Risk numbers like value at risk are useful only if you check how often they really failed. Our own minds add mistakes: anchoring on the price we paid, judging one holding alone, following the crowd. So professionals write the plan in advance, set the risk level from both ability and willingness, and keep the assets somewhere safe. Judgment, honest numbers, and rules made while calm.
+
+[pause 1.2]
+
+Part three. Interview corner. Here is a question that joins the whole week. "You take over a client's portfolio from a colleague who has left the firm. What do you look at first?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 10]
+
+Here is a model answer, and yours can be different. First, the investment policy statement: the client's objectives, the constraints, the benchmark and the reset rules. Second, the risk level: is it still right for the client's ability and willingness, or has something changed, like a new cash need? Third, the current mix against the targets, and whether it needs rebalancing. Fourth, each holding, judged by what it adds to the whole, and with the fresh-money question, not by the price my colleague paid. And fifth, the plumbing: the costs, and where the assets are held.
+
+[pause 1.2]
+
+Quick recap. Rules made while calm beat the mood of the day. Protection covers a failing broker, never a falling market. And judge every holding, and every risk number, by what it really does.
+
+[pause 1]
+
+Next, in episode sixty: the mock interview that moved from Friday, five questions on this week's lessons. See you there. Educational, not financial advice.

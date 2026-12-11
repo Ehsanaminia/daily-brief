@@ -178,3 +178,31 @@ Model answer: Don't tell the client what to buy; help them check the decision. (
 ## Ep 55 (OD-03 Terminals)
 **Q: Have you used a Bloomberg terminal?**
 Model answer: Be honest ("Not yet"). Show you know what it gives a desk: live prices across markets, news, long data histories, and the chat network many traders use (a big reason firms pay). Say you work with free primary sources (Bundesbank, ECB) and check where a number comes from and how fresh it is. Commands take weeks to learn; the value you bring is knowing which numbers answer the question.
+
+## Ep 56 (The investment policy statement)
+**Q: What goes into an investment policy statement?**
+Model answer: The written agreement between client and manager. Two halves: objectives (return and risk) and constraints (time horizon, liquidity needs, legal and regulatory limits, taxes, unique circumstances). Plus the benchmark, rebalancing rules and the review schedule. Its value: decisions are made in advance, while calm, so both sides know what happens on a bad day. Public example: Norway's GPFG mandate (70/30 benchmark, tracking-error limit 1.25 points, as of Sep 2026).
+
+## Ep 57 (Risk tolerance: ability vs willingness)
+**Q: A client says they want high returns, but they panicked and sold in the last sell-off. How do you set their risk level?**
+Model answer: Separate ability (horizon, wealth vs needs, income stability, cash needs) from willingness (words say high, behaviour says low; behaviour is the better guide). Set risk at the lower of the two; show the trade-off (lower risk, lower expected return, so save more or wait longer); write it into the IPS risk objective; review yearly and after big market moves.
+
+## Ep 58 (On the Desk 4: choosing a broker)
+**Q: A client's broker goes bust. What happens to the client's shares and cash?**
+Model answer: Shares in custody remain the client's property, kept separate from the broker's own assets, so they are not used to pay the broker's creditors; there may be a wait before they can be moved or sold, and price falls in that time are not covered. Cash is a claim on the firm: at a bank, the deposit guarantee covers up to 100,000 euros per person per bank (Germany, as of Dec 2026); at a securities firm, the investor compensation scheme (EdW) pays 90%, up to 20,000 euros. Check which country's scheme applies, because many brokers use firms or banks licensed elsewhere in Europe.
+
+## Ep 59 (Review of the week)
+**Q: You take over a client's portfolio from a colleague who has left the firm. What do you look at first?**
+Model answer: (1) The investment policy statement: objectives, constraints, benchmark, reset rules, so you inherit a plan, not a guess. (2) The risk level: still right for the client's ability and willingness, or has something changed, like a new cash need? (3) The current mix against the targets: does it need rebalancing? (4) Each holding judged by what it adds to the whole, with the fresh-money question, not the price your colleague paid. (5) The plumbing: costs and where the assets are held. Don't trade on today's headlines just because the portfolio is new to you.
+
+## Ep 60 (Mock interview: beating the market, value at risk, deals, biases, terminals)
+**Q1: Can an active manager beat the market? Should a client pay for one?**
+Model answer: Some can, most don't after costs. Before costs active investors as a group earn about the market (what index funds don't hold); after fees they lag. SPIVA (as of 30 Jun 2026): about 9 in 10 US large-cap funds lag over 15 years; about 1 in 3 survive 20 years. Limit: markets only nearly efficient (Grossman-Stiglitz 1980); look in less crowded corners, insist on low costs and a long honest record.
+**Q2: A fund reports its value at risk. What does it tell you, and what would you ask next?**
+Model answer: How often a loss should be crossed, not how bad beyond the line (flood line). Ask for expected shortfall (same VaR 2m, tail 2.5m vs 10m); VaR can be gamed beyond the line. Limit: calm-year data too low (clustering); add stress tests and a backtest.
+**Q3: Why do buyers' shareholders often lose in acquisitions? What must be true for a deal to create value for them?**
+Model answer: The price pays the sellers for synergy up front; sellers capture most of the gain; Moeller-Schlingemann-Stulz: about 12 cents per dollar lost around announcements, 1998-2001, concentrated in a few big deals. Needs real synergy and a price that leaves some for the buyer. Shares share risk but dilute. Limit: announcement reaction is a first guess (Disney: lower EPS first, hoped to pay off).
+**Q4: Tell me about an investment mistake and the bias behind it.** (repeat of ep 49, with disposition effect and guard rails)
+Model answer: Mistake, bias by name, fixing rule. Made-up: held 100 → 60 waiting to get back (anchoring + disposition effect; loss aversion about twice; Odean: winners sold beat losers kept by about 3.4 points). Fix: written reason at purchase, sell when it breaks; quarterly fresh-money question.
+**Q5: Have you used Bloomberg or a similar terminal? What does it give you, and what doesn't it?**
+Model answer: Be honest; name free primary sources used. Gives live prices, saved time, network effect (chat). Doesn't give an edge: same headline for all, priced within minutes; edge is judgment; still check the primary source.

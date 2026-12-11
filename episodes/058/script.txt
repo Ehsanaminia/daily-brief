@@ -1,0 +1,123 @@
+Welcome back to your Daily Brief. This is episode fifty-eight, on Saturday, the twelfth of December. Today's markets update is in the first episode of the day, episode fifty-six.
+
+[pause 1.2]
+
+On the Desk, lesson four. Choosing a broker: what it really costs, who holds your shares, and how to check who you are dealing with.
+
+First, a thirty-second primer of the ideas this lesson uses. The bid is the best price a buyer offers, the ask is the best price a seller wants, and the gap between them, the spread, is the price of trading immediately. The same share can trade on several venues, each with its own prices. And credit risk is the chance that the other side does not pay you what it owes.
+
+[pause 1]
+
+What is a broker? A broker is the firm that takes your order, sends it to a market, and keeps your account, where your shares and your cash are recorded. In Germany that can be a bank with branches, a direct bank, or an app-based firm, often called a neo-broker. Not which one to pick: how to judge any of them.
+
+Today, three ideas. One: the full cost, not just the order fee. Two: custody, meaning whose shares they are if the broker fails, and why cash is different. Three: the checks, licence, market access and the details people forget.
+
+[pause 1]
+
+Idea one. The full cost.
+
+The everyday picture. A cheap flight is advertised at nine euros. Then comes the bag, the seat, the card fee, the airport. The headline price is real, but it is not the price of the trip. A broker's order fee is the headline price.
+
+The full cost of a broker has four parts. First, the order fee, paid each time you buy or sell. Second, the spread, which you pay inside the price itself. A broker that sends orders to only one venue, where the spread is wider, can be "free" and still cost you more. Germany's financial regulator, BaFin, warned about exactly this in a consumer article on neo-brokers in twenty twenty-one: trading there is not free of charge, because you pay through the prices you get. Third, currency fees. Buying an American share in dollars means changing your euros, and the broker may add a margin to the exchange rate, on the way in and again on the way out. Fourth, account fees: some brokers charge a yearly custody fee, a small share of what you hold, or a fixed fee for the account.
+
+Why does this matter? Costs are certain; returns are not. And small yearly costs compound, just like returns, but in reverse. Every euro paid in fees is a euro that never grows again.
+
+First example, round numbers. You invest one hundred euros a month through a savings plan. If each purchase costs one euro in fees, one percent of everything you put in is gone on the day you buy. Some brokers offer savings plans with no order fee, so this is worth checking.
+
+Second example. A custody fee of a fifth of a percent a year sounds tiny. On a sum invested once, over thirty years, it leaves the pot about six percent smaller than with no fee. Add currency margins, and the small numbers stack up.
+
+[pause 1]
+
+Checkpoint. A broker advertises zero euros per trade. What three other costs should you look for?
+
+[pause 5]
+
+The spread on the venues it uses, currency fees, and account or custody fees.
+
+[pause 1.2]
+
+Idea two. Custody: whose shares are they?
+
+The everyday picture. You put your coat in a theatre cloakroom. You get a ticket. If the theatre goes bankrupt that evening, the coat is still yours. It was never the theatre's coat. You may have to wait in a queue to get it back, but nobody can sell your coat to pay the theatre's debts.
+
+Shares in a securities account work like the coat. Custody means a firm holds and keeps safe the securities that belong to its clients. In Germany, BaFin's consumer page on deposit protection says it plainly: securities in a custody account are the property of the customers, and the bank or securities firm only keeps them. German law requires firms to keep clients' securities separate from their own, and to protect clients' ownership even if the firm goes bust. So if a broker fails, your shares are not part of what its creditors share out. You can ask for them back, or have them moved to another broker.
+
+Two warnings. First, getting them back can take time. While you wait, you may not be able to sell, and if prices fall in that time, nobody pays for that loss. Second, the protection can be weaker if you have pledged your securities as security for a loan, because then the lender has a claim on them too.
+
+Cash is different. Cash in your account is not a coat in a cloakroom. It is a loan to someone. That is where credit risk comes back. If the broker is a bank, the cash is a deposit, and German law guarantees deposits up to one hundred thousand euros per person, per bank. If the broker is a securities firm and not a bank, it must hold clients' cash in separate trust accounts at banks. And there is a second safety net, the German investor compensation scheme, known by its letters, E D W. It is for clients of securities firms. If such a firm cannot return the money or securities it owes you, the scheme pays ninety percent of your claim, up to twenty thousand euros. Those limits are as of December twenty twenty-six. What it never pays for is a fall in prices, or a bad investment choice.
+
+First example, round numbers. You hold shares worth fifty thousand euros and five thousand euros in cash at a bank broker, and the broker fails. The shares are still yours, though you may wait to move them. The cash is a deposit, inside the one hundred thousand limit.
+
+Second example. The same shares fall twenty percent the next month, while the broker is failing or after. No guarantee covers that. Protection is about the broker failing, never about the market falling.
+
+[pause 1]
+
+Checkpoint. Which is better protected if a broker fails: your shares or your cash? And what is never protected?
+
+[pause 5]
+
+Your shares, because they remain your property. Cash is a claim on the firm, covered only up to the guarantee limits. Price losses are never protected.
+
+[pause 1.2]
+
+Idea three. The checks.
+
+The everyday picture. Before you let a new electrician into your house, you check that they are qualified and registered. A broker will hold your savings, so it deserves at least the same check.
+
+Check one: the licence. BaFin has a free company database on its website. It shows which banks and financial firms are authorised in Germany, including firms from other European countries that have notified BaFin that they offer services here. Many apps use a firm based in another European country, or a partner bank. That matters, because the deposit guarantee and investor compensation usually come from the country where the firm or bank holding your money is licensed, and the rules can differ. So the question is not only "Is this app regulated?" but "Which firm holds my shares, which bank holds my cash, and which country's scheme covers it?" The broker's terms should answer that.
+
+Check two: market access. Which exchanges can you trade on? Only one venue, or several, such as the main German exchange, Xetra? Which products: shares, funds and E T Fs, bonds, foreign shares? Does it offer savings plans? Can you place a limit order, an order that only trades at your price or better? BaFin's article noted that some neo-brokers offer few venues and fewer order types.
+
+Check three: the details people forget. Taxes: a German broker usually takes the tax on your gains and dividends off for you; with a broker abroad, you often have to declare it yourself.
+
+Now the balance. Branch banks usually charge more, but offer advice and many venues. App-based brokers usually charge much less, which matters a lot for small regular savings, but may offer fewer venues and order types. Neither is simply better. The right question is: for how I invest, what is my full cost, and how safe is my money and my shares?
+
+First example. Two brokers both charge one euro per trade. One routes only to its own venue; the other offers several, including Xetra. For a busy share, the difference may be tiny. For a rarely traded company, the wider spread can cost more than the fee.
+
+Second example. A broker based abroad charges no fees at all. But each year you must calculate and declare your tax yourself, and its cash protection follows another country's rules. Cheaper, yes. Simpler, not always.
+
+[pause 1]
+
+Recap. The full cost is fees, spreads, currency and account costs, and small costs compound in reverse. Your shares are held in custody and stay yours if the broker fails; cash is a claim, protected only up to set limits. And check the licence, the access, and which country's safety net applies.
+
+[pause 1.2]
+
+Interview corner. A real question for operations, wealth management and client roles: "A client's broker goes bust. What happens to the client's shares and cash?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "The shares should be safe, because in custody they remain the client's property, kept separate from the broker's own assets, so they are not used to pay the broker's creditors. The client may wait before they can be moved or sold, and price falls in that time are not covered. Cash is different: it is a claim on the firm. At a bank it is covered by the deposit guarantee, up to one hundred thousand euros in Germany. At a securities firm, the investor compensation scheme pays ninety percent, up to twenty thousand euros. And I would check which country's scheme applies, because many brokers use firms or banks licensed elsewhere in Europe."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. A broker charges no order fee. Name two ways you can still pay for a trade.
+
+[pause 6]
+
+Through the spread, for example on a venue with wider spreads, and through currency fees when you buy in another currency. Account or custody fees count too.
+
+Question two. Why does a fee of a fifth of a percent a year matter over thirty years?
+
+[pause 6]
+
+Because costs compound in reverse: each euro paid in fees stops growing. On a sum invested once, the pot ends about six percent smaller.
+
+Question three. Your broker fails. Your shares are in custody. Are they part of what the broker's creditors share out?
+
+[pause 6]
+
+No. They remain your property, kept separate from the broker's own assets. You may have to wait to get them moved.
+
+Question four, an older idea. Cue, from the first On the Desk lesson: the same share can trade on several venues, and each venue has its own bid, ask and spread. Why can a broker that offers only one venue cost more, even with a zero fee?
+
+[pause 6]
+
+Because if that venue's spread is wider, you buy a little higher and sell a little lower every time.
+
+[pause 1.2]
+
+That's the fourth On the Desk lesson. Next, in episode fifty-nine: the review of the week. See you there. Educational, not financial advice.

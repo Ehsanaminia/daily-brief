@@ -1,0 +1,127 @@
+Welcome back to your Daily Brief. This is episode fifty-six, on Saturday, the twelfth of December. Today is a long Saturday with six episodes. This one has the markets, then the investment policy statement.
+
+A thirty-second recap of the last main-course lesson, episode forty-nine. Herding means following the crowd instead of your own analysis. Anchoring means getting stuck on the first number you saw, like the price you paid. And mental accounting means putting money into mental jars with different rules, although a euro is a euro, whichever jar it sits in.
+
+[pause 1.2]
+
+Part one. The markets.
+
+It's the weekend, so markets are closed. Our data comes from the News Lab file, checked just after midnight, Berlin time. Its newest full closes are from Thursday, the tenth of December. The rows dated Friday were saved around midday, so they are a snapshot, not closes, and I won't use them.
+
+First, a check. Yesterday's episode used the Associated Press for Thursday in America, because our file didn't have it yet. Now it does, and the numbers match: the S and P 500 fell about three percent on Thursday, to about seven thousand and fifty.
+
+The rest of Thursday from our file. The Nasdaq 100, the big technology shares, also fell about three percent. In Europe, the DAX and the Euro Stoxx 50 each fell about one and a half percent. Gold fell about one and a half percent, to about three thousand seven hundred and fifty dollars an ounce. Bitcoin fell about seven percent, to about forty-seven thousand dollars. And the US ten-year Treasury yield barely moved, at about four point nine three percent.
+
+Over the week, from last Friday's close to Thursday's, the S and P 500 lost about three and a half percent, and the Nasdaq 100 about the same. The DAX lost about one percent. Gold lost about one percent too. Bitcoin was still a few percent higher than last Friday, after a jumpy week.
+
+Why did shares fall? Yesterday's episode gave one published reading, from Yahoo Finance. I have nothing to add. Price data tells us what moved, not why.
+
+What to notice. Imagine you manage money, and shares just had their biggest daily fall in about three weeks. Do you sell? Buy? Wait? A professional doesn't decide that in the heat of the day. The answer was written down in advance, in a document. That document is today's lesson.
+
+[pause 1.2]
+
+Part two. Today's lesson: the investment policy statement.
+
+Today has three ideas. One: what an investment policy statement is. Two: why it matters, especially on bad days. Three: how a client's limits shape the mix of assets.
+
+Idea one. What it is.
+
+Start with a picture. You hire a builder for a house. Before anyone lays a brick, you agree on a plan: rooms, budget, moving-in date, building rules. If the builder later puts in a swimming pool you never asked for, you can point at the plan.
+
+An investment policy statement, I P S for short, is that plan for money. It is a written agreement between a client and the person managing the money. It sets out two things.
+
+First, the objectives: what the client wants. There is a return objective, what the money needs to earn. And there is a risk objective, how much the value may swing or fall along the way.
+
+Second, the constraints: the limits the plan must respect. Professionals usually list five. The time horizon: when will the money be needed? Liquidity: how much cash must be ready, and when? Legal and regulatory rules. Taxes. And unique circumstances, anything special about this client, such as "no tobacco companies".
+
+A good I P S also names the benchmark, the yardstick the results are compared with, says when the mix gets reset, and how often everyone reviews the plan. The CFA Institute's guide for individual investors suggests reviewing it with the client at least once a year.
+
+First example, round numbers. A couple, both forty, saving for retirement in twenty-five years. Their objective: grow the money faster than inflation. Their risk objective: they can live with a bad year where the portfolio loses a fifth. Constraints: a long horizon, little need for cash, and they want to avoid weapons makers.
+
+Second example, a real one. Norway's government pension fund, one of the largest funds in the world, gets its plan from Norway's Ministry of Finance, in a public document called the management mandate. Its latest version is from September twenty twenty-six. As of then, the fund's benchmark is seventy percent shares and thirty percent bonds. And it limits how far the fund may wander from that benchmark, a measure called tracking error, to one and a quarter percentage points a year. The plan is public, so anyone can check whether the manager keeps to it.
+
+[pause 1]
+
+Checkpoint. What are the two halves of an investment policy statement? Objectives, meaning return and risk. And constraints, meaning the limits: time horizon, liquidity, legal rules, taxes and unique circumstances.
+
+[pause 1.2]
+
+Idea two. Why it matters.
+
+The picture: a ship's captain plots the course in harbour, in calm water. In a storm, the crew follows the plotted course.
+
+An I P S works the same way, in three ways. It ties every decision to the client's goals, not to the news of the day. It makes the manager accountable, because results can be checked against what was promised. And it survives people leaving: if the manager changes jobs, the next one inherits the plan, not a guess.
+
+Most of all, it is a guard rail against the biases from episodes forty-eight and forty-nine. Fear after a fall, herding in a boom, anchoring on an old price. The plan was written while everyone was calm. The CFA Institute's guide says exactly this: an I P S offers an objective course of action in periods of market disruption, when emotions might push people to act less prudently.
+
+First example, a reset rule. A plan says sixty percent shares and forty percent bonds. Shares fall hard, and now they are only fifty percent of the portfolio. The rule says: bring it back to sixty. So the manager sells some bonds and buys shares, after the fall, when fear says the opposite. Putting the mix back to its target is called rebalancing. In a boom, the same rule makes you trim shares that have grown too big.
+
+Second example, the real one. Norway's mandate has exactly such a rule. If the share of stocks in the benchmark drifts more than two percentage points from seventy, it is brought back. In March twenty twenty, after sharp falls, that share dropped below sixty-six percent. The rule kicked in, and by the end of June it was back at seventy. That meant buying shares after the fall, because the plan said so. Rebalancing is not a sure win. Research in the Financial Analysts Journal found it works best in choppy markets, and lags plain holding in long one-way moves. Its job is keeping the risk the client chose.
+
+[pause 1]
+
+Checkpoint. Shares have just fallen a lot, and a client calls in a panic. What does the I P S do? It gives an answer agreed in advance, while calm, such as: rebalance back to the target mix, and don't sell in a panic.
+
+[pause 1.2]
+
+Idea three. Limits shape the mix.
+
+The picture: you're packing for a trip. A weekend away and a year abroad need very different suitcases. The same clothes, but the length of the trip and what you need on day one decide what goes in.
+
+The constraints decide the asset mix in the same way. Two matter most at the start. The time horizon: the longer until the money is needed, the more time there is to recover from a bad year, so more can go into shares, which swing more but have earned more over long periods. And liquidity: money needed soon, or a big payment coming up, should sit in safer, steadier assets, such as cash and short-term bonds, because shares might be down just when the bill arrives.
+
+First example. Two savers, each with a hundred thousand euros. One needs it in thirty years for retirement. The other needs most of it next year, to buy a flat. The same objectives cannot fit both. The first can hold mostly shares. The second should hold mostly cash and short-term bonds, because a fall of a fifth just before the purchase could cost the flat.
+
+Second example. Norway's fund has a horizon that is close to forever: it is built for future generations, and the government is allowed to spend only a small slice each year. That very long horizon is one reason its plan can hold seventy percent in shares. A university that needs cash next month for salaries could not.
+
+[pause 1]
+
+Checkpoint. A client needs half of the money in eighteen months for a house. Which constraint matters most, and what does it do to the mix? Liquidity and the short horizon. Less in shares, more in cash and short-term bonds.
+
+[pause 1.2]
+
+Recap of today's three ideas. An investment policy statement is the written plan: objectives and constraints, plus a benchmark, reset rules and reviews. It matters because it ties decisions to the client, makes the manager accountable, and is a guard rail written while calm. And the limits shape the mix: long horizons can take more shares, near-term cash needs mean safer assets.
+
+[pause 1.2]
+
+Part three. Interview corner.
+
+The question: "What goes into an investment policy statement?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "An investment policy statement is the written agreement between the client and the manager. It has two halves. The objectives: a return objective and a risk objective. And the constraints: time horizon, liquidity needs, legal and regulatory limits, taxes, and any unique circumstances. It also names the benchmark, the rules for rebalancing, and how often it is reviewed. Its value is that decisions are made in advance, while calm, so the client and the manager both know what happens on a bad day."
+
+[pause 1.2]
+
+Part four. Quiz. Pause after each question and answer out loud.
+
+Question one. Name the two halves of an investment policy statement.
+
+[pause 6]
+
+Objectives, return and risk. And constraints: horizon, liquidity, legal, taxes, unique circumstances.
+
+Question two. Shares fall, and the portfolio is now fifty percent shares instead of the planned sixty. What does a rebalancing rule tell the manager to do, and why is that hard?
+
+[pause 6]
+
+Sell some bonds and buy shares, back to sixty. It's hard because it means buying after a fall, when fear says sell.
+
+Question three. Two savers have the same money. One needs it in thirty years, one in one year. Who should hold more shares, and which constraint decides it?
+
+[pause 6]
+
+The thirty-year saver. The time horizon, and the other's need for cash soon, which is liquidity.
+
+Question four, an older idea. Cue: tracking error, from episode seventeen, measures how far a portfolio's return wanders from its benchmark. Norway's plan limits it to about one and a quarter points. Does a tight limit like that allow big bets away from the benchmark?
+
+[pause 6]
+
+No. A tight tracking-error limit keeps the fund close to its benchmark, so it allows only small bets.
+
+[pause 1.2]
+
+That's the investment policy statement. Next, in episode fifty-seven: risk tolerance, the difference between being able to take risk and being willing to take it. Educational, not financial advice.

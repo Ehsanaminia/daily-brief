@@ -211,3 +211,17 @@
 | 53 | Core inflation | Inflation without food and energy, whose prices jump around; shows the underlying trend |
 | 55 | Terminal | A paid service with live prices, news, data history, tools and a professional chat network in one place (Bloomberg, LSEG Workspace) |
 | 55 | Network effect | A product becomes more valuable to each user as more people use it (phone; Instant Bloomberg chat) |
+| 56 | Investment policy statement (IPS) | The written plan between a client and a manager: objectives (return, risk) and constraints (horizon, liquidity, legal, taxes, unique circumstances), plus benchmark, rebalancing and reviews |
+| 56 | Return objective / risk objective | What the money needs to earn / how much its value may swing or fall on the way |
+| 56 | Constraints (IPS) | The limits a plan must respect: time horizon, liquidity, legal and regulatory, taxes, unique circumstances |
+| 56 | Rebalancing | Bringing the mix back to its target, e.g. buying shares after they fell so a 60/40 plan is 60/40 again |
+| 56 | Management mandate | The public plan Norway's Ministry of Finance gives the manager of its government pension fund |
+| 57 | Risk tolerance | How much risk a client should take: the lower of their ability and their willingness |
+| 57 | Ability to take risk | The objective part: horizon, wealth against needs, income stability, cash needs |
+| 57 | Willingness to take risk | The psychological part: how a client feels and behaves when investments fall |
+| 57 | Human capital | The value of your future earnings; a stable salary works a bit like a bond |
+| 58 | Broker | The firm that takes your order, sends it to a market and keeps your account |
+| 58 | Custody | A firm holding and keeping safe the securities that belong to its clients; in Germany they stay the client's property |
+| 58 | Deposit guarantee | Legal protection of bank deposits, up to 100,000 euros per person per bank (EU, as of Dec 2026) |
+| 58 | Investor compensation (EdW) | German scheme for clients of securities firms: 90% of a claim, up to 20,000 euros, if the firm cannot return money or securities (as of Dec 2026); never covers price falls |
+| 58 | Limit order | An order that only trades at your price or better |

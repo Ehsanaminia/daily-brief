@@ -1,0 +1,87 @@
+Welcome back to your Daily Brief. This is episode sixty-one, on Saturday, the twelfth of December. It is the spaced review that moved here from Friday. Normally it is made for your way to work, so take it wherever you are today. Markets are closed for the weekend, and the markets update is in the first episode of the day, episode fifty-six. This one is a spaced review: eight ideas from earlier lessons, each with a short reminder and a question. They come from episodes twenty-five to forty-four, picking up where Thursday's review stopped. The last three go back to the oldest lessons. No new teaching. And no Instrument Atlas card today: the next cards wait for the block on how markets really work. Let's go.
+
+[pause 1.2]
+
+One. From episode twenty-five, short records. A confidence range around an average gets wider when there are few observations. With only a few years of data, we must also estimate the volatility itself, and that estimate is shaky. So statisticians use a wider curve, called the t-distribution. From about thirty observations on, it is close to the usual bell curve.
+
+Quick question. A fund has only three years of yearly returns. Should its confidence range use the usual rule of about two on each side?
+
+[pause 6]
+
+No. With so few observations, the range must be wider, because the volatility is only an estimate too. In episode twenty-five, the three-year range came out more than twice as wide.
+
+[pause 1]
+
+Two. From episode thirty-nine, smoothed prices. Some assets, like property or private companies, trade rarely. Their values come from appraisals, which are expert estimates, not from daily trades. So the reported values move slowly. The Sharpe ratio, remember, is the extra return above a safe rate for each unit of swing.
+
+Here is a mechanism question. A property fund reports very small swings and a high Sharpe ratio. Why might that calm be only on paper?
+
+[pause 6]
+
+Because appraised values move slowly, the measured swing is smaller than the real risk. A smaller swing makes the Sharpe ratio look higher. The risk is still there; it just shows up later, spread over several reports. Andrew Lo and colleagues showed this for hedge funds. So a professional asks: is this calm real, or only measured that way?
+
+[pause 1]
+
+Three. From episode forty, hidden bets. A factor is a common force that moves many assets at once, like oil prices or interest rates. One factor is value: cheap shares compared with their book value. A risk model shows how exposed a fund is to each factor.
+
+Quick question. A manager owns forty shares and thinks the fund is well spread. The risk model shows most of them are cheap shares of the same kind. What is the fund really holding?
+
+[pause 6]
+
+One big bet on the value factor, not forty small bets. If cheap shares as a group fall out of favour, most of the forty fall together.
+
+[pause 1]
+
+Four. From episode forty-one, the order of returns. Picture a pension fund that pays money out every year. In the lesson, two made-up paths had exactly the same yearly returns, in a different order. With the crash first, the fund ended at about seven hundred million. With the crash last, at about one and a half billion.
+
+Here is a mechanism question. Why does the same set of returns leave so much less money when the crash comes first?
+
+[pause 6]
+
+Because the fund still has to pay pensions during the crash. So it sells assets at low prices, and the good years that follow grow a much smaller pot. When the crash comes last, the good years work on the full pot first. Same returns, different order, very different result. A fund that pays money out is hurt most by losses that come early.
+
+[pause 1]
+
+Five. From episode forty-three, risk or mistake. Anomalies are patterns in returns that the standard theory does not expect, like value and momentum. One side says they pay for a hidden risk. The other side says they reward spotting other investors' mistakes.
+
+Here is a mechanism question. A pattern is published in a famous study. If it is a reward for risk, what should happen to it afterwards? And if it is a mistake?
+
+[pause 6]
+
+A reward for risk should survive, because publishing doesn't remove the risk. Someone still has to carry it. A mistake should shrink, because others read the study and trade it away. A study from twenty sixteen checked ninety-seven published patterns. After publication, they earned more than half less on average: partly luck in the original studies, and partly mistakes being traded away. But they didn't disappear, so part may be a lasting reward for risk.
+
+[pause 1]
+
+Six. Now the review starts its second round, back at the oldest lessons, with a second idea from each. The first three lessons already had theirs, so we go on with episode four: two kinds of fund. Both are baskets of many investments. A mutual fund is bought and sold at one price, calculated once a day, after the market closes. An exchange-traded fund, an E T F, trades on the stock exchange all day, just like a single share.
+
+Quick question. Big news comes out in the late morning. You want out at once. Which kind of fund lets you sell at a price from right after the news, and which makes you wait?
+
+[pause 6]
+
+The E T F can be sold within minutes, at the market price right after the news. With the mutual fund, you only get the one price calculated after the close, whatever happened during the day.
+
+[pause 1]
+
+Seven. From episode six, how often interest is added. The same quoted rate costs more when interest is added more often, because you then pay interest on interest sooner. So you compare loans on the effective yearly rate, not the quoted one.
+
+Quick question. Two loans both say ten percent a year. One adds interest once a year, the other every month. Which one really costs more?
+
+[pause 6]
+
+The one that adds interest every month. The interest starts earning interest within the year, so the effective rate is a little above ten percent. Always compare effective rates.
+
+[pause 1]
+
+Eight. From episode seven, present value. Money later is worth less than money today, because today's money could earn a return in the meantime. So a future payment is discounted back to today, at a rate that matches its risk. Two rules follow. The higher the rate, the lower the value today. And the further away the money, the more the rate matters.
+
+Quick question. Two promises each pay one thousand dollars. One pays in two years, the other in thirty. Then the discount rate rises. Which promise loses more of its value today?
+
+[pause 6]
+
+The one in thirty years. The higher rate works against it for many more years, so its value today falls much further. The further away the money, the more the rate matters.
+
+[pause 1.2]
+
+Well done. Eight ideas: the wider range for short records; smoothed prices; hidden factor bets; the order of returns; risk or mistake; the two kinds of fund; how often interest is added; and present value. The thread through them: a number can look calm, spread out or safe, and still hide something. A short record hides how unsure we are. An appraisal hides risk. Forty shares can hide one bet. A professional always asks what the number leaves out.
+
+Tomorrow is Sunday. Episode sixty-two starts a new part of the course: ethics, and why trust is the product. See you there. Educational, not financial advice.
