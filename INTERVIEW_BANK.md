@@ -206,3 +206,19 @@ Model answer: The price pays the sellers for synergy up front; sellers capture m
 Model answer: Mistake, bias by name, fixing rule. Made-up: held 100 → 60 waiting to get back (anchoring + disposition effect; loss aversion about twice; Odean: winners sold beat losers kept by about 3.4 points). Fix: written reason at purchase, sell when it breaks; quarterly fresh-money question.
 **Q5: Have you used Bloomberg or a similar terminal? What does it give you, and what doesn't it?**
 Model answer: Be honest; name free primary sources used. Gives live prices, saved time, network effect (chat). Doesn't give an edge: same headline for all, priced within minutes; edge is judgment; still check the primary source.
+
+## Ep 62 (Ethics: why trust is the product)
+**Q: Why does ethics matter in asset management, beyond following the law?**
+Model answer: Clients can't easily check what a manager does, and results take years to judge, so what they buy is trust. Conflicts of interest are the main threat: avoid them where possible, disclose the rest, always put the client first. Madoff shows why independent custody and outside checks matter: trust should be verified, not assumed.
+
+## Ep 63 (The CFA Code and Standards)
+**Q: What is the CFA Code of Ethics, and why does it matter for an asset manager?**
+Model answer: Six promises every member and candidate signs up to (integrity and competence, clients and profession above self, independent judgment, reflect well on the profession, fair markets, keep improving). The seven Standards turn them into rules, from duties to clients to conflicts of interest. Clients can't check everything, so trust is the product; where local law is weaker, the stricter rule applies.
+
+## Ep 64 (Bootstrap at work)
+**Q: A fund shows an excellent three-year record. How would you judge whether it is skill or luck, and what are the limits of your method?**
+Model answer: Measure returns above the safe rate and alpha after the fund's factor exposures; bootstrap the monthly returns to see the range (very wide for three years); ask how many funds the firm runs (some star is likely by luck); redraw blocks if returns cluster. Limits: a bootstrap only knows the past and can't show a worse crisis or a new regime.
+
+## Ep 65 (Review of the week)
+**Q: A friend wants to invest with a manager who shows an excellent five-year record. What would you check first?**
+Model answer: Who holds the money (independent custodian, outside auditor, regulator); how smooth the returns are (no bad months is a red flag); conflicts and how the manager is paid; skill or luck (short record, wide range, many funds); fit with the friend's horizon and risk tolerance.

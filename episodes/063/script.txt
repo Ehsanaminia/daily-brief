@@ -1,0 +1,163 @@
+Welcome back to your Daily Brief. This is episode sixty-three, on Sunday, the thirteenth of December. Today's markets wrap is in episode sixty-two, just before this one. This episode is all lesson.
+
+A thirty-second recap. Episode sixty-two opened a new part of the course: ethics. The big idea was simple. Clients can't see inside a fund every day, so what they really buy is trust. An asset manager who loses trust loses clients, and in the end loses the business.
+
+[pause 1.2]
+
+Today's lesson: the CFA Code of Ethics and Standards of Professional Conduct, as a map.
+
+The CFA Institute is the body behind the CFA charter, one of the best-known qualifications in investment management. As of September twenty twenty-six, it says it has more than two hundred thousand charterholders. Everyone who holds the charter, and everyone who sits the exams, signs up to the same rules. And ethics is a big part of every exam level, so interviewers love to ask about it.
+
+Today has three ideas. One: the Code of Ethics, six short promises. Two: the seven Standards, a map of where ethical trouble lives. Three: which rule wins when the law and the Code disagree, and what happens if you break them.
+
+A note on the version. The Code and Standards were last updated with effect from the first of January, twenty twenty-four. The official guide that explains them is the Standards of Practice Handbook, twelfth edition. That's the version as of December twenty twenty-six.
+
+[pause 1]
+
+Idea one. The Code of Ethics: six promises.
+
+Think of a referee in football. Nobody needs the referee to be brilliant. They need the referee to be fair, to know the rules, and to not have a bet on the match. A referee who takes money from one team is worse than useless, because the whole game stops making sense.
+
+The Code of Ethics is the referee's promise for investment people. It has six parts. In plain words, members and candidates must do six things.
+
+First, act with integrity, competence, diligence and respect. Integrity means being honest even when nobody checks. Diligence means doing the work properly, not cutting corners.
+
+Second, put the integrity of the profession and the interests of clients above their own interests.
+
+Third, use reasonable care and independent professional judgment. Independent means your view is your own, not bought by someone else.
+
+Fourth, practise and encourage professional, ethical behaviour that reflects well on the profession.
+
+Fifth, promote the integrity and the working of global capital markets, for the good of society.
+
+And sixth, keep improving their own skills, and help other professionals improve theirs.
+
+If you want one line to remember: clients first, markets fair, judgment honest, and keep learning.
+
+Two examples with round numbers.
+
+Example one. An adviser can put a client's one hundred thousand euros in two similar funds. One pays the adviser a bonus of one thousand euros. The other is cheaper for the client and fits just as well. The second promise decides it: the client's interest comes before the adviser's bonus.
+
+Example two. An analyst got the charter twenty years ago and hasn't learned anything new since. The rules on funds have changed, and so have the tools. The sixth promise says that's not good enough. The charter is not a trophy; it's a promise to keep your skills up to date.
+
+[pause 1]
+
+Checkpoint. Which promise says that the client comes before your own bonus?
+
+[pause 5]
+
+The second one: put the profession's integrity and the client's interests above your own.
+
+[pause 1.2]
+
+Idea two. The seven Standards: a map.
+
+The Code is six broad promises. The Standards turn them into more specific rules. Think of a city map with seven districts. When something feels wrong at work, the first job is to know which district you are in. Then you know which rules apply.
+
+Here are the seven districts, with one plain example each.
+
+Standard one, professionalism. Know the law, stay independent, don't misrepresent things, don't commit misconduct, and be competent. For example, don't claim a track record you didn't earn.
+
+Standard two, integrity of capital markets. Don't trade on important information the public doesn't have yet, and don't manipulate prices.
+
+Standard three, duties to clients. Loyalty, prudence and care. Treat all clients fairly. Make sure an investment suits the client. Present performance honestly. And keep client information confidential.
+
+Standard four, duties to employers. Be loyal to your employer, get their written permission before taking outside pay that could compete with their interests, and if you supervise people, make sure they follow the rules too.
+
+Standard five, investment analysis, recommendations and actions. Have a reasonable basis for what you recommend, explain it clearly to clients, and keep records.
+
+Standard six, conflicts of interest. Disclose conflicts. A conflict of interest is a situation where what's good for you might not be good for your client. Give client trades priority over your own. And disclose referral fees, money you get for sending a client to someone else.
+
+Standard seven, responsibilities as a CFA Institute member or candidate. Don't cheat in the exams, and don't overstate what the charter means. For example, you can't claim the charter promises better returns.
+
+That's the map. Later lessons walk through each district.
+
+Using the map: two examples.
+
+Example one. A portfolio manager is about to buy shares worth fifty million dollars for clients. A purchase that big may push the price up. Before placing it, she buys a few thousand dollars of the same share for herself. Which district? Standard six, conflicts of interest, and the rule on priority of transactions. Client trades come first, and her own trade comes last. Buying ahead of the client order puts her own interest first.
+
+Example two. An analyst at a dinner party says, "One of my clients has two million euros in cash and is about to buy a flat." No names, but the story is easy to trace. Which district? Standard three, duties to clients: keep client information confidential.
+
+[pause 1]
+
+Checkpoint. A manager places her own trade before a big client order in the same share. Which of the seven Standards is she in?
+
+[pause 5]
+
+Standard six, conflicts of interest: client trades must come before her own.
+
+[pause 1.2]
+
+Idea three. Which rule wins, and who enforces it?
+
+Picture driving abroad for your company. The country's motorway limit is one hundred and thirty kilometres an hour. Your company's driving policy says one hundred and twenty. You follow the stricter one, one hundred and twenty.
+
+The CFA Standards work the same way. The very first rule in Standard one, called knowledge of the law, says: when the law and the Code and Standards conflict, follow the stricter one. If your country's law allows something that the Standards forbid, the Standards still apply to you. And if local law is stricter, you follow the law.
+
+Two examples.
+
+Example one. Imagine a country where the law doesn't require a manager to tell clients about a referral fee. The Standards do require it. So a charterholder working there must still disclose the fee. The weaker law is not an excuse.
+
+Example two. Imagine a country whose law is stricter: it bans even small gifts from brokers. The Standards allow modest gifts that can't sway your judgment. Then the charterholder follows the law and refuses the gift.
+
+Now, enforcement. The CFA Institute has a professional conduct team, overseen by its Board of Governors. Every member must file a yearly Professional Conduct Statement, and must disclose any matter that questions their conduct, such as a complaint or a regulator's investigation. Investigations can also start from written complaints, from news reports, or from the Institute's own monitoring, including of exam conduct.
+
+Cases are judged with help from a committee of volunteer charterholders. If they find a breach, sanctions range from a public censure, which is a formal public warning, to suspension of membership and of the right to use the CFA letters, up to losing both for good. Candidates can be suspended or barred from the exam programme.
+
+An imagined example. A charterholder keeps buying shares for herself ahead of big client orders. If a breach is found, she can lose her membership and the right to use the CFA letters, in public.
+
+The honest counter-view. The CFA Institute is not a regulator. It can't fine you or send you to prison; it can only take away membership and the right to use the designation. Critics say that self-regulation is weaker than the law, and that real teeth sit with regulators such as BaFin in Germany or the SEC in America. But in a business built on trust, losing the right to use the charter, in public, can end a career. And the Standards often go further than the law.
+
+[pause 1.2]
+
+Recap. Three ideas. One: the Code of Ethics is six promises: clients first, markets fair, judgment honest, keep learning. Two: the seven Standards are a map: professionalism, market integrity, clients, employers, analysis, conflicts, and the duties of members and candidates. Three: when law and Code disagree, follow the stricter one, and breaches can cost you the charter.
+
+[pause 1.2]
+
+Interview corner.
+
+"What is the CFA Code of Ethics, and why does it matter for an asset manager?"
+
+Pause and answer out loud.
+
+[pause 15]
+
+Here's a model answer. "The Code of Ethics is a set of six promises that every CFA member and candidate signs up to: act with integrity and competence, put clients and the profession ahead of yourself, use independent judgment, behave in a way that reflects well on the profession, support fair markets, and keep improving your skills. The seven Standards turn that into specific rules, from duties to clients to conflicts of interest. It matters because clients can't check everything we do, so trust is the product. And where local law is weaker, the stricter rule applies, so the Code is a floor that travels with you."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. You work in a country where the law allows something that the CFA Standards forbid. Which do you follow?
+
+[pause 6]
+
+The stricter one, so the Standards. The weaker law is no excuse.
+
+[pause 1]
+
+Question two. An adviser can choose between two similar funds for a client. One pays the adviser a bonus; the other is cheaper for the client. Which part of the Code decides it, and what's the answer?
+
+[pause 6]
+
+The promise to put clients' interests above your own. So the cheaper fund that fits the client, not the one with the bonus.
+
+[pause 1]
+
+Question three. What is the most serious sanction the CFA Institute can give a member?
+
+[pause 6]
+
+Losing membership and the right to use the CFA designation for good. It can't fine you or jail you; that's the job of regulators.
+
+[pause 1]
+
+Question four, from episode fifty-seven. Risk tolerance has two parts: ability, whether the client can afford a big fall, and willingness, how they feel and behave when it happens. The Standard on duties to clients asks that investments suit the client. A client is well able to take risk but very unwilling. Which one usually rules?
+
+[pause 6]
+
+The lower one, so willingness here. You explain and educate, but you don't push the client into more risk than they will live with.
+
+[pause 1.2]
+
+That's the map of the Code and Standards. The next main-course lesson walks into the first district: Standard one, professionalism, with real cases. Next up today is episode sixty-four, a deep dive: the bootstrap at work. See you there. Educational, not financial advice.

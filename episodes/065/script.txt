@@ -1,0 +1,117 @@
+Welcome back to your Daily Brief. This is episode sixty-five, on Sunday, the thirteenth of December. Markets are closed today; for Friday's closes and the whole week, go back to episode sixty-two. This is the Sunday review of the week. No new lesson. One idea from each of today's three lessons, then a second idea from lessons earlier in the week, then the week in one chain and an interview question. For each idea: a short reminder, then a question, with a pause for you to answer out loud.
+
+[pause 1.2]
+
+Part one. Today's three lessons, one idea each.
+
+First, from episode sixty-two, trust, but verify. A client can't see inside a fund, so the most important check is independent custody: a separate firm holds the clients' securities, so its records don't depend on the manager's word. Madoff's own firm held the assets and wrote the statements, and his reported returns were unusually steady.
+
+Here is your question. A manager runs his own fund, keeps the assets at his own firm, and reports a gain of about one percent every single month for ten years. Name the two warning signs, and say why each one matters.
+
+[pause 6]
+
+One: nobody independent holds the money, so the statements are only the manager's word. Two: the returns are too smooth. Real markets have bad months, so a line that never dips is a reason to check harder, not a comfort. Good checks make trust cheap.
+
+Second, from episode sixty-three, the rule on priority of transactions, in Standard six, conflicts of interest. Client trades come first, and your own trade comes last.
+
+Here is your question. A portfolio manager is about to place a very large client order to buy a share. Why would buying a little for herself just before it hurt the client, and what does the rule say?
+
+[pause 6]
+
+A big order tends to push the price up. If she buys first, she gains from the client's order, and the client may pay a higher price. So the rule says: the client's trade goes first, hers last. Her own interest must never come before the client's.
+
+Third, from episode sixty-four, skill or luck. Fama and French built a world with no skill: they took each fund's own alpha out of its returns, then redrew whole months many thousands of times. Then they counted how many funds still looked like stars, by luck alone.
+
+Here is your question. A fund company runs two hundred funds, and its advert shows its three best. Why does the no-skill world help you judge that advert?
+
+[pause 6]
+
+Because with two hundred funds, a few stars are likely by luck alone, like the coin flippers in a big hall. The no-skill world tells you how many stars luck would produce. Only if the real stars clearly outnumber the lucky ones is skill a fair suspicion. And Fama and French found that few funds have enough skill to cover their costs, though another study found a sizable minority that do. Skill is rare after costs, but not proven absent.
+
+[pause 1.2]
+
+Part two. Earlier this week, a second idea from each lesson.
+
+From episode forty-three, anomalies. An anomaly is a pattern in returns that the standard theory does not expect. There are two readings. Either it is a reward for a risk, or it is a mistake that others will trade away. The test: publishing a pattern does not remove a risk, but it does help people trade away a mistake.
+
+Here is your question. A pattern was published many years ago, and since then it has kept earning extra returns, only a little lower. Which reading does that point to, and why?
+
+[pause 6]
+
+More towards a reward for risk. If it were simply a mistake, others would have read the study and traded it away, so the extra return should have shrunk a lot. A risk doesn't go away just because people know about it. The study you heard on Monday found that, on average, patterns shrank after publication but did not vanish: some of each.
+
+From episode forty-four, the three ways to build value at risk. One of them uses history: it takes real past days and applies them to today's portfolio. It uses what really happened.
+
+Here is your question. In what way does history-based value at risk share a weakness with today's bootstrap, and what do professionals add because of it?
+
+[pause 6]
+
+Both can only use the days they have seen. Neither can show a day worse than the worst one in its history. So professionals add stress tests: they pick a bad scenario, such as a replay of two thousand eight or a sudden jump in rates, and ask what would happen to the whole portfolio.
+
+From episode forty-eight, portfolio turnover. Turnover is the share of a portfolio replaced in a year. More turnover means more trades, and every trade pays fees and the bid-ask spread, the gap between the price to buy and the price to sell.
+
+Here is your question. Two funds pick shares equally well before costs. One replaces about a tenth of its portfolio each year, the other replaces all of it. Which one is likely to leave more for its clients, and why?
+
+[pause 6]
+
+The low-turnover fund. With the same picks, the busy fund pays the spread and the fees many more times, and those costs come straight out of the clients' return. That was the pattern in the household study: the busiest traders earned the least after costs.
+
+From episode forty-nine, herding, and the career risk behind it. Herding means following what others do instead of your own analysis. Professionals herd too. Losing money together with everyone else is usually forgiven. Losing money alone, with an unusual bet, can cost you the client.
+
+Here is your question. Why can that career risk make many fund managers hold the same popular shares, even when some of them doubt the price?
+
+[pause 6]
+
+Because being wrong with the crowd is safer for a manager's job than being wrong alone. So each one stays close to what the others hold. Each choice looks sensible on its own, but together they can push a price further from what the company is worth.
+
+From episode fifty, free tools and what they leave out. Many tools work as freemium: a free tier that is useful but limited, so serious users pay. Free does not mean worse; it means you must know what is missing.
+
+Here is your question. A free site shows only two years of a company's accounts. You want to understand the company through a whole economic cycle. What is the problem, and where do you go instead?
+
+[pause 6]
+
+Two years can't show a full cycle: a boom and a downturn. So you go to the company's own annual reports, about ten years of them. That is also the primary source, the original, not a copy.
+
+From episode fifty-six, constraints shape the mix. The time horizon matters: the longer until the money is needed, the more time there is to recover from a bad year, so more can go into shares. Money needed soon belongs in cash and short-term bonds.
+
+Here is your question. Take the couple from that lesson, saving at forty for retirement in twenty-five years. Now they are sixty-three, and they will start living on the money in two years. What has changed in the plan, and what does it do to the mix?
+
+[pause 6]
+
+The time horizon has become short, and soon they will need cash each year, which is liquidity. A big fall now leaves little time to recover. So the plan moves part of the money away from shares, towards cash and short-term bonds, and the review should write that down.
+
+From episode fifty-seven, human capital: the value of the work you will do for the rest of your life. A stable salary behaves a bit like a bond. But pay that depends on the stock market behaves more like shares.
+
+Here is your question. Two people aged thirty have the same savings. One is a teacher with a steady salary. The other is a stockbroker paid mostly in bonuses. Who has more ability to hold shares, and why?
+
+[pause 6]
+
+The teacher. Her salary keeps coming whatever the market does, like a bond. The stockbroker's bonuses shrink when markets fall, just when his savings fall too. So his income and his savings fall together, and his ability to hold more shares is lower than his age suggests.
+
+From episode fifty-eight, checking a broker. Many apps use a firm licensed in another European country, or a partner bank. The deposit guarantee and investor compensation usually come from the country where the firm or bank holding your money is licensed, and the rules can differ.
+
+Here is your question. You open an account with an app whose broker is licensed in another European country. Which question should you answer before you send cash, and where do you find the answer?
+
+[pause 6]
+
+Which firm holds my shares, which bank holds my cash, and which country's scheme covers it. The broker's terms should say so, and BaFin's free company database shows whether the firm is authorised in Germany, or is a firm from another European country that has told BaFin it offers services here.
+
+[pause 1.2]
+
+Now the week in one chain. Markets are nearly efficient, and some patterns pay for risk while others are mistakes that fade. Risk numbers built from history can't see a storm worse than the past, so we add stress tests. Our minds trade too much and follow the crowd, so we write plans while calm, set the risk level from ability and willingness, and keep costs down. Then this weekend, the base under all of it: trust. Clients can't check everything, so the client comes first, conflicts are avoided or disclosed, and someone independent checks. And stars are judged against what luck alone would produce.
+
+[pause 1.2]
+
+Part three. Interview corner. A question that joins today's lessons. "A friend wants to invest with a manager who shows an excellent five-year record. What would you check before saying it looks good?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 12]
+
+Here is a model answer, and yours can be different. First, who holds the money: is there an independent custodian, an outside auditor and a regulator? Second, how smooth the returns are; a line with no bad months is a reason to look harder. Third, conflicts: how is the manager paid, and are fees and commissions disclosed? Fourth, skill or luck: five years is a short record, so the range around it is wide, and if the firm runs many funds, some star is likely by chance. And last, does it fit my friend's horizon and risk tolerance, not just the manager's story?
+
+[pause 1.2]
+
+Quick recap. Verify, don't just trust. The client's trade comes first. And judge every star against the luck it could be.
+
+[pause 1]
+
+Tomorrow is Monday. Episode sixty-six opens with the markets, then the next main-course lesson: Standard one, professionalism. And later in the day, the deal of the week: Saudi Aramco's listing on the stock market. See you there. Educational, not financial advice.

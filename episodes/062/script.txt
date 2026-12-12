@@ -1,0 +1,121 @@
+Welcome back to your Daily Brief. This is episode sixty-two, on Sunday, the thirteenth of December. Today has four episodes. This one: weekend markets, then a new part of the course, ethics.
+
+A thirty-second recap of the last two main-course lessons. Episode fifty-six: an investment policy statement is the written plan between a client and the manager, with objectives for return and risk, and limits such as time horizon and liquidity. Episode fifty-seven: risk tolerance has two parts. Ability is what the client's situation can carry. Willingness is how the client feels and behaves when prices fall. When the two disagree, the lower one usually rules.
+
+[pause 1.2]
+
+Part one. The markets.
+
+It's the weekend, so markets are closed. Our data comes from the News Lab file, saved on Saturday around midday, Berlin time. Yesterday I said the rows for Friday were only a midday snapshot. Now they are complete closes, so today we can finish the week.
+
+On Friday, the S and P 500 rose about a quarter of a percent. It closed at about seven thousand and sixty-six. The Nasdaq 100, the big technology shares, rose about one percent. In Europe it was the other way: the DAX fell about one percent, and the Euro Stoxx 50 fell about three quarters of a percent.
+
+The big mover was oil. Brent fell about six percent on Friday, to about eighty-five dollars a barrel. Gold was flat, at about three thousand seven hundred and forty dollars an ounce. The US ten-year Treasury yield dipped to about four point eight eight percent.
+
+Now the whole week, from the Friday before to this Friday. The S and P 500 lost about three percent, and the Nasdaq 100 about two percent. The DAX and the Euro Stoxx 50 each lost about two percent. Brent lost about seven and a half percent. Gold lost about one percent. The ten-year yield fell about fourteen basis points over the week. And Bitcoin, on a snapshot from Saturday, was at about forty-seven thousand seven hundred dollars.
+
+Why did oil fall so much on Friday? I found no published report for Friday itself that I can check, so I won't guess. Price data tells us what moved, not why.
+
+What to notice. Every number I just read, you took on trust. And you shouldn't have to, because the numbers come with a source you can check. That is today's lesson in one sentence.
+
+[pause 1.2]
+
+Part two. Today's lesson: ethics, and why trust is the product.
+
+Today has three ideas. One: in asset management, trust is what the client buys. Two: conflicts of interest, the main way trust gets broken. Three: checks that let a client trust without having to believe blindly.
+
+Idea one. Trust is the product.
+
+Start with a picture. You take your car to a mechanic. He says the brakes need new parts, for five hundred euros. Can you check? Not really. You don't know brakes, and you can't see inside. You pay because you trust him.
+
+Money management works the same way, only more so. When you buy bread, you taste it and know. When you hand money to a manager, you can't taste the result. The manager knows much more than you do about what is really happening with your money. This is called an information gap: one side knows much more than the other, so the other side has to rely on trust.
+
+First example. A fund is up ten percent this year. Was that skill, or luck? You learned in episode seventeen that one good year proves very little. It can take many years of results before you can tell skill from luck. So for years, the client is mostly buying the manager's honesty and process, not proven results.
+
+Second example. You give a manager one hundred thousand euros. Each month you get a statement that says your money is now worth one hundred and two thousand. That piece of paper is all you see. If it is false, you might not find out until you try to take your money out.
+
+So the product an asset manager sells is not only returns. It is trust: that the manager does what the agreement says, puts the client first, and reports the truth. And when trust breaks, clients leave, and the fees go with them. Ethics is the business.
+
+[pause 1]
+
+Idea two. Conflicts of interest.
+
+A picture first. You ask a waiter which wine is good. If the waiter gets a bonus for selling the most expensive bottle, can you trust the answer? Maybe the advice is honest. But the waiter now has two interests: yours and his own. That is a conflict of interest: the person advising you gains from something that may not be best for you.
+
+First example, round numbers. An adviser can recommend two funds that are very similar. Fund A pays the adviser a commission of three percent. Fund B pays nothing. On a client's one hundred thousand euros, fund A puts three thousand euros in the adviser's pocket. Even an honest adviser now has a reason to lean towards fund A, and the client may never know.
+
+Second example, a real one. In September 2016, the US Consumer Financial Protection Bureau fined Wells Fargo one hundred million dollars. That was its largest penalty up to then. The regulator found that employees had opened more than two million deposit and credit card accounts that customers may not have asked for. Why? The regulator's own words: employees were "spurred by sales targets and compensation incentives". With other authorities, the fines came to about one hundred and eighty-five million dollars.
+
+The fine was not the biggest cost. In 2018, after these and other failures, the Federal Reserve capped how large the bank could grow. That cap was only lifted in June 2025, about seven years later. Broken trust cost far more than the fine.
+
+What do good firms do about conflicts? Three things, in order of strength. Avoid the conflict where possible, for example by not paying staff on sales of one product. If it can't be avoided, tell the client clearly. And always put the client's interest first.
+
+[pause 1]
+
+Checkpoint. A pause to test yourself. What is a conflict of interest? Say it in one sentence.
+
+[pause 5]
+
+The adviser gains from something that may not be best for you.
+
+[pause 1]
+
+Idea three. Trust, but verify.
+
+A picture. In a shop, at the end of the day, the cashier counts the money with a second person watching. Not because the cashier is dishonest, but so that nobody has to take it on faith. Good checks make trust cheap.
+
+In asset management, the most important check is custody. You learned in episode fifty-eight that custody means a firm holds and keeps safe the securities that belong to clients. If that custodian is independent, its records don't depend on the manager's word. Then an outside auditor checks the accounts, and a regulator inspects.
+
+The real case is Bernard Madoff. For decades, clients got statements showing trades and profits. But Madoff's own firm held the assets and produced the statements, so no independent custodian confirmed that the shares existed. It was a Ponzi scheme: old clients were paid with new clients' money. It collapsed in December 2008. The next year, he was sentenced to one hundred and fifty years in prison.
+
+The SEC's own watchdog, its inspector general, later found that the regulator received six serious complaints over about sixteen years. The SEC never checked Madoff's trades with an independent third party, the central record-keeper for shares. The watchdog's expert called that the most critical step in checking for a Ponzi scheme. After Madoff, in December 2009, the SEC tightened its custody rule: in many cases where an adviser has custody of client assets, an independent accountant must now check each year, by surprise, that the assets exist. The court-appointed trustee has recovered, or agreed to recover, about fifteen and a half billion dollars for victims. That is as of late November 2026.
+
+Two lessons for any investor. First: ask who holds the money. If a manager runs one hundred million euros, an independent custodian bank should be able to confirm those assets, separately from the manager. Second: be careful with returns that look too smooth. A fund that says it gains about one percent every single month, year after year, is a warning sign, not a comfort. Madoff's reported returns were unusually steady, and that was one of the red flags people raised about him. It echoes episode sixty-one: a calm number can hide something.
+
+[pause 1]
+
+A fair counter-view. Some economists argue that markets punish bad behaviour on their own: a firm that cheats loses clients, so it has every reason to be honest. There is truth in that: a good name brings future clients. But the Madoff case shows the market's punishment can come decades too late for the victims. That is why rules and independent checks exist alongside reputation.
+
+Recap. Three ideas. One: clients can't easily check what a manager does, so trust is the product. Two: conflicts of interest are the main way trust breaks; avoid them, disclose them, put the client first. Three: trust, but verify; independent custody, audits and regulators let clients trust without believing blindly.
+
+[pause 1.2]
+
+Part three. Interview corner.
+
+A common question: "Why does ethics matter in asset management, beyond following the law?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 12]
+
+A model answer. "Clients can't easily check what we do with their money, and good or bad results take years to judge. So what they really buy is trust. Conflicts of interest are the main threat to that trust, so I would avoid them where I can, disclose the rest, and always put the client first. And Madoff shows why independent custody and checks matter: trust should be verified, not assumed."
+
+[pause 1.2]
+
+Part four. The quiz. Four questions. Pause and answer out loud.
+
+Question one. Why is trust the product in asset management?
+
+[pause 6]
+
+Because the manager knows much more than the client, and the client can't easily check the result. So the client relies on the manager's honesty.
+
+Question two. An adviser earns a three percent commission on one fund and nothing on a very similar fund. What is the problem, and what are the three ways to deal with it?
+
+[pause 6]
+
+It is a conflict of interest: the adviser gains from a choice that may not be best for the client. Avoid it if possible, disclose it clearly, and always put the client first.
+
+Question three. In the Madoff case, which missing check let the fraud run so long?
+
+[pause 6]
+
+Independent custody and verification. Madoff's own firm held the assets and made the statements, and no one checked the trades with an independent third party.
+
+Question four, an older idea. Cue, from episode fifty-eight: shares held in custody stay the client's property, separate from the broker's own assets. If a broker that holds your shares goes bust, what happens to the shares, and what is not covered?
+
+[pause 6]
+
+They stay yours and are not shared out to the broker's creditors, though you may wait to get them back. A fall in their price meanwhile is not covered. Well done.
+
+[pause 1.2]
+
+Next is episode sixty-three: the CFA Institute's Code of Ethics and its Standards of Professional Conduct, the rule book that turns today's ideas into duties. See you there. Educational, not financial advice.

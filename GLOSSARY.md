@@ -225,3 +225,10 @@
 | 58 | Deposit guarantee | Legal protection of bank deposits, up to 100,000 euros per person per bank (EU, as of Dec 2026) |
 | 58 | Investor compensation (EdW) | German scheme for clients of securities firms: 90% of a claim, up to 20,000 euros, if the firm cannot return money or securities (as of Dec 2026); never covers price falls |
 | 58 | Limit order | An order that only trades at your price or better |
+| 62 | Conflict of interest | When the person advising you gains from something that may not be best for you |
+| 62 | Custody (independent) | A separate firm holds the clients' securities, so the records don't depend on the manager's word |
+| 62 | Ponzi scheme | Old clients are paid with new clients' money |
+| 63 | CFA Code of Ethics | Six short promises every CFA member and candidate signs up to (Code effective 1 Jan 2024, as of Dec 2026) |
+| 63 | Standards of Professional Conduct | Seven groups of specific rules: professionalism, market integrity, clients, employers, analysis, conflicts, member duties |
+| 63 | Priority of transactions | Client trades go before your own |
+| 64 | Block bootstrap | Redrawing whole blocks of days or months, so calm and stormy spells stay together |
