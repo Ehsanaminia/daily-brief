@@ -1,0 +1,95 @@
+Hello, and welcome to Road to CIO Stories. This is story number four, for Thursday, the seventeenth of December. Thursday is an economy story, told from official records and economic historians. At the end, you tell the story back.
+
+How can one single price shake a whole economy? We go back to nineteen seventy-three, when the price of oil roughly quadrupled within a few months, and an ugly word became famous. Stagflation.
+
+[pause 1]
+
+Part one. A world running hot.
+
+In the early nineteen-seventies, the big Western economies were growing and using more and more oil. Oil heated homes, ran factories, and filled almost every car and truck.
+
+America had long been a giant oil producer. But according to the economist James Hamilton, its own production had stopped growing, and it was buying more and more oil from abroad. A Federal Reserve History essay adds a key detail: the American oil industry had almost no spare capacity left. Spare capacity is like a spare tyre in the boot. When something goes wrong, you can use it. In nineteen seventy-three, there was no spare tyre.
+
+Prices in general were already rising. According to the head of the Federal Reserve, Arthur Burns, by the middle of that year wholesale prices of industrial goods were rising by more than ten percent a year. And the old money system, where the dollar was tied to gold, had broken down in nineteen seventy-one. The dollar lost value, and the Fed History essay notes that this cut what the oil-selling countries really earned.
+
+[pause 1]
+
+Part two. October nineteen seventy-three.
+
+On the sixth of October, nineteen seventy-three, Egypt and Syria attacked Israel. This was the Yom Kippur War.
+
+Eleven days later, the Arab members of OPEC announced an embargo. OPEC is the club of big oil-exporting countries. An embargo is a ban: they would stop selling oil to countries they saw as supporting Israel. They also cut how much oil they pumped. On the nineteenth of October, President Nixon asked Congress for about two billion dollars of emergency aid for Israel. According to the Fed History essay, the embargo against the United States began right after that request. The US State Department's historians say it was also extended to other countries, including the Netherlands.
+
+How big was the cut? Hamilton calculates that in November, Arab OPEC members were producing about four point four million barrels a day less than in September. That was about seven and a half percent of all the oil the world produced. Hamilton also notes that another economist, Lutz Kilian, thinks this makes the cut look too big, because Saudi Arabia and Kuwait had pumped an unusually large amount in September. So even the size of the shock is debated.
+
+[pause 1]
+
+Part three. The price.
+
+Now the price. The State Department's historians describe it in two steps: the price of a barrel first doubled, and then quadrupled. Hamilton writes that on New Year's Day, nineteen seventy-four, the Persian Gulf countries doubled the price. The Fed History essay gives the whole jump. Before the embargo, a barrel cost about two dollars and ninety cents. By January nineteen seventy-four, it cost about eleven dollars and sixty-five cents. That's almost exactly four times as much, in about three months.
+
+Why can a cut of less than a tenth push a price up four times? The Fed History essay gives one reason: with no spare capacity, American producers could not pump more to fill the gap, so the price had to rise. Behind that sits a general mechanism. Picture a bakery on a cold morning. Everyone in the queue needs bread for breakfast, and today the baker has a bit less than usual. Nobody can switch to something else by tomorrow. So the people who really need bread bid more and more, until enough of them give up. When buyers can't quickly change how much they use, a small shortage can mean a very big jump in price.
+
+Oil works a lot like that bread. Hamilton writes that in the short run, the demand for oil barely responds to its price. You still have to drive to work. Your factory still needs fuel. You can't buy a new car, or insulate your house, in a week.
+
+[pause 1]
+
+Part four. Queues, limits and a slump.
+
+In America, the shock was made worse by a rule. Since nineteen seventy-one, President Nixon's government had controlled many prices by law. Hamilton writes that these price controls made the move to dearer imported oil much bumpier. When a price is not allowed to rise to where buyers and sellers meet, the shortage doesn't disappear. It shows up in another form: queues.
+
+And there were queues. Long lines of cars waited outside petrol stations. Hamilton cites a study which estimated that for people in American cities, the time spent waiting added about an eighth to the full cost of petrol in December nineteen seventy-three. By March nineteen seventy-four, it added about half.
+
+The embargo ended in March nineteen seventy-four. But the Fed History essay notes that the higher prices stayed.
+
+By then, the slump had already begun. The National Bureau of Economic Research, the official judge of American business cycles, dates the recession from November nineteen seventy-three to March nineteen seventy-five. Sixteen months, a long one. American unemployment roughly doubled. It went from below five percent to about nine percent. The peak came in May nineteen seventy-five. And prices kept racing. Over nineteen seventy-four, American consumer prices rose by about twelve percent.
+
+Governments changed the rules for the future. The State Department's historians list a national speed limit of fifty-five miles an hour, fuel economy standards for cars, and an emergency oil store called the Strategic Petroleum Reserve. And in November nineteen seventy-four, rich oil-importing countries set up the International Energy Agency, the I E A. As of today, each member that imports more oil than it exports must hold stocks equal to at least ninety days of those net imports. A shared pantry for the next bad morning.
+
+[pause 1]
+
+Part five. The new word, and the big debate.
+
+Now there were two bad things at once: an economy standing still, and prices running away. The word for it is stagflation. Stagnation plus inflation.
+
+Why does an oil shock push both ways? Hamilton describes the squeeze. Think of a family budget. If filling the car and heating the house suddenly cost much more, the money has to come from somewhere else. Less eating out, fewer new clothes, and no new car this year. Hamilton points to car buying in particular. People stop buying cars, especially big American ones, and the workers and factories that built them can't quickly switch to making something else. So the loss spreads further than the oil bill itself.
+
+That's the stagnation part. The inflation part is simpler. Oil goes into transport, plastics, fertiliser and heating. When it costs four times as much, many other prices follow.
+
+Now the debate, which is still alive. How much of the misery of the seventies was really the oil shock?
+
+Hamilton's view is that the link between oil shocks and recessions is too strong to be just a coincidence. He calls oil shocks a contributing factor in at least some recessions, and says clearly that they were not the only cause.
+
+Two other economists, Robert Barsky and Lutz Kilian, wrote a well-known paper asking: do we really know that oil caused the Great Stagflation? Their answer leans towards money. They argue that swings in monetary policy, between too loose and too tight, can by themselves create stagflation of a realistic size. And they argue that the jump in oil prices was in large part a response to those economic forces, not just a bolt from the blue.
+
+The Fed History essay lands in between. It calls the crisis one of many factors in a perfect economic storm, and says American policymakers underestimated their own part in the inflation of the seventies. It also cites a later Fed chairman, Ben Bernanke, who argued that a central bank cannot fully offset both effects of an oil shock. Picture a driver with one pedal for two problems. Press harder to fight the slump, and prices rise faster. Brake to fight the inflation, and the slump gets deeper.
+
+[pause 1]
+
+What it teaches.
+
+Three lessons.
+
+One. When buyers can't quickly change how much they use, even a modest cut in supply can cause a very large jump in price.
+
+Two. One price can spread through a whole economy. It squeezes family budgets, it hits whole industries like car making, and it pushes up other prices. You met inflation in episode thirteen, with the basket of shopping that costs a bit more next year. In episode forty, you met the airline whose shares tend to fall when oil jumps, because fuel is one of its biggest costs. Nineteen seventy-three was that same force, hitting a whole economy at once.
+
+Three, the limit. Be careful with a single, neat cause. The oil shock is the famous story, but serious economists still disagree about how much of the stagflation came from oil, and how much from loose money and forces that were already there. A good analyst says which view is whose.
+
+[pause 1]
+
+Now it's your turn. The sixty-second tell it back.
+
+Tell the story of nineteen seventy-three out loud, in three parts. One: the situation. What was the world like before October, and what happened then? Two: the problem. Why did the price jump so much, and what did it do to families and the economy? Three: what it teaches. Use the words embargo, stagflation and spare capacity once each. Go.
+
+[pause 60]
+
+Here's one way to tell it. In nineteen seventy-three, the rich world ran on oil and prices were already rising. In October, during a war, Arab oil producers declared an embargo and cut supply. With no spare capacity, and people unable to use less oil quickly, the price roughly quadrupled in about three months. Queues formed, families spent less on other things, and a long recession came with high inflation: stagflation. The lesson: a small cut in supply can cause a huge jump in price. But economists still disagree on how much of the damage came from oil, and how much from loose money.
+
+[pause 1]
+
+Tomorrow is Friday, so it's a company story: Toyota, the factory that hated waste. Toyota's own company history says that after the oil crisis at the end of nineteen seventy-three, it began developing a light, economical car, aiming for the best fuel efficiency in its class. But the bigger story is how one Japanese company learned to build cars while wasting almost nothing.
+
+Today's facts come from the Federal Reserve History essay on the oil shock; James Hamilton's paper Historical Oil Shocks; the US State Department's Office of the Historian; Barsky and Kilian's paper on the Great Stagflation; the National Bureau of Economic Research; American price and jobs data from the Saint Louis Fed; and the International Energy Agency. The sources are in the show notes.
+
+Educational, not financial advice.
