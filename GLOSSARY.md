@@ -232,3 +232,21 @@
 | 63 | Standards of Professional Conduct | Seven groups of specific rules: professionalism, market integrity, clients, employers, analysis, conflicts, member duties |
 | 63 | Priority of transactions | Client trades go before your own |
 | 64 | Block bootstrap | Redrawing whole blocks of days or months, so calm and stormy spells stay together |
+| 66 | Independence and objectivity (CFA Standard I B) | your view is your own and based on facts, not on gifts or pressure. Example: refuse a broker's ski weekend when you choose the brokers. |
+| 66 | Misrepresentation (CFA Standard I C) | an untrue statement, or leaving out facts so the picture misleads. Example: "this fund made 10%, so you'll make 10%." |
+| 66 | Plagiarism | using someone else's work as your own. Example: copying a rival's chart into your report with no source. |
+| 66 | Misconduct (CFA Standard I D) | dishonesty, fraud or deceit in your professional life. Example: making up claims about a company on a blog. |
+| 66 | Dissociate | step away from a breach of the rules and stop being part of it, after raising it inside the firm. |
+| 66 | Whistleblower | a person who reports wrongdoing, often protected by law (EU directive 2019). |
+| 67 | Material nonpublic information (MNPI) | information that would probably move a price, or that a reasonable investor would want, and that the market doesn't have yet. Example: a takeover offer known only to the bankers. |
+| 67 | Inside information (EU) | the EU law's name for it (Market Abuse Regulation, Art. 7). |
+| 67 | Mosaic theory | building a big conclusion from many public or unimportant pieces by your own work; allowed. Example: truck counts plus customer chats. |
+| 67 | Market manipulation | faking prices or volume to mislead others, by false stories (pump and dump) or fake trades (wash trades, spoofing). |
+| 67 | Spoofing | placing big orders you never mean to fill, to move the price, then cancelling them. |
+| 67 | Wash trade | buying and selling the same thing with yourself to fake trading volume. |
+| 67 | Pump and dump | buy a small share, hype it with false stories, sell to the buyers who rush in. |
+| 68 | IPO (initial public offering) | A company's first sale of shares to the public; afterwards its shares trade on an exchange |
+| 68 | Primary offering vs secondary sale | New shares (money to the company) vs existing shares sold by owners (money to them); "secondary offering" usually means a later sale after the listing |
+| 68 | Bookbuilding | Banks (underwriters) collect investors' orders, how many shares at what price, to set the IPO price |
+| 68 | Underpricing | IPO price below the first trading price; the gap is "money left on the table" |
+| 68 | Free float | The part of a company's shares actually available to trade; most indexes weigh companies by it |

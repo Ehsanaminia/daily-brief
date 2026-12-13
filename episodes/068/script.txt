@@ -1,0 +1,119 @@
+Welcome back to your Daily Brief. This is episode sixty-eight, on Monday, the fourteenth of December. For the markets, go back to episode sixty-six. Mondays are for the deal of the week, in our series Deals and Corporate Finance. Today: the biggest stock market listing the world had seen, Saudi Aramco in two thousand and nineteen.
+
+[pause 1.2]
+
+A thirty-second primer of two ideas this lesson uses. First, a share is a small piece of ownership in a company. Own one share out of a hundred, and you own that same slice of the company and of its profits. Second, from last Monday: when a company issues new shares, each old share owns a smaller slice. That is dilution. Keep both in mind. Let's go.
+
+[pause 1.2]
+
+Part one. Today's lesson. An I P O: a company sells shares to the public.
+
+Today has three ideas. One: what an I P O is, and who gets the money. Two: how the price is set, and why the first day often jumps. Three: free float, and why it decides how much index funds buy.
+
+Idea one. What an I P O is, and who gets the money.
+
+Start with a picture. A family owns a successful bakery, and nobody else can buy a piece. One day the family decides to sell slices of the business to anyone, and to let those slices be traded every day in a public market. That first sale to the public is an initial public offering, or I P O. After it, the company is listed: its shares trade on a stock exchange.
+
+Why do it? Two very different reasons.
+
+Reason one: the company needs money. It creates new shares and sells them, and the money goes into the company, to open new shops. This is called a primary offering. The old owners are diluted, but the company is richer.
+
+Reason two: the owners want to sell some of the shares they already own. The money goes to the owners, not to the company. This is called a secondary sale. You will also hear secondary offering, which usually means owners selling later, after the listing.
+
+Two round-number examples. A company creates ten new shares and sells them at ten euros each. The company receives a hundred euros. Now the founder sells ten of her own shares at the same price. She receives the hundred euros, and the company receives nothing.
+
+Now the real deal. Aramco is Saudi Arabia's national oil company. Before two thousand and nineteen, the Saudi government owned all of it. Aramco's own announcement in November two thousand and nineteen said the offering would be a sale by the government of part of its shares, and would consist only of existing shares. So this was reason two. The money went to the government, the seller, not into Aramco.
+
+[pause 1]
+
+Checkpoint. When you read about a new listing, what is the first question? Who gets the money: the company, through new shares, or the existing owners, selling theirs? In Aramco's case, the government.
+
+[pause 1.2]
+
+Idea two. How the price is set, and why the first day often jumps.
+
+Here is the picture. To sell a rare painting, you don't guess a price. You hire an auction house, which asks the likely buyers what they would pay.
+
+In an I P O, the auction house is a group of investment banks, the underwriters. They give a price range, then collect orders from big investors: how many shares, at what price. That list of orders is the book, so the process is called bookbuilding. When the book is full, the seller and the banks set one final price.
+
+Aramco set its price at the top of its range: thirty-two Saudi riyals a share, about eight and a half dollars. It sold one and a half percent of the company. That raised about twenty-five point six billion dollars. It beat the record of the Chinese company Alibaba, which raised about twenty-five billion in two thousand and fourteen.
+
+Now the price tag on the whole company. At thirty-two riyals, Aramco was valued at about one point seven trillion dollars. That was below the two trillion that Crown Prince Mohammed bin Salman had long talked about. Why lower? Because buyers decide. International funds balked at the price, and Aramco dropped its planned investor meetings in New York and London. Of the shares for big investors, less than a quarter went to investors from outside Saudi Arabia, according to a lead Saudi bank. Most of the demand came from home and from the region. Saudi citizens were also offered cheap loans. And Saudi individual buyers who held on for six months were promised a free bonus. It was one extra share for every ten they bought.
+
+In January two thousand and twenty, the government also sold some extra shares, which the banks had already handed out during bookbuilding. That raised the total to about twenty-nine point four billion dollars.
+
+Trading began on the eleventh of December, two thousand and nineteen, on the Saudi exchange, Tadawul. The shares jumped ten percent on the first day, the most the exchange's daily limit allowed. The next morning, they jumped another ten percent at the open. The value touched two trillion dollars, before falling back during the day.
+
+That first-day jump has a name: underpricing. The I P O price was below what buyers paid in the market straight after. Round-number example: shares sold at ten euros close the first day at twelve. Buyers in the I P O gain twenty percent in a day. The seller sold at ten what the market valued at twelve. The difference is called money left on the table.
+
+Why would a seller accept that? A slightly low price helps fill the book, rewards big investors for telling the banks what they would pay, and avoids the embarrassment of a share that falls on day one.
+
+[pause 1]
+
+Checkpoint. If a new share jumps on its first day, who gains, and who gives up value? The I P O buyers gain. The seller could have sold higher.
+
+[pause 1.2]
+
+Idea three. Free float, and why it decides how much index funds buy.
+
+Picture a huge warehouse with only one small door. However big the warehouse is, shops can only buy what comes through that door.
+
+Free float is the part of a company's shares that is actually available to trade, not locked up with a government, a family or another long-term holder. Aramco sold only one and a half percent. And MSCI, a big index company, counted only about half a percent of Aramco as free float under its own rules.
+
+Now the link to index funds. Most big stock indexes weigh a company not by its total value, but by its free-float value. Round-number example: a company is worth one hundred billion euros, and ten percent of its shares can trade. In the index, it counts as if it were worth only ten billion. And the mechanism: an index fund must hold each company in its index weight. So when a company joins an index, every fund that copies that index has to buy its shares, at once. A bigger free float means a bigger weight, and more forced buying.
+
+That is what happened with Aramco. At its first close, it was the most valuable listed company in the world, according to MSCI. It joined MSCI's emerging markets index on the eighteenth of December, two thousand and nineteen. Yet its weight there was only about a sixth of one percent. The door was tiny. Index funds had to buy, but only a little.
+
+Later, in June two thousand and twenty-four, the government sold about twelve billion dollars more, and Aramco said most of it went to international investors. The door opened a little wider.
+
+[pause 1]
+
+Checkpoint. Why can the world's most valuable company have a tiny weight in an index? Because indexes count only the free float. Aramco's door was very small.
+
+[pause 1.2]
+
+The strongest counter-view. The finance professor Jay Ritter has collected I P O data for decades. His data on American I P Os goes back to nineteen eighty. First, on day one, they rose about nineteen percent on average. So sellers leave a lot of money on the table. Second, after that first day, I P O shares have on average done worse than the market. Over their first three years, they trailed the whole market by about twenty percentage points. One reason Ritter and others give: companies tend to list when investors are most excited about their industry, so prices start high. Compared with similar young and small companies, the gap is smaller, under ten points. So the first-day jump mostly goes to those who get shares at the offer price, and buying the hype afterwards has, on average, not paid.
+
+[pause 1]
+
+Quick recap. One: in an I P O, new shares bring money to the company, existing shares bring money to the owners; Aramco's went to the government. Two: banks build a book of orders to set the price, and the first-day jump is called underpricing. Three: indexes weigh by free float, so Aramco's weight was tiny despite its size.
+
+[pause 1.2]
+
+Part two. Interview corner. "A big company is about to list on the stock exchange. What would you look at before deciding whether your fund takes part?" Answer out loud, in thirty seconds.
+
+[pause 30]
+
+A model answer; yours can differ. First, who gets the money: if the company sells new shares, what will it do with the money; if the owners sell, why now? Second, the price, against what the company's future profits are worth, not the excitement. Third, the free float: a small float means a small index weight, and the old owners may sell more later. Fourth, who else is in the book; if experienced international funds stay away, as with Aramco, ask why. And on average, I P Os jump on day one, then trail the market for years.
+
+[pause 1.2]
+
+Part three. The quiz. Four questions. Pause and answer out loud.
+
+Question one. In Aramco's I P O, the shares sold already existed. So who received the money, and why does that matter?
+
+[pause 6]
+
+The Saudi government, the seller. Aramco itself got no new money, so the sale was about the owner cashing in, not funding growth.
+
+Question two. A new share is sold at ten euros and closes its first day at twelve. Who gained, and what is the gap called?
+
+[pause 6]
+
+The buyers in the I P O gained about twenty percent. The seller sold below what the market paid, so the gap is underpricing, or money left on the table.
+
+Question three. Why did the most valuable company in the world get only a tiny weight in an emerging markets index?
+
+[pause 6]
+
+Because the index weighs companies by free float, and only a very small part of Aramco could trade.
+
+Question four, from last Monday. Cue: dilution means each old share owns a smaller slice. In an I P O where a company sells new shares, why are the old owners diluted, and when is that still fine?
+
+[pause 6]
+
+Because there are more shares. It is fine if the money raised makes the company worth more than the slice they gave away. Well done.
+
+[pause 1.2]
+
+Next, in episode sixty-nine: today's review, with today's three lessons, the lessons from Friday to Sunday, and last Monday's. See you there. Educational, not financial advice.

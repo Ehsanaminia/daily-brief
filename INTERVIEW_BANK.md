@@ -222,3 +222,16 @@ Model answer: Measure returns above the safe rate and alpha after the fund's fac
 ## Ep 65 (Review of the week)
 **Q: A friend wants to invest with a manager who shows an excellent five-year record. What would you check first?**
 Model answer: Who holds the money (independent custodian, outside auditor, regulator); how smooth the returns are (no bad months is a red flag); conflicts and how the manager is paid; skill or luck (short record, wide range, many funds); fit with the friend's horizon and risk tolerance.
+
+## Ep 66 (Standard I: professionalism)
+- (ep 066, Standard I B) "A company you cover invites you to its headquarters and offers to pay for your flight and a luxury hotel. What do you do?" Model: go, but your firm pays for commercial travel and hotel; CFA guidance says no company should pay an analyst's air travel; modest things like lunch are fine; tell your employer; your view must be your own, otherwise clients may doubt the rating.
+
+## Ep 67 (Standard II: integrity of capital markets)
+- (ep 067, W6-8, ethics) "What is material nonpublic information, and how does an analyst build an edge without it?" Model answer: would move the price or a reasonable investor would want it, and not yet released; can't trade or tip (CFA Standard II A, EU MAR); legal edge = mosaic of public and non-material pieces through own analysis; if tipped: don't trade, tell compliance, document the research.
+
+## Ep 68 (Deal of the week: Saudi Aramco's record listing)
+**Q: A big company is about to list on the stock exchange. What would you look at before deciding whether your fund takes part?**
+Model answer: Who gets the money (new shares: what will the company do with it; owners selling: why now); the price against the value of future profits, not the excitement; the free float (small float = small index weight, old owners may sell more later); who is in the book (if experienced international funds stay away, as with Aramco 2019, ask why); and the research (Ritter): IPOs jump on day one on average, then trail the market for years.
+
+## Ep 69 (Review: mosaic vs tip)
+- (ep 069, D review, ethics + research) "You've talked to a company's suppliers and customers and read every public report. Then a friend at the company tells you, off the record, about a big unannounced contract. What can you do with each piece?" Model: suppliers, customers, public reports = mosaic, usable; the contract = material nonpublic information: don't trade, don't pass on, tell compliance; keep notes of how the view was built; refuse anything offered for a good rating (independence, Standard I B).

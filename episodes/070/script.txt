@@ -1,0 +1,67 @@
+Good morning, and welcome back to your Daily Brief. This is episode seventy, on Monday, the fourteenth of December. It is the spaced review for your way to work. The markets update is in the first episode of the day, episode sixty-six. This one: six ideas from the oldest lessons, from episode eight to episode fourteen, each with a short reminder and a question. No new teaching. And no Instrument Atlas card today: the next cards wait for the block on how markets really work. Let's go.
+
+[pause 1.2]
+
+One. From episode eight, a payment that goes on forever, and grows. Its value today depends on the gap between two numbers: the rate investors want, and the growth rate of the payment. The smaller that gap, the higher the value.
+
+Here is a mechanism question. An analyst values a company with a growing payment forever. She raises her growth guess by a few points, so it gets close to the rate investors want. What happens to the value, and why is that a warning?
+
+[pause 6]
+
+The value jumps, many times over. In episode eight's example, investors wanted eight percent. The growth guess moved from three percent to seven. The value went from eighty dollars a share to four hundred. A small change in a guess about forever makes a huge change in value. So a professional always asks: is this growth believable, and well below the rate?
+
+[pause 1]
+
+Two. From episode nine, two kinds of return. The time-weighted return shows how the manager did with each euro, whatever money came in or went out. The money-weighted return shows how one investor did, given when they put money in and took it out.
+
+Quick question. A fund rises in year one and falls in year two. An investor puts in a little at the start, then much more just before the fall. Which return looks worse for the investor, and why?
+
+[pause 6]
+
+The money-weighted return. Most of the investor's money was in the fund in the bad year, so the bad year counts most for the investor. In the example from episode nine, the fund itself was up, about four percent a year. But the investor lost about eight percent a year. Same fund, different timing. That is why a manager is judged on the time-weighted return: the manager doesn't control when clients add or take out money.
+
+[pause 1]
+
+Three. From episode ten, the wrong benchmark. A benchmark is the yardstick for judging a manager. It should match what the manager actually invests in.
+
+Here is a mechanism question. A technology fund simply holds what the Nasdaq 100 holds. It is judged against the S and P 500. In a week when technology shares beat the wider market, the manager looks like a star. Why is that fake skill?
+
+[pause 6]
+
+Because the fund only did what its own market did. The gap against the S and P 500 comes from the kind of shares it holds, not from any choice by the manager. In a year when technology lags, the same yardstick makes the same manager look weak. Against the right benchmark, the Nasdaq 100, both times the answer is: no skill shown. A wrong benchmark turns market moves into fake skill or fake failure.
+
+[pause 1]
+
+Four. From episode eleven, how risk grows with time. If an index swings about one percent a day, it doesn't swing two hundred and fifty percent over a year of trading days. Volatility grows more slowly than time, with the square root of time.
+
+Quick question. Why does risk grow more slowly than time itself?
+
+[pause 6]
+
+Because up days and down days partly cancel each other out. A typical daily move of about one percent adds up to only about sixteen percent over a year. As episode eleven put it: four times as long only doubles the swings. That is why a one-year volatility is much smaller than two hundred and fifty daily moves added together.
+
+[pause 1]
+
+Five. From episode thirteen, the lognormal shape. A price can't fall below zero, but it can rise many times over. Returns multiply over time, they don't add. So prices are closer to a lognormal curve, with a hard floor at zero and a long tail to the right.
+
+Here is a mechanism question. Why is the curve for prices lopsided, and not a neat, symmetric bell?
+
+[pause 6]
+
+Because returns multiply, and the two sides are not equal. A share can lose everything, but no more, so there is a floor at zero. But it can rise many times over, so the right side stretches out in a long tail. Remember the asymmetry: a fifty percent loss needs a one hundred percent gain to recover. One consequence from that lesson: a few huge winners pull the average up. The professor Hendrik Bessembinder found that about four out of every seven American shares did worse over their whole life than Treasury bills. That is one reason professionals hold many shares, not a few.
+
+[pause 1]
+
+Six. From episode fourteen, beta. Beta measures how strongly an asset follows the market, in size, not just in direction. It depends on two things together: how tightly the asset is linked to the market, and how much it swings compared with the market.
+
+Quick question. Bitcoin's link to the S and P 500 in that lesson was loose. Yet its beta still came out above one. How can that be?
+
+[pause 6]
+
+Because Bitcoin swings so much more than the market. Even with a loose link, swings that big can push beta above one. And it means much of Bitcoin's risk has nothing to do with the market at all.
+
+[pause 1.2]
+
+Well done. Six ideas: the value of a payment that grows forever; two kinds of return; the wrong benchmark; risk and time; the lopsided shape of prices; and beta. The thread through them: always ask where a number comes from. A great-looking result can come from the yardstick, the timing, or a guess about forever, not from skill. And a single number, like an average or a beta, can hide what lies underneath.
+
+Next on the way to work, tomorrow: another spaced review. Educational, not financial advice.

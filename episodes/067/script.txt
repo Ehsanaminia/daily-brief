@@ -1,0 +1,149 @@
+Welcome back to your Daily Brief. This is episode sixty-seven, on Monday, the fourteenth of December. Today's markets are in episode sixty-six, just before this one, together with Standard one, professionalism. This episode is all lesson.
+
+A thirty-second recap. In episode sixty-three we drew a map of the CFA Standards: seven districts where ethical trouble lives. District one is professionalism. District two, today's district, is the integrity of capital markets. Both of its rules protect the same thing: a market where everyone plays by the same rules.
+
+[pause 1.2]
+
+Today's lesson: Standard two, the integrity of capital markets.
+
+Today has three ideas. One: material nonpublic information. Two: the mosaic, the honest way analysts build an edge from many small pieces. Three: market manipulation, faking a price with false stories or fake orders.
+
+[pause 1]
+
+Idea one. Material nonpublic information.
+
+Start with a picture. A card game. One player has a small mirror behind the dealer and can see everyone's cards. He steals nothing. But once the others find out, they stop playing at that table. Nobody sits down at a game where one player sees the cards.
+
+Markets are the same. If people believe insiders trade on secrets, honest investors ask for a bigger discount to take part, or they leave. Prices get worse, and companies pay more to raise money.
+
+The CFA Standard says it simply. If you have material nonpublic information that could affect the value of an investment, you must not act on it, and you must not cause others to act on it. So no trading, and no tipping a friend.
+
+Two words matter. Material means the information would probably move the price, or a reasonable investor would want to know it before deciding. Nonpublic means it hasn't yet reached the market in general. A secret shared with a few people is still nonpublic. It becomes public when it is released to everyone, for example in a company announcement.
+
+In the European Union the law says much the same. The Market Abuse Regulation calls it inside information: precise, not made public, and likely to have a significant effect on prices if it were made public. Using it to buy or sell is called insider dealing, and it is banned.
+
+Two examples with round numbers.
+
+Example one. You work at a bank's advisory team. On Monday you learn that a company will receive a takeover offer on Friday, at about thirty percent above today's price. That is material, because it would move the price. And it is nonpublic, because only a few people know. If you buy on Tuesday, or tell your brother to buy, you break the Standard and, in most countries, the law.
+
+Example two, a real case. In September two thousand and eight, Berkshire Hathaway agreed to invest five billion dollars in Goldman Sachs. Before the news was public, a Goldman board member passed it to Raj Rajaratnam, who ran the hedge fund Galleon. Galleon's funds bought Goldman shares just before the market closed, and sold the day after the announcement. That one trade made more than eight hundred thousand dollars, according to the SEC, America's market regulator. In twenty eleven Rajaratnam was found guilty and sent to prison for eleven years. In the SEC's own case, a court also ordered a civil penalty of about ninety-three million dollars, then the largest against one person in an SEC insider case.
+
+[pause 1]
+
+Checkpoint. A friend at a company tells you over dinner that tomorrow's results will be far worse than expected. Can you sell your shares tonight?
+
+[pause 5]
+
+No. It is material, because it would move the price, and nonpublic, because it isn't released yet. Wait until the results are public.
+
+[pause 1.2]
+
+Idea two. The mosaic.
+
+If secrets are banned, how does any analyst get an edge? Through a mosaic.
+
+Picture a mosaic on a church floor. Each small tile tells you nothing. Put hundreds together, and a face appears. No single tile was secret, but the picture is new.
+
+The CFA guidance calls this the mosaic theory. An analyst may combine public information with nonpublic information that is not material, and reach a conclusion that would be material. That is allowed, and it is the job. The analyst did the work. Nobody handed over a secret.
+
+Two examples.
+
+Example one. An analyst counts the trucks outside a factory every week for three months. She reads the company's public reports, talks to ten of its customers about their own orders, and checks shipping prices. Each piece on its own is small. Together they tell her sales are falling, perhaps by about ten percent. She cuts her rating before the company reports. That is a mosaic, and it is fine.
+
+Example two. The same analyst calls the company's finance chief, who says, "Off the record, this quarter's sales are down about ten percent." Same conclusion, but now it came from one insider, before the public release. That is not a mosaic; that is a tip. She must not act on it, and she should ask the company to make the news public.
+
+The rule of thumb: many small pieces, put together by your own work, are fine. One important secret from an insider is not. Keep notes on how you reached your view, so you can show the tiles later.
+
+[pause 1]
+
+Checkpoint. An analyst reaches a big conclusion by putting together public reports, customer chats and her own counts. Is she trading on inside information?
+
+[pause 5]
+
+No. That is the mosaic. No single piece was material and nonpublic; the conclusion came from her own work.
+
+[pause 1.2]
+
+Idea three. Market manipulation.
+
+The second half of Standard two says: don't distort prices or artificially inflate trading volume with the intent to mislead other market participants.
+
+Picture an auction for a painting. A friend of the seller sits in the room and keeps raising his hand, with no plan to buy. Real buyers see the bidding and think, this must be worth a lot. They pay more. The price was never real.
+
+Manipulation comes in two main kinds.
+
+The first kind is information-based: spreading false stories. The classic is the pump and dump. Someone buys a small, little-traded share, then posts online that a big deal is coming. Others rush in, the price jumps, and the first person sells to them. An imagined example: he buys at about one euro, and the rumour pushes it to about three. He sells, the share falls back, and the buyers hold the loss. The EU law names this directly: spreading rumours that you know, or ought to know, are false.
+
+The second kind is transaction-based: fake trading. One type is a wash trade, buying and selling the same share with yourself, so the volume looks busy when nothing has changed hands. Another is spoofing: placing large orders you never mean to fill, to push the price, then cancelling them.
+
+A futures contract is an agreement to buy or sell something later at a price fixed today. Imagine a futures market where most moments show sell orders for about one thousand contracts. A spoofer adds fake sell orders for another thousand. Traders see twice the selling and lower their prices. The spoofer buys cheaply, then cancels the fake orders before anyone can trade with them.
+
+The real case is Navinder Sarao, a trader working from his parents' home in west London. He traded futures on the S and P 500, the big US share index. In twenty sixteen he pleaded guilty in the United States to spoofing and wire fraud, and admitted at least twelve point eight million dollars in illegal gains. US prosecutors looked at the sixth of May, twenty ten, the day of the so-called flash crash. They said his fake sell orders were at times over a fifth of all visible sell orders in that contract. That afternoon US shares plunged within minutes, then mostly bounced back.
+
+But be careful with the cause. How much he contributed to the flash crash is still debated. The official US regulators' report from twenty ten pointed to a very large sell programme by another firm, and to fast traders pulling back. So he broke the law, but he wasn't the single cause of the crash. In twenty twenty he was sentenced to one year of home detention, with no more prison time, partly because he helped prosecutors in other cases.
+
+[pause 1]
+
+Checkpoint. What makes an order a spoof rather than a normal order?
+
+[pause 5]
+
+The intent. A spoof is placed to move the price, with no plan to let it trade, and is cancelled before it fills.
+
+[pause 1.2]
+
+The honest counter-view. Some economists have argued that insider trading should be allowed, because it pushes prices toward the truth sooner. Most regulators reject this. Their point is the card table: if outsiders believe the game is rigged, they leave, and markets become thinner and more expensive for everyone. The Standards side with fairness, and so does the law in Europe and America.
+
+[pause 1.2]
+
+Recap. Three ideas. One: material nonpublic information, a secret that would move the price and that the market doesn't have yet. Don't trade on it, and don't tip others. Two: the mosaic, many small pieces put together by your own work, is allowed. Three: manipulation, false stories or fake orders that mislead others about price or volume, is banned.
+
+[pause 1.2]
+
+Interview corner.
+
+"What is material nonpublic information, and how does an analyst build an edge without it?"
+
+Pause and answer out loud.
+
+[pause 15]
+
+Here's a model answer. "Material nonpublic information is information that would probably move the price, or that a reasonable investor would want, and that hasn't been released to the market. Under the CFA Standards and laws such as the EU Market Abuse Regulation, you can't trade on it or pass it on. The legal way to build an edge is the mosaic: combining public information and small, non-material pieces, such as customer checks and industry data, through your own analysis. If I ever received a real tip, I would not trade, I would tell compliance, and I would document how my research view was formed."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. Before an announcement, a board member tells you the company has won a huge contract. Which two words make this information off-limits?
+
+[pause 6]
+
+Material, because it would move the price, and nonpublic, because the market doesn't have it yet.
+
+[pause 1]
+
+Question two. An analyst counts trucks, talks to customers and reads public reports, and concludes that sales are falling. Is that allowed, and what is it called?
+
+[pause 6]
+
+Yes. It's the mosaic: a material conclusion built from public and non-material pieces by her own work.
+
+[pause 1]
+
+Question three. A trader places big sell orders he never plans to fill, buys after the price dips, then cancels the sell orders. What is this called, and which kind of manipulation is it?
+
+[pause 6]
+
+Spoofing, a transaction-based manipulation.
+
+[pause 1]
+
+Question four, from episode forty-three. Market efficiency says prices already include available information. The strong form says even private information is in prices. Why do insider cases like Galleon's suggest the strong form fails?
+
+[pause 6]
+
+Because insiders could still profit from secrets. If private information were already in the price, the tip would have been worthless.
+
+[pause 1.2]
+
+That's Standard two: no trading on secrets, no faking prices. Later today, the deal of the week, in episode sixty-eight: Saudi Aramco's listing on the stock market, and what it means when a company sells shares to the public. See you there. Educational, not financial advice.
