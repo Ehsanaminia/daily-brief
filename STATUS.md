@@ -98,6 +98,7 @@ Atlas progress (from Thu 3 Dec, slot E; `atlas/ATLAS_PLAN.md`): last card: D2 Th
 - Next slot E (Tue 15 Dec): second round continues from ep 015 (samples/CLT), then 017, 018, 019 ... (016 is a review). Eps 045 (rows 266, 269) and 048 (row 272) moved to Fri 18 Dec (D 060 quizzed them 12 Dec); eps 049, 050, 055 can be quizzed again from Fri 18 Dec. Skip anything D 069 quizzed (rows listed in TAUGHT "069 D review"). Atlas: no card until W7 is fully taught (first card after W7 #8).
 
 ## Open items
+- PAUSE (Ehsan, 14 Dec): no episodes Tue 15 and Wed 16 Dec 2026, he is catching up. Course resumes Thu 17 Dec from where Mon 14 Dec ended. Stories S002 moved to Sun 20 Dec, S003 to Sun 27 Dec. If Ehsan extends the pause, update this line and WRITER.md.
 - **14 Dec run:** started 00:17 Berlin; 5 episodes. Data: no News Lab commit after d357b8b (12 Dec 11:56 UTC); no Sunday crypto row. Ep 066 gave last week's closes in brief only. Audio check: eps 062 to 065 all have an audio_url and no backup-voice field.
 - **Voice check (14 Dec):** "Blodget", "Rajaratnam", "Galleon", "Sarao" (eps 066, 067), "Tadawul", "Aramco", "riyals" (ep 068).
 - **Gap queue addition (from ep 070):** TAUGHT row 130 median below mean under right skew (ep 013) is LIGHT, due in E second round; teach FULL when a fitting lesson comes.
