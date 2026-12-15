@@ -16,3 +16,4 @@ Weekly writer run Sat 12 Dec 2026: wrote S004 to S006 (first live week Mon 14 to
 Critic (10 Dec 2026): pilots and plan round 1 (S001 21 FIX, S002 2 FAIL + 14 FIX, S003 15 FIX, plan 2 FAIL + 27 FIX), all fixed; round 2 left 6 small fixes, applied (reports in each folder and stories/CRITIC_REPORT_plan.md).
 
 - 14 Dec (Ehsan pause 15-16 Dec): S002 moved to Sun 20 Dec, S003 to Sun 27 Dec. Next weekly run: do not write a story for those Sundays.
+- 15 Dec: pause ended early (Ehsan caught up). S003 back on Wed 16 Dec; S002 stays Sun 20 Dec.
