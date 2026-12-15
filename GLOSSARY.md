@@ -250,3 +250,21 @@
 | 68 | Bookbuilding | Banks (underwriters) collect investors' orders, how many shares at what price, to set the IPO price |
 | 68 | Underpricing | IPO price below the first trading price; the gap is "money left on the table" |
 | 68 | Free float | The part of a company's shares actually available to trade; most indexes weigh companies by it |
+| 71 | Primary market | where new securities are sold for the first time; the issuer (a company or a government) gets the money. Example: a government bond auction. |
+| 71 | Secondary market | where existing securities trade between investors; the company gets nothing. Example: buying a share on an exchange. |
+| 71 | Liquidity | how quickly you can sell something at a fair price. Example: a concert ticket you can resell is more liquid than one you can't. |
+| 71 | Follow-on offering (seasoned offering) | a listed company sells new shares after its IPO. |
+| 71 | Rights issue | new shares offered first to existing owners, in proportion to what they hold, usually at a discount; the rights can usually be sold. Example: Deutsche Bank 2017, about 8 billion euros. |
+| 71 | Direct listing | a company's existing shares start trading without a new share sale or a book of orders. Example: Spotify, April 2018. |
+| 71 | Bond auction | how governments sell new bonds; strong demand means a lower yield. Example: Germany's finance agency selling Bunds. |
+| 72 | Lit market | a market where the best buy and sell prices are shown to everyone before a trade and trades are published after. Example: SAP on Xetra. |
+| 72 | Price discovery | the market finding the price in the open, through competing orders. |
+| 72 | Over the counter (OTC) | two sides trade directly, usually with a dealer, without a public order book. Example: most bonds and currencies. |
+| 72 | Counterparty risk | the risk that the other side of a private deal fails to pay or deliver. Example: Lehman Brothers in 2008. |
+| 72 | Dark pool | a trading venue that hides orders until they trade, often at the exchange's midpoint price. Example: a pension fund selling a big block quietly. |
+| 72 | Market impact | how a big order moves the price against you just by being seen. |
+| 73 | Continuous trading | each new order trades at once against the order book, one deal at a time. Example: buying a busy share mid-morning within a second. |
+| 73 | Auction (exchange) | orders are collected for a few minutes without trading, then one price is set and everything that can trade at it trades at once. Example: Xetra's opening and closing auctions. |
+| 73 | Call phase | the collection part of an auction; an indicative price is shown; it ends at a random moment to make manipulation harder. |
+| 73 | Volatility interruption | an auction is extended for a few minutes when its price would jump outside a set range. Example: a mistaken big sell order before the close. |
+| 73 | Closing auction | the last auction of the day; it sets the closing price that indexes and funds use. |
