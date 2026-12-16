@@ -1,0 +1,151 @@
+Welcome back to your Daily Brief. This is episode seventy-six, on Thursday, the seventeenth of December. This one: the markets, then lesson three of our block on how markets really work. Today: brokers, dealers and market makers, the firms in the middle of every trade.
+
+A thirty-second recap. Yesterday, in episode seventy-two, we saw where shares and bonds trade. On a lit exchange, prices are shown to everyone before a trade. Over the counter, two sides deal directly, usually with a dealer, a firm that quotes a price and trades from its own stock. Today's question: who are these firms, whose side are they on, and how do they get paid?
+
+[pause 1.2]
+
+Part one. The markets.
+
+Our News Lab file was last saved on Wednesday morning. It has full Tuesday closes for oil, gold, the euro and Bitcoin. For shares and bonds, Tuesday's rows were saved before the close and not updated, so no stock or bond numbers today. Wednesday's rows are an early-morning snapshot, so I won't use them either.
+
+On Tuesday, Brent oil fell about two percent, to about eighty-three dollars a barrel. Gold rose about one point three percent, to about three thousand seven hundred and forty dollars an ounce. The euro slipped about four tenths of a percent, to about one dollar and seven cents.
+
+Bitcoin trades every day. On Tuesday it was about forty-four thousand two hundred dollars. That's about three percent below Monday.
+
+What to notice. A gap in the data is a reason to wait, not to guess.
+
+And as always, price data tells us what moved, not why. I found no published reason for Tuesday's moves, so I won't guess one.
+
+[pause 1.2]
+
+Part two. Today's lesson: brokers, dealers and market makers.
+
+Today has three ideas. One: a broker works for you, a dealer trades with you from its own account. Two: a market maker earns the spread, and carries two risks for it. Three: some market makers sign a promise, and that promise matters most on bad days.
+
+[pause 1]
+
+Idea one. Broker or dealer: whose side is the firm on?
+
+Start with a picture. You want to sell your flat. You can hire an estate agent. The agent finds a buyer, takes a fee, and never owns your flat. Or you can sell to a company that buys flats itself, fixes them up and sells them on. That company pays you less than it hopes to get later. The gap is its profit, and if prices fall while it holds the flat, the loss is its own.
+
+A broker is the estate agent. It acts as your agent: it takes your order, sends it to a market, finds the other side, and charges a fee, called a commission. It never owns your shares along the way.
+
+A dealer is the company that buys flats. It trades as principal, meaning from its own account. It buys from you and hopes to sell to someone else at a higher price. Its pay is the gap, and its risk is the stock it holds in between.
+
+Because a broker works for you, the law gives it a duty, and in many cases a dealer trading with you owes it too. In the European Union, the MiFID Two rules say a firm carrying out your order must take all sufficient steps to get the best possible result for you. That's called best execution. It covers the price, but also costs, speed and the chance the trade actually happens. So if another venue would pay you more for your shares, after all costs, the broker can't ignore it just because its usual venue is easier. America has a similar rule from FINRA, its industry regulator.
+
+Many big firms are both, which is why America calls them broker-dealers. That creates a conflict: is the firm finding you the best price, or selling you something from its own shelf? So ask: in this trade, are you my agent, or principal?
+
+Two examples.
+
+Example one, with round numbers. You sell one hundred shares through a broker. It sends the order to Xetra, finds a buyer at one hundred euros a share, and charges you five euros. The broker never owned the shares, and earned only the fee.
+
+Example two. A fund sells a company bond to a dealer at ninety-nine. The dealer hopes to sell it next week at one hundred. If interest rates rise in between, bond prices fall, and the bond may only fetch ninety-eight. The dealer takes that loss. So when rates are jumpy, dealers hold fewer bonds and quote wider gaps.
+
+[pause 1]
+
+Checkpoint. A firm buys your bond into its own account and hopes to sell it later at a higher price. Is it acting as a broker or as a dealer?
+
+[pause 5]
+
+As a dealer. It trades as principal, from its own account, and carries the risk while it holds the bond.
+
+[pause 1.2]
+
+Idea two. The market maker.
+
+A market maker is a dealer that keeps showing two prices at once, all day: a price at which it will buy, the bid, and a higher price at which it will sell, the ask. You met that gap, the bid-ask spread, in episode thirty-two, at the airport exchange booth. The booth is a small market maker. It buys your dollars cheap, sells dollars dear, and lives off the gap.
+
+Why does the spread exist at all? Because the market maker carries two risks.
+
+The first is inventory risk. Between buying and selling, it holds the shares. If the price falls in that time, it loses.
+
+The second is trading against someone who knows more. Picture the exchange booth again. A traveller who knows the currency will be devalued tonight rushes to sell it all. The booth happily buys, and tomorrow it is stuck with money worth less. Market makers lose most often to the people who know more, so they keep a spread wide enough to cover those losses.
+
+Now the mechanism. When uncertainty rises, both risks grow. So market makers widen their spreads or show smaller sizes, and trading costs rise for everyone, just when people most want to trade.
+
+Example one, with round numbers. A market maker quotes ninety-nine euros ninety to buy and one hundred euros ten to sell. It buys a little below the going price and sells a little above it. Each round trip earns only a few cents, but on a quiet day, with many trades, it adds up to a steady small income.
+
+Example two, the other side. Then bad news hits while it holds a big pile of shares, and the price drops a few percent. In a moment it can lose what it earned on many quiet days.
+
+[pause 1]
+
+Checkpoint. Why do market makers widen their spreads when big news is near?
+
+[pause 5]
+
+Because both their risks grow: prices may jump while they hold shares, and they are more likely to trade with someone who knows more.
+
+[pause 1.2]
+
+Idea three. Market makers with a promise.
+
+Many firms that make markets have no duty to keep quoting. The problem: they may leave exactly when they are needed most.
+
+The picture: a fire brigade of volunteers who may or may not come. You only notice on the day of the fire. So some exchanges hire a brigade with a contract.
+
+Example one, Frankfurt. On Xetra, these contracted market makers are called designated sponsors. A share that doesn't trade enough needs at least one, or it can't trade on Xetra. Under Deutsche Börse's Designated Sponsor Guide of November twenty twenty-five, a sponsor must show a buy price and a sell price for at least ninety percent of continuous trading time. Its quotes must meet a minimum size and a maximum spread, and it must take part in the auctions. In return, if it meets those rules, Xetra refunds its fees for the trades where it provided prices, and it gets a public rating it can show companies.
+
+Example two, no promise. On the sixth of May, twenty ten, American shares crashed and recovered within minutes. The official report by America's two market regulators, the S E C and the C F T C, says some market makers widened their quotes, others offered less, and a significant number withdrew completely. Some order books held only placeholder quotes, called stub quotes, far from any real price. So some trades happened at a penny, others at one hundred thousand dollars. More than twenty thousand trades, in more than three hundred securities, were later cancelled. From December twenty ten, the S E C banned stub quotes: market makers must now quote within a set band around the best price.
+
+The link: liquidity can look deep on calm days and vanish on stressful ones. That's why a promise to quote has value.
+
+[pause 1]
+
+Checkpoint. What does a designated sponsor on Xetra promise, and what does it get back?
+
+[pause 5]
+
+It promises to show buy and sell prices for most of the trading day, at a minimum size and within a maximum spread, and to join the auctions. In return, its fees are refunded and it gets a rating.
+
+[pause 1.2]
+
+A short recap. A broker is your agent: it earns a fee and owes you best execution. A dealer trades from its own account: it earns the gap and carries the risk. A market maker quotes both sides all day; its spread pays for its two risks, so it widens when uncertainty rises. And contracted market makers, like Xetra's designated sponsors, keep quoting when volunteers might walk away.
+
+[pause 1.2]
+
+Interview corner. Here's a question you could get: "What is the difference between a broker and a dealer, and why should a fund manager care?"
+
+Take a moment.
+
+[pause 8]
+
+Here's a model answer. "A broker acts as our agent. It carries out our order, earns a commission, and owes us best execution, the best overall result, not just the best price. Dealers trading with us often owe it too, but a dealer also earns from its own prices, so we check. A dealer trades as principal from its own account. It earns the spread and takes inventory risk. Many firms do both, so we ask in which capacity they act and compare quotes. A market maker is a dealer quoting both sides. Its spread widens when risk rises, and without obligations it can step back in stress, as on the sixth of May, twenty ten. So we plan big trades knowing liquidity can shrink when we need it most."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. Which one acts as your agent and earns a fee: a broker or a dealer?
+
+[pause 6]
+
+A broker. A dealer trades from its own account and earns the gap between its prices.
+
+[pause 1]
+
+Question two. What is best execution?
+
+[pause 6]
+
+A firm's duty, when it carries out your order, to take all sufficient steps for the best overall result: price, costs, speed and the chance the trade actually happens.
+
+[pause 1]
+
+Question three. Name the two risks a market maker's spread has to pay for.
+
+[pause 6]
+
+Inventory risk, the price moving while it holds shares, and trading against someone who knows more.
+
+[pause 1]
+
+Question four, from episode thirty-two. The bid-ask spread is the gap between the best price a buyer will pay and the best price a seller will accept. When a market maker buys at the bid and sells at the ask, who earns that spread?
+
+[pause 6]
+
+The market maker. It is paid for being ready to trade at once, and for the risks it carries.
+
+[pause 1.2]
+
+That's who stands in the middle of a trade. Next episode: the orders themselves, the main order types, and how they line up in the order book. See you there. Educational, not financial advice.

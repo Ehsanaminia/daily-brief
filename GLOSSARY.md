@@ -268,3 +268,20 @@
 | 73 | Call phase | the collection part of an auction; an indicative price is shown; it ends at a random moment to make manipulation harder. |
 | 73 | Volatility interruption | an auction is extended for a few minutes when its price would jump outside a set range. Example: a mistaken big sell order before the close. |
 | 73 | Closing auction | the last auction of the day; it sets the closing price that indexes and funds use. |
+| 76 | Broker | a firm that acts as your agent: it carries out your order for a fee (commission) and never owns your shares. Example: sending your order to Xetra. (ep 076; first met ep 058) |
+| 76 | Principal (trading as) | trading from the firm's own account, so it carries the risk. Example: a dealer buying your bond to sell later. (ep 076) |
+| 76 | Broker-dealer | a firm that acts both as broker and as dealer; ask in which capacity it acts. (ep 076) |
+| 76 | Best execution | a firm's duty to take all sufficient steps for the best overall result for your order: price, costs, speed and the chance it happens (MiFID II). (ep 076) |
+| 76 | Market maker | a dealer that shows a buy price and a sell price all day and earns the spread, carrying inventory risk and the risk of trading with better-informed people. Example: an airport exchange booth. (ep 076) |
+| 76 | Inventory risk | the risk that prices move while a dealer holds what it bought. (ep 076) |
+| 76 | Designated sponsor | a market maker under contract with Xetra, quoting both sides for most of the day in less liquid shares, in return for fee refunds. (ep 076) |
+| 76 | Stub quote | a placeholder quote far from any real price, kept only to show two prices; banned in the US since December 2010 after the 6 May 2010 flash crash. (ep 076) |
+| 77 | Market order | buy or sell now at the best price available; you are sure to trade, not sure of the price. Example: a market order in a busy share fills within a second. (ep 077) |
+| 77 | Limit order | buy or sell only at your price or better; you are sure of the price, not that you trade. Example: a buy limit at 95 that never fills when the share rises. (ep 077) |
+| 77 | Maker / taker | a maker posts a waiting order that builds the order book; a taker trades at once against waiting orders. (ep 077) |
+| 77 | Iceberg order | an order that shows only a small part (the peak) and hides the rest; each new peak goes to the back of the queue. Example: a fund buying 100,000 shares, 5,000 at a time. (ep 077) |
+| 77 | Stop order (stop-loss) | a sleeping order that becomes a market order when the price reaches the stop price; in a fast market it can fill far from the stop. Example: stop at 90, share opens at 80, sells near 80. (ep 077) |
+| 77 | Stop-limit order | a stop order that becomes a limit order when triggered; protects the price but may not trade. (ep 077) |
+| 78 | Payment for order flow (PFOF) | a trading firm pays your broker for sending it your orders, which it then fills itself. Example: Robinhood's largest revenue source (SEC, 2020). Banned for retail clients in the EU (in Germany since 1 July 2026); still allowed in the US as of December 2026. |
+| 78 | Price improvement | getting a better price than the best public quote. Example: a buy order filled a little below the quoted ask. |
+| 78 | Cream skimming (order flow) | market makers buy the easy, low-risk retail orders, leaving harder orders to the public exchange. |

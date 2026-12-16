@@ -1,0 +1,22 @@
+# Ep 077 ledger proposals (parent merges into TAUGHT.md, GLOSSARY.md, INTERVIEW_BANK.md; rows 396 to 405 reserved)
+
+## TAUGHT.md rows
+| 396 | Market order: trade now at the best available price; guarantees execution, not price; last price on screen is not the price you get (SEC Investor.gov); fits busy shares in calm hours | 077 (MM W7-4) | FULL (taxi at whatever the meter says; busy share fills within a second near the last price) | 077 checkpoint 1, Q1, interview | "It guarantees that you trade, but not the price." |
+| 397 | Limit order: only at my price or better (buy limit at or below, sell limit at or above); guarantees price, not execution; hidden cost = the trade that never happens; fits quiet shares, big orders, nervous markets → upgrades row 307 (ep 058 LIGHT) to FULL | 077 (MM W7-4) | FULL (taxi only under 20 euros; buy limit at 95 never fills, share runs to 110) | 077 checkpoint 1, Q1, interview | "certainty of trading, or certainty of price" |
+| 398 | Makers and takers: waiting (resting) limit orders build the order book (makers); orders that trade at once take them (takers); queue by price then time; a big market order eats through the book, average price worse than the price seen (deepens row 200) | 077 (MM W7-4) | FULL (fruit-stall shelf; 500 @ 100 + 500 @ 101 → average about half a euro above) | 077 Q2, interview | "Waiting limit orders build the book, and market orders eat it." |
+| 399 | Iceberg order: shows only a visible peak, rest hidden; on Xetra total size + peak, new peak enters with a new time stamp (back of the queue); purpose: limit market impact; cost: lose queue priority | 077 (MM W7-4) | FULL (pension fund 100,000 shares showing 5,000 → 20 times bigger than it looks; Xetra Market Model T7 14.1) | 077 checkpoint 2, interview | "The fund trades its place in line for hiding its size." |
+| 400 | Stop order / stop-loss: sleeps outside the book until the stop price is reached, then becomes a market order (no price guarantee; gaps and thin books → fill far below stop, FINRA); stop-limit becomes a limit order instead (price protected, may not sell at all) | 077 (MM W7-4) | FULL (smoke alarm; stop 90, bad news, opens 80 → sells about 80; stop-limit 90/88 → no sale) | 077 checkpoint 3, Q3, interview | "know what a stop becomes when it wakes up" |
+- Deepens row 391 (ep 076): stop-losses triggered into thin books; stub bids hit; SEC approval 8 Nov 2010 (no new rows 401/402; the row 356 upgrade belongs to 076).
+Notes: row 199 bid-ask spread quizzed in 077 Q4 (with cue). Row 381 price-time priority re-used. Row 379 market impact re-used (checkpoint 2, interview). Row 378 dark pool re-used in interview model answer.
+
+## GLOSSARY.md
+- **Market order:** buy or sell now at the best price available; you are sure to trade, not sure of the price. Example: a market order in a busy share fills within a second. (ep 077)
+- **Limit order:** buy or sell only at your price or better; you are sure of the price, not that you trade. Example: a buy limit at 95 that never fills when the share rises. (ep 077)
+- **Maker / taker:** a maker posts a waiting order that builds the order book; a taker trades at once against waiting orders. (ep 077)
+- **Iceberg order:** an order that shows only a small part (the peak) and hides the rest; each new peak goes to the back of the queue. Example: a fund buying 100,000 shares, 5,000 at a time. (ep 077)
+- **Stop order (stop-loss):** a sleeping order that becomes a market order when the price reaches the stop price; in a fast market it can fill far from the stop. Example: stop at 90, share opens at 80, sells near 80. (ep 077)
+- **Stop-limit order:** a stop order that becomes a limit order when triggered; protects the price but may not trade. (ep 077)
+- **Stub quote:** a placeholder quote far from the market, such as a bid of one penny; effectively banned in the US since December 2010 after the flash crash. (ep 077)
+
+## INTERVIEW_BANK.md
+- (ep 077, W7 #4 order types) "A client asks you to sell a large position in a share that trades only a little each day. Would you use a market order, a limit order or a stop-loss, and why?" Model: not one big market order (eats through the book, sells far below the last price; full size shown → market impact); limit orders so each trade is at an acceptable price, accept partial fills; hide size with an iceberg order or a dark pool; no stop-loss (becomes a market order when triggered; thin share can gap well below the stop).
