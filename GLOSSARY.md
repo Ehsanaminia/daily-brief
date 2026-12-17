@@ -285,3 +285,8 @@
 | 78 | Payment for order flow (PFOF) | a trading firm pays your broker for sending it your orders, which it then fills itself. Example: Robinhood's largest revenue source (SEC, 2020). Banned for retail clients in the EU (in Germany since 1 July 2026); still allowed in the US as of December 2026. |
 | 78 | Price improvement | getting a better price than the best public quote. Example: a buy order filled a little below the quoted ask. |
 | 78 | Cream skimming (order flow) | market makers buy the easy, low-risk retail orders, leaving harder orders to the public exchange. |
+| 81 | Tightening (monetary policy) | a central bank makes borrowing harder and more expensive, mainly by raising its key interest rate. Opposite: easing. (ep 081) |
+| 83 | Prime broker | a bank's service that acts as a hedge fund's home base: it holds the fund's securities, lends it cash against them, lends it shares, and settles its trades. Example: Lehman Brothers' London arm, until it failed in September 2008. (ep 083) |
+| 83 | Hedge fund | a private investment fund for wealthy and professional investors that may borrow, trade almost anything and bet on falling prices. (ep 083) |
+| 83 | Rehypothecation | when a lender (usually a prime broker) re-uses collateral that a client pledged to it, for its own borrowing or lending. Cheaper loans for the client, but re-used assets become a claim, not property, if the lender fails. US cap: 140% of what the client owes (SEC Rule 15c3-3). (ep 083) |
+| 83 | Hypothecation | pledging an asset as collateral for a loan while you keep owning it. (ep 083) |

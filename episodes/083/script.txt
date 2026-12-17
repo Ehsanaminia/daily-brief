@@ -1,0 +1,145 @@
+Welcome back to your Daily Brief. This is episode eighty-three, on Friday, the eighteenth of December. Today's markets update and the week in review are in the first episode of the day, episode eighty-one.
+
+[pause 1.2]
+
+On the Desk, lesson seven. Prime brokers: the bank behind a hedge fund. What it does, how it quietly re-uses the fund's assets, and what happened when one of the biggest failed, in London, in two thousand and eight.
+
+First, a thirty-second primer of the ideas this lesson uses. A broker carries out your order and never owns the shares; a dealer trades from its own stock. Custody means a firm holds and keeps safe the securities that belong to its clients, kept separate from the firm's own assets, so creditors cannot take them if the firm fails, unless they were pledged for a loan. Collateral is something you pledge that a lender can sell if you stop paying. And counterparty risk is the risk that the other side of a deal fails to pay or deliver.
+
+[pause 1]
+
+One more word. A hedge fund is a private investment fund for wealthy and professional investors. Unlike a normal fund for savers, it may borrow, trade almost anything, and also bet that prices will fall. Today we only need the first part: hedge funds borrow, and need a bank to make that work.
+
+[pause 1]
+
+Three ideas today. One: what a prime broker does. Two: rehypothecation, re-using your collateral. Three: Lehman's London arm, and what changed afterwards.
+
+[pause 1]
+
+Idea one. What a prime broker does.
+
+The everyday picture. Think of a busy builder. She buys from many suppliers, but she has one builder's merchant as her home base. It stores her tools in its yard, gives her credit so she can start a job before the client pays, and lends her special machines she does not own. One place, three services.
+
+A prime broker is that home base for a hedge fund. It is usually a department of a large investment bank. It does three main jobs.
+
+First, custody. It holds the fund's shares and bonds, and keeps the records of what the fund owns.
+
+Second, financing. It lends the fund cash, with the fund's own securities as collateral. That is how a hedge fund borrows to buy more than its own money allows.
+
+Third, lending securities. When the fund needs shares it does not own, for example to deliver them in a trade, the prime broker finds them and lends them, for a fee.
+
+It also ties things together: the fund may trade through many brokers, but every trade is settled into its one account at the prime broker.
+
+Banks want this business because hedge funds pay interest and fees. Before the crisis, Lehman Brothers alone earned about one billion dollars a year from prime brokerage, according to Euromoney.
+
+First example, round numbers. A fund has one hundred million euros of its own money. Its prime broker lends it another fifty million, secured on the shares the fund holds. The fund now controls about one hundred and fifty million of shares. Gains and losses both grow by half.
+
+Second example. The fund's shares and its loan both sit with one bank. So the prime broker is its custodian, its lender and its trading hub at once. Convenient, and a lot of trust in one counterparty.
+
+[pause 1]
+
+Checkpoint. Name the three main jobs of a prime broker.
+
+[pause 5]
+
+It holds the fund's securities, which is custody. It lends the fund cash against those securities, which is financing. And it lends the fund shares it does not own.
+
+[pause 1.2]
+
+Idea two. Rehypothecation: re-using your collateral.
+
+The everyday picture. You take your watch to a pawn shop and borrow some cash against it. The watch is collateral. Now imagine the pawn shop, short of money itself, takes your watch to a bigger lender and borrows against it too. Your watch is now working twice. Pledging is called hypothecation. Pledging it again, by the lender, is called rehypothecation.
+
+This is normal in prime brokerage, agreed in the contract. The prime broker funds its loan to the fund by borrowing against the fund's securities, or lends them on to others. That lowers its costs, and part of the saving reaches the fund as lower interest.
+
+Here is the catch, and it links straight to custody. In the custody lesson, shares in your account stayed your property, kept apart from the broker's own assets. But once the prime broker re-uses a security, it usually becomes the prime broker's property, and the fund keeps only a promise to get an equivalent one back. So if the prime broker fails, the fund is no longer an owner waiting for its shares. It is a creditor, standing in the queue with everyone else.
+
+How much may be re-used? Here the two big centres differ. In the United States, an S E C rule limits it. A broker may re-use a client's securities only up to one hundred and forty percent of what the client owes it. Everything above that must be kept safe for the client. In the United Kingdom, there was no such limit in the law at the time, and there still is none: the contract decided, and it could allow re-use of everything. An I M F paper by Manmohan Singh and James Aitken made this point in twenty ten.
+
+First example, round numbers. A fund owes its American prime broker one hundred million dollars and has pledged shares worth three hundred million. The broker may re-use shares worth up to about one hundred and forty million. The other one hundred and sixty million must stay protected for the fund.
+
+Second example. The same fund in London, under a contract allowing re-use of everything: all three hundred million can be re-used, and if it is, a failure turns all of it into a claim, not property.
+
+[pause 1]
+
+Checkpoint. Why does rehypothecation turn the fund from an owner into a creditor?
+
+[pause 5]
+
+Because once the prime broker re-uses a security, it usually becomes the prime broker's own, and the fund keeps only a promise to get an equivalent security back.
+
+[pause 1.2]
+
+Idea three. Lehman's London arm.
+
+The everyday picture. The cloakroom holding your coat is suddenly closed. Your coat is still yours, but nothing is handed out until every ticket is checked. And some coats had been quietly lent out, so there is no coat to hand back at all.
+
+Early on Monday, the fifteenth of September two thousand and eight, Lehman Brothers International Europe, the London arm of Lehman, went into administration, the British insolvency process. Administrators from P w C took control.
+
+Lehman's London arm was a large prime broker for hedge funds. According to later press reports, it held about thirty-two billion dollars of client assets when it failed. And by Euromoney's estimate, more than twenty-two billion dollars of clients' securities had been rehypothecated. P w C said plainly that re-used assets would not be available for return. Those clients became creditors. One small fund manager, Oak Group, had about twenty-five million dollars at the London arm. That autumn, it told Euromoney that only about a quarter was left.
+
+Even assets that were not re-used were frozen. The administrators first had to work out who owned what, across more than one hundred and forty thousand failed trades. Funds could not sell while markets crashed that autumn.
+
+The main agreement for returning the remaining client assets only took effect at the end of December two thousand and nine, more than a year later. In the end, the administrators returned about twenty-three billion pounds of clients' securities and cash, and unsecured creditors were paid in full, with interest. The administration only ended in October twenty twenty-five, seventeen years later.
+
+So in money terms, many clients were eventually made whole. But money years later is not money when you need it. A fund that cannot sell in a falling market, or pay its own investors, can be ruined before it comes back.
+
+What changed afterwards? First, many hedge funds moved to several prime brokers instead of one. Second, funds negotiated limits on re-use in their contracts, and some kept assets with a separate custodian bank. Third, the United Kingdom created a special insolvency regime for investment banks in twenty eleven. Its first objective is to return client assets as soon as is reasonably practicable.
+
+The counter-view, to be fair: re-use of collateral makes borrowing cheaper and markets more liquid, and banning it outright would raise costs for every fund. So the lesson is not "never allow it". It is: know how much is re-used, and what you become if the prime broker fails.
+
+First example. A fund keeps everything with one prime broker, which fails: every asset is frozen at once. Second example. The same fund splits its assets between two prime brokers. One fails: half is frozen, but the other half keeps trading, and the fund can still pay investors who leave.
+
+[pause 1]
+
+Checkpoint. After Lehman, why did many hedge funds use more than one prime broker?
+
+[pause 5]
+
+So that one failure would not freeze all their assets at once. Spreading assets lowers the counterparty risk on any single prime broker.
+
+[pause 1.2]
+
+Recap. A prime broker is a hedge fund's home base: custody, financing, lending shares, and settlement. Rehypothecation re-uses the fund's collateral: cheaper borrowing, but the fund becomes a creditor for those assets. America caps it; Britain's law did not. When Lehman's London arm failed, many assets were frozen for more than a year, and funds learned to spread their assets and limit re-use.
+
+[pause 1.2]
+
+Interview corner. A real question for hedge fund, operations and risk roles: "What is rehypothecation, and why did it matter when Lehman failed?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "Rehypothecation is when a prime broker re-uses the securities a client pledged as collateral, for its own borrowing or lending. It lowers financing costs, but re-used assets stop being the client's property. When Lehman's London arm went into administration in September two thousand and eight, by one estimate more than twenty-two billion dollars of clients' securities had been re-used, so those clients became creditors, and many assets that were not re-used were frozen for more than a year. Since then, funds spread assets across several prime brokers and cap re-use in their contracts."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. What is a prime broker?
+
+[pause 6]
+
+A fund's home base at a bank: it holds the fund's securities, lends cash against them, lends shares, and settles its trades.
+
+Question two. What is rehypothecation, and why does a fund agree to it?
+
+[pause 6]
+
+The prime broker re-uses the collateral the fund pledged, for its own borrowing or lending. The fund agrees because it makes its loans cheaper.
+
+Question three. In the United States, how far may a broker re-use a client's securities?
+
+[pause 6]
+
+Only up to one hundred and forty percent of what the client owes it. The rest must be kept safe for the client.
+
+Question four, an older idea. Cue, from the lesson on custody: shares held in custody stay the client's property and are kept apart from the broker's own assets. So why were some Lehman clients' securities not returned to them as property?
+
+[pause 6]
+
+Because those securities had been re-used by Lehman. Once re-used, they were no longer kept apart as the client's property, so those clients only had a claim, as creditors.
+
+[pause 1.2]
+
+That's the seventh On the Desk lesson. Next, in episode eighty-four: this week's mock interview. See you there. Educational, not financial advice.
