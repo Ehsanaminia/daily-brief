@@ -290,3 +290,17 @@
 | 83 | Hedge fund | a private investment fund for wealthy and professional investors that may borrow, trade almost anything and bet on falling prices. (ep 083) |
 | 83 | Rehypothecation | when a lender (usually a prime broker) re-uses collateral that a client pledged to it, for its own borrowing or lending. Cheaper loans for the client, but re-used assets become a claim, not property, if the lender fails. US cap: 140% of what the client owes (SEC Rule 15c3-3). (ep 083) |
 | 83 | Hypothecation | pledging an asset as collateral for a loan while you keep owning it. (ep 083) |
+| 86 | Market depth | how many shares wait to be bought or sold at prices close to the best ones. A deep market can absorb a big order without the price moving much. (ep 086) |
+| 86 | Resilience (of liquidity) | how quickly new orders refill the order book after a big trade has used it up. (ep 086) |
+| 86 | Liquidity risk | the risk that you can't sell what you need, when you need to, without moving the price a lot. Example: US Treasuries in March 2020. (ep 086) |
+| 86 | Liquidity mismatch | when a fund promises investors their money back faster than its assets can be sold. Example: the Woodford Equity Income Fund, suspended on 3 June 2019. (ep 086) |
+| 87 | Short selling (going short) | borrowing shares, selling them, and buying them back later to return them, hoping the price falls in between. The gain is capped at the sale price; the loss has no limit. Owning a share is being "long". (ep 087) |
+| 87 | Short squeeze | a rising price forces short sellers to buy back, and their buying pushes the price higher still. Example: Volkswagen, 26 to 28 October 2008. (ep 087) |
+| 87 | Margin (buying on margin) | buying partly with money borrowed from a broker, with the securities as collateral. Initial margin: the part you pay yourself (US Regulation T: at least half). Maintenance margin: the minimum share of the account that must stay your own money (FINRA: at least a quarter). (ep 087) |
+| 87 | Margin call | the broker's demand to pay in more when your own share of the account falls below the maintenance line; if you don't, the broker can sell. (ep 087) |
+| 87 | Leverage | controlling more assets than your own money by borrowing. It multiplies gains and losses on your own money; at five times, a 10% fall costs half of it. (ep 087) |
+| 87 | Family office | a firm that invests the fortune of one person or family (example: Archegos, Bill Hwang). (ep 087) |
+| 88 | Takeover premium | the amount a buyer offers above the target's market value before the bid. Example: in January 2000 AOL's offer was worth about 70% more than Time Warner's share price on the last trading day before the deal. (ep 088) |
+| 88 | Goodwill | the part of a takeover price above the fair value of the target's identifiable assets minus its debts; booked as an asset; the price paid for hopes such as synergy. Example: pay 100 m for a firm with 40 m of net assets → 60 m goodwill. (ep 088) |
+| 88 | Goodwill impairment (write-down) | cutting the goodwill on the books when the bought business is worth less than recorded; tested every year (US since 2002, also under IFRS); reduces profit but no cash leaves at that moment. Example: AOL Time Warner, 2002, net loss about 99 billion dollars. (ep 088) |
+| 88 | Spin-off | a parent company hands the shares of a subsidiary to its own shareholders, making it a separate listed company. Example: Time Warner spun off AOL in December 2009, one AOL share for every eleven Time Warner shares. (ep 088) |

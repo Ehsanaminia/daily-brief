@@ -1,0 +1,163 @@
+Welcome back to your Daily Brief. This is episode eighty-six, on Saturday, the nineteenth of December. Markets are closed today, so first a weekend look at the markets, then How markets really work, lesson five: the bid-ask spread, liquidity and market impact.
+
+A thirty-second recap of the last lesson. A market order guarantees that you trade, but not the price. A limit order guarantees your price, but not that you trade. A big market order eats through the order book, price by price. And an iceberg order shows only a small part of a big order, so others don't see its full size.
+
+[pause 1.2]
+
+Part one. The markets.
+
+Our News Lab file was last saved early on Friday morning, Berlin time. Its newest full closes are American closes from Thursday, the seventeenth of December. It has no Thursday closes for European shares and no Friday closes yet, so today's story ends on Thursday.
+
+And Thursday was a big day. The S and P 500 jumped about three percent, to about seven thousand two hundred. The Nasdaq 100, the big technology shares, jumped more than four percent.
+
+Here we have a published reason. The Associated Press wrote that Wall Street "rocketed higher Thursday as Nvidia and other stocks tied to the artificial intelligence boom kept rallying." It reported that Nvidia's shares rose almost twelve percent on the day.
+
+The Associated Press also reported that the European Central Bank raised interest rates on Thursday. I could not yet check the size against the central bank's own statement, so I'll leave the number out.
+
+Bonds. The US ten-year Treasury yield rose about eight basis points, to just under five percent. Gold rose more than two percent, to about three thousand seven hundred and twenty-five dollars an ounce.
+
+Oil: the Associated Press reported Brent up about four percent, but our file shows a much smaller rise. The sources disagree, so no oil price today.
+
+Over the whole week, from last Friday's close to Thursday's, the S and P 500 rose about two percent, and the Nasdaq 100 about four percent. Gold ended almost where it started.
+
+[pause 1]
+
+Now a correction to yesterday's week review. The file has since revised its Wednesday numbers for gold and oil. Yesterday I said gold slipped about one percent from Friday to Wednesday, to about three thousand seven hundred dollars. With the revised numbers, gold fell nearly three percent, to about three thousand six hundred and forty. Brent's rise over those days was nearly two percent, not one. Its Wednesday jump was about three and a half percent.
+
+And yesterday I found no published reason for Wednesday's technology rebound. Since then I found one. The financial site TheStreet credited chip stocks, and pointed to two pieces of news. Apple announced a memory-chip deal with Micron. And China's foreign ministry said America was willing to sell China more chips.
+
+[pause 1]
+
+What to notice. Last Thursday the S and P 500 fell about three percent. This Thursday it jumped about three percent. In swings like these, market makers tend to widen their spreads. Our file holds closing prices only, so it can't show spreads, but keep that link in mind for today's lesson.
+
+[pause 1.2]
+
+Part two. The lesson.
+
+You know the bid-ask spread: the gap between the best price a buyer offers and the best price a seller asks. It pays the market maker for the risk of holding shares while prices move.
+
+Today, three ideas. One: liquidity has three sides, not one. Two: market impact, and the dilemma between trading fast and trading slow. Three: liquidity disappears in a storm, and a fund that promises cash every day can get trapped.
+
+[pause 1]
+
+Idea one. Liquidity has three sides.
+
+The everyday picture. You want to sell your car. How much below the fair price must you go for a quick sale? How many buyers are standing in line? And if one buyer walks away, how fast does another one show up?
+
+Those are the three sides of liquidity. The economist Albert Kyle described them in nineteen eighty-five.
+
+The first side is cost, sometimes called tightness: how narrow the spread is. The second is depth: how many shares wait at prices close to the best ones. The third is resilience: how quickly new orders come back after a big trade has used up the book.
+
+First example, round numbers. A big German share can have a spread of a few hundredths of a percent, and many millions of euros waiting near the best prices. You can sell a hundred thousand euros' worth in seconds and barely move the price.
+
+Second example. A small company's share also shows a narrow spread on a quiet morning. But only a few thousand euros wait at that price. Sell a hundred thousand euros' worth, and you eat through the book, and the empty shelf may take hours to refill.
+
+So a narrow spread tells you the cost of a small trade, not a big one.
+
+[pause 1]
+
+Checkpoint. What are the three sides of liquidity?
+
+[pause 5]
+
+Cost, a narrow spread. Depth, many shares waiting near the best price. And resilience, the book refills quickly after a big trade.
+
+[pause 1.2]
+
+Idea two. Market impact, and the fast-or-slow dilemma.
+
+You met market impact with dark pools: a big order moves the price against you just by being seen. Today, the choice it forces.
+
+The everyday picture. You must empty a full bathtub, bucket by bucket, into a small sink. Pour too fast, and the sink overflows. Pour slowly, and it takes all evening.
+
+What drives impact is mainly the size of your order compared with how much normally trades that day. One percent of a day's trading barely shows. Half a day's trading will move the price a lot.
+
+And the cost does not grow in a straight line. Researchers who study real fund trades find a rough rule: trading four times as much costs only about twice as much per share. Big orders still cost more per share, just less than you might fear.
+
+So big funds split their orders across hours or days. That lowers the impact. But while you wait, the price can drift away, and other traders may guess what you're doing. Too fast costs impact; too slow risks a worse price later.
+
+First example, round numbers. A fund holds one million shares of a company. About one hundred thousand trade on a normal day. If the fund takes no more than a quarter of each day's trading, selling the whole position takes about forty days.
+
+Second example. Ten million euros in a share where billions trade every day is a tiny slice. It can be done in minutes.
+
+So a manager asks not only "Is this share liquid?" but "Is it liquid for my size?"
+
+[pause 1]
+
+Checkpoint. Why does a big fund split its order over days, and what is the risk of going too slowly?
+
+[pause 5]
+
+Each small piece moves the price less. Going slowly risks the price drifting away, or others guessing the plan.
+
+[pause 1.2]
+
+Idea three. Liquidity disappears in a storm.
+
+The everyday picture. A theatre with one narrow exit. On a calm evening, everyone leaves in five minutes. Shout "fire," and the same door is suddenly far too small, because everyone wants out at once.
+
+Liquidity is like that door. In a crisis, many investors want to sell at once, and market makers pull back. So selling gets dearer exactly when people most need to sell.
+
+First real example. March two thousand twenty, at the start of the pandemic. American government bonds are normally the easiest market in the world to trade. Yet, as the New York Fed's economists later wrote, liquidity "deteriorated significantly," and spreads on US Treasuries worsened more than on German, British or Japanese government bonds. Foreign investors and American funds were selling at the same time. The Federal Reserve stepped in: on the fifteenth of March it promised to buy at least five hundred billion dollars of Treasuries, and on the twenty-third, as much as needed.
+
+Second real example. The Woodford Equity Income Fund in Britain let investors take their money out on any day. But it held more and more small and unlisted companies, which are slow to sell. By June two thousand nineteen it held about three point six billion pounds. Then Kent County Council asked to withdraw its whole holding. The fund could not pay without dumping shares cheaply, so on the third of June, dealing was suspended. Investors were trapped, and the fund never reopened. In two thousand twenty-five, Britain's regulator, the F C A, said Woodford's firm had managed the fund's liquidity badly. As of that notice, the firm was challenging the findings at a tribunal.
+
+That is a liquidity mismatch: the fund promised fast money, but owned slow assets. Rules push against it. As of this month, American mutual funds must sort their holdings by how many days they would take to sell, and may not buy more of the assets that can't be sold within a week without moving the price a lot, once those make up fifteen percent of the fund.
+
+The link to earlier lessons: hard-to-sell assets usually must offer a higher return in calm times. That extra return is the payment for being stuck at the narrow door when the fire alarm rings.
+
+[pause 1]
+
+Checkpoint. What is a liquidity mismatch?
+
+[pause 5]
+
+A fund promises money back quickly, say daily, but holds assets that take much longer to sell. In a rush, it must sell cheaply or lock the door.
+
+[pause 1]
+
+Recap. Liquidity has three sides, and a narrow spread alone can fool you. Impact grows with your size compared with the day's trading, so big funds split orders. And in a storm, liquidity disappears just when everyone needs it.
+
+[pause 1.2]
+
+Part three. The interview corner.
+
+A classic question: "What is liquidity risk, and how would you manage it in a fund?"
+
+Take a moment and answer out loud.
+
+[pause 10]
+
+A model answer. Liquidity risk is the risk that you can't sell what you need, when you need to, without moving the price a lot. It has three sides, cost, depth and resilience, and all three get worse in a crisis. I would manage it in three ways. Measure it: how many days each position takes to sell without taking too much of the day's trading. Match the fund's promise to its assets: a daily fund should mostly hold assets that sell in days. And stress-test it: what if many investors leave at once while trading dries up, as in March two thousand twenty? Woodford shows what happens when that match breaks.
+
+[pause 1.2]
+
+Part four. The quiz. Four questions, with a pause after each.
+
+Question one. A share shows a very narrow spread, but only a few thousand euros wait at the best price. Is it liquid for a fund that wants to sell a million euros' worth? Why or why not?
+
+[pause 6]
+
+No. The spread is narrow, but there is little depth. A big sale would eat through the book.
+
+Question two. A fund's order equals half a normal day's trading. Why might its trader split it over several days, and what does that cost?
+
+[pause 6]
+
+To lower market impact. The cost is time: the price can drift away while it waits.
+
+Question three. Why could the Woodford fund not simply pay back an investor who wanted out?
+
+[pause 6]
+
+It held many small and unlisted shares that were slow to sell. Paying out fast meant selling cheaply, so it suspended dealing: a liquidity mismatch.
+
+Question four, an older idea. Cue: a market maker earns the spread, but carries the risk that prices move while it holds shares. On a day of very big swings, what would you expect it to do with its spread, and why?
+
+[pause 6]
+
+Widen it, or show smaller sizes. Bigger swings mean more risk while it holds shares, so it charges more for that risk.
+
+[pause 1.2]
+
+That's lesson five on how markets really work. Next, in episode eighty-seven, today: short selling, margin and leverage. How do you bet on a price falling, and why can borrowing turn a small fall into a big loss? See you there. Educational, not financial advice.

@@ -1,0 +1,113 @@
+Welcome back to your Daily Brief. This is episode eighty-nine, on Saturday, the nineteenth of December. Markets are closed today; for Thursday's closes and the weekend markets, go back to episode eighty-six. This is the Saturday review of the week. No new lesson. One idea from each of today's three lessons, then one idea from lessons earlier in the week, then the week in one chain and an interview question. For each idea: a short reminder, then a question, with a pause for you to answer out loud.
+
+[pause 1.2]
+
+Part one. Today's three lessons, one idea each.
+
+First, from episode eighty-six, the three sides of liquidity. Cost: how narrow the spread is. Depth: how many shares wait near the best prices. And resilience: how quickly new orders come back after a big trade has used up the book. Big funds often split a large order into pieces, to lower market impact.
+
+Here is your question. Two shares both show a narrow spread and a decent book at nine in the morning. After a big sale, one refills its book within minutes, the other only after hours. Which side of liquidity differs, and why does it matter to a fund that sells in pieces?
+
+[pause 6]
+
+Resilience. A fund that splits its order needs the book to refill between the pieces. In the second share, each new piece hits a thinner book and eats deeper into worse prices, so the whole sale costs more.
+
+Second, from episode eighty-seven, short selling and margin. A short seller borrows shares, sells them at once, and hopes to buy them back cheaper later. Short sellers must leave money with the broker as margin, and when the price rises, the broker asks for more.
+
+Here is your question. A short seller still believes a share will fall, but the price keeps climbing. Why might she have to buy back anyway, and what does her buying do to the price?
+
+[pause 6]
+
+Each rise brings a margin call. If she can't or won't pay in more, she must buy back, or the broker may close the position for her, even though she still believes in the fall. Her buying pushes the price up further, which brings the next short seller a margin call too. The rise feeds itself: that's a short squeeze, as at Volkswagen in two thousand and eight.
+
+Third, from episode eighty-eight, paying with an expensive currency. In an all-share deal, the buyer pays with its own shares. If those shares are overpriced, the price looks bigger on paper than it is in real value.
+
+Here is your question. Imagine A O L's shares had been fairly priced, not inflated, and it had still paid the same price in shares. Which side would now carry the overpayment, and why?
+
+[pause 6]
+
+A O L's own owners. With honest prices, the shares they handed over were worth what they looked, so paying far more than Time Warner was worth was a real overpayment, and it came out of their pockets. That's why the question to ask is always: is the buyer's currency fairly priced? With inflated shares, as really happened, the risk shifted to Time Warner's owners, who took shares in the new company as payment.
+
+[pause 1.2]
+
+Part two. Earlier this week, one idea from most of the lessons.
+
+From episode sixty-six, Standard one D, misconduct. Members must not engage in professional conduct involving dishonesty, fraud or deceit. The key word is professional, and the handbook counts writing about investments, even on a personal blog.
+
+Here is your question. On a Sunday, an analyst posts made-up claims about a company on her private blog. A friend says it's her free time, so the Standards don't care. Who is right, and why?
+
+[pause 6]
+
+The Standards do care. Writing about investments counts as professional conduct, even in private time, so made-up claims are dishonesty under Standard one D. A lie about a parking permit, outside work, would not be covered. The test is not the time of day. It's whether the conduct is professional.
+
+From episode sixty-seven, market manipulation: distorting prices or trading volume with the intent to mislead. It comes in two kinds. Information-based, which means false stories. And transaction-based, which means fake trading.
+
+Here is your question. Trader one buys a little-traded share, then posts online that a takeover is coming, then sells to the people who rush in. That's a pump and dump. Trader two buys and sells the same share with himself all day. That's a wash trade. Which kind of manipulation is each, and what does each fake?
+
+[pause 6]
+
+Trader one is information-based: the false story fakes the price, pulling buyers in at a level the truth would not support. Trader two is transaction-based: nothing really changes hands, so it fakes the volume, and others think the share is busier than it is. In both, the intent to mislead is what makes it manipulation.
+
+From episode sixty-eight, bookbuilding. In an I P O, the underwriter banks give a price range, then collect orders from big investors: how many shares, at what price. That list is the book. When it's full, the seller and the banks set one final price.
+
+Here is your question. Why does the book help the seller choose a price? And what did it mean that Aramco priced at the top of its range, while most of its big buyers came from home?
+
+[pause 6]
+
+The book shows real demand at each price before anyone trades, so the seller can pick a price that fills the order list instead of guessing. Pricing at the top of the range says the orders in the book were strong enough at the highest price offered. But look at who placed them. Many international funds balked at the price, so less than a quarter of the shares for big investors went to buyers outside Saudi Arabia. Most demand came from home and the region, helped by cheap loans and bonus shares for Saudi buyers. So the book showed strong demand at home, not strong demand from the world.
+
+From episode seventy-one, government bond auctions. They are the primary market for government debt. Germany's finance agency sells new Bunds this way.
+
+Here is your question. A Bund auction draws few bids. What happens to the yield the government pays? And why can people who already hold older Bunds lose money the same day?
+
+[pause 6]
+
+With few bids, the government must accept a higher yield to sell everything. New and old bonds compete for the same buyers, so yields in the secondary market can rise too. And yields and bond prices move in opposite directions, so the price of existing Bunds falls.
+
+From episode seventy-two, over the counter. Two sides trade directly, without a public order book, usually with a dealer quoting from its own stock. Most bonds trade this way, because there are many different bonds and each one trades rarely.
+
+Here is your question. A fund wants to sell a company bond, and no screen shows the best price. What is the risk, and what is the simple defence?
+
+[pause 6]
+
+Without a public price, the fund can't see whether the first dealer's quote is fair, so it may sell too cheaply. The defence is to ask several dealers and take the best quote. In the lesson's example, asking three dealers instead of one saved about one percent.
+
+From episode seventy-eight, payment for order flow: a market maker pays a broker for sending it client orders, and fills them itself. The European Union banned it for retail clients, and Germany's exemption ended on the thirtieth of June.
+
+Here is your question. Trade Republic charged one euro per order before the ban, and, as of July twenty twenty-six, it still charges one euro. So what did the ban change? And why hasn't the conflict vanished?
+
+[pause 6]
+
+Before, your order went almost always to one partner trading firm, which paid the broker for it. Now no outside firm may pay the broker for your order, and the broker says it searches for the best price across several exchanges. But the broker often fills the order itself. So the conflict has moved into the price the broker gives you, and it must show why that price is a good one.
+
+From episode eighty-three, yesterday's prime brokers. A prime broker is a hedge fund's home base: it holds the fund's securities, lends it cash against them, and lends it shares. When Lehman's London arm failed in two thousand eight, many client assets were frozen for more than a year.
+
+Here is your question. After Lehman, many hedge funds moved to two or more prime brokers instead of one. What does that protect them from? And name one other change funds made in their contracts.
+
+[pause 6]
+
+If one prime broker fails, only part of the fund's assets is frozen, and the fund can keep working through the others. The other change: funds negotiated limits on how much of their collateral may be re-used, and some kept assets with a separate custodian bank.
+
+[pause 1.2]
+
+The week in one chain. Shares and bonds are born in the primary market: a share in an I P O priced through a book, a government bond at an auction. Then they trade in the secondary market: on a lit exchange, over the counter with a dealer, or in a dark pool. Brokers, dealers and market makers stand between buyers and sellers, and each is paid somehow. Ethics rules keep the game fair: no trading on inside information, no fake prices, no dishonesty. Today added the cost of trading big, and the risks of borrowing: short selling, margin and leverage.
+
+[pause 1.2]
+
+Part three. Interview corner. First, two reminders. From Monday: a gift from someone who wants your business is the dangerous kind, because it can sway your judgment. From Thursday: a broker owes you best execution, the best overall result, counting price, costs, speed and the chance the trade happens.
+
+Here is the question. "A broker offers your team a free weekend trip and paid conference tickets, if the fund sends it more of its orders. What do you do?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 12]
+
+Here is a model answer, and yours can be different. "First, I'd see it as a conflict. The fund's clients pay for every trade, so a large benefit to us in return for their orders is a gift from someone who wants our business, and it can sway our judgment. Modest business meals would be fine; this is not modest. Second, we choose brokers by the whole result for our clients: the price we get, costs, speed, and the chance of the trade happening. So I'd compare this broker's prices with the others', and send it orders only if it really gives the best result. Third, I'd decline the trip and the tickets, tell compliance, and follow the firm's rules on gifts. If the extras come with worse prices, our clients are the ones paying for them."
+
+[pause 1.2]
+
+Quick recap. A narrow spread is only one side of liquidity; depth and resilience matter for big orders. A rising price can force short sellers to buy, and their buying feeds the rise. Paying with overpriced shares shifts the risk to the sellers. And through the week: manipulation fakes a price or a volume, a book of orders sets an I P O price, a weak auction pushes bond yields up, and when no screen shows a price, ask several dealers.
+
+[pause 1]
+
+Tomorrow, Sunday the twentieth of December, the main course goes on. First, lesson seven of How markets really work: the life of a trade, from clearing and settlement to custody and corporate actions such as dividends. Then lesson eight: trading costs and taxes, everything a trade really costs you. See you tomorrow.
+
+Educational, not financial advice.
