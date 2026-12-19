@@ -1,0 +1,141 @@
+Welcome back to your Daily Brief. This is episode ninety-one, on Sunday, the twentieth of December. Markets are closed today. The weekend markets update is in the first episode of the day, episode ninety.
+
+[pause 1.2]
+
+A quick recap. Earlier today, in episode ninety: what happens after you press "buy". Clearing, settlement, and custody, the plumbing that makes sure the shares and the money really change hands.
+
+Today, How markets really work, lesson eight, the last lesson of this block: trading costs and taxes.
+
+[pause 1]
+
+Today, three ideas. One: visible and hidden costs, and the full bill of a trade. Two: turnover, and why a low yearly fee can hide a high cost. Three: taxes, on trading and on gains, and why time is on the patient investor's side.
+
+[pause 1]
+
+Idea one. Visible and hidden costs.
+
+The everyday picture. You decide to buy a concert ticket. The price on the website is one hundred euros. At checkout, a booking fee appears: that one you can see. But while you were deciding, the price climbed to one hundred and five. And the best seats sold out, so you sit further back. Those costs never appear on the receipt, yet you paid them.
+
+Trading works the same way. Visible costs, also called explicit costs, are written down: the broker's commission, exchange and clearing fees, and in some countries a tax on buying shares. You met the broker's order fee in episode fifty-eight.
+
+Hidden costs, also called implicit costs, are never written down. The first is the spread: you buy at the ask, a little above the middle price. The second is market impact: a big order pushes the price against you, as in episode eighty-six. The third is delay: the price moves while you wait. And the fourth is the trade you never made, because the price ran away before your order filled.
+
+For a small investor, the hidden part is often bigger than the visible part. First example, round numbers. You buy ten thousand euros of a share. The broker charges one euro. Buying at the ask, a little above the middle price, costs you about a tenth of a percent, so about ten euros. The hidden cost is ten times the visible one.
+
+How do professionals measure the full bill? With an idea from André Perold, a Harvard professor, in a nineteen eighty-eight paper: the implementation shortfall. Imagine a paper portfolio that buys everything you decided to buy, at the price when you decided, with no costs at all. Then compare it with your real portfolio. The gap between paper and reality is the full cost of trading: fees, spread, impact, delay, and the missed trades.
+
+Second example. A fund decides to buy one hundred thousand shares at fifty euros. It manages to buy only eighty thousand, at a slightly higher average price. A week later the share is at fifty-five. The paper portfolio gained about half a million euros. The real one gained under four hundred thousand. Most of that gap came from the twenty thousand shares the fund never bought, not from the price it paid.
+
+That is the trade-off you met in episode eighty-six. Trade fast, and you pay more impact. Trade slowly, and you risk missing the move.
+
+[pause 1]
+
+Checkpoint. What does the implementation shortfall compare?
+
+[pause 5]
+
+A paper portfolio that trades at the decision price with no costs, against the real portfolio. The gap is the full cost of trading, including trades that never happened.
+
+[pause 1.2]
+
+Idea two. Turnover, and the cost the yearly fee does not show.
+
+The everyday picture. A taxi's meter shows the fare. But if the driver takes the long way round, the meter keeps running. The number of kilometres is the problem.
+
+Turnover tells you how much of a fund's portfolio it buys and sells in a year. A turnover of one hundred percent means the fund replaced, in effect, everything it owned once in the year. Every one of those trades pays the spread, the impact and the fees.
+
+Here is the catch. A fund's yearly fee, the expense ratio from episode four, mostly pays the manager and the running costs. The costs of the fund's own trading are taken out of the fund's assets as it trades, so they reduce your return without showing up in that fee. In the European key information document, as of December twenty twenty-six, transaction costs are listed on their own line, apart from the yearly fee. That is the line to look for.
+
+How big can that be? A study by Edelen, Evans and Kadlec, in the Financial Analysts Journal in twenty thirteen, looked at nearly eighteen hundred American stock funds. Their average trading costs were about one point four percent a year. That was more than their average expense ratio, about one point two percent. And funds with higher trading costs tended to do worse.
+
+First example, round numbers. A fund earns seven percent a year before trading costs. It turns over its portfolio once a year, and a full round costs about half a percent. Over thirty years, the investor ends up with about an eighth less.
+
+Second example. Another fund trades four times as much, so about two percent a year goes on trading. Over thirty years, that investor ends up with only about two thirds of what the first fund's investor has.
+
+Remember from episode fifty-eight: every euro paid in costs never grows again. Turnover is the same drag, just harder to see.
+
+[pause 1]
+
+Checkpoint. Why can a fund with a low yearly fee still be expensive?
+
+[pause 5]
+
+Because its own trading costs, the spread, impact and fees on every trade, come out of the fund's assets and are not part of the yearly fee. A fund with high turnover pays them again and again.
+
+[pause 1.2]
+
+Idea three. Taxes, on trading and on gains.
+
+The everyday picture. Some towns charge a fee every time a flat changes owner. And the state also wants a share of your profit when you sell it at a gain. One tax hits every sale. The other hits only the profit, and only when you sell.
+
+Taxes on trading come first. Some countries tax the purchase of shares itself, whatever happens next. As of December twenty twenty-six, Britain charges half a percent on most purchases of shares in British companies, known as stamp duty. France charges four tenths of a percent on purchases of shares in large French companies, worth more than one billion euros. That rate was raised in April twenty twenty-five. Germany has no such tax on buying shares.
+
+First example, round numbers. Buy ten thousand pounds of a British share, and about fifty pounds goes to the tax office before the share has moved at all.
+
+Now taxes on gains. In Germany, as of December twenty twenty-six, gains, dividends and interest face a flat tax of twenty-five percent. On top come a solidarity surcharge and, for church members, church tax. So the total is a little over a quarter. The first thousand euros of such income a year are tax free for a single person, two thousand for a married couple. For a fund that holds mostly shares, thirty percent of the investor's fund income is tax free, because the fund itself already pays some tax, for example on German dividends. And for funds that pay out little or none of their income, a small advance tax is charged each year, so not all of the tax waits until you sell.
+
+Here is the key mechanism. For shares you hold directly, the tax on a price gain is paid only when you sell. Until then, the money that will one day go to tax keeps working for you. Sell and buy back often, and you pay that tax early, so it stops growing. One exception in Germany: gains inside the yearly tax-free allowance cost no tax at all, so some investors sell and buy back just enough to use it. Above the allowance, the point holds.
+
+Second example, round numbers. Two investors own the same shares, earning seven percent a year for thirty years. The flat tax takes about a quarter of each gain, and the gains are far above the allowance. One holds. The other sells and buys back every year, paying the tax each time. The one who held ends up with about thirty percent more, before any trading costs.
+
+[pause 1]
+
+Checkpoint. Why does holding usually beat selling and buying back, after tax?
+
+[pause 5]
+
+Because the tax on a gain is due only when you sell. Holding postpones it, so the money that will go to tax keeps growing in the meantime.
+
+[pause 1.2]
+
+So, should you always trade as little as possible? The other side has a point. Trading costs are worth paying when the reason to trade is good: a manager who really knows something can earn more than the costs. And there is an old saying: don't let the tax tail wag the dog. Holding a share you no longer believe in, just to postpone the tax, can cost far more than the tax. The point is not to avoid every trade. It is to know the full bill before you make one.
+
+Tax rules change and depend on the person: this is how the systems work, not advice for your own situation.
+
+[pause 1.2]
+
+Recap. A trade has visible costs, like fees, and hidden ones, like the spread, impact, delay and missed trades; the implementation shortfall compares paper with reality to catch them all. Turnover repeats those costs outside the yearly fee, so check the transaction-cost line. And a gain is usually taxed only when you sell, so patience leaves more money working.
+
+[pause 1.2]
+
+Interview corner. A question for portfolio and fund-selection roles: "A fund has a low yearly fee. Why might its investors still pay a lot?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "The yearly fee mostly pays the manager and the running costs. The fund's own trading costs, the spread, market impact and fees on every trade, come out of the fund's assets on top. With high turnover they repeat many times a year; one large study found them bigger than the expense ratio for the average American stock fund. So I would look at turnover and the transaction-cost line, not only the headline fee."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. Name one visible cost of a trade and one hidden cost.
+
+[pause 6]
+
+Visible: the broker's commission, exchange fees, or a tax on buying shares. Hidden: the spread, market impact, the price moving while you wait, or a trade you missed.
+
+Question two. What does the implementation shortfall compare, and what does it catch that a broker's bill does not?
+
+[pause 6]
+
+It compares a paper portfolio, trading at the decision price with no costs, with the real one. It also catches hidden costs and the trades that never happened.
+
+Question three. Why does holding shares usually leave more after tax than selling and buying them back every year?
+
+[pause 6]
+
+Because the tax on a price gain is due only when you sell. Holding postpones it, so the money that would go to tax keeps growing.
+
+Question four, an older idea. Cue: the bid-ask spread is the gap between the best price to buy and the best price to sell. Why does a wide spread hurt a fund with high turnover more than one that rarely trades?
+
+[pause 6]
+
+Because the fund pays the spread on every trade. The more often it trades, the more often it pays.
+
+[pause 1.2]
+
+Next, in today's third episode: a merger that worked. Exxon and Mobil, two oil giants that joined in nineteen ninety-nine, and why this deal delivered where others failed.
+
+That's How markets really work, lesson eight. See you in the next episode. Educational, not financial advice.

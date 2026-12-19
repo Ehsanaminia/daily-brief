@@ -1,0 +1,105 @@
+Welcome back to your Daily Brief. This is episode ninety-three, on Sunday, the twentieth of December. Markets are closed today; for the latest closes and the weekend markets, go back to episode ninety. This is the Sunday review of the week, no new lesson. One idea from each of today's lessons, then ideas from earlier in the week that yesterday's review did not cover. Each time: a short reminder, then a question, with a pause to answer out loud.
+
+[pause 1.2]
+
+Part one. Today's three lessons, one idea each.
+
+First, from episode ninety, the clearing house. After a trade on an exchange, the clearing house steps in between the two sides. It becomes the buyer to every seller, and the seller to every buyer. It protects itself with netting, so only the difference moves, and with deposits, which it raises when prices swing wildly. Now an older idea, from episode seventy-two: counterparty risk, the risk that the other side of a private deal fails to pay or deliver.
+
+Here is your question. Two funds buy the same share. One buys on an exchange, through a clearing house. The other buys directly from a bank, over the counter, with no clearing house. If the seller collapses before settlement, which fund faces more counterparty risk, and why?
+
+[pause 6]
+
+The fund that bought directly from the bank. It depends on that one seller to deliver. The fund on the exchange only needs to trust the clearing house, which stands in the middle, nets the trades and holds deposits against losses. If one seller vanishes, the clearing house makes the buyer whole.
+
+Second, from episode ninety-one, the implementation shortfall. Imagine a paper portfolio that buys everything you decided to buy, at the price when you decided, with no costs. Compare it with your real portfolio. The gap is the full cost of trading, including the trades that never happened. And a reminder from episode seventy-seven: a limit order guarantees your price, but not that you trade at all.
+
+Here is your question. A fund decides to buy a share at one hundred. To avoid paying more, it places a limit order at one hundred. Only half the order fills, and then the share climbs to one hundred and ten. The broker's bill shows only a tiny fee. Why does the implementation shortfall tell a very different story?
+
+[pause 6]
+
+The bill counts only what was paid on the shares the fund got. The paper portfolio bought the whole order at one hundred and gained on all of it. The real fund gained on only half. So the missed half, the hidden cost of the limit order, shows up in the shortfall, and it can be far bigger than the fee.
+
+Third, from episode ninety-two, the price of permission. When two big rivals merge, there is one competitor fewer, so regulators can order a divestiture: the merged company must sell the businesses where the two overlap. Exxon and Mobil had to sell about two thousand four hundred petrol stations and a refinery. And remember: cost synergy comes from doing things once instead of twice.
+
+Here is your question. Why can a divestiture shrink the cost synergy of a merger? And why do buyers still often accept it?
+
+[pause 6]
+
+Cost savings come from removing overlap, doing things once instead of twice. A divestiture sells some of the businesses where the two overlap, so some of those savings can leave with them. But it turns the regulator's "no" into a "yes". Without it, there may be no deal and no savings at all. That's why it's called the price of permission.
+
+[pause 1.2]
+
+Part two. Earlier this week, ideas yesterday's review did not cover.
+
+From episode seventy-one, the direct listing. In April twenty eighteen, Spotify listed in New York without selling new shares and without a book of orders. Existing owners were simply free to sell, and the first price came from orders on the exchange. And from the Aramco lesson: underpricing means the I P O price is set below the first trading price, so the I P O buyers gain and the seller gives up the gap.
+
+Here is your question. Why can a direct listing avoid underpricing? And what does the company give up?
+
+[pause 6]
+
+There is no I P O price set in advance by the seller and the banks, so there is no gap between that price and the first trade to give away. The first price simply comes from buyers and sellers on the exchange. But the company gives up two things: it raises no new money, and no banks line up buyers for it beforehand.
+
+From episode sixty-six, plagiarism: using someone else's work as your own. The work and the models a firm develops belong to the firm.
+
+Here is your question. An analyst moves to a new firm. In her first week, she sends clients a report built on a valuation model that her old team developed, under her own name, with no credit. She says she helped build it, so it's hers. What's wrong?
+
+[pause 6]
+
+The model belongs to the old firm, not to her, even if she helped. Sending it out as her own work is plagiarism, which breaks Standard one C, misrepresentation. She would need the old firm's permission, and to credit it, or she should build her own model.
+
+From episode seventy-three, the volatility interruption on Xetra. If an auction price would land too far from recent prices, the auction doesn't end. It's extended for a few minutes, and everyone is told.
+
+Here is your question. Just before the closing auction, someone enters a huge sell order by mistake, and the auction price would land far below recent prices. Why is it better to pause and tell everyone than to set the price at once?
+
+[pause 6]
+
+The pause gives other traders time to see the strange price and react, for example by sending buy orders at sensible prices, and gives time for the mistaken order to be corrected. So the final price is fairer.
+
+From episode seventy-six, broker against dealer. A broker is an agent: it carries out your order, finds the other side, earns a commission and never owns the securities. A dealer is a principal: it trades from its own account, earns the gap between its buying and selling prices, and carries inventory risk.
+
+Here is your question. A fund sells a block of bonds late in the day. Firm one handles it as a broker and finds a buyer. Firm two buys the bonds itself as a dealer and keeps them overnight. Bond prices fall the next morning. Who carries that loss in each case, and how is each firm paid?
+
+[pause 6]
+
+With the broker, the fund sold to the buyer the broker found, so the overnight fall hits that buyer, not the broker. The broker is paid a commission. With the dealer, the firm owns the bonds, so it carries the fall itself: that's inventory risk. It's paid by the gap between the price it pays and the price it later sells at, which is why it may offer the fund a lower price at the start.
+
+From episode eighty-six, the liquidity mismatch. A fund promises fast money but owns slow assets. The Woodford Equity Income Fund let investors leave on any day, but held more and more small and unlisted companies. When Kent County Council asked for its whole holding, the fund suspended dealing in June twenty nineteen.
+
+Here is your question. Which two things must match in a fund like that, and what does a manager lose when they don't?
+
+[pause 6]
+
+The promise and the assets: how fast investors can take money out, and how fast the fund can sell what it owns without moving the price a lot. When they don't match and many investors leave at once, the manager loses the choice: sell cheaply to pay them, or stop paying out, as Woodford did.
+
+From episode eighty-seven, leverage. Leverage means controlling more assets than your own money, by borrowing. It makes the bet bigger, not better. The real danger is funding: when prices fall, lenders call for more collateral. Archegos borrowed from several banks at once, and each bank saw only its own part.
+
+Here is your question. Why did borrowing from several banks, each seeing only its own part, make the Archegos collapse worse?
+
+[pause 6]
+
+No single bank saw the whole picture: positions of more than four times Archegos's own money, in a few shares. So none of them could judge the full risk of lending to it. When those shares fell, Archegos could not meet the margin calls, and the banks sold its positions in huge blocks. Big forced sales push prices down further, which brings bigger losses for everyone still holding.
+
+[pause 1.2]
+
+The week in one chain. Securities are born in the primary market: through an I P O and its book of orders, a direct listing, or a government bond auction. Then they trade in the secondary market, on an exchange or over the counter, through brokers, dealers and market makers, under ethics rules that ban inside information and fake prices. A big order meets the three sides of liquidity, and borrowing adds leverage, short squeezes and margin calls. Today closed the loop: the clearing house and settlement finish the trade, the custodian keeps the shares, and the full bill counts fees, spread, impact, delay, missed trades and taxes. That completes How markets really work.
+
+[pause 1.2]
+
+Part three. Interview corner. First, two reminders. From episode eighty-six: market impact means a big order moves the price against you, and splitting it over time lowers the impact but risks the price drifting away. From today: in America, trades settle one working day after the trade.
+
+Here is the question. "Your fund decides to buy a large position in one share. Walk me through everything it costs, from the decision to the moment the shares are in custody." Think about a thirty-second answer. Say it out loud now.
+
+[pause 12]
+
+Here is a model answer, and yours can be different. "I'd measure it against the price at the moment we decided: the implementation shortfall. First, the visible costs: commission, exchange and clearing fees, and in some countries a tax on buying, like Britain's stamp duty. Then the hidden ones: the spread, the market impact of our size, and the drift while we split the order. And any shares we never buy because the price runs away are a cost too. So I'd choose the speed of trading as a trade-off between impact and delay. After the trade, the clearing house stands in the middle, the trade settles one working day later in America, and our custodian holds the shares and handles dividends."
+
+[pause 1.2]
+
+Quick recap. A clearing house shrinks counterparty risk. A limit order can hide its biggest cost in missed trades, and the shortfall catches it. A divestiture costs some synergy but buys permission. And through the week: a direct listing avoids underpricing but raises no money, a firm's models belong to the firm, dealers carry inventory risk and brokers don't, and a fund's promise must match its assets.
+
+[pause 1]
+
+Tomorrow, Monday the twenty-first of December, a new block begins: Economics, part one. First, lesson one: supply and demand, and how the shape of a market, many sellers or just a few, changes prices. Then lesson two: G D P, jobs and the business cycle. Plus the markets news, as markets reopen. See you tomorrow.
+
+Educational, not financial advice.

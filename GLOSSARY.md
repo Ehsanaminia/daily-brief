@@ -304,3 +304,23 @@
 | 88 | Goodwill | the part of a takeover price above the fair value of the target's identifiable assets minus its debts; booked as an asset; the price paid for hopes such as synergy. Example: pay 100 m for a firm with 40 m of net assets → 60 m goodwill. (ep 088) |
 | 88 | Goodwill impairment (write-down) | cutting the goodwill on the books when the bought business is worth less than recorded; tested every year (US since 2002, also under IFRS); reduces profit but no cash leaves at that moment. Example: AOL Time Warner, 2002, net loss about 99 billion dollars. (ep 088) |
 | 88 | Spin-off | a parent company hands the shares of a subsidiary to its own shareholders, making it a separate listed company. Example: Time Warner spun off AOL in December 2009, one AOL share for every eleven Time Warner shares. (ep 088) |
+| 90 | Clearing | everything between a trade and its finish: checking details, working out who owes what, managing the risk. (ep 090) |
+| 90 | Clearing house (central counterparty, CCP) | stands between buyer and seller, buyer to every seller and seller to every buyer; uses netting and deposits. Example: GameStop, January 2021. (ep 090) |
+| 90 | Netting | settling only the difference between what was bought and sold. (ep 090) |
+| 90 | Settlement | the moment shares go to the buyer and money to the seller, at the same time (delivery versus payment). (ep 090) |
+| 90 | T+1 | settlement one working day after the trade date. US since 28 May 2024; EU from 11 Oct 2027 (as of Dec 2026, EU is T+2). (ep 090) |
+| 90 | Central securities depository (CSD) | the central register of who holds which securities. (ep 090) |
+| 90 | Custodian bank | keeps a fund's securities, checks settlements, collects income, handles corporate actions. (ep 090) |
+| 90 | Corporate action | an event decided by a company that changes what owners hold or receive (dividend, split, rights offer, takeover). (ep 090) |
+| 90 | Record date / ex-dividend date | who is on the register on the record date gets the dividend; buy on or after the ex-date and you don't. US under T+1: same day. (ep 090) |
+| 90 | Share split | each share becomes several, price per share falls in proportion, wealth unchanged (Apple 4-for-1, Aug 2020). (ep 090) |
+| 91 | Explicit vs implicit trading costs | explicit (visible) costs are written down: commissions, fees, taxes on buying. Implicit (hidden) costs are not: the spread, market impact, delay, and missed trades. (ep 091) |
+| 91 | Implementation shortfall | the gap between a paper portfolio that trades at the decision price with no costs and the real portfolio; the full cost of trading, including trades that never happened (Perold, 1988). (ep 091) |
+| 91 | Turnover | how much of a fund's portfolio it buys and sells in a year. 100% means it replaced, in effect, everything once. The fund's own trading costs come out of its assets, outside the yearly fee. (ep 091) |
+| 91 | Stamp duty (UK) / financial transaction tax | a tax on buying shares. As of December 2026: UK 0.5% on most purchases of UK company shares; France 0.4% on large French companies; Germany none. (ep 091) |
+| 91 | Tax deferral | a gain on directly held shares is taxed only when sold, so holding lets the money that will go to tax keep growing. (ep 091) |
+| 91 | Abgeltungsteuer (Germany) | flat 25% tax on capital income plus solidarity surcharge (and church tax for members); first 1,000 euros a year free for a single person (2,000 for a couple), as of December 2026. (ep 091) |
+| 92 | Cost synergy | savings a merger makes by doing things once instead of twice (one head office, shared buying, fewer overlapping teams); mostly in management's control. Example: Exxon and Mobil promised about 2.8 billion dollars a year of pre-tax savings in 1998. (ep 092) |
+| 92 | Revenue synergy | extra sales a merger hopes to make together (selling each other's products to each other's customers); depends on customers and competitors, so it is missed more often. Example: AOL and Time Warner's plan to bring films and news to AOL's online audience. (ep 092) |
+| 92 | Divestiture | selling a business unit or assets; regulators often require one before approving a merger, so that competition survives where the two firms overlapped. Example: in 1999 the FTC made Exxon and Mobil sell about 2,400 petrol stations and the Benicia refinery. (ep 092) |
+| 92 | Competition regulator (antitrust authority) | a public body that can block a merger or approve it on conditions if it would weaken competition. Examples: the Federal Trade Commission (US), the European Commission (EU). (ep 092) |
