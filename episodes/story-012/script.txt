@@ -1,0 +1,89 @@
+Hello, and welcome to Road to CIO Stories. This is story number twelve, for Saturday, the twenty-sixth of December. Saturday is an investor portrait, told only from published sources. Today's question: who turned the old advice "don't put all your eggs in one basket" into a method, and what did he do with his own savings?
+
+You met his name in episode twenty-seven, on diversification, and again in episode thirty-five, on the efficient frontier. That lesson showed the map. Today is the story of the man who drew it: Harry Markowitz. He died in June twenty twenty-three, aged ninety-five. Most of today's facts come from his own words: his Nobel autobiography, his papers, and interviews he gave.
+
+[pause 1]
+
+Part one. A grocer's son who liked big questions.
+
+Harry Markowitz was born in Chicago in August nineteen twenty-seven. He was the only child of Morris and Mildred Markowitz, who ran a small grocery store. In his Nobel autobiography, he wrote that he was never aware of the Great Depression as a child.
+
+He read comic books and adventure magazines. Then popular books on physics and astronomy. Then the philosophers themselves. He was struck by the Scottish thinker David Hume, who asked a simple question: how do we know a ball will fall next time, just because it always fell before? It is a question about uncertainty. And uncertainty became his life's work.
+
+He studied at the University of Chicago, and he chose economics. What pulled him in, he wrote, was the economics of uncertainty: how people should choose when they cannot know the future. As a student, he joined the Cowles Commission, a small research group at the university that used mathematics to study the economy. His adviser was the economist Jacob Marschak.
+
+[pause 1]
+
+Part two. One afternoon in the library.
+
+Markowitz needed a topic for his doctoral thesis. By his own account, a chance conversation gave him the idea: why not apply mathematics to the stock market? Marschak thought it reasonable. Another professor gave him a reading list.
+
+One afternoon in the library, he was reading a book from nineteen thirty-eight, John Burr Williams' The Theory of Investment Value. Williams said a share is worth the value today of all the money it will pay in the future. Markowitz saw a problem. If investors only cared about expected return, the best plan would be to put everything into the one share with the highest expected return. One basket.
+
+But real investors don't do that. They spread their money. So, he reasoned, investors must care about something else as well: risk. He chose to measure risk by how widely the results can swing around the average. Statisticians call that variance.
+
+Here is the key step. The risk of a whole portfolio is not the sum of the risks of its parts. It depends on how the parts move together. Picture a beach shop that sells sun cream and umbrellas. On a sunny day, the cream sells. On a rainy day, the umbrellas sell. Each product alone is a gamble on the weather. Together, the shop's takings are much steadier. Markowitz turned that picture into a method: for any level of risk, find the mix with the highest expected return.
+
+He published it in March nineteen fifty-two, in the Journal of Finance, under the title "Portfolio Selection". He was twenty-four. The paper was about fifteen pages long.
+
+[pause 1]
+
+Part three. "This is not economics."
+
+He went on to defend his doctoral thesis at Chicago, and he got a famous objection. The economist Milton Friedman, who later won his own Nobel prize, argued that portfolio theory was not economics. So, the argument went, it could not earn a doctorate in economics.
+
+He got the degree. Years later, Markowitz told the story himself, and he conceded the point, in a way. At the time he defended his thesis, he said, portfolio theory was not part of economics. "But now it is."
+
+The economist Merton Miller, who later shared the Nobel prize with him, told the same story from his side. He called Markowitz's work business-school in character: a tool for choosing investments, rather than a theory of how whole markets work. In Miller's telling, it was William Sharpe who later turned the tool into economics. More on him in a moment.
+
+[pause 1]
+
+Part four. RAND, a book, and the people map.
+
+Back in nineteen fifty-two, before that defence, Markowitz had joined the RAND Corporation in California, a research centre that worked on hard planning problems. There he met George Dantzig, a pioneer of linear programming: a way of finding the best plan among a huge number of possible plans. Markowitz credited Dantzig's techniques for shaping how he later computed his frontiers.
+
+Then came an invitation. The economist James Tobin asked him to Yale for a year, in nineteen fifty-five and fifty-six. There he wrote his book, Portfolio Selection: Efficient Diversification of Investments, published in nineteen fifty-nine. He wrote that the book might never have been written without Tobin's invitation. Tobin himself published a famous paper on risk and money in nineteen fifty-eight.
+
+Now the map. Williams wrote the book that set the problem. Marschak was the adviser. Dantzig supplied the tools. Tobin gave him the time to write the book. And in nineteen fifty-two, the same year, the British economist A. D. Roy published a paper called "Safety First and the Holding of Assets", with a similar idea. Decades later, in nineteen ninety-nine, Markowitz wrote that Roy could claim an equal share of the honour of being called the father of portfolio theory.
+
+The next name on the map came looking for help. Around nineteen sixty, a young economist at RAND, William Sharpe, needed a thesis topic. He was told to ask Markowitz. Sharpe later wrote that Markowitz was not on his committee, but filled a role like a thesis adviser. "My debt to him is truly enormous," Sharpe wrote. From that work, Sharpe built the capital asset pricing model, the one you met in episode thirty-six.
+
+In nineteen ninety, Markowitz, Sharpe and Merton Miller shared the Nobel prize in economics.
+
+[pause 1]
+
+Part five. The man who split his savings in half.
+
+Markowitz did much more than one paper. At RAND in the early nineteen sixties, he helped build a computer language for simulation, called SIMSCRIPT. It later became a product of a company he co-founded. He worked for IBM, taught at several universities, and from two thousand seven to two thousand nineteen he taught portfolio theory at the University of California, San Diego.
+
+And now the story people love to tell. In an interview with the journalist Jason Zweig, published in nineteen ninety-eight, Markowitz described how he first set up his own retirement savings, in the nineteen fifties. He said he should have computed how the asset classes move together, and drawn an efficient frontier. Instead, he imagined his grief if shares went way up and he was not in them, or way down and he was fully in them. In his words: "My intention was to minimize my future regret. So I split my contributions fifty-fifty between bonds and equities."
+
+The father of the method did not use the method. Fairness matters here, though. In a later interview, in two thousand nine, he said fifty-fifty was what he did back then, not what he did now. By then he said he spread his money across asset classes in line with efficient portfolios. Zweig himself warns against using the story to claim that experts never follow their own advice.
+
+[pause 1]
+
+What it teaches.
+
+First: diversification is about how things move together, not about how many things you own. Ten shares that rise and fall together are close to one basket. Two that move apart can be steadier than either. When things that usually move apart start moving together, as risky assets often do in a sell-off, much of the protection disappears just when you want it.
+
+Second: the method is only as good as its inputs. It needs estimates of future returns, swings, and links. In nineteen eighty-nine, the investment researcher Richard Michaud wrote that optimisers maximise the effects of errors in their inputs. A small mistake in one estimate can swing the whole answer. You met this in episode thirty-five: the optimiser piles into whatever looks best, often by luck.
+
+Third, a limit Markowitz saw himself. Variance counts a big gain as risk, just like a big loss. In his nineteen fifty-nine book, he wrote that a measure looking only at the bad side, which he called semi-variance, tends to produce better portfolios. He kept variance mainly because it was cheaper, more convenient, and more familiar. On the slow computers of the day, semi-variance took several times as long to compute.
+
+And fourth, the human side. Even the inventor, at least at first, let the fear of regret choose his mix instead of his own method. You met this split in episode fifty-seven: being willing to take risk matters, not only being able to.
+
+[pause 1]
+
+Now, the sixty-second tell it back. Tell this story in your own words, in three parts. One: the situation. Who was Markowitz, and what puzzle did he find in the library? Two: the problem. What did he add to expected return, and why did a famous economist object? Three: what it teaches, including what he did with his own savings. Use two or three key words: one basket, move together, regret. Go.
+
+[pause 60]
+
+Here's one way to tell it. Harry Markowitz, a grocer's son from Chicago, was reading a book on share values in the library. He saw that if investors cared only about expected return, they would hold one share. But people spread their money, so they must care about risk too. He measured risk by how much results swing, and showed that what matters is how investments move together. He published it in nineteen fifty-two. Milton Friedman said it was not economics. He later shared a Nobel prize. Yet when he first set up his own savings, to minimise regret, he simply split them fifty-fifty.
+
+[pause 1]
+
+On Monday, we're back to the economy. In nineteen twenty-three, prices in Germany rose so fast that money became almost worthless. You'll hear how it happened, and what Germany's central bank took from it.
+
+Today's facts come from Markowitz's Nobel autobiography and his own papers; William Sharpe's Nobel autobiography; Hal Varian's nineteen ninety-three article on the three laureates; Merton Miller's history of finance; the University of California, San Diego; and Jason Zweig's interview. The sources are in the show notes.
+
+Educational, not financial advice.

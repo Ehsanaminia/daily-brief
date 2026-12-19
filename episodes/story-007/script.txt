@@ -1,0 +1,103 @@
+Hello, and welcome to Road to CIO Stories. This is story number seven, for Monday, the twenty-first of December. Monday is an economy story, told from official records and economic historians. At the end, you tell the story back.
+
+Can a central bank stop inflation once everyone expects it? And what does it cost? We go back to nineteen seventy-nine, when a man called Paul Volcker took over the American central bank, the Federal Reserve, and squeezed the economy hard for three years.
+
+[pause 1]
+
+Part one. A fever that would not break.
+
+You met inflation in episode thirteen: the basket of shopping that costs a bit more next year. In the America of the nineteen-seventies, the basket was not costing a bit more. It was racing away.
+
+The Federal Reserve's own history essay on this period calls it the Great Inflation. It says policymakers of the time believed in a kind of bargain. Accept a little more inflation, and you can buy a little less unemployment. Two economists, Milton Friedman and Edmund Phelps, warned that this was a false bargain. The essay's author says they were right. Prices rose, people learned to expect more rises, and the bargain stopped working.
+
+Oil made it worse. You heard the story of the first oil shock last Thursday. Then, in nineteen seventy-nine, the revolution in Iran hit oil again. The Fed's essay says it tripled oil costs.
+
+By the middle of nineteen seventy-nine, consumer prices were about eleven percent higher than a year earlier, according to the Saint Louis Fed's data. President Jimmy Carter needed a new head for the Federal Reserve. He chose Paul Volcker, then president of the New York Fed, a former Treasury official. Volcker became chairman on the sixth of August, nineteen seventy-nine.
+
+[pause 1]
+
+Part two. A Saturday evening in October.
+
+Two months later, Volcker did something unusual. On the evening of Saturday, the sixth of October, nineteen seventy-nine, the Fed announced new measures against inflation. A Saturday, before a long holiday weekend.
+
+What changed? Until then, the Fed had steered one price: the overnight interest rate at which banks lend to each other, called the federal funds rate. Now it said it would steer the amount of money instead. More precisely, the amount of reserves, the money that banks keep at the Fed. Think of a garden hose. Before, the Fed watched the water pressure, and tried to keep it steady. Now it would squeeze the hose itself, and let the pressure go wherever it went.
+
+Why do it this way? A study by three Fed economists, Lindsey, Orphanides and Rasche, read the meeting records of nineteen seventy-nine. They concluded that the Fed changed course once it became convinced that its old, step-by-step approach had failed to control inflation. The new approach had to accept that interest rates might rise a lot.
+
+They did. In August, the federal funds rate was about eleven percent. By April nineteen eighty, it was about eighteen percent, a monthly average from the Saint Louis Fed's data.
+
+[pause 1]
+
+Part three. A detour with credit cards.
+
+Then came a detour. In March nineteen eighty, President Carter announced a credit restraint program, using an old law, the Credit Control Act. The Fed ran it. Lenders were pushed to lend less, especially to households.
+
+People did more than was asked. A Richmond Fed history of the program, by Stacey Schreft, reports a poll from April nineteen eighty. Fifty-eight percent of Americans said they were using credit cards less than the year before. Carter himself said many card holders felt it was almost unpatriotic to buy on credit. Retail sales fell at the fastest pace in twenty-nine years.
+
+The economy dropped into a short recession, a time when the whole economy shrinks and jobs are lost. It lasted from January to July nineteen eighty, as dated by the National Bureau of Economic Research. Interest rates fell fast. By July, the federal funds rate was down to about nine percent.
+
+Schreft's verdict is careful. She writes that the controls contributed to the severity of the nineteen-eighty recession. They lowered interest rates and inflation only while they were in force, by deepening a recession that had already begun. Volcker, in a long interview in twenty thirteen, was blunter. He called the credit controls a later catastrophe, and said they caused an artificial recession.
+
+The controls were lifted in July. And inflation had not been beaten.
+
+[pause 1]
+
+Part four. The long squeeze.
+
+So the squeeze came back, harder. By December nineteen eighty, the federal funds rate was near nineteen percent again. After a dip in the spring, it was back near that level in the summer of nineteen eighty-one.
+
+Everything priced off money got dearer. Freddie Mac's weekly survey tracks the average rate on a typical long American home loan. It peaked at about eighteen and a half percent, in October nineteen eighty-one. Picture a family buying a house. At that rate, the interest alone each year is almost a fifth of what they borrowed.
+
+A second recession started in July nineteen eighty-one and lasted until November nineteen eighty-two. The Fed's essay calls it severe. Unemployment climbed to ten point eight percent at the end of nineteen eighty-two, the highest point in this story.
+
+The anger was real. The Fed's essay says farmers protested at the Fed's headquarters in Washington. Car dealers, who suffered badly from high rates, sent the Fed coffins holding the keys of cars they could not sell.
+
+And the inflation? It finally broke. Consumer prices in March nineteen eighty had been nearly fifteen percent higher than a year earlier. By December nineteen eighty-two, the rise over a year was below four percent, again from the Saint Louis Fed's data.
+
+[pause 1]
+
+Part five. Why so painful, and what it left behind.
+
+Here is the puzzle. If everyone knew the Fed meant business, why did it take three years and two recessions?
+
+One answer is about expectations. Volcker told the economist Martin Feldstein about a businessman who had just agreed to give his workers a thirteen percent wage rise for the next three years, and was happy with it. When people expect high inflation, they build it into wages and prices. Then inflation keeps itself going. Think of a crowd at a concert. If everyone stands up, you have to stand too, even though nobody can see any better.
+
+Volcker also told Feldstein that he had hoped long-term interest rates would stay calm. They did not. They rose about as much as short-term rates, which disappointed him. To him, that showed how strong the inflation psychology was.
+
+Two economists, Marvin Goodfriend and Robert King, turned this into a well-known paper called The Incredible Volcker Disinflation. Incredible here means not believed. Their view is that the cost in lost output came mainly from imperfect credibility. People did not believe the low inflation would last. So they kept expecting high inflation, and kept long-term rates high. They point out that while inflation was falling, the long-term government bond rate actually rose, from around thirteen percent to over fourteen. In their reading, the Fed's credibility was only secured more firmly after it defeated another inflation scare in nineteen eighty-three and eighty-four.
+
+The other side of the ledger is the reward. The Fed's essay on Volcker's measures says the Fed regained its credibility for low inflation, and that this laid the groundwork for a long period of steady growth, often called the Great Moderation.
+
+But there were costs outside America too. Volcker himself said high American rates worsened Mexico's debt problem, while denying that they caused it. And he said, in his words, that they did save Mexico, but by other means.
+
+Volcker served as chairman until August nineteen eighty-seven. He died in December twenty nineteen, aged ninety-two.
+
+[pause 1]
+
+What it teaches.
+
+Three lessons.
+
+One. Inflation lives in expectations. Once people expect prices to rise, they ask for higher wages and set higher prices, and inflation feeds itself. Breaking it means changing what people believe, not just what they pay today.
+
+Two. Higher short-term rates spread to everything priced off money. Home loans, car loans and business loans all get dearer. Spending falls, jobs are lost, and price rises slow down. You met the see-saw in episode three: when rates go up, the price of an existing bond goes down. In these years, bond owners felt that see-saw hard.
+
+Three, the limit. Do not tell this as a simple hero story. Economists still argue about how much of the pain was needed. Goodfriend and King think much of it came from a lack of trust. Schreft shows that one policy, the credit controls, made the first recession worse. And the pain fell on real people: home buyers, farmers, car dealers, the unemployed, and countries with big debts, like Mexico.
+
+[pause 1]
+
+Now it's your turn. The sixty-second tell it back.
+
+Tell the story of the Volcker squeeze out loud, in three parts. One: the situation. What was happening to prices before nineteen seventy-nine? Two: the problem. What did Volcker do, and what did it cost? Three: what it teaches. Use the words expectations, credibility and reserves once each. Go.
+
+[pause 60]
+
+Here's one way to tell it. By nineteen seventy-nine, American prices had been racing for years, and people expected more. Paul Volcker became head of the Fed and, on a Saturday in October, said the Fed would steer the amount of reserves and let interest rates go where they went. Rates shot up to near nineteen percent. A credit-control detour deepened a short recession in nineteen eighty, and a second, severe recession pushed unemployment near eleven percent. But inflation fell below four percent. The lesson: inflation lives in expectations, and winning back credibility can be slow and costly.
+
+[pause 1]
+
+Tomorrow is Tuesday, so it's a company story: Nintendo. In eighteen eighty-nine, in Kyoto, a man called Fusajiro Yamauchi began making and selling Japanese playing cards. You'll hear how that card maker became the company behind the Switch.
+
+Today's facts come from the Federal Reserve History essays on the Great Inflation, on Volcker's anti-inflation measures, and on Paul Volcker himself; a Fed study by Lindsey, Orphanides and Rasche; Stacey Schreft's Richmond Fed history of the nineteen-eighty credit controls; Martin Feldstein's interview with Volcker for the National Bureau of Economic Research; Goodfriend and King's paper; the National Bureau of Economic Research's recession dates; and American price, interest rate and jobs data from the Saint Louis Fed and Freddie Mac. The sources are in the show notes.
+
+Educational, not financial advice.
