@@ -1,0 +1,95 @@
+Hello, and welcome to Road to CIO Stories. This is story number five, for Friday, the eighteenth of December. Friday is a company story, told from the company's own reports, its official history and serious books. The full year-by-year table is in the show notes.
+
+Today: Toyota. A family of loom makers that built one of the world's biggest car companies around one idea: hate waste. The question running through the story: can a company be too efficient?
+
+[pause 1]
+
+Part one. The loom that stopped itself.
+
+Sakichi Toyoda was born in a Japanese village in eighteen sixty-seven. He became famous for inventing looms, the machines that weave thread into cloth. His first patent, for a better wooden hand loom, came in eighteen ninety-one.
+
+One idea matters for everything that follows. Sakichi built devices into his looms that stopped the machine by itself the moment a thread broke. Picture a loom that keeps running with a broken thread: it weaves metres of bad cloth until someone notices. A loom that stops itself wastes nothing. Toyota's own history says this is where the idea it calls jidoka was born. Toyota translates jidoka loosely as automation with a human touch. In plain words: a machine that knows when something is wrong, and stops.
+
+Sakichi's eldest son, Kiichiro Toyoda, took this work further. Toyota's history credits him with inventing the family's automatic loom. In November nineteen twenty-five, the first Type G automatic loom came off the production line. A year later, a new company was set up to make it: Toyoda Automatic Loom Works. Kiichiro was its managing director.
+
+[pause 1]
+
+Part two. From looms to cars.
+
+In December nineteen twenty-nine, Kiichiro signed an agreement in England with Platt Brothers, a British maker of textile machines. It gave Platt the rights to the Toyoda automatic loom's patents, for a payment first set at a hundred thousand pounds.
+
+In September nineteen thirty-three, the loom company set up an automobile division inside itself. In nineteen thirty-five, it sold its first trucks, the Model G one. That year it sold just fourteen of them.
+
+On the twenty-eighth of August nineteen thirty-seven, the car business became its own company: Toyota Motor Company. Kiichiro was its executive vice president. In nineteen thirty-seven, Toyota made about four thousand vehicles.
+
+And at its new Koromo plant, which opened the following year, Kiichiro proposed an idea he called just-in-time. In his words, as Eiji Toyoda, who learned from him, later wrote them down: just make what is needed in time, but don't make too much. Then war came. Toyota's history says that from nineteen thirty-nine, rationing made it impossible to get the right materials at the right time, and the idea had to wait.
+
+[pause 1]
+
+Part three. The factory that hated waste.
+
+After the war, Toyota was small. In nineteen forty-nine, it was losing money every month. In nineteen fifty, Eiji Toyoda spent about six weeks training at Ford in America. He later wrote that Ford made about eight thousand vehicles a day, and Toyota a piddling forty. The difference, he said, lay mainly in the scale of production. A famous book, which you'll meet in part four, credits Eiji Toyoda and an engineer called Taiichi Ohno with building a different way.
+
+Ohno joined the Toyoda family's textile business in nineteen thirty-two, and later rose to executive vice president of Toyota. Toyota calls him the father of the Toyota Production System.
+
+The system stands on two ideas. The first is Sakichi's jidoka. On Toyota's lines, a worker who sees a problem can pull a stop cord and halt the line. A board called an andon lights up, and help comes. Stopping costs a little time. Not stopping could mean many cars with the same fault.
+
+The second is Kiichiro's just-in-time: make only what is needed, when it is needed, and in the amount needed. From nineteen fifty-four, Toyota used what it called the supermarket method. Picture the shelf in a supermarket. A customer takes a can of soup, and the shop puts back exactly one can. In Toyota's factory, each step takes only the parts it needs from the step before it, and the earlier step then makes only enough to replace them. A small card, a kanban, travels with the parts and says what to make next.
+
+Why does this matter? Spare stock is waste. It costs money, it takes up space, and it hides mistakes. With a big pile of parts in the warehouse, a machine making bad parts can go unnoticed for a long time. With almost no stock, a fault shows up quickly, and gets fixed.
+
+By Toyota's own account, the system was worked out by trial and error in one plant, its machinery plant at the head office, in the late nineteen-forties and early fifties. It reached all of Toyota's plants from nineteen sixty, and its suppliers from the late sixties.
+
+[pause 1]
+
+Part four. The world notices.
+
+In nineteen sixty-six, Toyota began making the Corolla, a small family car. By twenty sixteen, Toyota had made about forty-four million of them. In nineteen sixty-eight, Toyota made more than a million vehicles in a year for the first time.
+
+In nineteen eighty-five, researchers at the Massachusetts Institute of Technology, M I T, started a big study of car factories. It covered about ninety assembly plants in fifteen countries. In nineteen ninety, James Womack, Daniel Jones and Daniel Roos published the results in a book called The Machine That Changed the World. They gave Toyota's way a new name: lean production. The book's claim was bold. Compared with old-style mass production, lean production needs only about half as much of almost everything: human effort in the factory, space, investment in tools and engineering hours.
+
+Then, in December nineteen ninety-seven, Toyota launched the Prius, which it calls the world's first mass-produced hybrid passenger vehicle: a car with both a petrol engine and an electric motor. By two thousand seven, Toyota was making about eight and a half million vehicles a year, around the world.
+
+[pause 1]
+
+Part five. When the system hurt.
+
+Now the dark side. Two hard lessons, both from published records.
+
+The first is about growth and safety. In the year to March two thousand nine, during the global financial crisis, Toyota made its first operating loss since it was founded. That means the business itself lost money, before interest and taxes. The loss was about four hundred and sixty billion yen. Around the same time came safety recalls in America, for accelerator pedals that could stick and pedals that could get trapped by floor mats. Toyota recalled nearly eight million vehicles in the United States for those two defects.
+
+In February twenty ten, Toyota's president, Akio Toyoda, Kiichiro's grandson, testified to the US Congress. He said, quite frankly, he feared the pace at which Toyota had grown may have been too quick. Toyota's traditional order of priorities, he said, was safety, then quality, then volume, and that order had become confused. A study by the US government, with NASA engineers, later found no electronic cause for the cars speeding up on their own. But in twenty fourteen, Toyota agreed to pay a one point two billion dollar penalty. The US Justice Department said Toyota admitted it had misled American consumers by hiding facts and making misleading statements about these problems.
+
+The second lesson is the weakness inside just-in-time. On the eleventh of March, twenty eleven, a huge earthquake and tsunami struck north-east Japan. Toyota stopped all its plants in Japan. Its history says damage hit six hundred and fifty-nine supplier sites. At the worst point, about five hundred parts were hard to get. A report for the US Congress explained why that hurt. A car has more than fifteen thousand parts, and one missing part can stop the whole car being finished. Just-in-time keeps stocks low, and some car makers had few other places to buy from. Toyota's plants in Japan were back to normal by early July.
+
+[pause 1]
+
+Part six. Toyota today, and what it teaches.
+
+As of the twelfth of December twenty twenty-six, Toyota's latest full year is the year that ended last March. It sold about nine point six million vehicles. Its sales revenue was about fifty-one trillion yen. Operating profit was about three point eight trillion yen, down about a fifth from the year before. Toyota said it held up despite American tariffs, which are taxes on imports, and rising material costs.
+
+So three lessons.
+
+One. Waste is not only things you throw away. Spare stock, waiting time and hidden faults all cost money. A firm that sees problems early and fixes them at once can make more with less.
+
+Two. Efficiency and resilience pull against each other. Resilience means the ability to take a shock and keep going. Think of a fridge with no spare food. It saves money every week, until the shop is closed. Remember the diversification lesson, in episode twenty-seven: two baskets with the same eggs are not real diversification. A factory with no spare stock and one supplier for a key part has the same weakness. When that one supplier is hit, everything stops.
+
+Three. A great system is not a guarantee. Its own president said growth had gone faster than its people could develop. A famous method still needs people who keep stopping the line when something is wrong.
+
+[pause 1]
+
+Now it's your turn. The sixty-second tell it back.
+
+Tell Toyota's story out loud, in three parts. One: the situation. Where did Toyota come from, and what were its two big ideas? Use the words jidoka and just-in-time. Two: the problem. What went wrong around twenty ten, and then in twenty eleven? Three: what happened next, and what it teaches. Use the word resilience. Go.
+
+[pause 60]
+
+Here's one way to tell it. Toyota began as a loom maker. Sakichi Toyoda's looms stopped themselves when a thread broke, the idea Toyota calls jidoka. His son Kiichiro started the car business, which became Toyota Motor in nineteen thirty-seven, and wanted just-in-time: make only what is needed. After the war, Taiichi Ohno built these ideas into the Toyota Production System, later called lean production. After big recalls, its president admitted in twenty ten that Toyota may have grown too quickly. In twenty eleven, an earthquake showed that low stocks can stop a factory. The lesson: cutting waste works, but you also need resilience.
+
+[pause 1]
+
+Tomorrow is Saturday, so it's an investor portrait: Warren Buffett, the early years. You met him on Wednesday as Benjamin Graham's student. Tomorrow: how he ran his own investment partnership, and the letters he wrote to his partners.
+
+Today's facts come from Toyota's own official history, Seventy-five Years of Toyota; its annual reports and results filed with the U S Securities and Exchange Commission; the book The Machine That Changed the World; Akio Toyoda's testimony to Congress; the U S Justice Department and Department of Transportation; and a report by the Congressional Research Service. The sources are in the show notes. This is a story about a company, not a view on its shares today.
+
+Educational, not financial advice.

@@ -1,0 +1,83 @@
+Good morning. This is The Flow, from Road to CIO. It is Saturday the fifth of December, and this is the first one, a pilot. The Flow plays before the lessons every day. Its job is simple: where did money move yesterday, how sure are we, and what would a CIO check next.
+
+One rule runs through the whole show. Every claim goes into one of three boxes, and I will say which box out loud. Price says: what moved and by how much. Flow data says: counts of futures positions and of money into and out of funds, which always arrive later than prices. And published views: a reason or a forecast from a named source. If no source gives a reason, I will tell you that price data shows what happened, not why.
+
+Here is Friday in one sentence, from price data. Stocks fell in New York, technology fell hardest, government bond yields came down, and gold went up.
+
+[pause 1]
+
+Let's start with the scoreboard. Price says.
+
+A quick word on how I pick what matters. I don't just look at the percent. I compare each move with that market's normal daily move over the last year. I call that the size. A move twice its normal size is a big day for that market. A one percent day is big for the dollar and ordinary for Bitcoin.
+
+United States. The S&P 500 closed Friday at about seven thousand three hundred, down one and a half percent. That is about one and a half times its normal daily move. So, a clearly bad day, but not an extreme one. The Nasdaq 100, the big technology index, fell about two and a half percent. That is close to twice its normal move, the biggest stock move on our board.
+
+Emerging markets. Our measure here is a US-listed fund that holds emerging market shares. It fell a bit more than two percent on Friday.
+
+Europe and Asia. Here I have to be honest about our data. The Friday closes for the Euro Stoxx 50, the DAX, the Nikkei and the Hang Seng are not in our file yet. The newest values are from Thursday, and on Thursday all four moved by less than their normal amount. I will not guess Friday. Monday's Flow will report it once the data is there.
+
+Bonds. The US ten-year Treasury yield fell to about five point zero two percent, down about five basis points. A basis point is one hundredth of a percentage point. Five basis points is roughly a normal day for this market, not a big one. In Germany, the ten-year Bund yield fell three basis points to about three point three percent. A Bund is a German government bond, the benchmark safe bond for the euro area. So on Friday, bond prices in both places went up, because yields and prices move in opposite directions.
+
+Inflation expectations. The US ten-year breakeven inflation rate slipped to about two point one percent. Breakeven inflation is the rate at which an ordinary Treasury and an inflation-protected Treasury pay the same. Read it as a rough market guess of inflation, blurred by risk and liquidity effects, so it can sit above or below what investors really expect.
+
+Credit spreads and the fear gauge. Here our data has not caught up with Friday. The newest values are from Thursday. A credit spread is the extra yield a company pays over a government bond of the same length, for the risk of not being paid back. On Thursday, spreads for both safer and riskier companies were steady. The VIX, which measures how big a swing in the S&P 500 option buyers are paying to protect against, was about eighteen and a half on Thursday. I can't tell you yet what either did on Friday's sell-off. That is the first thing I'll check on Monday.
+
+The dollar. The dollar index, which measures the dollar against six currencies, more than half of it the euro, was almost unchanged. The euro slipped about three tenths of a percent, to about one dollar and eight cents. The dollar was steady against the yen, at about one hundred sixty-one yen.
+
+Commodities. Gold rose about one point three percent, to about three thousand eight hundred twenty dollars an ounce. Brent oil fell about one point six percent, to about ninety-one dollars a barrel. Both are normal-sized moves for these two. One note: our gold and oil prices come from the nearest futures contract, so on the day a contract rolls over a jump can be the switch, not a real move. Nothing suggests that on Friday.
+
+Crypto. Crypto trades every day, so I use full days in world time. The big number is Thursday: Bitcoin fell about ten percent in that one day, to about fifty-three thousand dollars. That is more than four times its normal daily move, the largest move by size on our whole board this week. Friday's full day is not in our file, so I won't add to it. Ether fell only about two percent on Thursday.
+
+So what's the pattern? On Friday, stocks fell, technology most, bond yields fell, and gold rose. That is a pattern in prices. It does not tell us who sold, or why.
+
+[pause 1]
+
+Now the one published number of the day. On Friday, the US Bureau of Labor Statistics released the November jobs report. Published, official, and here is what it says. Total nonfarm payrolls, the count of jobs at US employers, were essentially unchanged: minus six thousand. Over the past twelve months, the average monthly gain was sixty-seven thousand. The unemployment rate changed little, at four percent. And the two months before were revised down. September went from sixty thousand to just three thousand. October went from one hundred sixty-five thousand to one hundred forty-four thousand.
+
+What I can't tell you is whether that beat or missed the forecast. For this pilot I did not find a published consensus forecast I could read and verify, so I won't claim one. And I can't tell you that the jobs report caused Friday's sell-off. Stocks and yields fell on the same day as a weak jobs number. That is timing, not proof. If a named source links them, I will quote it. Until then, price data shows what happened, not why.
+
+[pause 1]
+
+Next, where the money went. Flow data says.
+
+Our flow data is the weekly Commitments of Traders report from the CFTC, the US regulator for futures. A futures position is a contract to buy, called long, or sell, called short, later, at a price fixed now. The newest report shows positions as of Tuesday the first of December. So it is already four days old, and it does not include Friday.
+
+Three things stand out. First, asset managers added to their bets on a stronger euro. Their net long position in euro futures rose by about thirty-eight thousand contracts in the week, to about one hundred eighty-eight thousand. Second, they cut their net long in yen futures by about the same amount, to about fifty-three thousand. Third, in gold, the group called managed money, mostly hedge funds and trading advisers, trimmed its net long by about nine thousand contracts, to about ninety-two thousand.
+
+What this can and cannot tell you. A futures position can be a hedge, or half of a paired trade, not a bet on direction. The biggest example is US Treasury futures. Leveraged funds hold a huge net short there, about two and a half million contracts. That is mostly the basis trade: they own the actual bonds and sell the futures, to earn a small price gap between the two. So it is not a giant bet on falling bond prices. And one week is noisy.
+
+US fund flows from the Investment Company Institute are not in this pilot. Their website blocks our automatic downloads, and I didn't get a reading I could verify. From Monday, I'll read the Institute's weekly release directly.
+
+[pause 1]
+
+Now the calendar for next week, from the official schedules. All times are Berlin time.
+
+Wednesday the ninth: the US Federal Reserve announces its interest rate decision at about eight in the evening, with fresh projections from its members. Thursday the tenth: US consumer prices for November, at half past two in the afternoon.
+
+The mechanism for Thursday's inflation number. If prices rose faster than expected, the market expects the Fed to keep rates higher for longer. The two-year Treasury yield, which tracks expected Fed rates, usually rises. A higher US yield tends to pull money toward the dollar. And stocks often fall, because future profits are worth less when rates are higher. A cooler number usually pushes the other way. Usually, not always.
+
+On Tuesday's Flow you'll get the first Call it question, for the Fed decision. On Wednesday's Flow, the one for consumer prices.
+
+[pause 1]
+
+What would a CIO check next? Three questions.
+
+One. When Friday's credit spreads and VIX arrive on Monday: did they confirm the stock sell-off? If stocks fell but spreads stayed calm, the bond market saw less danger than the stock market. If spreads widened too, the worry was broader.
+
+Two. The jobs report revisions. Two months were revised down by about eighty thousand jobs in total. Was that a one-off, or the start of a trend? The next jobs report, on the eighth of January, will show it.
+
+Three. Bitcoin's ten percent drop on Thursday. Did it spread? So far, Ether fell much less, and stocks were calm on Thursday. Next Friday's futures report will show whether positions in Bitcoin futures changed.
+
+[pause 1]
+
+Desk Talk. Two phrases a trader would have used about Friday.
+
+The first: "Treasuries were bid." Bid means buyers were keen, so prices went up. For bonds that means yields went down, which is what our data shows for Friday. It's like an auction where people keep raising their hands. A portfolio manager might say: "Stocks sold off, but Treasuries were bid, and the ten-year yield is still near five percent."
+
+The second: "net short." Net short means you have more contracts to sell than to buy, so overall you gain if the price falls. Think of a shop that has sold more umbrellas in advance than it has in stock. A portfolio manager might say: "Leveraged funds are still hugely net short Treasury futures, but most of that is the basis trade, not a view on rates."
+
+[pause 1]
+
+That's the first Flow. This was a pilot. Tell me what to keep, cut or add. Monday's Flow covers the weekend, the full calendar for the week, and the Friday closes for Europe and Asia.
+
+Educational, not financial advice.

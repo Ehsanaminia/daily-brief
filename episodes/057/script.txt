@@ -1,0 +1,115 @@
+Welcome back to your Daily Brief. This is episode fifty-seven, on Saturday, the twelfth of December. Markets are closed today; the weekend markets update is in the first episode of the day, episode fifty-six. This is the second main-course lesson of the day: how much risk a client can take, and how much they want to take.
+
+Thirty-second recap of the last lesson, episode fifty-six. An investment policy statement is a written agreement between a client and the manager. It sets the objectives: the return the client needs and the risk they can accept. And it sets the constraints: time horizon, liquidity, legal and regulatory rules, taxes, and unique circumstances. It ties every decision to the client's goals, and it is a guard rail written in advance, while everyone is calm.
+
+[pause 1.2]
+
+Part one. Today's lesson.
+
+Today, we fill in the hardest line of that agreement: the risk objective, or risk tolerance. The key point: it has two parts. Today has three ideas. One: ability to take risk. Two: willingness to take risk. Three: what to do when the two disagree.
+
+Idea one. Ability to take risk.
+
+Start with a picture. Two people want to walk across a frozen lake. One is light, with a rope tied to the shore. The other carries a heavy backpack, and no rope. Both may feel equally brave, but the ice carries one much better. That is ability: not how you feel, but what your situation can carry.
+
+Ability to take risk is the objective part of risk tolerance. It asks: if the investments fall a lot, can this person still meet their goals? Four things decide it. The time horizon: how long until the money is needed. Wealth compared with needs: how big the pot is next to what it must pay for. How stable the income is. And liquidity needs: how much cash must come out soon.
+
+The mechanism is simple. A long horizon gives prices time to recover. A big pot next to small needs means a fall hurts, but doesn't break the plan. A short horizon, or a known bill coming soon, means a fall can arrive exactly when the money is needed, with no time to wait.
+
+Now an important link: your salary. Economists call your future earnings human capital, the value of the work you will do in the rest of your life. For a young person, it is often their biggest asset. And a stable salary behaves a bit like a bond: a steady payment that arrives whatever the stock market does. So a young person with a safe job already holds a large bond-like asset. Their savings can usually carry more shares.
+
+First example, round numbers. A teacher aged thirty has twenty thousand euros saved. She has decades of work ahead of her. If her savings fall by a third, she loses about seven thousand, and her salary keeps paying in. She has decades to rebuild. High ability.
+
+Second example. A man of sixty-four has four hundred thousand saved and retires next year. In twelve months, he must take out one hundred thousand to pay off his mortgage. If that money falls by a third just before the bill is due, there is no time to wait for a recovery. Low ability, at least for that part of the pot.
+
+And human capital is not always bond-like. Someone whose pay depends on the stock market, say a stockbroker paid mainly in bonuses, has a salary that behaves more like shares. When markets fall, their savings and their income can fall together. So their ability to hold more shares is lower than their age suggests.
+
+[pause 1]
+
+Checkpoint. Who usually has more ability to take market risk: a young nurse with a secure job, or a sixty-year-old who needs most of their savings next year? The young nurse. Long horizon, a steady bond-like salary, and no big cash need soon.
+
+[pause 1.2]
+
+Idea two. Willingness to take risk.
+
+The picture: a rollercoaster. Two friends are the same age, the same height, both completely safe on the ride. One loves it. The other closes their eyes, screams, and wants to get off halfway. Same ability, very different willingness.
+
+Willingness to take risk is the psychological part of risk tolerance. It asks: how does this person feel, and above all how do they behave, when their investments fall? Firms measure it with questionnaires. But the best evidence is what the client actually did in a real fall, such as the financial crisis of two thousand and eight, or the Covid crash of twenty twenty.
+
+Here is the link to episode forty-eight. A loss hurts about twice as much as a gain of the same size feels good. That is loss aversion. So a person who says "I'm fine with risk" in a calm year may feel very differently in a fall. Willingness is often highest after good years and lowest right after a big loss, exactly the wrong way round.
+
+First example, round numbers. A client ticks the box "I accept large swings". In a bad year his portfolio of a hundred thousand drops to seventy thousand. He calls, upset, and sells everything near the bottom. The questionnaire said high willingness. His behaviour said low. Behaviour is the better guide.
+
+Second example, real data. In two thousand and eight, American shares lost more than a third of their value. Vanguard studied more than three million workers in the retirement plans it ran. About eighty-four in a hundred made no trade that year. Most people held on, while a minority changed their mix. A manager needs to know in advance which group a client is in.
+
+[pause 1]
+
+Checkpoint. A client's questionnaire says "high risk", but they sold everything in the last big fall. Which do you trust more? The behaviour. What people did in a real loss tells you more than what they tick in a calm year.
+
+[pause 1.2]
+
+Idea three. When ability and willingness disagree.
+
+The picture: a car with two brakes, like a driving-school car. The pupil has one brake, the instructor has the other. The car goes only as fast as the more careful of the two allows.
+
+That is the standard professional rule, as taught in the CFA program. Overall risk tolerance is usually set by the lower of the two. There are two cases.
+
+Case one: willingness is below ability. The client could carry more risk, but doesn't want to. The manager can explain, show the trade-off, and teach. But the manager should not push. A portfolio the client can't sleep with will be sold at the worst moment, and that turns a paper loss into a real one.
+
+Case two: ability is below willingness. The client wants more risk than their situation can carry. Here the ability limit wins. The manager must explain why, even if the client is unhappy, because a big fall at the wrong time could break the plan.
+
+First example. A young doctor has a long horizon and a secure salary, so high ability. But she is nervous, and remembers family members losing money. Low willingness. The manager starts with a moderate mix, explains how prices have usually recovered over long horizons, and reviews it each year. Her willingness may rise as she learns, but it is not forced.
+
+Second example. A man of sixty-four with a big bill next year wants to put everything into technology shares, to "catch up". High willingness, low ability. The money for next year's bill goes into something safe, like cash or short bonds. The ability limit wins.
+
+The European Union writes this into law. Under its MiFID Two rules, a firm that gives investment advice or manages a portfolio must ask about the client's objectives, including their risk tolerance, and their financial situation, including their ability to bear losses. Both parts, by law. In practice, the answer goes into the risk objective of the investment policy statement, so everyone can check it later.
+
+The counter-view. Some researchers say the questionnaires themselves are weak: a CFA Institute review found they explain only a small part of the risk people really take, and the score shifts with how the questions are worded. That is fair. So professionals combine the questionnaire with past behaviour and the hard facts of ability, and review risk tolerance regularly, not once.
+
+[pause 1]
+
+Checkpoint. Ability says high, willingness says low. Who sets the limit, and what can the manager still do? Willingness, the lower one, sets the limit. The manager can explain and teach, but should not push.
+
+[pause 1]
+
+Quick recap of today. One: ability is the objective part: horizon, wealth against needs, stable income, and cash needs; a stable salary works like a bond. Two: willingness is the psychological part, best judged by what a client did in a real fall. Three: when they disagree, the lower one usually rules; educate, but don't push, and never let willingness override ability.
+
+[pause 1.2]
+
+Part two. Interview corner. A common question: "A client says they want high returns, but they panicked and sold in the last sell-off. How do you set their risk level?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 10]
+
+A model answer. "I'd separate ability from willingness. First, ability: their horizon, their wealth compared with their needs, how stable their income is, and any cash they need soon. Second, willingness: their words say high, but their behaviour in the sell-off says low, and behaviour is the better guide. So I'd set the risk level at the lower of the two. I'd show them the trade-off: lower risk usually means a lower expected return, so they may need to save more or wait longer. I'd write it into the investment policy statement and review it every year, and after any big market move." The shape matters: two parts, the lower one rules, written down, reviewed.
+
+[pause 1.2]
+
+Part three. The quiz. Four questions. Pause and answer out loud.
+
+Question one. What is the difference between ability and willingness to take risk?
+
+[pause 6]
+
+Ability is objective: what the client's situation can carry, like horizon, wealth against needs, income and cash needs. Willingness is psychological: how the client feels and behaves when investments fall.
+
+Question two. Why does a young person with a safe, steady salary usually have more ability to hold shares?
+
+[pause 6]
+
+Because the salary works like a bond, a steady payment whatever the stock market does, and the long horizon gives prices time to recover.
+
+Question three. A client wants a very risky portfolio, but needs most of the money for a house in one year. Which part rules, and why?
+
+[pause 6]
+
+Ability rules, because it is the lower one. A big fall just before the purchase could break the plan, with no time to recover.
+
+Question four, an older idea. Cue, from episode forty-eight: a loss hurts about twice as much as a gain of the same size feels good. Why might a client's willingness to take risk drop right after a big loss?
+
+[pause 6]
+
+Because the fresh loss hurts much more than the earlier gains felt good. So the client feels like getting out, often near the bottom. That is loss aversion at work. Well done.
+
+[pause 1.2]
+
+Next is episode fifty-eight, On the Desk lesson four: choosing a broker. Costs, market access, and how safe your shares are if the broker fails. See you there. Educational, not financial advice.

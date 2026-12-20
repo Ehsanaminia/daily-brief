@@ -1,0 +1,79 @@
+Good morning, and welcome back to your Daily Brief. This is episode eighty, on Thursday, the seventeenth of December. It is the spaced review for your way to work. The markets update is in the first episode of the day, episode seventy-six. This one: seven ideas from older lessons, each with a short reminder and a question. They come from episodes twenty-five to thirty-seven. No new teaching. And no Instrument Atlas card today: the cards come back once the block on how markets really work is finished. Let's go.
+
+[pause 1.2]
+
+One. From episode twenty-five, statistics on one page. That lesson turned the tools for judging any number into one chain of eight questions, asked in order. The first two are about the data: where did the number come from, and how sure can we be? The next three are about what the data can prove: could it be luck, what exactly was measured, and is it a cause or only a link? The last three are about how the result was produced and shown: was the test fair, what comes next, and is it shown honestly?
+
+Here is a question. A fund says its strategy beat the market by a wide margin, and it has a convincing story about why. Why does a professional start with the data questions, before even looking at the story?
+
+[pause 6]
+
+Because everything later in the chain stands on the data. If the record is only a few years long, or the sample was picked from the top of the pot, then the result may be luck or bias. A good story about the cause can't rescue a number that was never solid. So you check where the number came from and how sure it is first. Only a number that survives those questions deserves a discussion about why.
+
+[pause 1]
+
+Two. From episode twenty-six, how the risk premium works through the price. The risk premium is the extra return investors demand for holding something risky. But nobody can simply order a higher return. The only way to get it is to pay a lower price today for the same future profits.
+
+Here is a mechanism question. Investors become calm and relaxed, and they now demand only a small premium for holding shares. What happens to share prices today, and to the return you can expect from here on?
+
+[pause 6]
+
+Prices rise today, because the same future profits are now discounted at a lower rate. And the return you can expect from those higher prices is lower. It's the see-saw you know from bonds: when the price you pay goes up, the return you can expect goes down. That's why professionals say that a market whose prices have run far ahead of its profits may offer less for the years ahead. The price you pay shapes the return you get.
+
+[pause 1]
+
+Three. From episode twenty-seven, the floor under diversification. Every share carries two kinds of risk. Specific risk belongs to the company alone: a factory fire, a failed product, a fraud. Market risk hits nearly all companies at once, and no amount of mixing removes it. That leftover market risk is the floor.
+
+Here is a mechanism question. Suppose single shares become wilder on their own, while the market as a whole stays as calm as before. What changes for someone building a diversified portfolio, and what stays the same?
+
+[pause 6]
+
+You need more shares than before to get the same benefit. Each share now carries more risk of its own, so it takes a bigger crowd before the bad news of some companies is offset by the good news of others. In two thousand and one, John Campbell and his co-authors found exactly that for American shares, over several decades. But the floor itself does not move, because the floor is market risk, and that has not grown. More shares bring you closer to the floor. Nothing takes you below it.
+
+[pause 1]
+
+Four. From episode thirty-two, reading a market screen. Volume is how many shares changed hands today. It tells you how much trading stands behind a move.
+
+Here is a question. A share rises three percent on ten times its normal volume. A friend says: "Look, everyone agrees it's worth more." What is wrong with that?
+
+[pause 6]
+
+Every share that was bought was also sold. So for every buyer who thought the price should go up, there was a seller on the other side who was happy to sell. High volume tells you there was a lot of activity, and that many trades, not a handful, pushed the price. That makes the move more meaningful than a jump on a tiny volume. But volume shows activity, not agreement.
+
+[pause 1]
+
+Five. From episode thirty-five, the calmest mix. On the risk-return map, the mixes of two assets bend into a curve. The point furthest to the left, with the least risk of all, is called the minimum-variance mix.
+
+Here is a mechanism question. You hold only bonds, the calmer of two assets. Someone suggests adding a little of the wilder asset, shares. How can adding something wilder make the whole portfolio calmer?
+
+[pause 6]
+
+Because the two don't move together all the time. When their link is weak, the swings partly cancel: in some years shares fall while bonds hold up, and the other way round. A small slice of shares adds little swing of its own, but it cancels some of the bonds' swing. In the American data in that lesson, the calmest mix held about a seventh in shares, not all bonds. That was over the years from nineteen twenty-eight to twenty twenty-five. But remember the warning from the same lesson: change the period and the answer changes a lot. Using only the years up to nineteen seventy-five, the calmest mix held almost no shares.
+
+[pause 1]
+
+Six. From episode thirty-six, Jensen's alpha. In the capital asset pricing model, a fund's beta tells you what return to expect just for the market risk it takes. Alpha is what the fund earns above or below that.
+
+Quick question. In a falling market, a fund with a low beta lost much less than the market. Is that proof of skill?
+
+[pause 6]
+
+Not by itself. A low beta means the fund moves less with the market, so the model already predicts that it should fall less in a falling market. Alpha asks a sharper question: did the fund do better than its own beta predicted? If it fell only as much as its low beta implies, its alpha is about zero. It was rewarded, or here protected, by its risk level, not by skill. And remember episode seventeen: even a positive alpha over a few years can be luck.
+
+[pause 1]
+
+Seven. From episode thirty-seven, churn. Churn means customers leaving. Every subscription business loses some customers every month.
+
+Here is a mechanism question. Two subscription businesses each sign up the same number of new customers this year. One has high churn, the other low churn. Which one grows faster, and what does that tell an investor?
+
+[pause 6]
+
+The one with low churn. The high-churn business must first replace everyone who left before it grows at all, so much of its sales effort just refills a leaking bucket. In that lesson's round example, you lose two percent of your customers each month. Over a year, that adds up to about a fifth. And it ties to another point from that lesson: a price rise brings more money from everyone who stays, but it can push more people to leave. So an investor watches how many customers stay, not only how many sign up.
+
+[pause 1.2]
+
+That's the seven. A quick recap. Check the data before the story. A smaller risk premium means higher prices today and lower returns ahead. Diversification removes specific risk but stops at the market-risk floor. Volume shows activity, not agreement. A little of a wilder asset can calm a mix. Judge a fund against its own beta. And watch churn, not just sign-ups.
+
+Tomorrow's spaced review keeps going through the older lessons, in order. Have a good day.
+
+Educational, not financial advice.

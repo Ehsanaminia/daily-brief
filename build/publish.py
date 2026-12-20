@@ -13,6 +13,8 @@ Needs: GH_TOKEN and GITHUB_REPOSITORY (both set automatically inside Actions), f
 import json, os, pathlib, subprocess, sys, time
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "build"))
+from names import label, mp3_name, tag as release_tag
 REPO = os.environ["GITHUB_REPOSITORY"]
 
 
@@ -46,14 +48,13 @@ def build(meta_path, meta):
             return voice
         except Exception as e:
             err = e
-            print(f"  voice {voice} failed for {meta['number']:03d}", flush=True)
+            print(f"  voice {voice} failed for {label(meta)}", flush=True)
     raise err
 
 
 def publish(meta_path, meta):
-    n = meta["number"]
-    tag = f"ep-{n:03d}"
-    mp3 = ROOT / "audio" / f"daily-brief-{n:03d}.mp3"
+    tag = release_tag(meta)
+    mp3 = ROOT / "audio" / mp3_name(meta)
     if not mp3.exists():
         # an earlier run may have uploaded the MP3 but failed before saving meta.json: reuse it
         mp3.parent.mkdir(exist_ok=True)
@@ -70,7 +71,7 @@ def publish(meta_path, meta):
         run("gh", "release", "upload", tag, str(mp3), "--clobber", "-R", REPO)
     else:
         run("gh", "release", "create", tag, str(mp3), "-R", REPO,
-            "--title", f"Road to CIO {n:03d}: {meta['title']}", "--notes", meta["description"])
+            "--title", f"Road to CIO {label(meta)}: {meta['title']}", "--notes", meta["description"])
     meta.update(audio_url=f"https://github.com/{REPO}/releases/download/{tag}/{mp3.name}",
                 audio_bytes=mp3.stat().st_size, audio_seconds=secs)
     meta_path.write_text(json.dumps(meta, ensure_ascii=False) + "\n")
@@ -93,8 +94,8 @@ def attempt():
             publish(meta_path, meta)
             done += 1
         except Exception as e:  # keep going: the other episodes still get published
-            failed.append(f"{meta['number']:03d} {meta['title']}: {e}")
-            print(f"FAILED {meta['number']:03d}: {e}", flush=True)
+            failed.append(f"{label(meta)} {meta['title']}: {e}")
+            print(f"FAILED {label(meta)}: {e}", flush=True)
     print(f"{done} episode(s) published, {len(failed)} failed", flush=True)
     return failed
 

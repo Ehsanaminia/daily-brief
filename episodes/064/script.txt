@@ -1,0 +1,115 @@
+Welcome back to your Daily Brief. This is episode sixty-four, on Sunday, the thirteenth of December. Markets are closed today; for Friday's closes, go back to episode sixty-two. This is the second practical deep dive: the bootstrap at work, how asset managers really use it.
+
+Thirty-second recap, from episode twenty-one. A bootstrap does not invent returns from a model. It redraws real past returns, like slips from a hat: draw one, write it down, put it back, and draw again. Do that thousands of times, and you get a range of outcomes built only from history. And from episode twenty-one, its big limit: it can never produce a day worse than the worst day in its history. Today we skip the basics and look at three jobs it does in real firms.
+
+[pause 1.2]
+
+Today has three ideas. One: skill or luck, across thousands of funds. Two: testing a backtest honestly, by keeping storms together. Three: how sure a short track record really is. Then the limits, and a quiz.
+
+[pause 1]
+
+Part one. Skill or luck.
+
+Picture a big hall with a thousand people, each flipping a coin ten times. Nobody has any skill at flipping coins. Still, on average about one of them will flip ten heads in a row. If you only interview the winners, you will think you found talent.
+
+You met this trap in episode seventeen, as multiple testing. Test a thousand managers with no skill, and about fifty will look significant by luck alone. So when a fund company shows you its star fund, the real question is not "is this fund good?" It is "how many stars like this would luck alone produce?"
+
+In twenty ten, Eugene Fama and Kenneth French answered that question with a bootstrap. Their paper is called "Luck versus Skill in the Cross-Section of Mutual Fund Returns". They took about three thousand American stock funds. Their data ran from nineteen eighty-four to two thousand six.
+
+Here is the clever part, in three steps. Step one: for each fund, they measured its alpha, the return left over after its exposure to the market and to well-known factors. From episode forty, that is alpha after factors, and it is measured on returns above the safe rate. Step two: they subtracted each fund's own alpha from its returns. Now every fund has exactly zero skill, but it keeps its real ups and downs. That is a made-up world where nobody has skill. Step three: they redrew whole months from history, the same months for every fund at once, so funds that move together still move together. They did this ten thousand times. Each time they counted how many funds looked like stars.
+
+Then they compared that no-skill world with the real one. If the real world has no more stars than the no-skill world, the stars can be explained by luck.
+
+Their conclusion, in their own words: "few funds have enough skill to cover costs". That was on net returns, the returns investors actually received after fees. Before fees, on gross returns, they found stronger evidence of skill, "negative as well as positive". So some managers do seem to have skill, and some seem to be worse than luck. But for the typical investor, after costs, the stars mostly look like the lucky coin flippers.
+
+A round-number example, made up. Suppose that, in the no-skill world, about twenty funds out of a thousand look like stars on average. If the real world also has about twenty, luck is enough to explain them. If the real world had sixty, luck alone would struggle, and you would suspect real skill in some of them.
+
+The strongest counter-view comes from another bootstrap study. In twenty oh six, Robert Kosowski and his co-authors checked each fund's alpha against its own luck range. Their data ran from nineteen seventy-five to two thousand two. They found that "a sizable minority of managers" pick stocks well enough to more than cover their costs, and that this skill persisted. So the honest summary: skill is rare after costs, but not proven absent.
+
+Checkpoint. Why did Fama and French subtract each fund's alpha before redrawing?
+
+[pause 5]
+
+To build a world where nobody has skill, but everything else is real. Then any star in that world is pure luck.
+
+[pause 1.2]
+
+Part two. Testing a backtest honestly: keep the storms together.
+
+From episode thirteen: in markets, calm days come in calm spells, and stormy days come in clusters. Picture a year of weather. Cut it into single days and shuffle them. Every rainy day is still there, but now storms never last more than a day or two. Your shuffled years look milder than real years. Cut the year into whole weeks instead, and shuffle the weeks. The storms stay in one piece.
+
+That is the block bootstrap. Instead of redrawing single days or months, you redraw whole blocks of them, glued together. The statistician Hans Künsch developed it in nineteen eighty-nine. In nineteen ninety-four, Dimitris Politis and Joseph Romano added a version with blocks of random length, called the stationary bootstrap.
+
+Why does it matter for a backtest? A plain bootstrap scatters the bad months across the whole history. So the simulated losing streaks are shorter, and the worst fall from a peak looks smaller than it really was. A strategy then looks safer than it is.
+
+Example one, from the free script in the show notes, with made-up numbers. I built twenty years of monthly returns with calm spells and stormy spells. In that history, the worst fall from a peak was about thirty-seven percent. A plain bootstrap made the typical worst fall only about seventeen percent, less than half. A bootstrap with one-year blocks brought it back to about thirty percent. Same months, different redrawing, a very different picture of risk.
+
+Example two, real. In March twenty twenty, the S and P 500 swung wildly. Several of its biggest daily moves since nineteen eighty-seven came within a few days. A plain daily bootstrap would scatter those days across decades, so almost no simulated month would look like that March. A block bootstrap can pull the whole stormy stretch out in one piece.
+
+The same idea helps planners with something you know from episode forty-one: for a fund that pays money out, the order of returns matters, because an early crash forces sales at low prices. In that episode, the same yearly returns left the fund about twice as rich when the crash came last instead of first. Shuffling real history in blocks lets a planner show a retiree many realistic orders of good and bad years, including bad years that come in a row.
+
+[pause 1.2]
+
+Part three. How sure is a short track record?
+
+Picture judging a new restaurant after three meals. Three great meals might mean a great kitchen. Or a good week. You can't tell yet.
+
+A three-year fund record is like those three meals. The bootstrap shows how unsure it is. Take the thirty-six monthly returns and redraw the same number of them, putting each one back after drawing it. Measure the result again, and repeat ten thousand times. The spread of results shows how much the number could have changed by luck.
+
+Example one, from the script, made up. A fund's three-year record shows a Sharpe ratio of about one point two. That is measured on returns above the safe rate, as in episode thirty-nine. It looks excellent. Now look at the middle ninety percent of the bootstrap's results. They run from about zero point two to about two point two. So the same record fits a so-so fund and a superb one. And in my made-up world, the fund's true Sharpe ratio was only about zero point four. The three years were simply lucky.
+
+Example two. Give the same fund twelve years of the same kind of returns. The range becomes about half as wide. That is the rule from episode fifteen: four times more data makes a range about half as wide.
+
+One more warning, from episode twenty-five: with few observations, ranges are wider than simple methods say. A bootstrap of only thirty-six months can still be too narrow, because those thirty-six months are all it knows. So treat the range from a short record as a floor: the real uncertainty is probably even wider.
+
+[pause 1.2]
+
+The limits, briefly. One: a bootstrap never draws anything worse than its history. If the worst crisis is still to come, it is not in the hat. Two: the world can change. Returns from a time of high interest rates may not describe a time of low ones. Three: the Fama and French result is about American stock funds over one period. It describes the group, not every single manager.
+
+Recap. Three ideas. To separate skill from luck, build a no-skill world and count its stars. To test a backtest honestly, redraw blocks, so storms stay together. And a short record carries a wide range, so judge it gently.
+
+[pause 1.2]
+
+Part four. Interview corner. "A fund shows you an excellent three-year record. How would you judge whether it is skill or luck, and what are the limits of your method?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. First, I would measure returns above the safe rate, and the alpha after the factors the fund is exposed to, so cheap exposures don't look like skill. Then I would bootstrap the monthly returns to see the range around the result. With three years, that range is usually very wide. I would also ask how many funds the company has, because with many funds, some star is likely by luck. If the market has stormy spells, I would redraw blocks, not single months. The limits: a bootstrap only knows the past, so it cannot show a worse crisis than history had. I would treat the record as a hint, and look at the process behind it.
+
+[pause 1.2]
+
+Part five. The quiz. Four questions. Pause and answer out loud.
+
+Question one. In the Fama and French study, why did they redraw the same months for every fund at once?
+
+[pause 6]
+
+So that funds that move together still move together, as in real markets. Then the no-skill world keeps the real links between funds.
+
+[pause 1]
+
+Question two. A strategy's history has long stormy spells. Why does a plain bootstrap make its worst losing streak look too mild?
+
+[pause 6]
+
+Because it scatters the bad months across the whole history, so they rarely come in a row. A block bootstrap keeps them together.
+
+[pause 1]
+
+Question three. A fund's three-year record gives a very wide range for its Sharpe ratio. What happens to that range if the record is four times longer?
+
+[pause 6]
+
+It becomes about half as wide. More data, more certainty.
+
+[pause 1]
+
+Question four, an older idea. Cue: a bootstrap only redraws what really happened. What can it never show you?
+
+[pause 6]
+
+A day or a crisis worse than the worst one in its history. That is why professionals add stress tests on top. Well done.
+
+[pause 1.2]
+
+Next, in episode sixty-five: the Sunday review of the week, with one idea from each of today's lessons. See you there. Educational, not financial advice.

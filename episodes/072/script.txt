@@ -1,0 +1,145 @@
+Welcome back to your Daily Brief. This is episode seventy-two, on Wednesday, the sixteenth of December. Today's markets are in episode seventy-one, just before this one, together with the first lesson of a new block: primary versus secondary markets. This episode is all lesson.
+
+A thirty-second recap. In episode sixty-eight, Saudi Aramco sold shares to the public for the first time. That first sale to the public happens in the primary market: investors' money goes to whoever is selling, the company if the shares are new, or, as with Aramco, the existing owner, the Saudi government. After that day, the shares change hands between investors, and the company gets nothing from those trades. That is the secondary market. Today's question is simple: where does that secondary trading actually happen?
+
+[pause 1.2]
+
+Today's lesson: exchanges, over-the-counter markets, and dark pools.
+
+Today has three ideas. One: the exchange, a market with a public price board. Two: over the counter, where two sides deal directly. Three: dark pools, where big orders hide until they trade.
+
+[pause 1]
+
+Idea one. The exchange.
+
+Start with a picture. A big farmers' market with one rule: every seller must write their price on a board that everyone can see. Buyers walk past, compare, and the best price wins. If one farmer asks too much, the farmer next to him sells instead.
+
+A stock exchange works the same way, only electronic. It is a regulated marketplace with one set of rules for everyone. Buyers and sellers send orders into a central order book, the list of waiting buy and sell orders you met in episode thirty-two. Before a trade, everyone can see the best prices on offer. After a trade, the price and size are published. Markets with prices shown like this are called lit markets.
+
+Why does this matter? Because putting many buyers and sellers in one place makes them compete. More competition means a narrower gap between the best buy price and the best sell price, and the price that comes out is public. Everyone else, from fund managers to a bank valuing your savings plan, can use that price. This is called price discovery: the market finding the price, in the open.
+
+Two examples.
+
+Example one. In episode thirty-two we looked at SAP on Xetra, the electronic exchange run by Deutsche Börse in Frankfurt. Thousands of orders meet in one book. The best buy and sell prices sit very close together, often just a few cents apart, and anyone with a broker can trade at them.
+
+Example two, with round numbers. You want to sell one share. On a lit exchange you see the best buyer offering about ninety-nine euros ninety, and the best seller asking about one hundred euros ten. You know the going price before you act. Nobody can quietly offer you ninety-five without you noticing.
+
+[pause 1]
+
+Checkpoint. What makes an exchange a lit market?
+
+[pause 5]
+
+Prices are shown to everyone before the trade, and trades are published after it, under one set of rules.
+
+[pause 1.2]
+
+Idea two. Over the counter.
+
+Over the counter, often shortened to O T C, means two sides agree a trade directly, without a public order book. Usually one side is a dealer, a bank or firm that quotes you a price and trades from its own stock.
+
+The picture: buying a used car. There is no public board. You visit a dealer, he names a price, you can haggle, and the deal is private. If you visit only one dealer, you may pay more than you had to.
+
+Why would anyone trade like this, when exchanges are so open? Two reasons.
+
+First, many products are not standard enough for one big order book. A company usually has one kind of share, but it can have many different bonds, each with its own end date and interest rate. Each bond trades rarely, so a dealer who is ready to buy or sell, and holds some of it, is more useful than an empty order book.
+
+Second, size. Huge trades between banks and big investors are easier to agree by phone or chat with a dealer than to push through a public book.
+
+The cost of this is less light. Prices are not on a public board, so a small buyer can pay more without knowing it. And when you trade directly, you face counterparty risk: the risk that the other side of a private deal fails to pay or deliver. That risk became very real in two thousand and eight, when a large bank, Lehman Brothers, collapsed with many open private contracts. The banks and funds on the other side suddenly had deals that might never be paid, and had to replace them at new prices and wait years to recover what they were owed.
+
+Two examples.
+
+Example one, currencies. Most currency trading happens over the counter, between dealers themselves and between dealers and their clients. The Bank for International Settlements counts it every three years. In April twenty twenty-five, it measured about nine point six trillion dollars of currency trading a day.
+
+Example two, with round numbers. A fund wants to buy a company bond. It asks three dealers for a price. The first dealer offers it at about one hundred and one. The second says one hundred point five, and the third says one hundred. By asking around instead of taking the first quote, the fund pays about one percent less. That's the main defence in an O T C market: compare several quotes.
+
+[pause 1]
+
+Checkpoint. Why do most bonds trade over the counter rather than on an exchange?
+
+[pause 5]
+
+Because there are many different bonds and each trades rarely, so a dealer ready to quote a price works better than an empty order book.
+
+[pause 1.2]
+
+Idea three. Dark pools.
+
+A dark pool is a trading venue where orders are not shown before they trade. Buyers and sellers send orders, the pool matches them out of sight, and only afterwards is the trade reported.
+
+Why hide? Because of market impact: the way a big order moves the price against you just by being seen.
+
+The picture: selling your house. If you put up a giant sign saying "must sell, this month", buyers smell a hurry and offer less. So you ask an agent to find a buyer quietly. The house is the same; only the signal changed.
+
+Example one, with round numbers. A pension fund wants to sell one million shares of a company that normally trades only a few hundred thousand a day. If that order sits on the lit exchange, everyone sees a huge seller. Buyers step back, other sellers rush ahead, and the price may fall by a few percent before the fund has sold even half. In a dark pool, the order waits out of sight until a big buyer appears.
+
+Example two. Many dark pools do not set their own price. They borrow it from the lit exchange, often the middle of the best buy and sell prices. Say the exchange shows the best buyer offering ninety-nine euros ninety and the best seller asking one hundred euros ten. Then the dark trade happens at one hundred, right in the middle. The seller gets more than the exchange's buy price, the buyer pays less than its sell price. Both save half the gap.
+
+But there is a catch, and regulators worry about it. A dark pool lives off the public price. If too much trading moves into the dark, fewer orders are left on the lit exchange, and that public price becomes thinner and less reliable for everyone. So the European Union caps it. Since October twenty twenty-five, this kind of dark trading at a borrowed price is limited to seven percent of a share's trading across the European Union over a year. Go over, and it is suspended for that share for three months.
+
+In America, trading away from exchanges is bigger. According to the exchange operator Cboe, just over half of all US share trading in twenty twenty-five took place off the exchanges. Most of that was with dealers, and a smaller part in dark pools.
+
+Dark also means harder to check. In January twenty sixteen, Barclays and Credit Suisse paid a combined total of about one hundred and fifty-four million dollars to the SEC, America's market regulator, and to New York's attorney general. Barclays had told clients it policed aggressive high-speed traders in its dark pool, and it did not do so as promised. Credit Suisse had also misled clients about how its dark pool worked. The lesson: a dark pool is only as safe as the honesty of whoever runs it.
+
+[pause 1]
+
+Checkpoint. A fund wants to sell a very large block of shares. What does it fear on a lit exchange, and how does a dark pool help?
+
+[pause 5]
+
+It fears market impact: the visible order pushes the price down before the sale is done. A dark pool hides the order until a buyer is found.
+
+[pause 1.2]
+
+Recap. Three ideas. One: an exchange is a lit market, prices shown before and after trades, so competition is open and the price is public. Two: over the counter, two sides deal directly, usually with a dealer; it suits bonds and currencies, but brings less light and counterparty risk, so ask several dealers. Three: dark pools hide big orders to avoid market impact, usually at a price borrowed from the exchange, which is why regulators limit how much trading can go dark.
+
+[pause 1.2]
+
+Interview corner.
+
+"What is the difference between an exchange, an over-the-counter market and a dark pool, and when would a fund use each?"
+
+Pause and answer out loud.
+
+[pause 15]
+
+Here's a model answer. "An exchange is a regulated, lit market: orders meet in a public order book, prices are visible before the trade and published after it, which gives open competition and price discovery. Over the counter, two parties trade directly, usually with a dealer quoting a price. That's how most bonds trade, because there are many different bonds and each trades rarely, and how most currencies trade, because the deals between banks and big investors are very large. The costs are less transparency and counterparty risk, so we ask several dealers. A dark pool hides orders until they execute, often at the exchange's midpoint price. We'd use it for a large block, to limit market impact. The trade-off is that too much dark trading weakens the public price, which is why the EU caps it."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. On which kind of market can everyone see the best buy and sell prices before a trade?
+
+[pause 6]
+
+A lit market, such as a stock exchange like Xetra.
+
+[pause 1]
+
+Question two. A fund buys a company bond over the counter. What simple step protects it from paying too much?
+
+[pause 6]
+
+Ask several dealers for a price and take the best one.
+
+[pause 1]
+
+Question three. Why might a pension fund send a very large sell order to a dark pool instead of the exchange?
+
+[pause 6]
+
+To avoid market impact. A visible big order would push the price down before the sale is done.
+
+[pause 1]
+
+Question four, from episode thirty-two. The bid-ask spread is the gap between the best price a buyer will pay and the best price a seller will accept. A dark pool trade happens in the middle of that gap. Who gains, compared with trading on the exchange at once?
+
+[pause 6]
+
+Both sides. The seller gets more than the bid, the best price a buyer will pay, and the buyer pays less than the ask, the best price a seller will accept. Each saves about half the spread.
+
+[pause 1.2]
+
+That's where shares trade after their first sale: lit exchanges, private deals over the counter, and dark pools. Tomorrow, the people in the middle: brokers, dealers and market makers, who they work for, and how each one gets paid. See you then. Educational, not financial advice.

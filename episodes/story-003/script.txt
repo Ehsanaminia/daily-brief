@@ -1,0 +1,93 @@
+Hello, and welcome to Road to CIO Stories. This is story number three, for Wednesday, the sixteenth of December. Wednesday is an investor portrait. We tell the life and ideas of a famous investor, using only published sources: their own books and letters, serious biographies and long interviews. No gossip. At the end, you tell the story back.
+
+Yesterday, Jeff Bezos quoted a man to explain why a crashing share price did not mean a failing company. Today we meet that man. Benjamin Graham. He lost most of his clients' money in the crash of nineteen twenty-nine and the slump after it, and later wrote the two books that founded value investing: buying shares for less than the business behind them is really worth. Warren Buffett called one of them the best book about investing ever written.
+
+[pause 1]
+
+Part one. The poor student.
+
+Benjamin Graham was born in London in eighteen ninety-four, and his family moved to New York when he was a baby. His father died young, when Ben, the youngest of three boys, was about nine. The family fell into hard times.
+
+Ben was brilliant at school. He finished second in his class at Columbia University in nineteen fourteen, and the university offered him teaching posts in three different subjects: philosophy, English and mathematics. He turned them all down. His family needed money, so he went to Wall Street instead, as an assistant in a bond department, for twelve dollars a week.
+
+He was good at it. Very good. By the late nineteen-twenties, Graham ran an investment partnership. It started in nineteen twenty-six with about four hundred and fifty thousand dollars. By the start of nineteen twenty-nine, it had grown to about two and a half million.
+
+[pause 1]
+
+Part two. The crash.
+
+Then came the crash of nineteen twenty-nine, and the Great Depression after it.
+
+By the end of nineteen thirty-two, Graham's partnership had lost about seventy percent. Picture it: for every hundred dollars his clients had at the start, about thirty were left. And here's a detail that matters. Over those same years, the Dow Jones index of big American companies lost even more, about seventy-four percent. A broader index lost a bit less, about sixty-four percent. So Graham did about as badly as the market, and still lost most of the money.
+
+He was a careful, clever man, and it still happened. Looking back, it is easy to see that experience in the books he wrote later. Cleverness is not enough. You need a buffer for the times when you are wrong, or unlucky, or both.
+
+[pause 1]
+
+Part three. The books.
+
+From nineteen twenty-eight, Graham also taught at Columbia's business school, which he kept doing until the mid-nineteen-fifties. With a younger colleague, David Dodd, he wrote Security Analysis, published in nineteen thirty-four. It was one of the first books to treat investing as a careful method: read the accounts, work out what a business is really worth, and compare that with the price.
+
+Then, in nineteen forty-nine, he wrote a shorter book for ordinary people: The Intelligent Investor. Two ideas from it are famous, and both are mechanisms you can use.
+
+The first is Mr. Market. Imagine you own a small share of a private business, together with a partner called Mr. Market. Every single day, Mr. Market tells you what he thinks your share is worth, and offers either to buy yours or to sell you more at that price. Some days his price is sensible. But Mr. Market is moody. When he's cheerful, he names a silly high price. When he's gloomy, he names a silly low one.
+
+Here's the point. You don't have to trade with him. His price is an offer, not an order. If he's gloomy and offers to sell cheaply, you can buy. If he's euphoric and offers a crazy high price, you can sell. And on most days, you can just ignore him. The danger is when you let his mood become your mood.
+
+The second idea Graham called the central concept of investment: the margin of safety. It's the gap between what you think something is worth and what you pay for it. Warren Buffett later explained it with a bridge. If only ten-ton trucks will cross it, you build it strong enough for thirty. Not because you expect thirty-ton trucks, but because your estimates might be wrong. In investing, if you think a business is worth a hundred, and you pay sixty, you can be quite wrong and still not lose much. If you pay a hundred, every mistake costs you.
+
+Notice how well those two ideas fit what happened in nineteen twenty-nine. Mr. Market is the crowd's mood swinging from greed to panic. The margin of safety is exactly the kind of buffer that protects you when it does.
+
+[pause 1]
+
+Part four. The irony of GEICO.
+
+Graham's own fund, Graham-Newman, mostly followed strict rules: buy many cheap shares, spread the risk widely, and sell when the price caught up with the value.
+
+Then, in nineteen forty-eight, it broke its own rules. It bought half of a small car insurance company called GEICO, for about seven hundred thousand dollars. That was a fifth to a quarter of the fund's money in a single company, far more than it usually put into one share. Soon after, Graham-Newman handed its GEICO shares out to its own investors, who could then hold them directly.
+
+GEICO grew fast. According to two analysts who knew Graham well, Irving Kahn and Robert Milne, writing for the Financial Analysts Research Foundation, an investor received GEICO shares worth about twenty-seven dollars in nineteen forty-eight. At the peak in nineteen seventy-two, that same holding was worth more than sixteen thousand dollars. Hundreds of times the start.
+
+Then GEICO ran into trouble, and nearly collapsed in the mid-seventies. By the end of nineteen seventy-six, that same holding was worth about two thousand four hundred dollars. Still close to ninety times the start, but most of the peak value was gone. Graham himself wrote later, in a postscript to The Intelligent Investor, that the profits from this single decision far exceeded all the others from twenty years of work put together. The cautious man's best investment was his least cautious one. And even that best investment showed how deep a fall can be.
+
+[pause 1]
+
+Part five. The student from Omaha.
+
+Early in nineteen fifty, a nineteen-year-old from Omaha read The Intelligent Investor. That autumn he went to Columbia's business school, as he later wrote, because he wanted to study under Ben Graham. His name was Warren Buffett, and he called the time in Ben's classes a personal high. When he looked Graham up, he found that Graham was the chairman of GEICO. So, one Saturday in January nineteen fifty-one, Buffett took a train to Washington. The building was closed. He pounded on the door until a caretaker came, who said he'd seen one man working on the sixth floor. That man was Lorimer Davidson, and he spent about four hours explaining the insurance business to him. Decades later, Buffett's company Berkshire Hathaway bought all of GEICO.
+
+Buffett then worked for Graham at Graham-Newman, from nineteen fifty-four until the firm was wound up in nineteen fifty-six, when Graham retired. In nineteen eighty-four, Buffett gave a famous talk at Columbia, The Superinvestors of Graham-and-Doddsville. His argument: a surprising number of the most successful investors he knew came from one small intellectual village, the students of Graham and Dodd.
+
+Graham died in France in nineteen seventy-six, aged eighty-two.
+
+[pause 1]
+
+Part six. The twist at the end, and what it teaches.
+
+Here's the twist. In an interview in the Financial Analysts Journal in nineteen seventy-six, the year he died, Graham was asked if investors should carefully study and pick between single stocks. His answer was: in general, no. He said he was no longer an advocate of elaborate techniques to find bargains. So much research was now being done, he said, that the extra work rarely paid for its cost. To that limited extent, he said, he was on the side of the efficient market school. That's exactly what you heard in last week's lesson on market efficiency: when everyone hunts for the same bargains, the bargains get scarce. But that was as far as he went. In the same interview, he still recommended a simple method: buy a broad group of shares that look cheap by one or two simple tests.
+
+So three lessons.
+
+One. Price and value are not the same. The price is Mr. Market's mood today. The value is what the business can earn over many years. Your job is to know the difference, not to follow the mood.
+
+Two. Always leave a margin of safety, because you will be wrong sometimes. Graham learned this the hard way, losing about seventy percent even though he was careful and clever.
+
+Three. Good ideas get copied, and then they stop being bargains. Even the father of value investing said so himself, at the end of his life.
+
+[pause 1]
+
+Now it's your turn. The sixty-second tell it back.
+
+Tell Graham's story out loud, in three parts. One: the situation. Who was he, and what happened to him from nineteen twenty-nine? Two: the ideas. Explain Mr. Market and the margin of safety in one sentence each. Three: what happened next, and what it teaches. Mention GEICO and Buffett. Go.
+
+[pause 60]
+
+Here's one way to tell it. Benjamin Graham was a brilliant, poor student who went to Wall Street, and from nineteen twenty-nine his partnership lost about seventy percent. From that he built two ideas: Mr. Market, the moody partner whose daily price you can use or ignore, and the margin of safety, paying much less than something is worth so that mistakes don't sink you. His biggest win, GEICO, broke his own rules, and his student Warren Buffett found GEICO through him. The lesson: price is not value, always leave a buffer, and once everyone copies an idea, it gets harder to profit from it.
+
+[pause 1]
+
+Tomorrow is Thursday, so it's an economy story. In nineteen seventy-three, oil producers cut supply, and the price of oil roughly quadrupled within a few months. You'll hear how one price can shake a whole economy.
+
+Today's facts come from Irving Kahn and Robert Milne's paper on Graham for the Financial Analysts Research Foundation, from nineteen seventy-seven; Graham's own books; his nineteen seventy-six interview in the Financial Analysts Journal; Columbia University; and Warren Buffett's letters to Berkshire Hathaway shareholders. The sources are in the show notes.
+
+Educational, not financial advice.

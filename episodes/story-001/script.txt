@@ -1,0 +1,97 @@
+Hello, and welcome to Road to CIO Stories. This is story number one, for Monday, the fourteenth of December. Stories is a new daily episode, Monday to Saturday. On Mondays and Thursdays you hear a story about the economy and markets. On Tuesdays and Fridays, the story of a company. On Wednesdays and Saturdays, a portrait of a famous investor. At the end, you tell the story back, out loud, in sixty seconds.
+
+Today's story fits what the course is teaching this week: how markets really work. We go back more than four hundred years, to Amsterdam, and watch a spice company invent something we still use every day. The stock market.
+
+[pause 1]
+
+Part one. The problem.
+
+In the late fifteen-nineties, pepper, nutmeg, cloves and mace come from islands in Asia, and in Europe they sell for a fortune. Dutch merchants start sending fleets to get them. A voyage to Asia and back takes years. Ships sink, crews die. But a fleet that comes home full can make its owners rich.
+
+How do you pay for a fleet like that? The first Dutch companies did it one voyage at a time. Merchants put money in, the ships sailed, and when they came back, the spices were sold and the money was shared out. Then the company closed. Fine for investors, bad for the business: every voyage started from zero.
+
+Worse, several of these little companies were now racing each other to the same islands and pushing up the prices they paid in Asia. So in March sixteen-oh-two, the Dutch government, the States General, gave one company a charter. A charter is a licence from the state. This one gave a single company the right to all Dutch trade with Asia, for twenty-one years. Its name was the Vereenigde Oostindische Compagnie, the United East India Company. Historians just call it the V O C.
+
+[pause 1]
+
+Part two. The money.
+
+To build a fleet for twenty-one years, the V O C needed a lot of money, and it raised it from the public. In the spring and summer of sixteen-oh-two, anyone living in the Dutch Republic could sign up. The company raised about six point four million guilders, a huge sum for the time. Amsterdam alone put in more than half of it, from about eleven hundred investors.
+
+This first sale of shares, money going from investors straight into the company, is what the course calls the primary market. In our time, it's an I P O.
+
+Now comes the twist that changed finance. The charter promised a kind of check-up after ten years, when investors might get their money back. It never happened. The directors kept the money working in the business, and when the charter was renewed, the capital simply stayed in. The money was locked in for good.
+
+And even before that, from the very first year, nobody could take money out. Trading in the shares started almost as soon as the subscription closed in sixteen-oh-two. Think about what that means for you as an investor. You've put your savings into the V O C. Your daughter is getting married, and you need cash. You can't go to the company and ask for your money back. So what do you do?
+
+You find someone else who wants your share, and you sell it to them. That's the secondary market: investors trading with each other, while the company's money stays where it is. Every share sold is also a share bought. The company raises no new money from the trade. But without that trade, far fewer people would have been willing to lock up their savings for so long.
+
+So here's the first big idea of the story. Permanent money for the company only works if investors have a way out. A secondary market turns a share you can't cash in into a share you can sell. That is liquidity, in plain words: how quickly and cheaply you can turn something into cash.
+
+[pause 1]
+
+Part three. How trading actually worked.
+
+There were no screens and no exchange building at first. Buyers and sellers met in a busy street, and later on a bridge by the harbour, the New Bridge over the Damrak. Once they agreed a price, they walked to the East India House. There, a company bookkeeper wrote the share out of the seller's name and into the buyer's name, in a big ledger called the capital book. Two directors had to approve it, and there was a small fee.
+
+It's the same chain markets still use today: first a trade, then settlement, which means the share and the money really change hands, then a record of who owns what.
+
+Soon traders wanted more. From about sixteen-oh-seven, they started using forward contracts. A forward is a promise today to buy or sell a share on a fixed date in the future, at a price agreed now. No money changes hands on the day you agree. With forwards, you could bet on the share price going up or down without paying for the whole share today.
+
+And that opened the door to the first famous bear raid in history.
+
+[pause 1]
+
+Part four. The bear raid.
+
+Isaac le Maire was a rich Amsterdam merchant who had put a huge sum into the V O C and had been one of its first directors. He'd fallen out with the company. In sixteen-oh-nine, he and a group of partners started selling shares forward. They promised to deliver shares in a year or two, at a price agreed now. Their plan was simple: if the price fell before delivery day, they could buy shares cheaply and deliver them at the higher price they had agreed. That's what we now call short selling: you sell first, and buy later, and you make money if the price falls.
+
+According to the company's directors, the group sold forward many times more shares than they actually owned in the capital book. And the directors said they spread bad news about the company to push the price down.
+
+The directors complained to the government. On the twenty-seventh of February, sixteen-ten, the States General banned this kind of short selling. From then on, forward sales of shares had to be registered in the company's books within a month. It's one of the first rules about short selling anywhere.
+
+Here's how the story ends. It wasn't the ban that sank the raid. Traders mostly ignored it. The historian Lodewijk Petram, who studied the company's records, thinks the most likely reason was a dividend. In April sixteen-ten, the V O C paid its first dividend. A dividend is a share of the profit paid out to the owners. This one wasn't even paid in money. It was paid in mace, a spice, worth about three quarters of what each investor had first put in.
+
+During the raid, the share price sat at about a quarter above what investors had first paid. After the dividend, it climbed. By sixteen-eleven, it was more than double the original price. Le Maire's group, who had bet on a fall, took heavy losses.
+
+Shares had changed hands before, in a few places in Europe. But historians like Petram call Amsterdam the first real stock market, because here, for the first time, one company's shares, with over a thousand owners, traded every day.
+
+And in August sixteen-eleven, Amsterdam opened a new exchange building, the Beurs, a courtyard where traders met at fixed hours. The stock market now had a home.
+
+[pause 1]
+
+Part five. The dark side.
+
+A fair story has to say this too. The V O C's profits did not come from peaceful trade alone. It was also a military power with its own soldiers and warships. In sixteen twenty-one, its forces conquered the Banda Islands, the only source of nutmeg and mace at the time. Most of the people who lived there were killed, starved, enslaved or driven from their islands. Many historians today describe it as a genocide. The mace that paid the first dividend came from those same islands, eleven years before the conquest. Finance history and human history are the same history.
+
+[pause 1]
+
+Part six. What it teaches.
+
+Let's pull out four lessons, each one a mechanism you'll meet again and again.
+
+One. Permanent capital needs a way out. Companies want money that stays. Investors want money they can get back. A secondary market solves both: the company keeps the money, and the investor sells to someone else. When the way out gets narrow, for example when nobody wants to buy, investors demand a higher return before they'll put money in.
+
+Two. Prices move when news changes what owners expect to get. If Petram is right, the first dividend was news: it showed the company could pay its owners, and the price rose. That's what you heard about efficient markets last week: prices react to surprises, not to things everyone already knows.
+
+Three. Short sellers are not just villains, and not just heroes. They can push back on prices that are too high. But a short seller who spreads false rumours is manipulating the market. That's why the rule of sixteen-ten banned this kind of short selling and made traders register their forward sales, so it was clear who had promised what. In the European Union, rules from twenty-twelve, still in force today, follow the same idea: big short positions must be reported, and selling shares you have no way to deliver is restricted.
+
+Four. Every trade has two sides. When le Maire's group sold, someone bought. Shares change owners; they don't vanish.
+
+[pause 1]
+
+Now it's your turn. The sixty-second tell it back.
+
+Tell today's story out loud, in three parts. One: the situation. What did the Dutch need, and why was one voyage at a time a problem? Two: the problem. The money was locked in for good. What did investors do about it? Three: what happened, and what it teaches. Use the words primary market, secondary market and short selling once each. Go.
+
+[pause 60]
+
+Here's one way to tell it. In sixteen-oh-two, the Dutch put their spice trade into one company, the V O C, and raised money from the public, the primary market. Investors could not take their money out, so those who needed cash sold their shares to each other, and that secondary market became the first stock market. A merchant called le Maire tried to profit from a falling price by short selling, but the price rose, most likely because of the first dividend, and the group's bet failed. The lesson: companies get permanent money only when investors have a way out.
+
+[pause 1]
+
+Tomorrow is Tuesday, so it's a company story: how Amazon went from an online bookstore that lost money for years to one of the biggest companies on earth, and what its own letters to shareholders say about why.
+
+The facts in today's story come from historians of the Amsterdam market: Lodewijk Petram's study of the V O C share market, and Oscar Gelderblom and Joost Jonker in the Journal of Economic History. The sources are in the show notes.
+
+Educational, not financial advice.

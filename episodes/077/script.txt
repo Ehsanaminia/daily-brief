@@ -1,0 +1,147 @@
+Welcome back to your Daily Brief. This is episode seventy-seven, on Thursday, the seventeenth of December. Today's markets update is in the first episode of the day, episode seventy-six.
+
+[pause 1.2]
+
+A quick recap. In the last episode: a broker acts for you and passes your order on, a dealer trades from its own stock, and a market maker is a dealer that keeps quoting both a buying and a selling price.
+
+Today, How markets really work, lesson four: order types and the order book. When you press "buy" in an app, you choose a kind of order, and that choice decides what price you get, or whether you trade at all.
+
+[pause 1]
+
+Today, three ideas. One: the market order and the limit order, and the two kinds of certainty you must choose between. Two: who builds the order book and who eats it, and how a big fund hides its size. Three: the stop order, which can wake up at the worst moment.
+
+[pause 1]
+
+Idea one. Market order or limit order.
+
+The everyday picture. You need a taxi. Take the first one at whatever the meter says, and you leave now, but don't know the fare. Or say: "I only go if the fare is under twenty euros," and you know your price, but may still be on the street an hour later.
+
+A market order says: trade now, at the best price available. It guarantees that you trade, but not the price. The American regulator, the S E C, warns that the last price on your screen is not necessarily the price you will get.
+
+A limit order says: trade only at my price or better. A buy limit at one hundred euros buys at one hundred or lower. A sell limit works the other way: it sells only at your price or higher. It guarantees the price, but not that you trade at all.
+
+So you give up one certainty to get the other: certainty of trading, or certainty of price.
+
+First example. A busy share trades at about one hundred euros, with many orders waiting on both sides. Your market order for one hundred shares fills within a second, very close to the last price.
+
+Second example. You place a limit order to buy that same share at ninety-five, hoping for a dip. The share never falls that far. Instead, after good news, it climbs to one hundred and ten. Your order never fills. You kept your price but missed the move: the hidden cost of a limit order.
+
+So a market order fits a busy share in calm hours. A limit order fits a quiet share, a big order, or a nervous market.
+
+[pause 1]
+
+Checkpoint. Which order type guarantees that you trade, and which guarantees your price?
+
+[pause 5]
+
+The market order guarantees that you trade, but not the price. The limit order guarantees your price or better, but not that you trade.
+
+[pause 1.2]
+
+Idea two. Who builds the order book, and who eats it.
+
+You know the order book: the list of everyone waiting to buy, and everyone waiting to sell, each at their own price. But where does that list come from?
+
+The everyday picture. A fruit stall's shelf: limit orders that wait are the fruit on the shelf, and market orders are the shoppers who take it.
+
+Send a limit order to buy at ninety-nine when nobody sells that low, and it does not trade. It waits in the book, where everyone can see it. People who post waiting orders are often called makers, because they make the book. Orders that trade at once against waiting orders are takers.
+
+Waiting orders stand in a queue: best price first, and at the same price, the earlier order first. That is the price, then time, rule from the exchange-day lesson.
+
+When a big market order arrives, it takes everything at the best price, then moves on to the next price, and the next. That is eating through the book, and each step costs a little more.
+
+First example, round numbers. The book shows five hundred shares for sale at one hundred euros. Behind them wait another five hundred, at one hundred and one. You send a market order to buy one thousand shares. Half fill at one hundred, the other half at one hundred and one. So your average price ends up about half a euro above the price you saw.
+
+Now a pension fund wants one hundred thousand shares. If it shows the full size, sellers see a giant buyer and raise their prices. That is market impact, which you met with dark pools.
+
+Exchanges offer a tool for this: the iceberg order. Only the tip is shown in the book, and the rest stays hidden below the water. On Xetra, an iceberg order has a total size and a visible part, called the peak. When the visible part is filled, a new peak appears.
+
+Second example. The fund places an iceberg order for one hundred thousand shares, showing only five thousand at a time. Other traders see an ordinary order. The fund is twenty times bigger than it looks.
+
+But hiding has a price. On Xetra, each new peak enters the book with a new time stamp, so it goes to the back of the queue at its price. The fund trades its place in line for hiding its size.
+
+[pause 1]
+
+Checkpoint. Why would a big fund show only a small part of its order?
+
+[pause 5]
+
+To limit market impact. If others saw the full size, they would move the price against the fund before it finished trading.
+
+[pause 1.2]
+
+Idea three. The stop order: a sleeping order.
+
+The everyday picture. A smoke alarm sleeps until it smells smoke, then goes off, whether the smoke comes from a fire or from burnt toast.
+
+A stop order sits outside the order book, asleep, with a trigger called the stop price. When the share's price reaches it, the order wakes up. A stop order to sell, often called a stop-loss, then becomes a market order, which guarantees a trade, but not the price.
+
+That is the trap. Many people think a stop-loss at ninety means "sell at ninety". It doesn't. It means: "once the price falls to ninety, sell at whatever price is available." The American brokers' regulator, FINRA, warns that in a fast market the price you get can be very different from your stop price.
+
+First example, round numbers. You own a share at one hundred euros and set a stop-loss at ninety. After the close, the company announces bad news. The next morning, the share opens at eighty. Your stop wakes up, becomes a market order, and sells at about eighty, not ninety. The price jumped over your trigger.
+
+A softer version is the stop-limit order: when it wakes up, it becomes a limit order instead. Second example. Stop at ninety, limit at eighty-eight. The share opens at eighty. Your order wakes up, but can only sell at eighty-eight or better, so it doesn't sell at all. You avoid a terrible price, but you still own the falling share.
+
+Now the real case: the American flash crash of the sixth of May, twenty ten. This morning, in episode seventy-six, you saw it from the market makers' side. Today, the same afternoon from the side of the orders.
+
+That afternoon, the broad market fell a further five to six percent within minutes, and then bounced back almost as quickly. The joint report of the S E C and the futures regulator, the C F T C, describes what happened. As prices fell, many stop-loss orders from small investors were triggered and woke up as market orders. But many buyers had stepped away, so the books were thin.
+
+Some orders found only placeholder quotes: buy prices of one penny, which some market makers kept just to meet the rule that they must always quote. These stub quotes were never meant to trade. That day, they did.
+
+The report counts more than twenty thousand trades, in more than three hundred securities, that went badly wrong. Each was at a price sixty percent or more away from where it had been minutes before. Some traded at one penny, others at one hundred thousand dollars. Those trades were later cancelled. On the eighth of November that year, the S E C approved rules that effectively banned stub quotes: market makers must quote within a band around the best prices.
+
+The lesson is not that stop orders are bad; they can enforce discipline. It is to know what a stop becomes when it wakes up.
+
+[pause 1]
+
+Checkpoint. A stop-loss is set at ninety, and the share opens at eighty after bad news. About what price does it sell at, and why?
+
+[pause 5]
+
+About eighty. The stop wakes up and becomes a market order, which sells at the best price available, and the price jumped over ninety.
+
+[pause 1.2]
+
+Recap. A market order buys certainty of trading; a limit order buys certainty of price. Waiting limit orders build the book, and market orders eat it. An iceberg order hides size, at the cost of its place in the queue. And a stop order sleeps until a trigger, then usually becomes a market order, so in a fast market the price can be far from the stop.
+
+[pause 1.2]
+
+Interview corner. A real question for trading and portfolio roles: "A client asks you to sell a large position in a share that trades only a little each day. Would you use a market order, a limit order or a stop-loss, and why?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "Not one big market order: in a quiet share it would eat through the book and sell far below the last price, and showing the full size causes market impact. I would use limit orders, so every trade happens at an acceptable price, accepting that some may not fill at once. To hide the size, an iceberg order or a dark pool. And no stop-loss: when it triggers, it becomes a market order, and in a thin share the price could gap well below the stop."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. You must buy a share today, whatever happens. Which order type gives you that certainty, and what do you give up?
+
+[pause 6]
+
+A market order. You give up certainty of price.
+
+Question two. A big market order to buy is larger than everything for sale at the best price. Will its average price be above or below the price you first saw, and why?
+
+[pause 6]
+
+Above. The order eats through the book: once the best price is used up, it moves to the next, higher price.
+
+Question three. Why can a stop-loss sell far below its stop price?
+
+[pause 6]
+
+Because when it is triggered it becomes a market order. If the price gaps or the book is thin, the best available price can be far below the stop.
+
+Question four, an older idea. Cue: the bid is the best price a buyer offers, the ask is the best price a seller asks, and the gap between them is the spread. When you send a small market order to buy, which of the two prices do you pay, roughly?
+
+[pause 6]
+
+The ask. Buying at once means paying the seller's price, the higher side of the spread. That gap is the price of trading immediately.
+
+[pause 1.2]
+
+That's lesson four on how markets really work. Next, in episode seventy-eight, On the Desk: retail brokers, and why some of them are paid for sending your orders to a particular trader. See you there. Educational, not financial advice.

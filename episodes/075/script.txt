@@ -1,0 +1,79 @@
+Good morning, and welcome back to your Daily Brief. This is episode seventy-five, on Wednesday, the sixteenth of December. It is the spaced review for your way to work. The markets update is in the first episode of the day, episode seventy-one. This one: seven ideas from older lessons, from episode fifteen to episode twenty-three, each with a short reminder and a question. No new teaching. And no Instrument Atlas card today: the next cards wait until the block on how markets really work is finished. Let's go.
+
+[pause 1.2]
+
+One. From episode fifteen, two kinds of error in a sample. Remember the soup. You taste one spoonful to judge the whole pot. Sampling error is plain bad luck in which spoon you got. Sampling bias is a spoon taken from the wrong place, like tasting only from the top, where the oil floats.
+
+Here is a mechanism question. A researcher collects ten times more data. Which of the two errors does that fix, and which does it leave untouched?
+
+[pause 6]
+
+More data shrinks sampling error: bad luck evens out over many spoons. But it does nothing for sampling bias. Ten times more spoons from the top of the pot are still spoons from the top. So when someone says "but we have so much data", a professional asks first: data from where?
+
+[pause 1]
+
+Two. From episode seventeen, two kinds of mistakes when we test for skill. A type one error is a false alarm: you call a lucky manager skilled. A type two error is a miss: you dismiss a truly skilled manager as lucky.
+
+Quick question. A fund selector makes the bar for "skilled" much stricter. What happens to each kind of mistake?
+
+[pause 6]
+
+False alarms go down: fewer lucky managers get through. But misses go up: some truly skilled managers now fail the stricter test too. You can only push one down by letting the other rise, unless you collect more data. More data helps both, because it makes luck and skill easier to tell apart.
+
+[pause 1]
+
+Three. From episode eighteen, what beta can't see. Beta measures how strongly an asset follows the market. R squared tells you how much of the asset's ups and downs the market line explains. The rest is the asset's own story.
+
+Here is a mechanism question. Two assets have the same beta. One has a high R squared, the other a low one. Do they carry the same risk? Why, or why not?
+
+[pause 6]
+
+No. They carry the same market risk, but not the same total risk. The asset with the low R squared has lots of extra swings that have nothing to do with the market, and beta doesn't see them at all. In episode eighteen, over the year to the twenty-seventh of November, Bitcoin's beta was close to the Nasdaq's. But the Nasdaq's R squared was almost ninety percent, and Bitcoin's only about a quarter. So the Nasdaq's swings were mostly the market's, while most of Bitcoin's came from its own story. Beta only sees the part of risk that moves with the market.
+
+[pause 1]
+
+Four. From episode nineteen, the natural experiment. Correlation alone can't prove a cause. In markets, you can rarely run a real experiment. But sometimes an event outside anyone's control changes one thing and leaves the rest the same. The classic case: a share is added to the S and P 500.
+
+Quick question. Why is a share joining the S and P 500 such a useful test of whether buying pressure alone can move a price?
+
+[pause 6]
+
+Because nothing about the business changes. The company's profits are the same the day before and the day after. But index funds now have to buy the share. So if the price jumps, the buying itself is the most likely cause. In nineteen eighty-six, Andrei Shleifer found a jump of almost three percent on average when an inclusion was announced. Later studies find the jump has become much smaller, so even good evidence needs updating.
+
+[pause 1]
+
+Five. From episode twenty, how higher interest rates hit share prices. There are two direct channels. Channel one is the interest bill: companies that borrow pay more, so profits fall. Channel two is the discount rate: investors demand more from every investment, so future profits are worth less today. And the further away a profit is, the more it shrinks.
+
+Here is a mechanism question. Rates rise sharply. Who is usually hit harder: a young, fast-growing company that expects most of its profits in ten years, or a mature company with steady profits now? And why?
+
+[pause 6]
+
+The young company. Its profits sit far in the future, and the discount rate shrinks faraway profits the most. Remember episode twenty's example: a hundred euros, arriving in ten years. At a five percent discount rate, it was worth about sixty euros today. At seven percent, it was worth only about fifty. The mature company earns most of its money now, so it feels this much less. And if the young company also borrows a lot, the interest bill hits it on top.
+
+[pause 1]
+
+Six. From episode twenty-two, overfitting. A backtest tests a trading rule on past data. Overfitting means a rule tuned so closely to past data that it learns the accidents, not the pattern. Remember the student who memorises last year's exam answers.
+
+Quick question. A seller shows you the best of many versions of a rule, with a beautiful past record. What happens when it meets new data, and why?
+
+[pause 6]
+
+It usually disappoints. With many versions, one was bound to fit the past well by luck. It learned the noise of those particular months, and noise doesn't repeat. In episode twenty-two, we tried ninety-six versions of one simple trend rule. The best one beat the index in the first half of the data. In the second half, it did worse than the index. So ask two questions: how many versions were tried, and does it work out of sample, on data it never saw?
+
+[pause 1]
+
+Seven. From episode twenty-three, points versus percent. Index moves are often reported in points. But a point is worth more or less depending on how high the index is.
+
+Quick question. Take the S and P 500 on the twentieth of November this year. It fell about two hundred and sixty-five points. On Black Monday, in nineteen eighty-seven, it fell only about fifty-eight points. Which day was worse, and why?
+
+[pause 6]
+
+Black Monday, by far. The index was much lower in nineteen eighty-seven, so fewer points meant a much bigger share of its value. In percent, the November day was a fall of under four percent. Black Monday was a fall of about twenty percent. Points depend on the level. To compare moves, always use percent.
+
+[pause 1]
+
+That's the review. Seven ideas: more data fixes bad luck, not a biased sample. A stricter test trades false alarms for misses. Beta sees only market risk. A share joining an index is a natural experiment. Higher rates hit faraway profits hardest. The best of many backtests learns the noise. And compare moves in percent, not points.
+
+Tomorrow's spaced review keeps going through the older lessons, in order.
+
+Educational, not financial advice.

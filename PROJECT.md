@@ -16,6 +16,9 @@ edge-tts "Andrew", rate **+12%** (5 to 10% faster than eps 1 to 5, which used +4
 ## Format from Thu 3 Dec 2026 (curriculum v5, Ehsan 29 Nov; start moved from 7 Dec to 3 Dec on 2 Dec)
 Six series in one feed, 5 episodes Mon to Fri (A to E) and 4 on Sat and Sun; slot plan, review slots and series rotation in CURRICULUM.md section 2 and WRITER.md section 2. The lesson order below still applies to lesson episodes.
 
+## The Flow (slot F, Ehsan 3 Dec 2026)
+A daily "where did the money move" markets episode, first in the feed every day, with its own numbering (F001, F002 ...), its own nightly writer and the same critic. Format and rules: FLOW.md. Pilot Sat 5 Dec 2026; live from Mon 7 Dec only after Ehsan approves the pilot, and only then does slot A drop its news part.
+
 ## Order of every episode, Monday to Thursday
 1. Opening and a 30-second recap of the last lesson.
 2. **Markets news** from the News Lab data, with one "what to notice".

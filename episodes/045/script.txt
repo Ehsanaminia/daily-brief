@@ -1,0 +1,111 @@
+Welcome back to your Daily Brief. This is episode forty-five, on Monday, the seventh of December. For the markets, go back to episode forty-three. Mondays are now for the deal of the week. This is the first lesson of a new series, Deals and Corporate Finance, where every lesson is told through one real deal. Today: why Disney bought Pixar in two thousand and six.
+
+[pause 1.2]
+
+A thirty-second primer of two ideas this lesson uses. First, a share is a small piece of ownership in a company. Own one share out of a hundred, and you own one hundredth of the company and of its profits. Second, present value: money expected in the future is worth less today, so a company is worth today what its future profits are worth today, after discounting them. Keep both in mind. Let's go.
+
+[pause 1.2]
+
+Part one. Today's lesson. What a deal is, and why companies buy companies.
+
+Today has three ideas. One: what a deal is, and how a buyer pays. Two: why a company buys instead of building or renting. Three: paying with your own shares, and who carries the risk.
+
+Idea one. What a deal is.
+
+Start with a picture. You own a bakery. Next door is a small café that makes the best cakes in town. You could try to learn to bake cakes like that. You could keep buying cakes from the café to sell in your shop. Or you could buy the café. When one company buys another, that is an acquisition. The company that buys is the buyer, also called the acquirer. The company being bought is the target. A merger is when two companies combine into one, but in everyday news the two words are often used loosely for the same thing.
+
+In a deal for a company listed on a stock exchange, the buyer offers a price for every share of the target. The target's owners can be paid in cash, in the buyer's own shares, or in a mix of both.
+
+Now the real deal. On the twenty-fourth of January, two thousand and six, the Walt Disney Company announced that it would buy Pixar, the studio behind Toy Story and Finding Nemo. Disney paid entirely in its own shares: two point three Disney shares for each Pixar share. So, a round-number example: if you owned one hundred Pixar shares, you received two hundred and thirty Disney shares.
+
+Disney put the value of the deal at about seven point four billion dollars, based on Disney's share price the day before. Pixar had just over one billion dollars of cash, which Disney would own too. So net of that cash, Disney said the deal was worth about six point three billion. The deal closed on the fifth of May, two thousand and six. Disney issued about two hundred and seventy-nine million new shares to pay for it.
+
+[pause 1]
+
+Checkpoint. Why did Disney talk about a value net of Pixar's cash? Because the cash came with the company. Part of the price simply bought Pixar's own cash back, so the real cost was for the studio itself.
+
+[pause 1.2]
+
+Idea two. Why buy, instead of build or rent?
+
+A company that wants something has three choices, like the baker. Build it: grow it yourself. Rent it: work with a partner under a contract. Or buy it.
+
+Here is what Disney and Pixar had before. They worked under a contract. Pixar's own filings describe it. The two shared the cost of making the films. Disney distributed them and took a distribution fee first. Then the two split the profits equally. Disney also kept rights to use the films in its theme parks. That is the renting option. It worked very well for years.
+
+But a contract can end. In early two thousand and four, Pixar said in its annual report that it had ended talks with Disney about a new arrangement for films after Cars, and that it was exploring other options. So Disney faced losing the partner behind hits like Toy Story and Finding Nemo, perhaps to a rival studio.
+
+Now the mechanism. Buying changes three things at once. First, Disney keeps all of the profit from future Pixar films, not half after a fee. Second, nobody can take the partner away; a rival can't win the next contract. Third, Disney gets a capability, the people and the way of working, not just the films. Disney's chief executive at the time, Bob Iger, said the addition of Pixar significantly enhances Disney animation, which he called a creative engine for growth. And as part of the deal, Pixar's president and its creative chief were put in charge of Disney's own animation studios as well.
+
+When a buyer expects the two companies together to be worth more than the two apart, that extra value is called synergy. Here, the hope was that Pixar's people would lift Disney's own animation too. Synergy is why a buyer can pay more than a company is worth on its own: it counts the extra value it expects to create together. If that extra value never appears, the buyer has overpaid.
+
+Two round-number examples of build versus buy. Building a top studio from scratch might take ten years, and it might fail. Buying costs much more today, but you get a proven team now. And renting is cheapest of all, as long as the partner stays. Once the partner may leave, renting suddenly looks risky.
+
+[pause 1]
+
+Checkpoint. Why can buying be safer than renting from a partner? Because a contract can end, and the partner may go to a rival. Owning the partner removes that risk.
+
+[pause 1.2]
+
+Idea three. Paying with your own shares, and who carries the risk.
+
+Here is the mechanism. When a buyer pays cash, the target's owners get a fixed amount of money and walk away. If the buyer paid too much, only the buyer's owners suffer. When a buyer pays with its own shares, the target's owners become owners of the buyer. So they share the future, good or bad. If the combined company does well, they win too. If the buyer overpaid, they carry part of the loss.
+
+That is exactly what happened here. Pixar's owners became Disney owners. The biggest of them, Pixar's chairman and chief executive, Steve Jobs, received about six percent of all Disney shares, and joined Disney's board of directors.
+
+But there is a cost for the buyer's existing owners. New shares mean each old share owns a smaller slice. This is called dilution. Round-number example: a company has one hundred shares, and you own ten. That is ten percent. Now it issues ten new shares to pay for a deal. You still own ten shares, but out of a bigger total, so your slice drops to a little over nine percent. Whether that is bad depends on one thing: is what the company bought worth more than the slice it gave away? A smaller slice of a much bigger cake can be worth more.
+
+Disney also said openly, in its annual report, that the deal had lowered its profit per share, that this would likely continue for a year or more, and that it expected the deal to add to profit per share over time, with no guarantee. That is the bet a buyer makes: pay now, earn it back later.
+
+And here is where present value comes in. The price a buyer pays is a bet on the present value of the target's future profits. Pay more than that, and the deal destroys value for the buyer's owners, even if the target is a wonderful company.
+
+The strongest counter-view. Many deals don't pay off for the buyer. One large study looked at American acquisitions in the merger wave around the year two thousand. In the days around the announcements, buyers' shareholders lost about twelve cents for every dollar spent. Most of that loss came from a few very large deals, and the authors give several reasons: some buyers paid too much, and for others the deal made investors rethink how much the buyer itself was worth. Studies across many deals find that sellers usually capture most of the gain. So a deal can be good for the target's owners and bad for the buyer's.
+
+Did Disney and Pixar work? A fair test would compare what Disney paid with what Pixar earned for Disney afterwards, and with what Disney would have earned without the deal. That last part can never be seen, which is why people still debate deals for years.
+
+Now the deal from three seats. The buyer, Disney: it paid a high price to secure a creative engine and remove the risk of losing its partner. The sellers, Pixar's owners: they swapped their shares for Disney shares, and so kept a stake in the future. And a fund that owned Disney shares: it had to ask whether the dilution was worth what Disney got.
+
+What a professional checks in any deal. First, why buy, instead of build or rent? Second, the price against the value of the target's future profits. Third, how it is paid: cash, shares, or both, and who carries the risk. Fourth, how much the buyer's owners are diluted. And fifth, when the value is in people, will the people stay?
+
+[pause 1]
+
+Quick recap of today. One: in an acquisition, a buyer pays the target's owners, in cash, shares or both; Disney paid two point three of its shares for each Pixar share, about seven point four billion dollars. Two: companies buy instead of build or rent to keep all the profit, secure a partner and gain a capability; Pixar's contract with Disney could end. Three: paying in shares makes the sellers share the risk, and dilutes the buyer's owners; a deal only creates value if the price is below what the target is worth to the buyer.
+
+[pause 1.2]
+
+Part two. Interview corner. "Why would a company buy another company instead of building the business itself?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 30]
+
+Here is a model answer, and yours can be different. Buying is faster and surer: you get a proven team, products and customers now, instead of spending years building, with the risk of failing. It can also secure a partner that might otherwise go to a rival, and keep all of the profit instead of sharing it. Disney buying Pixar in two thousand and six is a good example: their film contract could end, so Disney bought the studio, paying in its own shares. But buyers often pay too much, and one large study found that, added up across all deals, buyers' shareholders lost money around deal announcements. So the deal only makes sense if the price is below the target's value to the buyer, including any synergy, and if the key people stay.
+
+[pause 1.2]
+
+Part three. The quiz. Four questions. Pause and answer out loud.
+
+Question one. Disney paid for Pixar only in its own shares. Why did that make Pixar's owners share in Disney's future, good or bad?
+
+[pause 6]
+
+Because they became Disney shareholders. If Disney did well, so did they. If Disney had overpaid, they carried part of the loss.
+
+Question two. A buyer issues new shares to pay for a deal. Why does each existing owner's slice get smaller, and when is that still fine?
+
+[pause 6]
+
+Because there are more shares, so each old share owns less of the company. That is dilution. It is still fine if what the company bought is worth more than the slice it gave away.
+
+Question three. Before the deal, Disney and Pixar worked under a contract. Why did buying Pixar look safer to Disney than renting through a new contract?
+
+[pause 6]
+
+Because a contract can end, and Pixar had said it was exploring other options. Buying meant no rival could win Pixar, and Disney kept all the profit, not half.
+
+Question four, an older idea. Cue: a company is worth the present value of its future profits. Why can a buyer lose money on a deal, even when the target is a wonderful company?
+
+[pause 6]
+
+Because it can pay more than that present value. A great company bought at too high a price is still a bad deal for the buyer's owners. Well done.
+
+[pause 1.2]
+
+Next, in episode forty-six: today's review, with today's three lessons, the lessons from Friday to Sunday, and last Monday's. See you there. Educational, not financial advice.

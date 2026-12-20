@@ -1,0 +1,159 @@
+Welcome back to your Daily Brief. This is episode sixty-six, on Monday, the fourteenth of December. Today has five episodes. This one: a short markets check, then Standard one of the CFA rules, professionalism.
+
+A thirty-second recap. Episode sixty-two: trust is the product, because clients can't easily check what a manager does. Episode sixty-three gave the map: the CFA Code of Ethics is a short list of promises, and the seven Standards turn them into rules. It also gave the first rule of Standard one: when the law and the Standards disagree, follow the stricter one. Today we walk through the rest of that first district.
+
+[pause 1.2]
+
+Part one. The markets.
+
+Markets reopen today, so this is short. Our News Lab file has no new prices since Saturday, so the newest closes are still last Friday's.
+
+So, in one breath: over last week, the S and P 500 lost about three percent. Brent oil lost about seven and a half percent, most of it on Friday. And the US ten-year Treasury yield ended the week at about four point eight eight percent.
+
+Bitcoin trades every day. On a snapshot from Saturday, it stood at about forty-seven thousand seven hundred dollars. I have no Sunday price, so I won't guess one.
+
+Fresh closes come in tomorrow's episode. And as always, price data tells us what moved, not why.
+
+[pause 1.2]
+
+Part two. Today's lesson: Standard one, professionalism.
+
+Standard one has five parts. The first, knowledge of the law, you met yesterday. The last, competence, is close to the Code's promise to keep your skills up to date. So today we focus on the three in the middle. One: independence and objectivity. Two: misrepresentation. Three: misconduct, plus one more piece of knowledge of the law: what to do when others break the rules.
+
+The source is the CFA Institute's handbook and its online guidance, updated in April twenty twenty-four.
+
+[pause 1]
+
+Idea one. Independence and objectivity.
+
+Start with a picture. A newspaper sends a food critic to a new restaurant. The owner recognises her, sends free champagne, and the chef cooks her a special dinner. Can her review still be fair? Maybe. But readers would doubt it, and they'd be right to.
+
+Standard one B says members must use reasonable care and judgment to keep their independence and objectivity. Independence means your view is your own. Objectivity means it rests on facts, not on who is nice to you. The rule says: don't offer, ask for or accept any gift or benefit that could reasonably be expected to affect your judgment, or someone else's.
+
+On gifts, the handbook draws a line. Modest gifts and ordinary business meals are fine. A gift from a client is treated more kindly, as a kind of extra thank-you, but you tell your employer. A gift from someone who wants your business is the dangerous one. The same goes for companies you write about: they want a good rating. So the handbook says no company should pay for an analyst's flights. Your firm pays your travel and hotel.
+
+Example one. A client had a good year and sends you a bottle of wine worth about fifty euros. That's allowed, as long as you tell your employer first.
+
+Example two. A broker wants your firm's trading. He offers you a ski weekend worth about five thousand euros. You decide which brokers get the orders. Say no. A gift that size from someone seeking business could sway your choice, and clients pay for that choice through costs.
+
+Now a real case. Around the year two thousand, research analysts at big banks were paid partly for helping win banking deals. A conflict of interest. In April twenty oh three, the SEC, the American market regulator, announced a settlement with ten firms. Together they paid about one point four billion dollars. Merrill Lynch's star internet analyst, Henry Blodget, was charged with publishing research that didn't match the negative views he expressed in private. He paid about four million dollars and was barred from the industry for life. He neither admitted nor denied the charges.
+
+The fix went to the mechanism: research was cut off from banking, and analysts could no longer be paid for deals or help the bank win them.
+
+[pause 1]
+
+Checkpoint. A broker who wants your firm's orders offers you a free ski weekend. A client sends a small bottle of wine. Which one is the problem?
+
+[pause 5]
+
+The ski weekend. It's large, and it comes from someone seeking business. The client's small gift is fine, if you tell your employer.
+
+[pause 1.2]
+
+Idea two. Misrepresentation.
+
+Picture an estate agent's photo of a small flat. A wide lens makes the room look twice as big. Nothing in the photo is fake, but the picture misleads.
+
+Standard one C says members must not knowingly make any misrepresentation about investment analysis, recommendations, actions or other professional activities. Misrepresentation means any untrue statement, or leaving out facts in a way that misleads. Three common traps.
+
+Trap one: promises of returns. You may not say or suggest that a client will earn what a fund earned in the past. And you may not guarantee a return, or guarantee that no money will be lost, when the investment can fall. A product with a real guarantee built in is different. For example, the deposit guarantee from episode fifty-eight covers bank cash up to one hundred thousand euros per person, per bank. Describing that honestly is fine.
+
+Trap two: plagiarism. That means using someone else's work as your own. Copying a bank's chart into your report without its source counts. So does a former colleague's analysis sent out under your name. The work and the models a firm develops belong to the firm. Quote, credit the source, or write it in your own words.
+
+Trap three: overstating what you or your firm can do, like promising "all your financial needs" when the firm doesn't do tax planning, or overstating what your artificial intelligence tools can do.
+
+Example one. A fund made about ten percent a year for five years. A salesman says, "Put in one hundred thousand euros and you'll have about one hundred and sixty thousand. Same five years, same ten percent." That treats the past as a promise. Shares can fall, so it's a misrepresentation.
+
+Example two. An analyst writes a twenty-page report. Three pages are copied from a rival bank's research, with no credit. Even if every number is right, presenting it as his own is plagiarism.
+
+[pause 1]
+
+Checkpoint. A salesman says, "This fund made ten percent a year, so you'll make ten percent too." What's wrong?
+
+[pause 5]
+
+He's presenting past returns as a promise. That's misrepresentation under Standard one C.
+
+[pause 1.2]
+
+Idea three. Misconduct, and stepping away.
+
+Picture an airline pilot. What he does at home is mostly his own business. But if he drinks before a flight, it's everyone's business.
+
+Standard one D says members must not engage in any professional conduct involving dishonesty, fraud or deceit. Nor may they do anything that reflects badly on their professional reputation, integrity or competence. The key word is professional. The handbook says that covers dealing with clients and colleagues, calling yourself a charterholder, and writing about investments, even on a personal blog.
+
+Two handbook examples.
+
+Example one. A bank's investment officer drinks heavily at lunch, then makes decisions for clients in the afternoon. That breaks the Standard. The problem is his judgment at work.
+
+Example two. Someone writes made-up claims about a company on a personal blog. It's private time, but it's writing about investments, so it counts. By contrast, a lie about a parking permit, outside work, is not professional conduct, so this Standard doesn't cover it.
+
+Now the extra piece from knowledge of the law. You must not knowingly take part in, or help with, a breach of the law or the rules. If you have good reason to think your firm, a colleague or a client is doing that, you must dissociate. Dissociate means step away and stop being part of it.
+
+The handbook gives the order. First, raise it inside the firm, usually with your boss or the compliance team, the people who check that the firm follows the rules. If that doesn't stop it, step away from the activity. In the extreme, that can mean leaving the job. The CFA rules don't require you to report it to a regulator, though the law sometimes does, and the handbook says reporting may be wise.
+
+An imagined example. Your boss asks you to change a client report so that a ten percent loss looks like five. You refuse, and you take it to compliance. If nothing changes, you remove your name from the work.
+
+The honest counter-view. Dissociation can be costly for a junior employee, who may lose a job by speaking up. Many places, including the EU, now have laws that protect whistleblowers, people who report wrongdoing. The handbook's answer is firm: staying quietly involved can count as taking part.
+
+[pause 1]
+
+Checkpoint. Your boss asks you to make a loss look smaller in a client report. What's the first step?
+
+[pause 5]
+
+Refuse, and take it to compliance, since your boss is the problem. If it continues, step away from it.
+
+[pause 1.2]
+
+Recap. Three ideas from Standard one. One: independence. Modest gifts are fine, and client gifts are told to your employer; large gifts from people who want your business are not. Two: misrepresentation. No promises of returns, no copying others' work, no overstating what you can do. Three: misconduct means dishonesty in your professional life. And if others break the rules, you raise it, then step away.
+
+[pause 1.2]
+
+Part three. Interview corner.
+
+"A company you cover invites you to its headquarters and offers to pay for your flight and a luxury hotel. What do you do?"
+
+Answer out loud.
+
+[pause 15]
+
+A model answer; yours can differ. "I'd go, because meeting management is useful, but my firm should pay for my travel. As we learned, no company should pay for an analyst's flights. Small, ordinary things, like lunch during the visit, are fine. I'd also tell my employer about the trip. If a company paid for a luxury trip, my clients might doubt my rating, and they'd be right to."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. A broker seeking your firm's business offers you a ski weekend worth about five thousand euros. Accept or refuse, and which part of Standard one is it?
+
+[pause 6]
+
+Refuse. It's independence and objectivity, Standard one B.
+
+[pause 1]
+
+Question two. An analyst copies three pages from a rival's report into his own, with no credit. What is it called, and which part of Standard one does it break?
+
+[pause 6]
+
+Plagiarism. It breaks Standard one C, misrepresentation.
+
+[pause 1]
+
+Question three. You find out that your firm is breaking a rule. You've raised it with compliance, and nothing changes. What must you do?
+
+[pause 6]
+
+Dissociate: step away from the activity, and stop being part of it.
+
+[pause 1]
+
+Question four, from episode sixty-three. A portfolio manager is about to buy fifty million dollars of a share for clients. She wants to buy a little for herself too. Which trade goes first?
+
+[pause 6]
+
+The clients' trade. That's priority of transactions: client trades first, her own last.
+
+[pause 1.2]
+
+Next up today. Episode sixty-seven is Standard two: the integrity of capital markets, which means inside information and market manipulation. And later today, the deal of the week: Saudi Aramco's listing on the stock market. See you there. Educational, not financial advice.

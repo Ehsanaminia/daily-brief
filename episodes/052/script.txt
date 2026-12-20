@@ -1,0 +1,87 @@
+Welcome back to your Daily Brief. This is episode fifty-two, on Thursday, the tenth of December. It is the last of today's five episodes, made for your way to work. Today's markets update is in the first episode of the day, episode forty-eight. This one is a spaced review: eight ideas from earlier lessons, each with a short reminder and a question. They come from episodes twenty-one to thirty-seven, picking up where Monday's review stopped. No new teaching. And no Instrument Atlas card today: the next cards wait for the block on how markets really work. Let's go.
+
+[pause 1.2]
+
+One. From episode twenty-one, simulations. A Monte Carlo simulation draws thousands of random futures from a model you choose. It shows a range of outcomes, not one answer. But a simulation is only as good as its inputs. Professionals say: garbage in, garbage out.
+
+Here is a mechanism question. A planner runs ten times more simulated paths to make a retirement plan more reliable. Why does that not fix a wrong guess for the average return?
+
+[pause 7]
+
+Because more paths only make the answer less jumpy. Every path is still drawn from the same wrong guess. If you assume an average return that is too high, a million paths give you a very precise, very wrong answer. And the average return is the input history tells us least about. So a professional runs the plan again with a lower return assumption and looks at the bad cases.
+
+[pause 1]
+
+Two. From episode twenty-two, look-ahead bias. A backtest tests a rule on past data. Look-ahead bias means the backtest uses information on a date before anyone could have known it. The fix is point-in-time data: data exactly as it looked on each past date.
+
+Quick question. A backtest uses this year's revised figure for the size of the economy, but on each past date. The first figure, the one everyone traded on, was different. Which bias is that?
+
+[pause 5]
+
+Look-ahead bias. The revised number came out months later, so nobody could trade on it at the time. The test should use the first figure, as it stood on each date.
+
+[pause 1]
+
+Three. From episode twenty-six, the credit spread. A company bond must pay more than a government bond of the same length, because the company may not pay back in full. That extra yield is the credit spread. Part of it pays for the defaults investors expect. The rest is a reward for carrying the risk. Remember the real example: the safer, higher-rated group of American company bonds, called investment grade, paid about one percentage point over government bonds in early two thousand and seven. By the end of two thousand and eight, in the financial crisis, the gap was around six.
+
+Here is a mechanism question. Fear of defaults rises, and government rates stay the same. What happens to the price of a company bond you already own, and why?
+
+[pause 7]
+
+It falls. Investors now demand a wider spread, so the bond's yield must rise. And on the see-saw from episode three, a higher yield means a lower price for the bond you already hold. That is what happened in two thousand and eight, even though most of those companies did not default. When fear faded, spreads narrowed and the prices rose again.
+
+[pause 1]
+
+Four. From episode twenty-seven, which risk gets paid. There are two kinds of risk in a share. Specific risk belongs to one company: a fire, a fraud, a failed product. Market risk hits almost everything at once: a recession, a jump in interest rates. Specific risk can be diversified away almost for free. Market risk cannot.
+
+Here is a mechanism question. Why should investors expect extra return for market risk, but not for specific risk?
+
+[pause 7]
+
+Because anyone can remove specific risk cheaply by owning many shares. Picture an index fund with five hundred companies: one company's fraud barely touches it. So the market has no reason to pay you for a risk you could have avoided. But in a recession almost all five hundred fall together, and no amount of mixing removes that. Investors only hold that risk if they expect to be paid for it. That is why beta, which measures only the part that moves with the market, is the risk that counts.
+
+[pause 1]
+
+Five. From episode thirty-two, the market screen. The last price is simply the most recent trade, and it may be old. What you can trade at now are the bid, the best price a buyer will pay, and the ask, the best price a seller will accept. The gap is the bid-ask spread. Think of a currency exchange booth at an airport: it buys from you at one price and sells to you at a higher one.
+
+Quick question. You want to buy a share right now, not wait. Do you pay the bid or the ask?
+
+[pause 5]
+
+The ask, the higher of the two. The spread is the price of trading immediately. And remember: when markets get wild, spreads usually widen, so trading gets more expensive exactly when people most want to trade.
+
+[pause 1]
+
+Six. From episode thirty-five, the efficient frontier. Put every mix of investments on a map: expected return going up, risk going across. Because the parts don't move perfectly together, mixing cuts risk, so the mixes bend into a curve. The top edge of that curve is the efficient frontier. On it, you can't get more expected return without taking more risk.
+
+Quick question. A portfolio sits below that top edge. What is it called, and why?
+
+[pause 5]
+
+Inefficient. Another mix on the map has the same risk and more expected return, or the same return and less risk. But remember the warning from that lesson: the map is built from estimates, and the estimates carry error.
+
+[pause 1]
+
+Seven. From episode thirty-six, separation. Add a safe asset, like a short loan to a government, to the map. Mixing the safe asset with a risky mix gives a straight line. The best line is the steepest one, and it touches the frontier at one risky mix. James Tobin described the result in nineteen fifty-eight. It is called separation: the choice of risky mix is separate from the choice of how much risk to take.
+
+Here is a mechanism question. A very cautious investor and a very bold investor agree on all the estimates. In this model, why do they hold the same risky mix?
+
+[pause 7]
+
+Because the best risky mix depends only on the estimates, not on how much risk the person wants. Each investor only decides how to split between the safe asset and that one mix. The cautious one holds more cash. The bold one borrows to buy more of the mix. Same mix, different amounts. In real life, people have different estimates, limits and taxes, so their mixes differ. But the idea is behind a very simple plan: one broad risky mix, and more or less cash depending on how much risk you can carry.
+
+[pause 1]
+
+Eight. From episode thirty-seven, business models. Every business model answers three questions: who pays, for what, and how often. In an advertising business, you use the service for free, and someone else pays to reach you.
+
+Quick question. In a free, ad-paid service, who is the customer, and what is being sold?
+
+[pause 5]
+
+The advertiser is the customer, and the users' attention is what is sold. The user is not the customer. And that matters for investors: advertising money moves with the economy, because companies often cut marketing budgets when the economy slows.
+
+[pause 1.2]
+
+Well done. Eight ideas: garbage in, garbage out; look-ahead bias; the credit spread; why only market risk is paid; the bid-ask spread; the efficient frontier; separation; and who the customer is in an advertising business. The thread through them: every number, price and model has something hidden behind it. A test can use facts nobody had. A spread hides a fear. A free service hides a customer. A professional always asks what sits behind the number.
+
+Tomorrow is Friday: the week in review, the weekly Myth vs Math report, and a mock interview. Educational, not financial advice.

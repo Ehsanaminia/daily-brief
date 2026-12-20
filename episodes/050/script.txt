@@ -1,0 +1,123 @@
+Welcome back to your Daily Brief. This is episode fifty, on Thursday, the tenth of December. Today's markets update is in the first episode of the day.
+
+[pause 1.2]
+
+On the Desk, lesson two. Free tools that professionals also use.
+
+First, a thirty-second primer of the ideas this lesson uses. A bond yield is the yearly return a bond pays if you buy it at today's price and hold it to the end. When yields rise, the prices of existing bonds fall, like a see-saw. A credit spread is the extra yield a riskier borrower pays over a government bond of the same length. And from the first On the Desk lesson: many free screens show prices with a delay, so a pro always looks for the time stamp.
+
+[pause 1]
+
+Today: six free tools, FRED, the E C B Data Portal, the Bundesbank, TradingView, Koyfin and Open B B. Not which to pick, but three ideas for judging any of them: who made the number, how fresh it is and what is free, and a real example, Germany's ten-year bond yield.
+
+[pause 1]
+
+Idea one. Who made the number?
+
+The everyday picture. A neighbour tells you about a new rule for your street, heard from a friend. Or you read the notice the city council posted. If it matters, you read the notice.
+
+Data works the same way. A primary source is the organisation that collects or calculates a number first. For German government bond yields, that is the Bundesbank, Germany's central bank. For many euro area statistics, it is the European Central Bank, the E C B, through its free E C B Data Portal, its main data website since June two thousand twenty-three.
+
+Other tools pass the number on. FRED is a free database run by the Federal Reserve Bank of Saint Louis. It gathers series from many sources and lets you chart and download them. TradingView and Koyfin are companies that buy data feeds and show them in charts and screens. Open B B is open-source software: its code is public, and anyone can use and change it. As of the tenth of December two thousand twenty-six, it uses the Apache licence, which allows that freely. Its job is to connect to many data sources at once, for example from the programming language Python. So it is only as good as the sources you plug into it.
+
+Why go back to the primary source? First, every step in the chain can change the number: rounding, a different definition, a different date. Second, the primary source explains its method. Third, numbers get revised: a past value can be corrected. In this course, a gold price in our own data was changed after an episode had used it. The source changes first. Copies catch up later, or never.
+
+Two examples. First, FRED has a series for Germany's ten-year government bond yield. But when you open its page, it says the data comes from the O E C D, a club of mostly rich countries, and that it is monthly. So it is a copy of a copy, one value per month. Fine for a thirty-year chart. Not fine if you want yesterday's yield. Second, a chart site shows a company's profit for last year. Before you quote it, you check the company's own annual report, and if they differ, you quote the report.
+
+[pause 1]
+
+Checkpoint. A friend sends you a chart of the German ten-year yield. What two questions does a pro ask first?
+
+[pause 5]
+
+Who made the number first? And how often is it measured, and up to which date? If the chart doesn't say, go to the primary source.
+
+[pause 1]
+
+Idea two. How fresh is it, and what is free?
+
+The everyday picture: this morning's weather forecast versus a look out of the window. If you are deciding on an umbrella this minute, you want the window.
+
+A real-time price is the price right now. A delayed price is from some minutes ago. Exchanges sell their live prices; that is part of how they earn money. So free sites often show some markets with a delay. TradingView's own data page says some data is delayed because of exchange rules. A good screen marks it, for example with the word delayed.
+
+Does that matter? Two examples. A long-term investor checks a share once a week. For her, a price fifteen minutes old changes nothing. A trader who buys and sells within minutes cannot use it, because the price may already have moved.
+
+Then the free tier itself. Remember freemium from the Founder to Investor series: many use a product for free, and a few later pay. These tools work like that, so the free tier is useful but limited. Here are the limits as of the tenth of December two thousand twenty-six. TradingView's free Basic plan shows one chart per tab, and intraday data only for some exchanges. Koyfin's free plan gives two watchlists and two screens. It also gives two years of company financials. Its cheapest paid plan costs thirty-nine dollars a month. These limits change often.
+
+What does a pro do with that? If you study a company through a whole economic cycle, two years of financials is not enough: go to ten years of its own reports. And for a long chart of interest rates, free central bank and FRED data are often better than a paid screen: official, long and free. So free does not mean worse. It means you must know what is missing.
+
+[pause 1]
+
+Checkpoint. Why do free sites often delay prices, when the data is so cheap to send?
+
+[pause 5]
+
+Because exchanges sell their live prices, and the delay protects that business. It also nudges users to pay.
+
+[pause 1]
+
+Idea three. The real example: pulling the ten-year Bund yield from the Bundesbank.
+
+A Bund is a German federal government bond. Germany is seen as a very safe borrower, and its bond market is large and easy to trade. So the Bund is the yardstick for the whole euro area. A Bundesbank research paper from two thousand twenty-six calls Bunds "the euro area's benchmark safe asset".
+
+On the Bundesbank's statistics website, the series to look for is called "Yields, derived from the term structure of interest rates, on listed Federal securities with annual coupon payments", with a residual maturity of ten years, daily data. Residual maturity means the time left until the bond pays back. Why "derived"? Because on any given day, no Bund has exactly ten years left. One has a little less than ten years left, another a little more. So the Bundesbank fits a smooth curve through the yields of the listed federal bonds and reads off the ten-year point. It is free to download. The E C B estimates similar curves for the euro area every working day.
+
+Why does this number matter so much? The everyday picture: it is like the base price of flour. When flour gets dearer, bread, cake and pizza tend to get dearer, each with its own extra on top.
+
+First link, home loans. In Germany, many home buyers fix their rate for ten years or more. A bank that lends for ten years compares that with the safe yield it could earn on a ten-year Bund instead. So when the Bund yield rises, new fixed-rate mortgage rates usually rise too, with a lag, and buying a home gets more expensive. The Bundesbank publishes those mortgage rates too, so you can compare the two lines.
+
+Second link, shares. A higher safe yield raises the return investors demand from everything riskier. Future profits are worth less today, and far-future profits are hit hardest.
+
+Third link, the euro. Other things equal, if German yields rise compared with American yields, euro bonds look more attractive, which can pull money into the euro and push it up. A tendency, not a rule.
+
+And other euro governments are measured against it. Italy's ten-year yield is often quoted as a spread over the Bund.
+
+Two round-number examples. If the Bund yield rises by half a percentage point over a few months, new ten-year mortgage offers usually rise too, though not by exactly the same amount. And if the Bund yield falls by a full point in a crisis, as money runs to safety, existing Bund prices jump, because of the see-saw. One warning: the yield tells you what happened, not why. A why needs a published source.
+
+[pause 1]
+
+What a pro checks, for any tool, free or paid. One: who made the number first. Two: how often it is measured, and up to which date. Three: live or delayed? Four: what the free tier leaves out. Five: can I download the data and trace its source?
+
+[pause 1]
+
+Recap. One: go back to the primary source, because copies differ and numbers get revised. Two: know if a price is live or delayed, and what the free tier leaves out. Three: the ten-year Bund yield, estimated daily by the Bundesbank, is the euro area's yardstick, and it feeds into mortgages, shares and the euro.
+
+[pause 1.2]
+
+Interview corner. "Your manager asks for the German ten-year yield for a report. Where do you get it, and what do you check?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 10]
+
+Here is a model answer, and yours can be different. I would take it from the primary source, the Bundesbank's daily series for listed federal securities with ten years left, which is estimated from a curve through those bonds. I would note the date and the definition, because a monthly value or a single bond's yield gives a different number. With a chart site or FRED, I would check where the data comes from and how fresh it is. And I would keep the download, because values can be revised.
+
+[pause 1.2]
+
+Quiz. Four questions.
+
+Question one. FRED's series for the German ten-year yield and the Bundesbank's daily series show slightly different numbers for last month. Name one reason.
+
+[pause 6]
+
+FRED's series is a monthly value from the O E C D; the Bundesbank's is a daily estimate. Different source, frequency, and maybe revisions.
+
+Question two. A free site marks a share price as delayed. For whom is that a problem, and why?
+
+[pause 6]
+
+For someone trading within minutes, because the price may already have moved. For a long-term investor who checks once a week, it hardly matters.
+
+Question three. The ten-year Bund yield rises by half a point over a few months. What tends to happen to new ten-year fixed mortgage rates in Germany, and why?
+
+[pause 6]
+
+They tend to rise. A bank compares a ten-year loan with the safe ten-year Bund yield, so when that rises, it asks borrowers for more.
+
+Question four, an older idea. Cue, from episode twenty-six: a credit spread is the extra yield a riskier borrower pays over a government bond of the same length, and it widens when fear grows. Take ten-year bonds. Italy's spread over the Bund widens from one point to two, while the Bund yield stays the same. What happens to the prices of existing Italian bonds, and what does the wider gap tell you?
+
+[pause 7]
+
+Their prices fall, because their yields rise: the see-saw. Investors want more extra pay for lending to Italy.
+
+[pause 1.2]
+
+That's the second On the Desk lesson. Tomorrow is Friday: the week in review, the Myth versus Math report, and a mock interview. See you there. Educational, not financial advice.

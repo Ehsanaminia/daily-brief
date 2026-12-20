@@ -1,0 +1,133 @@
+Welcome back to your Daily Brief. This is episode sixty-nine, on Monday, the fourteenth of December. For the markets, go back to episode sixty-six. This is today's review. No new lesson. First, one idea from each of today's three lessons. Then one idea from each lesson of Friday to Sunday, chosen so that it is not the one yesterday's review asked about. Then three ideas from one week ago, last Monday.
+
+[pause 1.2]
+
+Part one. Today's three lessons.
+
+First, from episode sixty-six, Standard one, professionalism. Misrepresentation means an untrue statement, or leaving out facts in a way that misleads. One trap is treating a fund's past return as a promise.
+
+Here is your question. A fund made about ten percent a year for five years. A salesman tells a client, "Same ten percent for the next five years." Why is that misleading, even if the past number is true?
+
+[pause 6]
+
+Because the true past number is being sold as a future promise. Shares can fall, so nobody can promise the same return. The fact is right, but the picture it creates is wrong, and that is what the rule is about.
+
+Second, from episode sixty-seven, Standard two. Material nonpublic information is information that would probably move the price, and that the market doesn't have yet. You must not trade on it, or pass it on.
+
+Here is your question. Remember the card table where one player has a hidden mirror and can see everyone's cards. Why does insider trading hurt companies that never broke any rule?
+
+[pause 6]
+
+Because outsiders who think the game is rigged ask for a bigger discount to take part, or they leave. Prices get worse, and every company pays more to raise money. Fairness is not only kind. It keeps capital cheap.
+
+Third, from episode sixty-eight, the deal of the week, Saudi Aramco's listing. Jay Ritter's data on American I P Os showed two things. On day one, new shares jumped on average. After that, over three years, they trailed the market.
+
+Here is your question. A friend says, "I P Os jump on day one, so I'll buy every hot one on its first day of trading." Why is that a weak plan?
+
+[pause 6]
+
+Because the first-day jump goes to the investors who got shares at the offer price, in the book. Someone buying on the open market buys after the jump. And from there, on average, I P Os have done worse than the market for years.
+
+[pause 1.2]
+
+Part two. Friday to Sunday.
+
+From episode fifty-five, terminals. A network effect means a product becomes more valuable to each user as more people use it.
+
+Here is your question. A rival screen is half the price and shows the same prices. Why do many trading desks still pay for the expensive one?
+
+[pause 6]
+
+Because the expensive one has the people they trade with on its chat. A cheap network that links one in ten of your partners is almost useless. More users bring more value, which brings more users, so the leader can keep its price high.
+
+From episode fifty-six, the investment policy statement: the written plan, agreed between a client and the person managing the money, for how the money is invested. Picture the captain who plots the course in harbour, in calm water, so the crew can follow it in a storm.
+
+Here is your question. Why does it matter that the plan was written while everyone was calm?
+
+[pause 6]
+
+Because in a crash, fear pushes people to sell at the bottom, and in a boom, herding pushes them to chase. A rule agreed in advance, such as "rebalance back to the target mix", gives an answer that emotions didn't write. It's a guard rail against our own biases.
+
+From episode fifty-seven, risk tolerance. Willingness to take risk is the psychological part: how a client feels and behaves when prices fall. Loss aversion means a loss hurts about twice as much as an equal gain feels good.
+
+Here is your question. When is a client's willingness to take risk often lowest, and why is that the wrong moment?
+
+[pause 6]
+
+Right after a big loss, because the pain of the loss is fresh. But that is often when prices are already low. Selling then locks in the loss, while after good years, willingness tends to be highest, when prices are high. It runs exactly the wrong way round.
+
+From episode fifty-eight, choosing a broker. The full cost has four parts: the order fee, the spread on the venues it uses, currency costs, and account or custody fees.
+
+Here is your question. A broker charges no order fee, but sends every order to one venue with a wide spread. How can "free" cost you more?
+
+[pause 6]
+
+Because the spread is paid inside the price itself. You buy a little higher and sell a little lower each time. On a wide spread, that hidden cost can be bigger than a small fee at a broker that finds better prices.
+
+From episode sixty-two, ethics. A conflict of interest means the person advising you gains from something that may not be best for you. Firms handle it in three steps, in order of strength: avoid it where possible, tell the client clearly, and always put the client first.
+
+Here is your question. Why is avoiding a conflict stronger than just telling the client about it?
+
+[pause 6]
+
+Because a disclosed conflict is still there. The adviser still earns more from one product, and the pull on judgment stays. Telling the client helps them judge, but removing the reward, for example not paying staff on sales of one product, removes the pull itself.
+
+From episode sixty-three, the CFA Code and Standards, the promises and rules every charterholder signs up to. Remember driving abroad: the country allows one hundred and thirty kilometres an hour, your company policy says one hundred and twenty. You keep to the stricter limit.
+
+Here is your question. A charterholder works in a country whose law allows something the Standards forbid. Which rule applies, and why?
+
+[pause 6]
+
+The Standards, because when the law and the Code and Standards conflict, you follow the stricter one. A weaker local law is no excuse. And if the local law is the stricter one, you follow the law.
+
+From episode sixty-four, the bootstrap at work. The block bootstrap redraws whole blocks of history, not single days, so calm spells and storms stay together.
+
+Here is your question. A plain bootstrap scatters single months at random. Why can that make a strategy look safer than it is?
+
+[pause 6]
+
+Because bad months tend to come in clusters. Scattered at random, they rarely line up into a long losing streak. So the worst fall from a peak looks smaller than in the real history. Blocks keep the storms in one piece, so the losses can pile up again, as they do in real life.
+
+[pause 1.2]
+
+Part three. Last Monday.
+
+From episode forty-three, market efficiency. A market is efficient when prices already include the information that is available, so only surprises move prices.
+
+Here is your question. A company's profits come in exactly as everyone expected. Why might its share price barely move?
+
+[pause 6]
+
+Because the expected profits were already in the price. Only the new part, the surprise, gives buyers or sellers a reason to change their minds. No surprise, little reason to move.
+
+From episode forty-four, value at risk and expected shortfall. Value at risk marks a loss line that is crossed only on rare days. Expected shortfall says how deep the losses go, on average, beyond that line.
+
+Here is your question. A manager can change her fund so the loss line is crossed no more often, but the rare bad days get much worse. Which of the two numbers shows this?
+
+[pause 6]
+
+Expected shortfall. Value at risk only marks where the bad days start, so it can stay the same. Expected shortfall averages the losses beyond the line, so it rises. That is why it's harder to game.
+
+From episode forty-five, Disney and Pixar. When a buyer expects the two companies together to be worth more than the two apart, that extra value is called synergy.
+
+Here is your question. Why does a buyer's synergy forecast let it pay more than a company is worth on its own, and what happens if the synergy never comes?
+
+[pause 6]
+
+The buyer counts the extra value it expects to create together, so it can bid above the target's stand-alone value. If that extra value never appears, the buyer has simply overpaid, and its own shareholders carry the loss.
+
+[pause 1.2]
+
+Part four. Interview corner. A question that joins today's lessons. "You're an analyst. You've talked to a company's suppliers and customers, and you've read every public report. Then a friend at the company tells you, off the record, about a big contract that hasn't been announced. What can you do with each piece?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 12]
+
+Here is a model answer, and yours can be different. The supplier talks, the customer talks and the public reports are my own work, a mosaic, and I can use them, even if together they lead to a strong view. The contract is material nonpublic information, so I don't trade on it, I don't pass it on, and I tell compliance. I keep notes of how I built my view, so I can show it came from the mosaic and not from the tip. And if my friend offered something in return for a good rating, I'd refuse, because my view must stay my own.
+
+[pause 1.2]
+
+Quick recap. Don't sell the past as a promise. Don't trade on secrets, and build your edge from many small pieces. And remember who gets the first-day jump in an I P O: the buyers in the book.
+
+[pause 1]
+
+Later today, episode seventy is the spaced review. Tomorrow is Tuesday. Episode seventy-one opens with the markets, then a new block: how markets really work, starting with primary and secondary markets. That takes today's Aramco story further. And on Tuesday the series lesson is the first consultant's case: sizing a market. See you there. Educational, not financial advice.
