@@ -25,3 +25,4 @@ Critic (10 Dec 2026): pilots and plan round 1 (S001 21 FIX, S002 2 FAIL + 14 FIX
 - 15 Dec: pause ended early (Ehsan caught up). S003 back on Wed 16 Dec; S002 stays Sun 20 Dec.
 
 - Weekly writer run Sat 19 Dec 2026: wrote S007 to S012, all PASS after 2 critic rounds. Web-fetch limit (about 100 an hour, shared) ran out in round 1; some checks rest on critics' cited evidence (noted 'not re-fetched' in each report). TOPICS.md rules line updated for Buffett's status. Voice check on render: Knudstorp, LEGOLAND (S011), SIMSCRIPT, Michaud, Marschak (S012).
+- 20 Dec: from the Sat 26 Dec run, this run ALSO writes the Sunday book episode (The Shelf, SHELF.md; STORIES.md section 6): K001 The Intelligent Investor part 1 for Sun 3 Jan 2027. Ehsan chose this on 20 Dec.
