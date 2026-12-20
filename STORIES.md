@@ -55,6 +55,8 @@ Proposed: every **Saturday at 13:00 Berlin** (after 12:00, so publish.py never u
 5. Summary in 3 lines: numbers and titles, critic result, anything Ehsan should know.
 6. Every 8 weeks (next: by Sat 30 Jan 2027): draft the next 8 weeks of topics with sources, run them through the critic, and add them to `stories/TOPICS.md`.
 
+**From Sat 26 Dec 2026 the same run also writes the Sunday book episode** (The Shelf, `SHELF.md`): the Sunday right after next week's Saturday story, the next row of `shelf/LIST.md`, same steps (writer agent, fresh critic with SHELF.md section 5, at most 2 rounds), its own folder `episodes/book-NNN`, log in `shelf/STATUS.md`, in the same commit ("Stories S0NN-S0NN and Shelf K0NN for week of <date>").
+
 ## 7. Critic checks for Stories (in addition to CRITIC.md)
 - S1 Sources: every claim in the claims table; portraits use only published sources; no gossip; living people treated fairly; disputed claims said as disputed.
 - S2 Company numbers match the filing (rounding included), latest full year said "as of"; no view on the shares.

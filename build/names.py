@@ -1,11 +1,12 @@
 """File and tag names per episode.
 Two slots have their own numbering (meta "number" 1, 2, 3 ...), so they never collide with the course
 episodes written by the 00:17 writer:
-  F = The Flow (FLOW.md, folders episodes/flow-NNN), S = Stories (STORIES.md, from 14 Dec 2026, folders episodes/story-NNN).
+  F = The Flow (FLOW.md, folders episodes/flow-NNN), S = Stories (STORIES.md, from 14 Dec 2026, folders episodes/story-NNN),
+  K = The Shelf, Sunday book episode (SHELF.md, from 3 Jan 2027, folders episodes/book-NNN).
 Everything else keeps the old names (episodes/NNN, ep-NNN, daily-brief-NNN.mp3)."""
 
 # slot -> (file prefix, label letter, art tagline)
-OWN = {"F": ("flow", "F", "THE FLOW"), "S": ("story", "S", "STORIES")}
+OWN = {"F": ("flow", "F", "THE FLOW"), "S": ("story", "S", "STORIES"), "K": ("book", "K", "THE SHELF")}
 
 
 def own(meta):
@@ -53,11 +54,11 @@ def tagline(meta):
     return o[2] if o else None
 
 
-# order inside one day: The Flow first, then A to E (E, the spaced review), then the Story last
-SLOT_ORDER = "FABCDES"
+# order inside one day: The Flow first, then A to E (E, the spaced review), then the Story, then the Sunday book (K)
+SLOT_ORDER = "FABCDESK"
 
 
 def slot_rank(meta):
-    """F=0, A=1 ... E=5, S=6; a missing or unknown slot sorts with A."""
+    """F=0, A=1 ... E=5, S=6, K=7; a missing or unknown slot sorts with A."""
     slot = meta.get("slot") or "A"
     return SLOT_ORDER.find(slot) if slot in SLOT_ORDER else 1
