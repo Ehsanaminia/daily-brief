@@ -1,0 +1,85 @@
+Hello, and welcome to Road to CIO, The Company File. This is episode P zero zero one, for Thursday, the thirty-first of December. It is a pilot: the first of a new series that runs every weekday from Monday. Today's question: when a professional says "I study this company fundamentally", what do they actually look at?
+
+Over the next five months, the Company File walks through the companies that make up about eighty percent of the value of the main share index of America's biggest companies, the S&P 500, plus some important companies outside it, sector by sector. That list is as of the end of November. Each episode tells a company's story first, and keeps only the few numbers worth remembering. Every company episode has the same shape, so you always know where you are. First, the story: how the company started and the turning points. Then what it sells and who pays. Then who it depends on, and the ripple map: if this company grows or shrinks, who else wins or loses. Then five numbers worth remembering, never more. Then the lender's view, because asset managers buy bonds as well as shares. Then the critics, because every company has them. And at the end, a thirty-second pitch, where you tell it back in your own words. Each sector starts with a short tour: who is in it, and how it connects to the rest of the economy. The biggest companies get two episodes. Smaller ones share an episode, three or four at a time.
+
+Before we start, we need a toolkit. Today is part one: the business and its people. On Monday, part two: the money, the debt, and what could go wrong.
+
+[pause 1]
+
+Part one. The share and the business behind it.
+
+A share is a small piece of a business. Its price moves every second. The business behind it changes much more slowly. Fundamental analysis means studying the business, not the price chart.
+
+Picture the bakery on your street. Someone offers to sell you a part of it. You would not start by asking what the price did last week. You would ask: what does it sell? Who buys it? Who supplies the flour? Is there a better bakery opening next door? And who runs it, and can I trust them? That is fundamental analysis. Everything else is the same questions, asked about a much bigger bakery.
+
+So let's walk through the questions in the order a careful analyst asks them. Imagine you have just joined an investment firm, and your boss gives you a company you have never heard of. Here is what you do in your first week.
+
+[pause 1]
+
+Part two. Read what the company says about itself.
+
+Your first stop is the company's own annual report. In the United States, listed companies file a yearly report with the regulator, the Securities and Exchange Commission. It is called a ten-K. Companies in other countries publish annual reports that do the same job.
+
+The regulator's own guide for investors points to a few sections. The first, called "Business", describes the main products and services. That is where you start. Then "Risk Factors": the significant risks the company faces, usually listed with the most important first. Then a section called "Management's Discussion and Analysis". That is the bosses explaining the past year's results in their own words. And finally, the financial statements themselves, checked by an outside auditor. We leave those for Monday.
+
+Read the risk factors early. The company has to tell you the main risks it sees. Many are standard warnings that almost every company lists. So look for the ones that are specific to this business: those tell you most.
+
+[pause 1]
+
+Part three. Who pays, and who supplies.
+
+Now you can answer the first big question: who pays this company, and for what?
+
+Some companies sell to millions of people, a little each. Think of a soft drink. If one customer stops buying, nobody notices. Other companies sell to a handful of giant customers. Think of a firm that makes one part for car makers. If its biggest customer walks away, a large slice of sales goes with it. Analysts call this customer concentration. The annual report often names any customer the business depends on.
+
+The same works on the other side. Who are the key suppliers? If only one company in the world makes a part you need, that supplier has power over you.
+
+But reports only tell you what the company chooses to say. So good analysts go further. In nineteen fifty-eight, the American investor Philip Fisher published a book called Common Stocks and Uncommon Profits. He described what he called the "scuttlebutt" method. "Scuttlebutt" is an old sailors' word for gossip. Fisher meant: talk to the people around the company. Its customers. Its suppliers. Its competitors. People who used to work there. Only after that, he said, talk to the bosses themselves. Fisher found that if you ask five companies in one industry about the other four, you usually get a surprisingly accurate picture of all five.
+
+Today an analyst might also read customer reviews, job adverts, and what the company's suppliers say in their own reports. The idea is the same as Fisher's: check the story from the outside.
+
+[pause 1]
+
+Part four. Who else wants the same customers.
+
+Next question: how hard is it for this company to keep earning good money?
+
+In nineteen seventy-nine, the Harvard professor Michael Porter wrote an article in the Harvard Business Review called "How Competitive Forces Shape Strategy". He argued that profit in an industry is shaped by five forces. One: the rivalry between existing competitors. Two: the threat of new companies entering. Three: the power of buyers, the customers. Four: the power of suppliers. And five: the threat of substitutes, other ways to meet the same need.
+
+Back to the bakery. Rivals: the other bakeries in town. New entrants: a supermarket that starts baking its own bread. Buyers: a big café chain that buys half your bread and pushes for a lower price. Suppliers: the only mill in the region. Substitutes: people switching from bread to breakfast cereal. The harder these forces press, the harder it is to earn a good profit.
+
+Warren Buffett used a simpler picture. In his letter to Berkshire Hathaway's shareholders for two thousand and seven, he wrote: "A truly great business must have an enduring 'moat' that protects excellent returns on invested capital." In plain words: the business earns a lot of profit on the money that was put into it. A moat is the water around a castle. In business, it is whatever keeps competitors out: a strong brand, low costs, a network that gets better as more people use it, or customers who find it painful to switch. Buffett added a warning: competitors will keep attacking any business castle that earns high returns. So the analyst's question is not only "is there a moat?" but "is it getting wider or narrower?"
+
+[pause 1]
+
+Part five. The people who run it.
+
+The last question for today: who runs the company, and what do they do with the money?
+
+Each year, the bosses must decide what to do with the money the company earns. They can invest in the business, buy other companies, pay off debt, or hand cash back to the owners. Professionals call this capital allocation. In Berkshire Hathaway's Owner's Manual, from nineteen ninety-nine, Buffett wrote that he and Charlie Munger "mainly attend to capital allocation and the care and feeding of our key managers." A business can be wonderful, and still disappoint its owners if the bosses spend its cash badly.
+
+An analyst also checks how the bosses are paid. In the United States, companies must publish how they pay their top managers. You heard why this matters in the Stories episode about Charlie Munger: he put not seeing the power of incentives at the top of his list of ways people misjudge things. If the bosses are paid for growing sales at any cost, expect sales growth, even when it is not profitable.
+
+And finally, the analyst listens to the bosses: on the results calls they hold with analysts after each quarter, and in their letters. Do they explain mistakes plainly? Do last year's promises match this year's results?
+
+[pause 1]
+
+Part six. Your checklist so far.
+
+So here is the first half of the analyst's checklist. One: read what the company says about itself, starting with the business and the risk factors. Two: work out who pays, and how much the company depends on a few customers or suppliers. Three: check the story from the outside, the scuttlebutt. Four: look at the competition and the moat, and ask whether the moat is getting wider or narrower. Five: look at the people, how they spend the cash, and how they are paid.
+
+Notice what is missing. We have not looked at a single number yet. That is on purpose. Numbers only make sense once you know the business behind them. On Monday, in part two, we open the financial statements: the money, the debt, the question of price, and what could go wrong.
+
+[pause 1]
+
+Now, tell it back. In thirty seconds: name four things an analyst checks about a business before looking at any numbers.
+
+[pause 30]
+
+Here's one way to say it. First, the company's own annual report, starting with the business section and the risk factors. Second, who pays and who supplies, and whether a few big customers or one supplier hold too much power. Third, the competition: Porter's five forces, or Buffett's moat. Fourth, the people: how they spend the cash, how they are paid, and whether they keep their promises. And Fisher's scuttlebutt checks it all from the outside.
+
+[pause 1]
+
+On Monday: How an analyst reads a company, part two. The money, the debt, and what could go wrong. The sources are in the show notes.
+
+Educational, not financial advice.
