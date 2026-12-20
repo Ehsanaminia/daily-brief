@@ -206,3 +206,121 @@
 | 50 | FRED | Free economic database run by the Federal Reserve Bank of St. Louis; often copies data from other sources |
 | 50 | ECB Data Portal | The European Central Bank's free data website (its main one since June 2023) |
 | 50 | Open source | Software whose code is public, so anyone can use and change it (e.g. OpenBB, Apache licence as of 10 Dec 2026) |
+| 53 | Rate hike | A central bank raises its key short-term interest rate, which pulls other rates up (Fed, 9 Dec 2026: to 4 to 4.25%) |
+| 53 | Dot plot | A Fed chart where each official marks where they think the key rate should be at the end of each coming year |
+| 53 | Core inflation | Inflation without food and energy, whose prices jump around; shows the underlying trend |
+| 55 | Terminal | A paid service with live prices, news, data history, tools and a professional chat network in one place (Bloomberg, LSEG Workspace) |
+| 55 | Network effect | A product becomes more valuable to each user as more people use it (phone; Instant Bloomberg chat) |
+| 56 | Investment policy statement (IPS) | The written plan between a client and a manager: objectives (return, risk) and constraints (horizon, liquidity, legal, taxes, unique circumstances), plus benchmark, rebalancing and reviews |
+| 56 | Return objective / risk objective | What the money needs to earn / how much its value may swing or fall on the way |
+| 56 | Constraints (IPS) | The limits a plan must respect: time horizon, liquidity, legal and regulatory, taxes, unique circumstances |
+| 56 | Rebalancing | Bringing the mix back to its target, e.g. buying shares after they fell so a 60/40 plan is 60/40 again |
+| 56 | Management mandate | The public plan Norway's Ministry of Finance gives the manager of its government pension fund |
+| 57 | Risk tolerance | How much risk a client should take: the lower of their ability and their willingness |
+| 57 | Ability to take risk | The objective part: horizon, wealth against needs, income stability, cash needs |
+| 57 | Willingness to take risk | The psychological part: how a client feels and behaves when investments fall |
+| 57 | Human capital | The value of your future earnings; a stable salary works a bit like a bond |
+| 58 | Broker | The firm that takes your order, sends it to a market and keeps your account |
+| 58 | Custody | A firm holding and keeping safe the securities that belong to its clients; in Germany they stay the client's property |
+| 58 | Deposit guarantee | Legal protection of bank deposits, up to 100,000 euros per person per bank (EU, as of Dec 2026) |
+| 58 | Investor compensation (EdW) | German scheme for clients of securities firms: 90% of a claim, up to 20,000 euros, if the firm cannot return money or securities (as of Dec 2026); never covers price falls |
+| 58 | Limit order | An order that only trades at your price or better |
+| 62 | Conflict of interest | When the person advising you gains from something that may not be best for you |
+| 62 | Custody (independent) | A separate firm holds the clients' securities, so the records don't depend on the manager's word |
+| 62 | Ponzi scheme | Old clients are paid with new clients' money |
+| 63 | CFA Code of Ethics | Six short promises every CFA member and candidate signs up to (Code effective 1 Jan 2024, as of Dec 2026) |
+| 63 | Standards of Professional Conduct | Seven groups of specific rules: professionalism, market integrity, clients, employers, analysis, conflicts, member duties |
+| 63 | Priority of transactions | Client trades go before your own |
+| 64 | Block bootstrap | Redrawing whole blocks of days or months, so calm and stormy spells stay together |
+| 66 | Independence and objectivity (CFA Standard I B) | your view is your own and based on facts, not on gifts or pressure. Example: refuse a broker's ski weekend when you choose the brokers. |
+| 66 | Misrepresentation (CFA Standard I C) | an untrue statement, or leaving out facts so the picture misleads. Example: "this fund made 10%, so you'll make 10%." |
+| 66 | Plagiarism | using someone else's work as your own. Example: copying a rival's chart into your report with no source. |
+| 66 | Misconduct (CFA Standard I D) | dishonesty, fraud or deceit in your professional life. Example: making up claims about a company on a blog. |
+| 66 | Dissociate | step away from a breach of the rules and stop being part of it, after raising it inside the firm. |
+| 66 | Whistleblower | a person who reports wrongdoing, often protected by law (EU directive 2019). |
+| 67 | Material nonpublic information (MNPI) | information that would probably move a price, or that a reasonable investor would want, and that the market doesn't have yet. Example: a takeover offer known only to the bankers. |
+| 67 | Inside information (EU) | the EU law's name for it (Market Abuse Regulation, Art. 7). |
+| 67 | Mosaic theory | building a big conclusion from many public or unimportant pieces by your own work; allowed. Example: truck counts plus customer chats. |
+| 67 | Market manipulation | faking prices or volume to mislead others, by false stories (pump and dump) or fake trades (wash trades, spoofing). |
+| 67 | Spoofing | placing big orders you never mean to fill, to move the price, then cancelling them. |
+| 67 | Wash trade | buying and selling the same thing with yourself to fake trading volume. |
+| 67 | Pump and dump | buy a small share, hype it with false stories, sell to the buyers who rush in. |
+| 68 | IPO (initial public offering) | A company's first sale of shares to the public; afterwards its shares trade on an exchange |
+| 68 | Primary offering vs secondary sale | New shares (money to the company) vs existing shares sold by owners (money to them); "secondary offering" usually means a later sale after the listing |
+| 68 | Bookbuilding | Banks (underwriters) collect investors' orders, how many shares at what price, to set the IPO price |
+| 68 | Underpricing | IPO price below the first trading price; the gap is "money left on the table" |
+| 68 | Free float | The part of a company's shares actually available to trade; most indexes weigh companies by it |
+| 71 | Primary market | where new securities are sold for the first time; the issuer (a company or a government) gets the money. Example: a government bond auction. |
+| 71 | Secondary market | where existing securities trade between investors; the company gets nothing. Example: buying a share on an exchange. |
+| 71 | Liquidity | how quickly you can sell something at a fair price. Example: a concert ticket you can resell is more liquid than one you can't. |
+| 71 | Follow-on offering (seasoned offering) | a listed company sells new shares after its IPO. |
+| 71 | Rights issue | new shares offered first to existing owners, in proportion to what they hold, usually at a discount; the rights can usually be sold. Example: Deutsche Bank 2017, about 8 billion euros. |
+| 71 | Direct listing | a company's existing shares start trading without a new share sale or a book of orders. Example: Spotify, April 2018. |
+| 71 | Bond auction | how governments sell new bonds; strong demand means a lower yield. Example: Germany's finance agency selling Bunds. |
+| 72 | Lit market | a market where the best buy and sell prices are shown to everyone before a trade and trades are published after. Example: SAP on Xetra. |
+| 72 | Price discovery | the market finding the price in the open, through competing orders. |
+| 72 | Over the counter (OTC) | two sides trade directly, usually with a dealer, without a public order book. Example: most bonds and currencies. |
+| 72 | Counterparty risk | the risk that the other side of a private deal fails to pay or deliver. Example: Lehman Brothers in 2008. |
+| 72 | Dark pool | a trading venue that hides orders until they trade, often at the exchange's midpoint price. Example: a pension fund selling a big block quietly. |
+| 72 | Market impact | how a big order moves the price against you just by being seen. |
+| 73 | Continuous trading | each new order trades at once against the order book, one deal at a time. Example: buying a busy share mid-morning within a second. |
+| 73 | Auction (exchange) | orders are collected for a few minutes without trading, then one price is set and everything that can trade at it trades at once. Example: Xetra's opening and closing auctions. |
+| 73 | Call phase | the collection part of an auction; an indicative price is shown; it ends at a random moment to make manipulation harder. |
+| 73 | Volatility interruption | an auction is extended for a few minutes when its price would jump outside a set range. Example: a mistaken big sell order before the close. |
+| 73 | Closing auction | the last auction of the day; it sets the closing price that indexes and funds use. |
+| 76 | Broker | a firm that acts as your agent: it carries out your order for a fee (commission) and never owns your shares. Example: sending your order to Xetra. (ep 076; first met ep 058) |
+| 76 | Principal (trading as) | trading from the firm's own account, so it carries the risk. Example: a dealer buying your bond to sell later. (ep 076) |
+| 76 | Broker-dealer | a firm that acts both as broker and as dealer; ask in which capacity it acts. (ep 076) |
+| 76 | Best execution | a firm's duty to take all sufficient steps for the best overall result for your order: price, costs, speed and the chance it happens (MiFID II). (ep 076) |
+| 76 | Market maker | a dealer that shows a buy price and a sell price all day and earns the spread, carrying inventory risk and the risk of trading with better-informed people. Example: an airport exchange booth. (ep 076) |
+| 76 | Inventory risk | the risk that prices move while a dealer holds what it bought. (ep 076) |
+| 76 | Designated sponsor | a market maker under contract with Xetra, quoting both sides for most of the day in less liquid shares, in return for fee refunds. (ep 076) |
+| 76 | Stub quote | a placeholder quote far from any real price, kept only to show two prices; banned in the US since December 2010 after the 6 May 2010 flash crash. (ep 076) |
+| 77 | Market order | buy or sell now at the best price available; you are sure to trade, not sure of the price. Example: a market order in a busy share fills within a second. (ep 077) |
+| 77 | Limit order | buy or sell only at your price or better; you are sure of the price, not that you trade. Example: a buy limit at 95 that never fills when the share rises. (ep 077) |
+| 77 | Maker / taker | a maker posts a waiting order that builds the order book; a taker trades at once against waiting orders. (ep 077) |
+| 77 | Iceberg order | an order that shows only a small part (the peak) and hides the rest; each new peak goes to the back of the queue. Example: a fund buying 100,000 shares, 5,000 at a time. (ep 077) |
+| 77 | Stop order (stop-loss) | a sleeping order that becomes a market order when the price reaches the stop price; in a fast market it can fill far from the stop. Example: stop at 90, share opens at 80, sells near 80. (ep 077) |
+| 77 | Stop-limit order | a stop order that becomes a limit order when triggered; protects the price but may not trade. (ep 077) |
+| 78 | Payment for order flow (PFOF) | a trading firm pays your broker for sending it your orders, which it then fills itself. Example: Robinhood's largest revenue source (SEC, 2020). Banned for retail clients in the EU (in Germany since 1 July 2026); still allowed in the US as of December 2026. |
+| 78 | Price improvement | getting a better price than the best public quote. Example: a buy order filled a little below the quoted ask. |
+| 78 | Cream skimming (order flow) | market makers buy the easy, low-risk retail orders, leaving harder orders to the public exchange. |
+| 81 | Tightening (monetary policy) | a central bank makes borrowing harder and more expensive, mainly by raising its key interest rate. Opposite: easing. (ep 081) |
+| 83 | Prime broker | a bank's service that acts as a hedge fund's home base: it holds the fund's securities, lends it cash against them, lends it shares, and settles its trades. Example: Lehman Brothers' London arm, until it failed in September 2008. (ep 083) |
+| 83 | Hedge fund | a private investment fund for wealthy and professional investors that may borrow, trade almost anything and bet on falling prices. (ep 083) |
+| 83 | Rehypothecation | when a lender (usually a prime broker) re-uses collateral that a client pledged to it, for its own borrowing or lending. Cheaper loans for the client, but re-used assets become a claim, not property, if the lender fails. US cap: 140% of what the client owes (SEC Rule 15c3-3). (ep 083) |
+| 83 | Hypothecation | pledging an asset as collateral for a loan while you keep owning it. (ep 083) |
+| 86 | Market depth | how many shares wait to be bought or sold at prices close to the best ones. A deep market can absorb a big order without the price moving much. (ep 086) |
+| 86 | Resilience (of liquidity) | how quickly new orders refill the order book after a big trade has used it up. (ep 086) |
+| 86 | Liquidity risk | the risk that you can't sell what you need, when you need to, without moving the price a lot. Example: US Treasuries in March 2020. (ep 086) |
+| 86 | Liquidity mismatch | when a fund promises investors their money back faster than its assets can be sold. Example: the Woodford Equity Income Fund, suspended on 3 June 2019. (ep 086) |
+| 87 | Short selling (going short) | borrowing shares, selling them, and buying them back later to return them, hoping the price falls in between. The gain is capped at the sale price; the loss has no limit. Owning a share is being "long". (ep 087) |
+| 87 | Short squeeze | a rising price forces short sellers to buy back, and their buying pushes the price higher still. Example: Volkswagen, 26 to 28 October 2008. (ep 087) |
+| 87 | Margin (buying on margin) | buying partly with money borrowed from a broker, with the securities as collateral. Initial margin: the part you pay yourself (US Regulation T: at least half). Maintenance margin: the minimum share of the account that must stay your own money (FINRA: at least a quarter). (ep 087) |
+| 87 | Margin call | the broker's demand to pay in more when your own share of the account falls below the maintenance line; if you don't, the broker can sell. (ep 087) |
+| 87 | Leverage | controlling more assets than your own money by borrowing. It multiplies gains and losses on your own money; at five times, a 10% fall costs half of it. (ep 087) |
+| 87 | Family office | a firm that invests the fortune of one person or family (example: Archegos, Bill Hwang). (ep 087) |
+| 88 | Takeover premium | the amount a buyer offers above the target's market value before the bid. Example: in January 2000 AOL's offer was worth about 70% more than Time Warner's share price on the last trading day before the deal. (ep 088) |
+| 88 | Goodwill | the part of a takeover price above the fair value of the target's identifiable assets minus its debts; booked as an asset; the price paid for hopes such as synergy. Example: pay 100 m for a firm with 40 m of net assets → 60 m goodwill. (ep 088) |
+| 88 | Goodwill impairment (write-down) | cutting the goodwill on the books when the bought business is worth less than recorded; tested every year (US since 2002, also under IFRS); reduces profit but no cash leaves at that moment. Example: AOL Time Warner, 2002, net loss about 99 billion dollars. (ep 088) |
+| 88 | Spin-off | a parent company hands the shares of a subsidiary to its own shareholders, making it a separate listed company. Example: Time Warner spun off AOL in December 2009, one AOL share for every eleven Time Warner shares. (ep 088) |
+| 90 | Clearing | everything between a trade and its finish: checking details, working out who owes what, managing the risk. (ep 090) |
+| 90 | Clearing house (central counterparty, CCP) | stands between buyer and seller, buyer to every seller and seller to every buyer; uses netting and deposits. Example: GameStop, January 2021. (ep 090) |
+| 90 | Netting | settling only the difference between what was bought and sold. (ep 090) |
+| 90 | Settlement | the moment shares go to the buyer and money to the seller, at the same time (delivery versus payment). (ep 090) |
+| 90 | T+1 | settlement one working day after the trade date. US since 28 May 2024; EU from 11 Oct 2027 (as of Dec 2026, EU is T+2). (ep 090) |
+| 90 | Central securities depository (CSD) | the central register of who holds which securities. (ep 090) |
+| 90 | Custodian bank | keeps a fund's securities, checks settlements, collects income, handles corporate actions. (ep 090) |
+| 90 | Corporate action | an event decided by a company that changes what owners hold or receive (dividend, split, rights offer, takeover). (ep 090) |
+| 90 | Record date / ex-dividend date | who is on the register on the record date gets the dividend; buy on or after the ex-date and you don't. US under T+1: same day. (ep 090) |
+| 90 | Share split | each share becomes several, price per share falls in proportion, wealth unchanged (Apple 4-for-1, Aug 2020). (ep 090) |
+| 91 | Explicit vs implicit trading costs | explicit (visible) costs are written down: commissions, fees, taxes on buying. Implicit (hidden) costs are not: the spread, market impact, delay, and missed trades. (ep 091) |
+| 91 | Implementation shortfall | the gap between a paper portfolio that trades at the decision price with no costs and the real portfolio; the full cost of trading, including trades that never happened (Perold, 1988). (ep 091) |
+| 91 | Turnover | how much of a fund's portfolio it buys and sells in a year. 100% means it replaced, in effect, everything once. The fund's own trading costs come out of its assets, outside the yearly fee. (ep 091) |
+| 91 | Stamp duty (UK) / financial transaction tax | a tax on buying shares. As of December 2026: UK 0.5% on most purchases of UK company shares; France 0.4% on large French companies; Germany none. (ep 091) |
+| 91 | Tax deferral | a gain on directly held shares is taxed only when sold, so holding lets the money that will go to tax keep growing. (ep 091) |
+| 91 | Abgeltungsteuer (Germany) | flat 25% tax on capital income plus solidarity surcharge (and church tax for members); first 1,000 euros a year free for a single person (2,000 for a couple), as of December 2026. (ep 091) |
+| 92 | Cost synergy | savings a merger makes by doing things once instead of twice (one head office, shared buying, fewer overlapping teams); mostly in management's control. Example: Exxon and Mobil promised about 2.8 billion dollars a year of pre-tax savings in 1998. (ep 092) |
+| 92 | Revenue synergy | extra sales a merger hopes to make together (selling each other's products to each other's customers); depends on customers and competitors, so it is missed more often. Example: AOL and Time Warner's plan to bring films and news to AOL's online audience. (ep 092) |
+| 92 | Divestiture | selling a business unit or assets; regulators often require one before approving a merger, so that competition survives where the two firms overlapped. Example: in 1999 the FTC made Exxon and Mobil sell about 2,400 petrol stations and the Benicia refinery. (ep 092) |
+| 92 | Competition regulator (antitrust authority) | a public body that can block a merger or approve it on conditions if it would weaken competition. Examples: the Federal Trade Commission (US), the European Commission (EU). (ep 092) |

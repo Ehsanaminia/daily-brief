@@ -1,0 +1,121 @@
+Welcome back to your Daily Brief. This is episode fifty-five, on Friday, the eleventh of December. Today's markets update is in the first episode of the day.
+
+[pause 1.2]
+
+On the Desk, lesson three. Terminals: the expensive screens professionals use.
+
+First, a thirty-second primer of the ideas this lesson uses. A market screen shows the last price, the bid and the ask, and the time stamp. A delayed price is some minutes old; a real-time price is the price right now, and exchanges sell their live prices, which is why free sites often delay them. A primary source is the organisation that makes a number first. And an efficient market is one where prices already include the information that is available, so mainly surprises move them.
+
+[pause 1]
+
+Today, three ideas. What a terminal is. Why firms pay so much for it, including an idea called the network effect. And what a terminal does not give you, which matters for your career. Not which one to pick: how to judge them.
+
+[pause 1]
+
+Idea one. What is a terminal?
+
+The everyday picture. A home kitchen has a stove, a few pans and a fridge. A restaurant kitchen has everything within reach, all at once: every tool, every ingredient, a line to the suppliers, and the other cooks shouting orders. A terminal is the restaurant kitchen of finance.
+
+In plain words, a terminal is a paid service that puts live prices for almost every market, news, long data histories, analysis tools and a messaging network for professionals in one place. The name is old. It once meant a special computer on your desk. Today it is mostly software on an ordinary computer, plus a phone app.
+
+Two big ones. First, the Bloomberg Terminal, from Bloomberg, a private company. Bloomberg was founded in nineteen eighty-one, and its terminal has been around for more than four decades. Bloomberg's main product page says the terminal links a network of more than three hundred and seventy-five thousand decision makers. That is Bloomberg's own count, on its website as of December two thousand twenty-six. Each licence comes with a special keyboard, with coloured keys for common actions. Many people know it by that keyboard.
+
+Second, L S E G Workspace, from the London Stock Exchange Group. It replaced the group's older product, Eikon, which L S E G withdrew at the end of June two thousand twenty-five. Workspace's product page lists news from more than two thousand five hundred journalists, and a database of financial time series that goes back about one hundred and twenty years. It also lists company data covering about ninety-nine percent of the value of the world's listed companies.
+
+Two examples of what that means in practice. An analyst wants a German company's last ten years of profits, its bonds, what analysts expect next year, and today's news about it. On free sites, that is five tabs and three sources. On a terminal, it is a few commands. And a bond trader wants live prices from many dealers for one bond, right now. That is very hard to get for free, because live prices are what dealers and exchanges sell.
+
+[pause 1]
+
+Checkpoint. In one sentence, what does a terminal put in one place?
+
+[pause 5]
+
+Live prices across markets, news, long data histories, analysis tools, and a messaging network for professionals.
+
+[pause 1]
+
+Idea two. Why do firms pay so much?
+
+First, the price. Bloomberg doesn't publish a list price. The most recent figures reported, for twenty twenty-five, are roughly thirty thousand dollars per user per year. Treat that as a rough size as of that report, not a quote. So a team of ten analysts costs roughly three hundred thousand dollars a year in terminals alone. Why would anyone pay that, when the last lesson showed so many free tools?
+
+Reason one: live prices and speed. Free tools often show delayed prices, and the free tier leaves things out. A trader who acts within minutes needs live prices from many markets at once. Those cost money, because exchanges and data firms sell them.
+
+Reason two: time. An analyst's hour is expensive. If the terminal saves each analyst an hour a day, that alone can be worth more than the fee. The firm is buying time, not just data.
+
+Reason three, the deepest one: the network effect. A network effect means a product becomes more valuable to each user as more people use it.
+
+The everyday picture: a phone. A phone that only you have is useless. A phone that everyone has is essential. Every new user makes it more useful for all the others.
+
+Terminals work like that. Bloomberg's chat, called Instant Bloomberg, links its users. In parts of the bond market, traders and dealers have long used chat to ask for prices and agree trades. So if the people you trade with are on Bloomberg, you need Bloomberg too, even if another screen were cheaper. That is the mechanism. More users make the chat more useful, which brings more users. It also makes it hard for a rival to break in, and it lets the leader keep its prices high.
+
+Two round-number examples. Imagine two chat networks for dealers. One links nine out of ten of your trading partners. The other links one in ten. Even at half the price, the second is almost useless to you. And the effect cuts the other way too. If a big bank moves its whole trading floor to a rival, the first network gets a little less useful for everyone else. That is why vendors fight hard for every big client.
+
+The strongest counter-view. Some argue that the network effect is weaker than it looks, because much of the data can be bought from other vendors, and new tools, including artificial intelligence assistants, can do some of the analyst's work. L S E G, for example, now offers its data inside several A I chat tools, as of December two thousand twenty-six. So the lasting advantage may be the chat and the habits, more than the data itself.
+
+[pause 1]
+
+Checkpoint. Why can a terminal keep its price high, even if a rival is cheaper?
+
+[pause 5]
+
+The network effect. If the people you trade and talk with use it, you need it too. Every user makes it more useful for the others.
+
+[pause 1]
+
+Idea three. What a terminal does not give you.
+
+The everyday picture. Every runner in a big race has the same stopwatch. The stopwatch doesn't decide who wins.
+
+Remember market efficiency. When a headline flashes on every terminal at the same second, thousands of professionals read it at once. The price moves within minutes. So reading the terminal faster than others is very hard to turn into profit. Big trading firms pay for faster lines than a normal screen, so for most people, speed is not the edge. The edge is judgment: knowing which numbers matter, what is already in the price, and what the crowd has missed.
+
+Two examples. A company's profit comes out better than expected. Everyone sees it on the terminal, and the price jumps before most people finish reading. The terminal told you what happened, not what happens next. Second, a junior analyst can pull a hundred numbers in a minute. The skill is choosing the five that answer the question, and checking where each one comes from. The primary source rule still applies. A terminal is often a copy too, and the company's own report wins.
+
+What this means for you. Many interviewers ask, "Have you used Bloomberg?" Many universities give students access in their libraries, and Bloomberg offers its own training courses. But no firm hires you for knowing the keyboard. You learn the commands in weeks. They hire you for what you do with the numbers.
+
+[pause 1]
+
+What a pro checks, when choosing or using a terminal. One: what do I actually need, live prices, data history, or the network? Two: if I trade, which network do the people I trade with use? Three: what does each seat cost, and can a free or cheaper source do part of the job? Four: where does each number come from, and is it the primary source? Five: is the price shown live or delayed, and from which market?
+
+[pause 1]
+
+Recap. One: a terminal puts live prices, news, data, tools and a professional network in one place. Bloomberg and L S E G Workspace are two of the biggest. Two: firms pay tens of thousands of dollars per seat for speed, saved time, and the network effect, which makes the leader hard to replace. Three: everyone has the same screen, so the edge is judgment, not the terminal.
+
+[pause 1.2]
+
+Interview corner. "Have you used a Bloomberg terminal?" Many candidates haven't, and the honest answer is the best one. Think about a thirty-second answer. Say it out loud now.
+
+[pause 10]
+
+Here is a model answer, and yours can be different. Not yet. I know what it gives a desk: live prices across markets, news, long data histories, and the chat network that many traders use, which is a big part of why firms pay for it. Today I work with free primary sources, such as the Bundesbank and the E C B, and I always check where a number comes from and how fresh it is. The commands can be learned in a few weeks. What I bring is knowing which numbers answer the question.
+
+[pause 1.2]
+
+Quiz. Four questions.
+
+Question one. A firm already has free tools. Name two reasons it might still pay for terminals.
+
+[pause 6]
+
+Live prices from many markets at once, and saved time. A third: the network effect, because the people it trades with use the same chat.
+
+Question two. What is a network effect? Give an everyday example.
+
+[pause 6]
+
+A product becomes more valuable to each user as more people use it. A phone: useless if only you have one, essential if everyone does.
+
+Question three. A big headline appears on every terminal at the same second. Can a trader expect to profit just by reading it fast? Why, or why not?
+
+[pause 6]
+
+Mostly not. In a nearly efficient market, thousands read it at once and the price moves within minutes. The edge is judgment, not the screen.
+
+Question four, an older idea. Cue, from the first On the Desk lessons: a delayed price is some minutes old, and free sites often delay prices because exchanges sell live ones. A long-term investor and a trader who buys and sells within minutes both look at a delayed price. For whom is it a problem?
+
+[pause 6]
+
+For the trader, because the price may already have moved. For the long-term investor, a few minutes hardly matter.
+
+[pause 1.2]
+
+That's the third On the Desk lesson. Tomorrow is Saturday: the investment policy statement, plus the mock interview and the spaced review that moved from today. See you there. Educational, not financial advice.

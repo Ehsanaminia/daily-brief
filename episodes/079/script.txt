@@ -1,0 +1,77 @@
+Welcome back to your Daily Brief. This is episode seventy-nine, on Thursday, the seventeenth of December. For the markets, go back to episode seventy-six. This is today's review. No new lesson. First, one idea from each of today's three lessons. Then a second idea from each of last Thursday's three lessons, one week ago. Then the interview corner.
+
+[pause 1.2]
+
+Part one. Today's three lessons.
+
+First, from episode seventy-six, brokers, dealers and market makers. A market maker quotes a price to buy and a price to sell, all day. The gap between them, the spread, pays for two risks. One: the price can move while the market maker is holding what it just bought. Two: the other side may know more than it does.
+
+Here is your question. Many people rush to trade on a day of big, surprising news. Why does trading usually get more expensive on exactly that kind of day?
+
+[pause 6]
+
+Because both of the market maker's risks grow. Prices jump around more, so holding anything for a few minutes is riskier. And it's harder to know who is trading on fresh information. So market makers widen their spreads, or show smaller sizes. The cost of trading rises just when people most want to trade. Think of episode seventy-six's bond dealer: if rates may jump before it can sell the bond on, it protects itself with a wider gap. Calm days are cheap days; wild days are expensive days.
+
+Second, from episode seventy-seven, order types and the order book. Waiting orders stand in a queue: best price first, and at the same price, the earlier order first. An iceberg order shows only its tip, called the peak. When the peak is filled, a new peak appears. On Xetra, that new peak gets a new time stamp.
+
+Here is your question. A fund's iceberg order shows five thousand shares at a time. The first peak fills. Why is the fund's next peak now behind other orders at the same price?
+
+[pause 6]
+
+Because the new peak joins the queue with a new time, so it goes to the back of the line at that price. Orders that arrived earlier get filled first. That's the price of hiding: the fund gives up its place in line to keep its true size secret. In episode seventy-seven's example, the fund was really twenty times bigger than it looked. That's worth a lot, because a visible giant buyer pushes the price up against itself. But each new tip waits longer to be filled.
+
+Third, from episode seventy-eight, payment for order flow. That's when a trading firm pays a broker to send it the broker's client orders, and then fills them itself. A market maker's biggest danger is trading against someone who knows more than it does.
+
+Here is your question. A trading firm pays a phone app for its customers' small orders. It doesn't pay a big hedge fund for its orders. Why the difference?
+
+[pause 6]
+
+Because a small order from a saver on a phone rarely carries special knowledge about where the price is going. So filling it is a fairly safe way to earn part of the spread. A big fund's order is much more likely to come from someone who knows something. The firm skims the easy orders, and the harder ones are left to the public exchange. Researchers call that cream skimming. And it links to the first question: the less risk an order carries, the less of the spread the market maker needs to keep, so there's money left over to pay the broker. On one order it's a cent or so a share. On millions of orders, it pays for the app.
+
+[pause 1.2]
+
+Part two. Last Thursday's three lessons, a second idea from each.
+
+From episode forty-eight, guard rails. Knowing about a bias does not switch it off, because biases come from feelings, and feelings are hard to correct. So professionals make rules in advance, while calm. The first rule: before you buy, write down why, and what would make you sell. Then you sell when that reason breaks, not because of where the price is.
+
+Here is your question. A share you hold falls sharply on a wild day, and there is no news about the company itself. How does the note you wrote when you bought it help you decide what to do?
+
+[pause 6]
+
+It turns a feeling into a check. You read your reason and ask one thing: is it broken? If the business is the same as yesterday, the falling price alone is not what your note named, so the rule doesn't tell you to sell. If the reason has broken, you sell, whatever the price. And this morning's first lesson adds a cost: on a wild day spreads are wide, so a panicked sale is also an expensive one.
+
+From episode forty-nine, herding, from its sensible side. Following a crowd is often reasonable: a full restaurant may really serve better food. The trouble starts when people copy the queue instead of judging the food.
+
+Here is your question. A restaurant is full, and the one next door is empty. Why can that full room tell you much less than it seems?
+
+[pause 6]
+
+Because the crowd may not be many separate opinions. If the first diners chose by chance, and everyone after them copied the queue, a hundred people hold only a couple of real guesses. Markets work the same way. When buyers follow other buyers, a rising price looks like proof, while very little analysis stands behind it. So a professional asks: is this my analysis, or the crowd's?
+
+From episode fifty, the primary source. That's the organisation that collects or calculates a number first. Other tools only pass the number on.
+
+Here is your question. A chart site shows a company's profit for last year, and the company's own annual report shows a different number. Which do you quote, and how can the copy end up different?
+
+[pause 6]
+
+You quote the annual report. Every step in a chain can change a number: rounding, a different definition, a different date. And numbers get revised: the source corrects first, and copies catch up later, or never. The primary source also explains its method, so you know what the number really measures.
+
+[pause 1.2]
+
+One link before the interview. Today's three lessons follow your order from your phone to the market. The broker works for you and owes you best execution. The market maker on the other side earns the spread, and widens it when risk rises. Your order type decides whether you're sure of trading or sure of the price. And payment for order flow decides where a small order goes, which can split the broker's loyalty. And last week's lesson on guard rails adds the last link: a calm, written reason keeps you from paying that whole chain in a panic.
+
+[pause 1.2]
+
+Part three. Interview corner. A question that joins today's lessons. "Bad news hits a share you hold, and the market turns wild. Why do your trading costs rise, and how would you change the way you place your orders?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 12]
+
+Here is a model answer, and yours can be different. Costs rise because market makers face more risk: prices jump, and they can't tell who knows more. So they widen spreads and show smaller sizes, and some may step back, as in the flash crash of twenty ten. The order book gets thinner, so a market order can eat through several price levels and fill far from the last price. A stop-loss is dangerous here, because when it triggers it becomes a market order. So I would use limit orders, to set the worst price I accept. I would hide a big order's size, for example with an iceberg order, to limit market impact. And I would ask whether I need to trade today at all, or can wait for calmer prices. Through all of this, my broker still owes me best execution, so I check the prices I actually got.
+
+[pause 1.2]
+
+Quick recap. Wild markets are expensive, because the market maker's risks grow. Hiding an order's size costs its place in the queue. Market makers pay for small orders because they are safe to fill. Sell when your written reason breaks, not because the price moved. A big crowd can be just a few guesses, copied. And quote the primary source, not the copy.
+
+[pause 1]
+
+Next, episode eighty is the spaced review for the way to work. Tomorrow is Friday: episode eighty-one opens with the week in review. See you there. Educational, not financial advice.

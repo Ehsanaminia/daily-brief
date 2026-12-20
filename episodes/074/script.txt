@@ -1,0 +1,101 @@
+Welcome back to your Daily Brief. This is episode seventy-four, on Wednesday, the sixteenth of December. For the markets, go back to episode seventy-one. This is today's review. No new lesson. First, one idea from each of today's three lessons. Then, because last Wednesday had no episodes, one idea each from six recent lessons, chosen so that our reviews haven't asked about it yet. Then the interview corner.
+
+[pause 1.2]
+
+Part one. Today's three lessons.
+
+First, from episode seventy-one, the primary and secondary markets. When a listed company sells new shares, its share price often falls on the day it announces the sale. One well-known study of American industrial companies found an average fall of about three percent. One explanation: managers know more about the company than outside investors do.
+
+Here is your question. A company announces it will sell new shares. Why might its price fall on the day of the announcement, before a single new share exists?
+
+[pause 6]
+
+Because the announcement is a signal. Managers know the company best. If they choose to sell shares now, investors suspect the managers think the shares are expensive. So buyers pay less. The news is not the new shares themselves, it's what the decision seems to say.
+
+Second, from episode seventy-two, exchanges, over-the-counter trading and dark pools. A lit market shows the best prices before a trade and publishes trades after, so the price is found in the open. That is price discovery. A dark pool hides orders until they trade, and it often borrows its price from the lit exchange.
+
+Here is your question. Dark pools help big funds trade quietly. So why does the European Union cap how much trading can happen in them at a borrowed price?
+
+[pause 6]
+
+Because a dark pool lives off the public price. If too much trading moves into the dark, fewer orders are left on the lit exchange. Then the public price gets thinner and less reliable, and that's the price everyone else uses, including the dark pools themselves.
+
+Third, from episode seventy-three, how an exchange day runs. In continuous trading, each order trades at once against the order book, one deal at a time. In an auction, orders are collected first, and then everything trades at one single price.
+
+Here is your question. Why does Xetra start the day with an auction, instead of letting the first orders trade straight away?
+
+[pause 6]
+
+Because overnight news has to be priced in. If the first few small orders traded one by one, they could jerk the price around. An auction pools everyone who arrives in those first minutes into one price, which is calmer and fairer.
+
+[pause 1.2]
+
+Part two. Six recent lessons, a second idea from each.
+
+From episode sixty-two, ethics. A conflict of interest means the person advising you gains from something that may not be best for you. Remember the waiter who gets a bonus for selling the most expensive bottle. And remember Wells Fargo: in twenty sixteen, an American regulator found that employees had opened more than two million accounts that customers may not have asked for.
+
+Here is your question. In the Wells Fargo case, the regulator said employees were "spurred by sales targets and compensation incentives". How can a sales target hurt clients, even if no manager ever tells staff to cheat?
+
+[pause 6]
+
+Because pay pulls behaviour. When income depends on selling more, some people start to serve the target instead of the client. Nobody has to order the wrongdoing; the reward does the pushing. That's why the strongest fix is to remove the reward, not just to warn people.
+
+From episode sixty-three, the CFA Code and Standards. When a breach is found, the sanctions range from a public warning, called a censure, to suspension, up to losing membership and the right to use the CFA letters for good. The CFA Institute is not a regulator. It can't fine anyone or send anyone to prison.
+
+And remember episode sixty-two: in asset management, trust is the product, because clients can't easily check a manager's work. Here is your question. If the CFA Institute can't fine you, why can its sanctions still end a career?
+
+[pause 6]
+
+Because in asset management, trust is the product. Clients can't easily check a manager's work, so they lean on signals of trust, like the charter. A public sanction tells clients and employers that the signal is gone, and clients who can't trust you leave, with their fees.
+
+From episode sixty-four, the bootstrap at work. Eugene Fama and Kenneth French tested about three thousand American stock funds against a world where nobody has skill. Before fees, they found some skill, good and bad. After fees, in their words, few funds had enough skill to cover costs.
+
+Here is your question. How can a group of managers show some skill before fees, and still leave investors no better off after fees?
+
+[pause 6]
+
+Because the fees eat the skill. A manager may add a little by picking well. But if the fees and trading costs are bigger than that little extra, the investor ends up behind. Skill and a good deal for the client are not the same thing.
+
+From episode sixty-six, Standard one, professionalism. Dissociation means stepping away from wrongdoing and no longer being part of it. The order is: raise it inside the firm first, usually with your boss or compliance, then step away, and in the extreme, leave the job.
+
+Here is your question. Your boss asks you to show a client a loss as smaller than it really is. Why isn't it enough to do the work quietly and say nothing?
+
+[pause 6]
+
+Because staying quietly involved can count as taking part. Under the Standard, you must not knowingly help with a breach. So you refuse, take it to compliance, and if nothing changes, you take your name off the work.
+
+From episode sixty-seven, Standard two. Spoofing means placing large orders you never mean to fill, to push the price, then cancelling them before anyone can trade with them.
+
+Here is your question. A trader adds a wall of fake sell orders, then cancels them. Why does the price fall while they are showing, and who loses?
+
+[pause 6]
+
+Because other traders see much more selling than there really is. They expect a lower price, so they lower their own bids and offers. The spoofer buys cheaply from them, then cancels. The losers are the honest traders who sold too low because of a picture that was fake.
+
+From episode sixty-eight, Saudi Aramco's listing. Free float is the part of a company's shares that is actually available to trade. Picture a huge warehouse with one small door: shops can only buy what comes through that door. Most big indexes weigh a company by its free-float value, and index funds must hold each company at its index weight.
+
+Here is your question. A government sells a much bigger slice of a company it owns, and those shares can now trade freely. What happens to the company's index weight, and to index funds?
+
+[pause 6]
+
+The free float grows, so the company's weight in the index grows. Every fund that copies the index then has to buy more of its shares. The door to the warehouse has opened wider, so more forced buying comes through it.
+
+[pause 1.2]
+
+One link before the interview. Today's three lessons follow the life of a share. It is born in the primary market, where the issuer gets the money. Then it trades in the secondary market: on a lit exchange, over the counter, or in a dark pool. And on the exchange, the day is shaped by auctions, at the open and at the close. Each place trades off speed, light and price in its own way.
+
+[pause 1.2]
+
+Part three. Interview corner. A question that joins today's three lessons. "A pension fund must sell a very large block of a German share, several days of normal trading. Where could it trade, and what are the trade-offs?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 12]
+
+Here is a model answer, and yours can be different. On the lit exchange, in continuous trading, a visible huge seller causes market impact: the price falls before the sale is done. A dark pool hides the order until a buyer appears, often at the middle of the exchange's prices, but it may take time to find one, and the EU caps that kind of trading. The fund can also go over the counter and ask several dealers to quote one price for the whole block. That is quick and certain, and comparing quotes keeps the price fair, but the deal is private, so there is less light. And it can put part of the order into the closing auction, where many buyers meet at one price, the same price the index uses. But too big a sell order there can push the closing price down too. It can also split the order and use more than one of these.
+
+[pause 1.2]
+
+Quick recap. A share sale is a signal, so prices often fall on the news. Dark pools live off the lit price, so too much darkness hurts everyone. And auctions pool orders into one price when news is fresh, at the open and at the close.
+
+[pause 1]
+
+Later today, episode seventy-five is the spaced review. Tomorrow is Thursday. Episode seventy-six opens with the markets, then moves on to brokers, dealers and market makers: who stands on the other side of your trade, and how each one gets paid. See you there. Educational, not financial advice.

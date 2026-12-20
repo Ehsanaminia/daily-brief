@@ -1,0 +1,135 @@
+Welcome back to your Daily Brief. This is episode seventy-eight, on Thursday, the seventeenth of December. Today's markets update is in the first episode of the day, episode seventy-six.
+
+[pause 1.2]
+
+On the Desk, lesson six. Retail brokers and payment for order flow: how a "free" trading app makes money, why that worries regulators, and why Europe and America chose different answers.
+
+First, a thirty-second primer of the ideas this lesson uses. The bid is the best price a buyer offers, the ask is the best price a seller wants, and the gap between them, the spread, is the price of trading immediately. The same share can trade on several venues, each with its own prices. A broker's full cost is not only its fee: you also pay through the spread on the venues it uses. And a market maker, as earlier today, is a firm that stands ready to buy from you and sell to you all day, and earns the spread.
+
+[pause 1]
+
+Today, three ideas. One: what payment for order flow is, and why anyone pays for your order. Two: the conflict of interest, and the best defence. Three: GameStop, and how America and Europe answered.
+
+[pause 1]
+
+Idea one. Who pays for your order, and why.
+
+The everyday picture. A hotel in a tourist town pays taxi drivers a small tip for every guest they bring. But now the driver has two masters: the guest, who wants the best hotel, and the hotel that pays the tip.
+
+Payment for order flow works the same way. When you press buy in a trading app, your broker does not have to send the order to a public exchange. It can send it to a market maker, a trading firm that fills the order itself, from its own stock of shares. The market maker pays the broker a small amount for each order it receives. That payment is called payment for order flow.
+
+Why would a trading firm pay for your order? Because small orders from ordinary savers are, on average, a safe customer. A market maker's biggest danger is trading with someone who knows more, like a big fund about to buy millions of shares. The market maker sells to it, the price then rises, and it loses. A small order from a saver on a phone is much less likely to carry that kind of knowledge. So the market maker can trade against it, earn part of the spread, and rarely get hurt. So it shares some of that profit with the broker.
+
+Researchers call this cream skimming: the market maker takes the easy orders, and the harder ones are left to the public exchange.
+
+First example, round numbers. A share is quoted at one hundred euros bid and one hundred euros ten cents ask. The market maker fills your small order a little inside that spread, keeps a few cents, and passes about a cent per share to your broker. On one order that is nothing. On millions of orders a day, it pays for the whole app.
+
+Second example, real. In December twenty twenty, the American regulator, the S E C, found that payment for order flow was Robinhood's largest source of revenue. Robinhood's big selling point was "commission free" trading.
+
+[pause 1]
+
+Checkpoint. Why does a market maker pay a broker for small orders from ordinary savers?
+
+[pause 5]
+
+Because those orders rarely come from someone who knows where the price is heading next, so the market maker can earn part of the spread with little risk.
+
+[pause 1.2]
+
+Idea two. The conflict, and the best defence.
+
+The everyday picture. A free hotel booking website. You pay nothing, the hotels pay the site. Most of the time it shows you good hotels. But if one hotel pays the site more, will that hotel quietly move to the top of your list?
+
+Here is the conflict. Every broker has a legal duty called best execution: it must take reasonable steps to get its client the best overall result, mainly price, but also cost and speed. Payment for order flow pulls the other way. A broker may be tempted to send your order to whoever pays the broker most, not to whoever gives you the best price.
+
+The Robinhood case shows what that can cost. The S E C said Robinhood took unusually high payments from market makers, and in return its customers got less price improvement, meaning less of a better price than the public quote. The S E C found that, while Robinhood was growing fast, its customers got worse prices than at other brokers, and that this cost them about thirty-four million dollars, even after the commissions they saved. Robinhood paid sixty-five million dollars to settle, without admitting or denying the findings.
+
+Now the best defence, and it is serious. First, market makers usually fill retail orders at the public best price or slightly better. Second, payment for order flow helped bring commissions down to zero in America, which made small regular trades affordable. But a careful experiment adds a warning. A team of finance professors, led by Christopher Schwarz, placed the same small trades at the same moment through six broker accounts, about eighty-five thousand trades in all. The prices they got differed noticeably from broker to broker. Interestingly, how much each broker was paid for its orders did not explain the gaps. The same trading firms simply gave different brokers different prices. One of the authors summed it up: zero commission doesn't mean free trading.
+
+So the fair conclusion: payment for order flow is not automatically a rip-off, and many savers do get prices a little better than the public quote. But the broker serves two masters, and the cost hides inside the price, where most people never look.
+
+First example. Two apps both charge zero. On a thousand euros of shares, one fills you a tenth of a percent worse. That is one euro per trade.
+
+Second example. A saver trades twice a month for ten years. That hidden euro per trade adds up to more than two hundred euros, and it never appears on a statement.
+
+[pause 1]
+
+Checkpoint. What is the conflict of interest in payment for order flow?
+
+[pause 5]
+
+The broker must get its client the best result, but it is paid by the firm that receives the order. It may send orders where it is paid most, not where the client gets the best price.
+
+[pause 1.2]
+
+Idea three. GameStop, and two different answers.
+
+The everyday picture. A small-town bakery suddenly has a queue around the block, because a video went viral. For a day it stops taking new orders, and everyone starts asking how the bakery really works.
+
+In January twenty twenty-one, that happened to American trading apps. Millions of savers bought GameStop, a video game shop chain. On the twelfth of January, its share closed at about twenty dollars. On the twenty-seventh, it closed at nearly three hundred and fifty. On the twenty-eighth, Robinhood and some other brokers stopped customers from buying the share.
+
+The S E C's staff report, published in October twenty twenty-one, found a boring reason. A share trade in America then took two working days to complete. In the meantime the clearing house, the body that guarantees trades, asks every broker for a safety deposit. When trading became wild, the clearing house's deposit demands jumped, and some brokers limited buying to reduce them. The report also found that buyers' enthusiasm was what kept the price rising for weeks. But it did note that payment for order flow can create a conflict of interest.
+
+As of December twenty twenty-six, payment for order flow is still allowed in America. The S E C proposed tighter rules in twenty twenty-two, but withdrew them in twenty twenty-five.
+
+Europe went the other way. The European Union's revised market rules ban payment for order flow for retail clients, from March twenty twenty-four. Countries where it was already common could keep it until the end of June twenty twenty-six, and Germany, where app brokers relied on it, used that exemption. Since the first of July twenty twenty-six, the ban applies in Germany too.
+
+Germany's regulator, BaFin, then warned that renaming a payment does not make it allowed. And brokers changed their model. Trade Republic, for example, now charges one euro per order and says it searches for the best price across several exchanges, as of July twenty twenty-six.
+
+First example. Under Trade Republic's old model, you paid one euro and your order went almost always to one partner trading firm, which paid the broker for it. Under the new model, you still pay one euro, but no outside firm may pay the broker for your order. The broker often fills the order itself, so the conflict has not vanished: it has moved into the price the broker gives you, and it must show why that price is a good one.
+
+Second example. In America, a saver still pays zero commission, and the market maker still pays the broker. Two continents, two ways to pay for the same service.
+
+[pause 1]
+
+Checkpoint. Since when has payment for order flow been banned for retail orders in Germany?
+
+[pause 5]
+
+Since the first of July twenty twenty-six, when Germany's exemption ended.
+
+[pause 1]
+
+Recap. Payment for order flow means a market maker pays your broker for your order, because small retail orders are low-risk to trade against. That clashes with the broker's duty of best execution, though many savers do get slightly better prices than the public quote. GameStop put it in the spotlight. America still allows it; Europe banned it, and in Germany since July twenty twenty-six.
+
+[pause 1.2]
+
+Interview corner. A real question for trading, product and client roles: "Commission-free trading: is it really free?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "No, not fully. Under payment for order flow, the broker is paid by the market maker that fills the order, because retail orders are low-risk to trade against. The saver often gets a price slightly better than the public quote. But the broker has a conflict with its duty of best execution, and the cost hides in the price, as the S E C's Robinhood case showed. That is why the European Union banned payment for order flow for retail clients, fully in Germany since July twenty twenty-six, while the United States still allows it. I would judge a broker on its total cost, including execution quality, not its headline fee."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. What is payment for order flow?
+
+[pause 6]
+
+A market maker pays a broker for sending it the broker's clients' orders, which the market maker then fills itself.
+
+Question two. Two apps both charge zero commission. Why can one still be more expensive than the other?
+
+[pause 6]
+
+Because the cost hides in the price you get. One app's orders may be filled at worse prices, with less of a better price than the public quote.
+
+Question three. Why did Robinhood stop customers from buying GameStop on the twenty-eighth of January twenty twenty-one, according to the S E C's staff report?
+
+[pause 6]
+
+Because the clearing house's safety deposit demands jumped with the wild trading, and limiting buying reduced them.
+
+Question four, an older idea. Cue, from the lesson on dark pools: a dark pool hides orders before they trade and often borrows its price from the public exchange. Payment for order flow also takes orders away from the public exchange. If more and more small orders are filled away from the exchange, what could happen to the public order book?
+
+[pause 6]
+
+It gets thinner, because fewer orders meet there, and spreads for everyone else can widen.
+
+[pause 1.2]
+
+That's the sixth On the Desk lesson. Next, in episode seventy-nine: the review of today's lessons. See you there. Educational, not financial advice.

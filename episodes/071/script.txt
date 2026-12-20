@@ -1,0 +1,139 @@
+Welcome back to your Daily Brief. This is episode seventy-one, on Wednesday, the sixteenth of December. After a day off, we're back with five episodes. This one: the markets, then a new block on how markets really work. Today's lesson: the primary market and the secondary market.
+
+A thirty-second recap. In episode sixty-eight, shares of Saudi Aramco were sold to the public for the first time, in an I P O. The first question was: who gets the money? New shares send money to the company. Old shares sold by owners send money to the sellers. And the first-day jump, called underpricing, goes to the buyers in the book, not to the seller.
+
+[pause 1.2]
+
+Part one. The markets.
+
+Our News Lab file now has full closes for Monday, the fourteenth. It also has rows for Tuesday, but those were saved in the afternoon, Berlin time, while markets were still trading. So they are a snapshot, not a close, and I won't use them. Tuesday's closes come tomorrow.
+
+On Monday, American shares fell. The S and P 500 lost a little more than one percent. It closed just under seven thousand. The Nasdaq 100, the big technology names, lost about one point four percent.
+
+In Europe, Germany's DAX rose about two tenths of a percent. The Euro Stoxx 50 was flat.
+
+Brent oil was also flat, at about eighty-five dollars a barrel, after last Friday's big fall. Gold lost about one and a half percent, to about three thousand six hundred and ninety dollars an ounce. The US ten-year Treasury yield slipped to about four point eight six percent. On Friday it was four point eight eight. The euro was close to one dollar and eight cents.
+
+Bitcoin trades every day. On Monday it was about forty-five thousand seven hundred dollars. That's about four percent below Sunday. One small correction: the file revised Saturday's Bitcoin snapshot. In episode sixty-six I said about forty-seven thousand seven hundred. The revised figure is about forty-seven thousand six hundred.
+
+What to notice. On Monday, America fell and Europe barely moved. Remember episode eighteen: Europe's markets close in the middle of the American trading day. So any part of an American move that came after Europe's close can only show up in European prices the next day.
+
+And as always, price data tells us what moved, not why. I found no published reason for Monday's fall, so I won't guess one.
+
+[pause 1.2]
+
+Part two. Today's lesson: the primary market and the secondary market.
+
+The primary market is where new securities are sold for the first time, and the money goes to whoever issues them: a company, or a government. The secondary market is where those same securities are traded later, between investors. When you buy a share on an exchange, the money goes to another investor, not to the company.
+
+Today has three ideas. One: why the second market makes the first one work. Two: how a listed company raises money again. Three: two more doors into the primary market, a direct listing and a government bond auction.
+
+[pause 1]
+
+Idea one. The secondary market makes the primary market work.
+
+Start with a picture. Two concert tickets cost the same. One can be resold if you fall ill. The other can't. Which would you pay more for? The one you can sell. The chance to get out is worth money.
+
+Shares work the same way. An investor who buys new shares in the primary market knows she can sell them tomorrow in the secondary market. That ability to sell quickly, at a fair price, has a name: liquidity. Because the exit exists, investors will pay more for new shares. Put the other way, they ask for a lower return. And a lower return demanded by investors means cheaper money for the company.
+
+Example one, with round numbers. Imagine two firms, each raising one hundred million euros. Investors in the first can sell any day. Investors in the second are locked in for ten years. To accept the lock, investors in the second will want a higher expected return, perhaps a couple of percentage points a year more. So the locked firm pays more for the same money.
+
+Example two. When a listed company sells new shares, the secondary market already shows a price. So the new shares are priced near that market price, usually a little below it to attract buyers.
+
+Research backs this. In nineteen eighty-six, Yakov Amihud and Haim Mendelson found that shares that cost more to trade earned higher returns on average. Investors want to be paid for the cost of getting out. A fair counter-view: later studies find this extra return has shrunk, as trading became cheaper. The direction holds. The size is debated.
+
+So the chain runs: a liquid secondary market, so investors pay more, so companies raise money more cheaply, so more companies can grow.
+
+[pause 1]
+
+Checkpoint. A pension fund buys Aramco shares on the Saudi exchange today. Does Aramco get any money?
+
+[pause 5]
+
+No. The money goes to whoever sold the shares. Aramco only got money in the primary market, and in its I P O, even that went to the government, the seller.
+
+[pause 1.2]
+
+Idea two. Raising money again after the listing.
+
+Picture a shared flat. Four friends own it. A new friend pays for an extra room and gets a share. Now each old friend owns less of the flat. Fair, if the new room adds enough value.
+
+That's dilution, from the Disney and Pixar deal in episode forty-five: new shares mean each old owner holds a smaller slice. A listed company that sells new shares after its I P O does a follow-on offering. In Europe, the law usually gives existing owners the first right to buy the new shares, in proportion to what they already own. A sale of new shares offered this way is called a rights issue.
+
+Example one. You own ten of a company's one hundred shares. That's a tenth. The company sells fifty new shares. If you take up your rights and buy five, you still own a tenth. If you don't, your slice shrinks. But the rights can usually be sold, so another investor pays you for the chance you gave up.
+
+Example two, a real case. In spring twenty seventeen, Deutsche Bank raised about eight billion euros in a rights issue. The new shares were offered well below the market price. Why so cheap? A deep discount makes it attractive to take up the rights, and if a holder sells them instead, the discount comes back to the holder as the price of the rights.
+
+Now the twist. Share prices often fall when a company announces new shares. In nineteen eighty-six, Paul Asquith and David Mullins found an average fall of about three percent on the announcement, for American industrial firms. One explanation, from Stewart Myers and Nicolas Majluf: managers know more than investors. If they sell new shares, investors suspect the shares are expensive. So the announcement itself is a signal.
+
+[pause 1]
+
+Checkpoint. A company announces a rights issue. You don't want to buy more shares. What can you do instead of just watching your slice shrink?
+
+[pause 5]
+
+Sell your rights. Your slice still shrinks, but the money from the rights pays you for it.
+
+[pause 1.2]
+
+Idea three. Two more doors into the primary market.
+
+Door one: the direct listing. Think of a shop that opens to the public without a launch party, just unlocks the door. In April twenty eighteen, Spotify listed in New York this way. Spotify sold no new shares and raised no new money. There was no book of orders. Existing owners were simply free to sell, and the first price came from orders on the exchange. On day one, the shares opened at about one hundred and sixty-six dollars. The trade-off: no underpricing given away and lower bank fees, but no new money and no banks lining up buyers.
+
+Door two: the government bond auction. Governments borrow all the time. Germany's finance agency sells new Bunds, the German government bonds from episode fifty, in regular auctions to a group of banks. The United States Treasury also sells its bills and notes at auction. Big banks must bid there, and other investors can bid too. You met the Treasury note in episode twenty-nine. That's the primary market for government debt.
+
+Example one. A strong auction: lots of bids for the bonds on offer. The government can borrow at a lower yield. Example two. A weak auction: few bids. The government must accept a higher yield to sell them all. And since new and old bonds compete for the same buyers, a weak auction can push yields up in the secondary market too. Yields and bond prices move opposite, so prices of existing bonds fall.
+
+That's why traders watch auction results: a live test of demand for a country's debt.
+
+[pause 1]
+
+Checkpoint. What was missing in Spotify's direct listing, compared with an I P O?
+
+[pause 5]
+
+New money and the book. Spotify sold no new shares, so it raised nothing, and no banks collected orders first to set the price.
+
+[pause 1.2]
+
+Recap. The primary market is where new securities are sold and the issuer gets the money. The secondary market is where investors trade with each other. The second market gives the first its price and its exit, and that makes capital cheaper. Listed companies raise more through follow-on offerings. A rights issue is the kind that protects old owners from dilution. And direct listings and government bond auctions are other doors in.
+
+[pause 1.2]
+
+Part three. Interview corner. "A company gets no money when its shares trade on the exchange. So why should its managers care about the share price after the I P O?" Think about a thirty-second answer. Say it out loud now.
+
+[pause 12]
+
+Here is a model answer, and yours can be different. The secondary market sets the price for every future sale of shares. If the company needs money again, through a follow-on offering or a rights issue, a higher price means fewer new shares and less dilution for existing owners. A liquid market also makes investors willing to pay more, which lowers the company's cost of money. And if the company buys another firm and pays in its own shares, as Disney did with Pixar, a strong share price is a stronger currency.
+
+[pause 1.2]
+
+Part four. The quiz. Four questions.
+
+Question one. Which market sends money to the company: primary or secondary?
+
+[pause 5]
+
+The primary market. In the secondary market, money moves between investors.
+
+Question two. Why do existing owners get the first right to buy new shares in a rights issue?
+
+[pause 5]
+
+To protect them from dilution. They can buy their share of the new stock and keep the same slice, or sell the rights.
+
+Question three. A government bond auction gets very few bids. What happens to the yield the government must pay, and why?
+
+[pause 5]
+
+It rises. With little demand, the government must offer a higher yield to sell all the bonds.
+
+Question four, from episode sixty-eight. In an I P O, the shares jump twenty percent on day one. Who gets that gain: the seller, or the buyers in the book?
+
+[pause 5]
+
+The buyers in the book. That's underpricing: the seller left money on the table.
+
+[pause 1.2]
+
+Next, episode seventy-two: exchanges, over-the-counter trading and dark pools, the places where the secondary market really happens. Tomorrow, Thursday, episode seventy-six opens with the markets and moves on to brokers, dealers and market makers: who stands on the other side of your trade. See you there. Educational, not financial advice.

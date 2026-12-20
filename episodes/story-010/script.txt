@@ -1,0 +1,93 @@
+Hello, and welcome to Road to CIO Stories. This is story number ten, for Thursday, the twenty-fourth of December. Thursday is an economy story, told from official records and economic historians. At the end, you tell the story back.
+
+What happens when the whole world ties its money to one country's promise? We go from a hotel conference in the summer of nineteen forty-four to a Sunday evening speech in August nineteen seventy-one, when that promise was put on hold. In story four, about the oil shock, you heard that the dollar's link to gold broke in nineteen seventy-one. Today is how it was built, and how it broke.
+
+[pause 1]
+
+Part one. Never again the nineteen-thirties.
+
+In July nineteen forty-four, the Second World War was still being fought. But in the small town of Bretton Woods, in the American state of New Hampshire, delegates from forty-four nations met to plan the money system for after the war. There were about seven hundred and thirty delegates.
+
+They had a bad memory to work from. The US State Department's historians describe what countries did in the Great Depression of the nineteen-thirties: high tariffs, trading blocs, and competitive currency devaluations. A devaluation means a country makes its own money cheaper against other money, so its goods look cheaper abroad. Picture two shops in the same street. One cuts its prices to steal the other's customers. The other cuts back. Soon both are poorer, and nobody has won. The State Department's historians say these moves made the world less stable, without making economies better.
+
+Two men led the planning. For Britain, the famous economist John Maynard Keynes. For America, Harry Dexter White, of the US Treasury. According to Federal Reserve History, Keynes wanted something bold: a global central bank with its own currency, called the bancor. White wanted a smaller fund. In the end, the conference agreed to build two new bodies: the International Monetary Fund, the I M F, and the bank we now call the World Bank.
+
+[pause 1]
+
+Part two. A wheel with the dollar at the hub.
+
+How did the system work? Picture a bicycle wheel. At the hub sits the American dollar. The dollar was tied to gold, at thirty-five dollars for one ounce. Foreign governments could bring dollars to the US Treasury and swap them for gold at that price.
+
+Every other currency was a spoke. Each one was tied to the dollar at a fixed rate. Federal Reserve History calls the rates "fixed but adjustable", allowed to move only within a narrow band of one percent. A country could change its rate, but only to fix what the I M F called a fundamental disequilibrium, a deep and lasting problem, and only with the I M F's agreement.
+
+Why would anyone trust the hub? Because America had the gold. A Saint Louis Fed article says that by nineteen fifty, the United States controlled nearly two-thirds of the world's gold reserves. Gold Council figures, from the I M F's data, say the same: about twenty thousand tonnes of America's own, out of about thirty-one thousand tonnes held by governments and central banks worldwide.
+
+The system was slow to start. Federal Reserve History says it only became fully working in nineteen fifty-eight, when countries removed their limits on swapping money for trade.
+
+[pause 1]
+
+Part three. Too many dollars, not enough gold.
+
+Now the crack. After the war, Europe and Japan rebuilt. Their exports grew more competitive. Federal Reserve History says dollars piled up abroad, while the world's supply of gold grew only slightly. Eventually there were more dollars held abroad than the United States had gold.
+
+Think of a coat check at a theatre. Each ticket promises one coat. Now imagine the coat check keeps printing tickets, faster than coats arrive. For a while, nobody minds. Then one evening, a few people wonder whether there are really enough coats. And they all walk to the counter at once.
+
+The economist Robert Triffin saw this problem early. It is now called the Triffin dilemma. Federal Reserve History explains it like this. If the world wants to hold dollars as savings, America must keep sending more dollars abroad than it gets back. But the more dollars pile up abroad, the less people trust them. The economic historian Michael Bordo describes the other side of Triffin's trap. If America stopped sending dollars out, Triffin warned, the world could run short of money, as in the nineteen-thirties. Bordo notes that this warning never came true.
+
+The numbers show the leak. According to Bordo, by nineteen fifty-nine, the gold America held was only about equal to all the dollars foreigners held. By nineteen sixty-four, the dollars held by foreign central banks alone were bigger than America's gold.
+
+People tried to plug the leak. In October nineteen sixty, the price of gold in the London market briefly jumped to about forty dollars and fifty cents. Bordo says this came from fears that a new president would bring inflation. So in nineteen sixty-one, America and seven other central banks formed the London Gold Pool. They sold gold to hold the market price near thirty-five dollars. In March nineteen sixty-eight, the pool broke up. From then on, central banks dealt with each other at the official price, and the private market price was free to move.
+
+And the gold kept leaving. In nineteen fifty-seven, America's official gold was still about twenty thousand tonnes. By nineteen seventy-one, it was about nine thousand tonnes. Less than half was left.
+
+[pause 1]
+
+Part four. A weekend at Camp David.
+
+By the summer of nineteen seventy-one, the coat check was in trouble. Bordo and his fellow historian Barry Eichengreen write that the gold window, the American counter where foreign governments swapped dollars for gold, closed after France and Britain made clear they intended to swap more dollars for gold.
+
+In the middle of August, President Richard Nixon took fifteen advisers to Camp David, the presidential retreat. They stayed from Friday to Sunday. Federal Reserve History names three of them: the head of the Federal Reserve, Arthur Burns; the Treasury Secretary, John Connally; and a Treasury official called Paul Volcker.
+
+On Sunday, the fifteenth of August, at nine in the evening, Nixon spoke to the nation on radio and television. He said that the speculators had been waging an all-out war on the American dollar. Then came the key line. He had directed Secretary Connally to suspend temporarily the convertibility of the dollar into gold. In plain words: foreign governments could no longer swap their dollars for American gold.
+
+There was more. He ordered a freeze on all prices and wages for ninety days. And he added an extra tax of ten percent on goods imported into the United States. He told Americans that if they wanted to buy a foreign car, or travel abroad, their dollar might buy slightly less.
+
+The coat check had closed its counter. The tickets were still money. But they were no longer a claim on a coat.
+
+[pause 1]
+
+Part five. After the shock.
+
+World leaders tried to rebuild the wheel. In December nineteen seventy-one, at the Smithsonian Institution in Washington, the big rich countries agreed on new fixed rates, around a cheaper dollar. Federal Reserve History puts the dollar's effective fall at about ten percent. But the patch did not hold. In March nineteen seventy-three, the State Department's historians say, six European countries floated their currencies together against the dollar. Floating means a currency's price is set each day by buyers and sellers, not by a promise. The State Department calls this the effective end of the Bretton Woods fixed rate system.
+
+What about inflation, the thing the freeze was meant to fight? Federal Reserve History says inflation was practically halted during the ninety-day freeze, but soon came back. Over time, it kept rising.
+
+[pause 1]
+
+What it teaches.
+
+Three lessons.
+
+One. A fixed price only holds while people believe the promise behind it. When the paper claims grow faster than what backs them, trust can run out suddenly, like a queue at the coat check.
+
+Two. Fixed rates tie every country to the choices of the country at the hub. The country at the hub must keep its own prices steady. If its prices rise, the others either import its inflation, or they break away. Bordo's view is that American policy became too inflationary after nineteen sixty-five, and that this broke the system's main rule. He adds that surplus countries didn't want to make their own money dearer and keep soaking up dollars. In episode ten, you met the currency effect: when the dollar moves against the euro, every dollar asset changes its value in euros. After nineteen seventy-three, those moves became an everyday part of investing.
+
+Three, the limit, and the debate. Was the system doomed from the start, or was it ruined by bad choices? Triffin's warning points to the design. Bordo puts much of the blame on policy, above all American inflation after nineteen sixty-five, but he also names flaws in the design. In their joint paper, Bordo and Eichengreen call this kind of gold and dollar system fragile, open to sudden losses of trust, and a way for one country's policy mistakes to spread to others. A good analyst says which view is whose.
+
+[pause 1]
+
+Now it's your turn. The sixty-second tell it back.
+
+Tell the story of Bretton Woods out loud, in three parts. One: the situation. What was built in nineteen forty-four, and why? Two: the problem. What went wrong in the nineteen-sixties? Three: what happened in August nineteen seventy-one, and what it teaches. Use the words hub, Triffin dilemma and gold window once each. Go.
+
+[pause 60]
+
+Here's one way to tell it. In nineteen forty-four, forty-four nations met at Bretton Woods to avoid the competitive devaluations of the nineteen-thirties. The dollar became the hub, tied to gold at thirty-five dollars an ounce, and other currencies were tied to the dollar. But dollars piled up abroad faster than America's gold. That's the Triffin dilemma: the world needs more dollars, and more dollars mean less trust. America's gold fell by more than half. In August nineteen seventy-one, Nixon closed the gold window. By March nineteen seventy-three, European currencies floated against the dollar. The lesson: a fixed price lasts only while people trust the promise behind it.
+
+[pause 1]
+
+Tomorrow is Friday, Christmas Day, so it's a company story, and a toy one: LEGO. In the early two thousands, the company that makes the famous bricks came close to going bust. You'll hear how it got there, from its own annual reports, and what it changed.
+
+Today's facts come from Federal Reserve History; the US State Department's Office of the Historian; the I M F; President Nixon's address of the fifteenth of August, nineteen seventy-one; Michael Bordo's work on Bretton Woods, and his paper with Barry Eichengreen; the Saint Louis Fed; and gold reserve figures from the World Gold Council, based on I M F data. The sources are in the show notes.
+
+Educational, not financial advice.

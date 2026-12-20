@@ -1,0 +1,119 @@
+Welcome back to your Daily Brief. This is episode eighty-eight, on Saturday, the nineteenth of December. For the markets, go back to episode eighty-six. Our Saturday series has not opened yet, so today the slot goes to the deal of the week, in our series Deals and Corporate Finance. Today: a merger that failed. America Online and Time Warner, announced in January two thousand.
+
+[pause 1.2]
+
+A thirty-second primer of two ideas this lesson uses. First, a share is a small piece of ownership in a company. Own one share out of a hundred, and you own that same slice of the company and of its profits. Second, from the Disney and Pixar lesson: a buyer can pay with its own shares instead of cash. Then the seller's owners become owners of the buyer, and they share the future, good or bad. Keep both in mind. Let's go.
+
+[pause 1.2]
+
+Part one. Today's lesson. A merger that failed.
+
+Today has three ideas. One: paying with an expensive currency, and who wins when the buyer's shares are overpriced. Two: synergy promised against synergy delivered. Three: goodwill, and what a giant write-down tells you.
+
+First, the deal in one minute. On the tenth of January, two thousand, America Online, or A O L, agreed to combine with Time Warner. A O L was America's biggest online service: people dialled into the internet through a phone line. Time Warner was an old media empire: Warner Brothers films, C N N, magazines and cable television. The deal was all in shares, no cash. The new company, A O L Time Warner, was valued at about three hundred and fifty billion dollars on the day. A O L's owners would hold about fifty-five percent of it, and Time Warner's owners about forty-five percent. The deal was completed a year later, in January two thousand and one.
+
+[pause 1]
+
+Idea one. Paying with an expensive currency.
+
+Start with a picture. You hold concert tickets for a band everyone is suddenly crazy about. You suspect the hype won't last, so you swap the tickets now for something solid: a small house. A year later the tickets are worth little. You still have the house.
+
+That was A O L's position. Near the peak of the dot-com bubble, its shares were priced very high. On the day of the deal, A O L was worth more than one hundred and sixty billion dollars on the stock market. Time Warner was worth about eighty-three billion. Yet a New York Times look back in two thousand and ten put it simply: A O L's stock price made it worth twice as much as Time Warner, with less than half the cash flow. Cash flow is the money a business really brings in.
+
+So A O L used its expensive shares as money. On the last trading day before the deal, the offer was worth about seventy percent more than Time Warner's own share price. That extra amount, above the target's market price, is called a takeover premium. Here is the mechanism. When the buyer's shares are overpriced, the premium on paper is bigger than the premium in real value. The buyer's owners give away pieces of something that is worth less than its price.
+
+Two round-number examples. Example one. Your company's shares are priced at two hundred euros, but honestly worth only one hundred. You buy a company worth a hundred million euros and pay with shares priced at a hundred and fifty million. On paper, you paid half again what it is worth. In real value, you handed over shares worth only seventy-five million. Your owners win, and the sellers lose.
+
+Example two, with honest prices. Your shares are fairly priced, and you pay the same hundred and fifty million in shares. Now you really did overpay by fifty million, and your own owners carry it.
+
+So always ask: is the buyer's currency fairly priced? Remember from the lesson on new shares: when managers choose to sell new shares, it can hint that they think their shares are expensive. Paying for a company with shares can send the same signal.
+
+[pause 1]
+
+Checkpoint. When a buyer pays with overpriced shares, which side tends to win? The buyer's owners. The sellers take the risk that the shares are worth less than they look.
+
+[pause 1.2]
+
+Idea two. Synergy promised, synergy delivered.
+
+The picture: two neighbours combine a bakery and a coffee shop under one roof. On paper, coffee drinkers will buy cakes. But the two owners argue about everything, and then a big chain opens across the street.
+
+Synergy means the two companies together are worth more than the two apart. It is why a buyer can pay a premium. A O L and Time Warner promised a lot of it. Time Warner had films, news and magazines. A O L had millions of people online every day. The plan was to bring Time Warner's films, news and advertising to A O L's online audience. At an analyst call in January two thousand, A O L said the combined company would have a revenue base of more than forty billion dollars in its first full year.
+
+Three things got in the way. First, the bubble burst. Within weeks of the announcement, the Nasdaq index of technology shares peaked, in March two thousand. By the time the deal closed, internet shares were falling hard, and in two thousand and one the American economy went into recession. Second, technology moved. A O L's core business was dial-up: slow access through a phone line. Fortune magazine noted that at the time of the merger, only three percent of Americans had broadband, the fast, always-on connection. Broadband spread quickly, and it came from cable and phone companies, which competed directly with A O L. Third, the people. Fortune described the cultures as a problem from the start: aggressive internet people on one side, a staid corporate side on the other.
+
+Two round-number examples. Example one. Two shops each earn ten a year, so twenty together. The buyer pays for a promise of thirty together. If the combined shop earns thirty, the price was fair. If it earns twenty-two, the buyer paid for eight that never came.
+
+Example two, when the world moves. If half of a business's customers switch to a new technology sold by someone else, its profit can roughly halve, whatever the merger promised.
+
+[pause 1]
+
+Checkpoint. Why can a clever-sounding merger fail? Because synergy is a forecast. If the market crashes, the technology moves or the teams can't work together, the extra value never appears, and the buyer has overpaid.
+
+[pause 1.2]
+
+Idea three. Goodwill, and what a giant write-down tells you.
+
+The picture: you pay three thousand euros for a used guitar that, as an instrument, is worth one thousand. You pay the extra because a famous musician once played it. That extra is not wood and strings. It is the value of a name and a story.
+
+In company accounts, this is called goodwill. When one company buys another, it records the target's assets that can be named and valued one by one, such as buildings, contracts and brands, minus its debts, at what they are worth. Whatever the buyer paid above that goes on the books as goodwill. So goodwill is the part of the price paid for hopes: synergy, customers, reputation.
+
+Here is the mechanism. Under the American accounting rule that took effect in two thousand and two, goodwill is not slowly used up. Instead, every year the company must test it: is the business it bought still worth what is on the books? If not, it writes the goodwill down. That write-down is booked as a loss in that year's profit. But no cash leaves the company at that moment. The cash, or the shares, left years earlier, when the deal was paid. So a write-down is an admission: we paid too much.
+
+Two round-number examples. Example one. A company pays a hundred million for a firm whose named assets, minus debts, are worth forty million. It records sixty million of goodwill. Three years later the firm is worth only seventy million in total. So thirty million of goodwill is written off, and that year's profit falls by thirty million, with no cash leaving.
+
+Example two, the real one. In two thousand and two, A O L Time Warner made a loss of about ninety-nine billion dollars, the biggest annual loss of any American company until then. Most of it came from writing down goodwill, much of it tied to the A O L business. One charge of about fifty-four billion came early in the year, when the new rule started. Another, of about forty-five billion, came at the end of the year.
+
+What happened next? In two thousand and nine, Time Warner spun off A O L as a separate company. That means it handed A O L's shares to its own shareholders: one A O L share for every eleven Time Warner shares. By the New York Times's count in two thousand and ten, the two separated companies were worth about one-seventh of what they were worth on the day of the merger.
+
+[pause 1]
+
+Checkpoint. A company announces a huge goodwill write-down. Has cash just left the company? No. The money left when the deal was paid. The write-down admits the hopes were overpriced.
+
+[pause 1.2]
+
+The strongest counter-view. Was it really a failure for everyone? The economists Andrei Shleifer and Robert Vishny, in a paper published in two thousand and three, called A O L's purchase of Time Warner a classic merger of the bubble years. In their view, the core was an overvalued A O L buying Time Warner's hard assets with its own shares. Their argument: A O L's owners still did badly, but would probably have done even worse holding only an inflated internet stock when the bubble burst. And they note that it turned into a disaster for the Time Warner shareholders who held on to their new shares. So the deal failed as a business, but as a swap of currencies, it may have helped one side.
+
+[pause 1]
+
+Quick recap. One: when a buyer pays with overpriced shares, its owners tend to win and the sellers carry the risk. Two: the promised synergy never came, because of the crash, broadband and a clash of cultures. Three: goodwill is the part of a price paid for hopes, and a write-down admits the hopes were overpriced.
+
+[pause 1.2]
+
+Part two. Interview corner. "A company announces a very large goodwill write-down. What does it tell you, and what does it not tell you?" Answer out loud, in thirty seconds.
+
+[pause 30]
+
+A model answer; yours can differ. It tells me the company paid more for a past deal than the business is worth today, so the expected synergy did not come. It does not mean cash left today: the money left when the deal was paid. I would ask what went wrong, whether management still makes deals the same way, and whether the deal was paid in shares, which shifts who carried the loss. A O L Time Warner in two thousand and two is the classic case.
+
+[pause 1.2]
+
+Part three. The quiz. Four questions. Pause and answer out loud.
+
+Question one. A buyer's shares are priced at double what they are honestly worth, and it pays for a target entirely in shares. Who tends to win?
+
+[pause 6]
+
+The buyer's owners. They swap overpriced shares for real assets.
+
+Question two. Name two of the three reasons why the synergy between A O L and Time Warner never appeared.
+
+[pause 6]
+
+Any two of these: the dot-com crash and recession, the move from dial-up to broadband, and the clash of cultures.
+
+Question three. A company pays a hundred million for a firm whose named assets, minus debts, are worth forty million. What is the sixty million called, and what happens if the firm later turns out to be worth less?
+
+[pause 6]
+
+Goodwill. If the business is worth less, it is written down. That cuts profit, but no cash leaves at that moment.
+
+Question four, from the Disney and Pixar lesson. Cue: in an all-share deal, the seller's owners become owners of the buyer. So why did Time Warner's owners share in the collapse that followed, instead of walking away with a fixed price?
+
+[pause 6]
+
+Because they were paid in shares. They became owners of A O L Time Warner, so when its value fell, they carried part of the loss. Well done.
+
+[pause 1.2]
+
+Next, in episode eighty-nine: the review of the week. See you there. Educational, not financial advice.

@@ -2,6 +2,8 @@
 
 Ehsan, 27 Nov 2026: **fully automatic**. The writer pushes straight to `main` after the critic pass; GitHub Actions (`.github/workflows/publish.yml`) then builds the MP3s, stores them in Releases and updates the feed. Nobody approves in between, so the critic pass is the only gate. Mistakes are corrected in the next episode, never by re-rendering.
 
+**PAUSE (Ehsan, 14 Dec 2026): Tue 15 Dec 2026 only** (Ehsan ended the pause early on 15 Dec: he caught up). If today (Berlin) is 15 Dec 2026, write nothing. From Wed 16 Dec write as normal, continuing from the next lesson in STATUS.md, exactly where Mon 14 Dec ended (SCHEDULE.csv drifts; note it in STATUS.md).
+
 Read first: PROJECT.md, CURRICULUM.md (format and order), SOURCES.md, CRITIC.md, TAUGHT.md, STATUS.md, GLOSSARY.md, INTERVIEW_BANK.md, PRETRADE_CHECKLIST.md.
 
 ## 1. Set up

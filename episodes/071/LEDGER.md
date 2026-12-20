@@ -1,0 +1,23 @@
+# Ep 071 ledger proposals (writer fills TAUGHT.md, GLOSSARY.md, INTERVIEW_BANK.md from this)
+
+## TAUGHT.md rows
+| 368 | Primary market (new securities sold for the first time, money to the issuer: company or government) vs secondary market (same securities traded later between investors; money to the other investor, not the company) | 071 (MM W7-1) | FULL (definition; checkpoint: pension fund buys Aramco on the exchange, Aramco gets nothing) | 071 checkpoint 1, Q1, interview | "The secondary market is where those same securities are traded later, between investors." |
+| 369 | Liquidity (ability to sell quickly at a fair price); a liquid secondary market makes investors pay more / demand a lower return for new securities → cheaper capital for issuers; new shares of listed firms priced near (a little below) the market price; Amihud-Mendelson 1986, counter-view: premium has shrunk (Ben-Rephael et al. 2015) | 071 (MM W7-1) | FULL (resellable concert ticket; 100 m euros sellable any day vs locked 10 years; follow-on priced off the market) | 071 interview | "The chance to get out is worth money." |
+| 370 | Follow-on (seasoned) offering; rights issue (existing owners get first right to buy new shares in proportion to what they own, protects against dilution; rights usually tradeable, so non-participants are paid; deep discount) | 071 (MM W7-1) | FULL (shared flat; 10 of 100 shares, 50 new, buy 5 keep a tenth; Deutsche Bank 2017 about 8 bn euros) | 071 checkpoint 2, Q2, interview | "A sale of new shares offered this way is called a rights issue." |
+| 371 | Announcement effect of new share issues: prices often fall (Asquith-Mullins 1986, about −3% for US industrial firms); signal explanation (Myers-Majluf 1984: managers know more; selling shares hints they are expensive) | 071 (MM W7-1) | FULL (definition, mechanism, study) | — (not quizzed) | "So the announcement itself is a signal." |
+| 372 | Direct listing (classic direct listing, like Spotify 2018: existing shares start trading without a new share sale or bookbuilding; first price from exchange orders; no underpricing, lower fees, but no new money, no banks lining up buyers; since Dec 2020 NYSE also allows primary direct listings that raise money, not taught) | 071 (MM W7-1) | FULL (shop opening without a launch party; Spotify NYSE April 2018, opened about 166 dollars) | 071 checkpoint 3 | "Spotify sold no new shares and raised no new money." |
+| 373 | Government bond auctions = primary market for government debt (Finanzagentur sells Bunds to a bank auction group; US Treasury auctions notes and bills); strong auction → lower yield, weak auction → higher yield, can push secondary yields up and existing bond prices down | 071 (MM W7-1) | FULL (strong vs weak auction examples; links rows 286 Bund, 197 Treasury note) | 071 Q3 | "a live test of demand for a country's debt" |
+| 374 | Pre-emption right in EU law (Directive 2017/1132 Art. 72; can be limited by shareholder vote) | 071 (MM W7-1) | MENTIONED ("the law usually gives existing owners the first right") | — | "In Europe, the law usually gives existing owners the first right" |
+Upgrades/notes: row 21 / 359 IPO unchanged. Row 135 asynchronous closes re-used in markets "what to notice" (ep 071).
+
+## GLOSSARY.md
+- **Primary market:** where new securities are sold for the first time; the issuer (a company or a government) gets the money. Example: a government bond auction.
+- **Secondary market:** where existing securities trade between investors; the company gets nothing. Example: buying a share on an exchange.
+- **Liquidity:** how quickly you can sell something at a fair price. Example: a concert ticket you can resell is more liquid than one you can't.
+- **Follow-on offering (seasoned offering):** a listed company sells new shares after its IPO.
+- **Rights issue:** new shares offered first to existing owners, in proportion to what they hold, usually at a discount; the rights can usually be sold. Example: Deutsche Bank 2017, about 8 billion euros.
+- **Direct listing:** a company's existing shares start trading without a new share sale or a book of orders. Example: Spotify, April 2018.
+- **Bond auction:** how governments sell new bonds; strong demand means a lower yield. Example: Germany's finance agency selling Bunds.
+
+## INTERVIEW_BANK.md
+- (ep 071, W7 #1 primary vs secondary markets) "A company gets no money when its shares trade on the exchange. So why should its managers care about the share price after the IPO?" Model: the secondary price sets the price of every future share sale (follow-on, rights issue): higher price → fewer new shares, less dilution; liquidity makes investors pay more → lower cost of capital; shares as acquisition currency (Disney-Pixar).

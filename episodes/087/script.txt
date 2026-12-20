@@ -1,0 +1,153 @@
+Welcome back to your Daily Brief. This is episode eighty-seven, on Saturday, the nineteenth of December. Markets are closed today. The weekend markets update is in the first episode of the day, episode eighty-six.
+
+[pause 1.2]
+
+A quick recap. In episode eighty-six: liquidity has three sides, cost, depth and resilience, and it disappears in a storm. Market impact is the move that your own big order causes.
+
+Today, How markets really work, lesson six: short selling, margin and leverage. In short: trading with someone else's shares, or someone else's money.
+
+[pause 1]
+
+Today, three ideas. One: short selling, and why its losses have no ceiling. Two: margin, and the call nobody wants. Three: leverage, and how borrowing turns a fall into a forced sale.
+
+[pause 1]
+
+Idea one. Short selling.
+
+The everyday picture. Your neighbour lends you his bicycle for a month, and you sell it today for five hundred euros. At the end of the month you buy the same model second-hand and hand it back. If bicycles got cheaper, you keep the difference. If they got dearer, you pay it.
+
+A short sale works the same way with shares. You borrow shares, through your broker or prime broker, and sell them at once. Later you buy the same number back and return them. You profit if the price fell in between. Meanwhile you pay the lender a fee: usually small, but much higher for shares many people want to borrow. Any dividend goes to the lender too.
+
+Owning a share is called being long. Selling borrowed shares is being short.
+
+Now the uneven part. If you sell short, the best case is that the share goes to zero, so your gain is capped at the price you sold for. But a price has no ceiling, so neither does your loss.
+
+First example, round numbers. You short one share at one hundred euros. It falls to fifty. You buy it back and return it: you gain fifty, half of what you sold it for.
+
+Second example. Same short at one hundred, but the share climbs to three hundred. Now buying it back costs three hundred. You lose two hundred, twice what you sold it for.
+
+That is why short sellers fear the short squeeze. When a price rises, some short sellers rush to buy back to stop their losses. That buying pushes the price up further, which forces more of them to buy. The rise feeds itself.
+
+One of the most famous squeezes happened in Germany. On Sunday, the twenty-sixth of October, two thousand and eight, Porsche made an announcement. It said it held about three quarters of Volkswagen's ordinary shares, counting shares and options linked to them. About forty-three percent were shares it owned. The state of Lower Saxony held about a fifth. That left only about one share in twenty for everyone else. Short sellers, by one study's count, had sold more than twice that many, and now had to buy them back.
+
+On Friday, Volkswagen had closed at about two hundred and ten euros. By Tuesday it passed one thousand euros, and for a moment Volkswagen was the most valuable listed company in the world. A study in the Journal of Financial Economics estimates that short sellers lost more than twenty billion euros.
+
+[pause 1]
+
+Checkpoint. Why can a short seller lose more than the price they sold the share for?
+
+[pause 5]
+
+Because the gain stops at the sale price, but the share's price has no ceiling, so buying it back can cost more and more.
+
+[pause 1.2]
+
+Idea two. Margin.
+
+The everyday picture. A bank lends you part of the price of a flat, with the flat as security. Now imagine the bank checks the flat's value every evening, and if it drops too far, it phones you: pay in more, or it sells the flat.
+
+Buying on margin means buying partly with money borrowed from your broker, with the shares as collateral. Two levels matter.
+
+The first is the initial margin: how much of the price you must pay yourself. In America, as of December twenty twenty-six, the Federal Reserve's Regulation T lets you borrow up to half the purchase price. Many brokers ask for more.
+
+The second is the maintenance margin: the smallest part of the account's value that must stay your own money. The American brokers' regulator, FINRA, sets a minimum of a quarter, and many brokers set more. Fall below that line and you get a margin call: pay in more, or the broker sells. The S E C warns that a broker can sell without asking you first.
+
+First example, round numbers. You put in ten thousand euros and borrow the same again. So you buy twenty thousand euros of shares. The shares fall by a quarter. The loan stays the same size, so your own money halves, to about five thousand. A quarter fall in the shares became a half fall in your money.
+
+Second example. Same account, with a maintenance line of one quarter. A fall of about a third in the shares triggers the call. If you can't pay, the broker sells at the low price, and your loss is locked in, even if the shares recover next week.
+
+Short sellers face margin too. They must leave money with the broker, and when the price rises, the broker asks for more. So a rising price can force a short seller to buy back, even one who still believes the share will fall.
+
+[pause 1]
+
+Checkpoint. What is a margin call?
+
+[pause 5]
+
+A demand from the broker to pay in more, because your own share of the account fell below the maintenance line. If you don't pay, the broker can sell.
+
+[pause 1.2]
+
+Idea three. Leverage, and how a fall becomes a forced sale.
+
+The everyday picture. A ladder lets you reach higher. The higher you climb, the more a small wobble at the bottom moves you at the top.
+
+Leverage means controlling more assets than your own money, by borrowing. You met it with prime brokers: one hundred million of the fund's own money, plus a fifty million loan. Together they buy one hundred and fifty million of shares, so gains and losses grow by half.
+
+Leverage makes a bet bigger, not better. The real danger is that a lender can ask for more collateral at the worst possible moment.
+
+First example, round numbers. A fund has one hundred million of its own and controls five hundred million of shares. That is five times its money. A fall of ten percent in its shares costs fifty million. Half of its own money is gone.
+
+Second example. A fall of twenty percent wipes out all of its own money. Long before that, lenders call for more collateral, so the fund must sell. Selling many shares at once pushes prices down: market impact, which makes the next margin call bigger.
+
+Now the real case: Archegos Capital Management, a family office, meaning a firm that invested one man's fortune, Bill Hwang's. It borrowed from several banks at once, partly through contracts called swaps, which come later in the course. Each bank saw only its own part.
+
+According to the American regulator, the S E C, Archegos had about one and a half billion dollars in March twenty twenty. A year later, it had more than thirty-six billion. At its peak its positions reached about one hundred and sixty billion dollars: more than four times its own money, in a small number of shares.
+
+In late March twenty twenty-one, some of those shares fell. Archegos could not meet the margin calls, and the banks sold its positions in huge blocks. Credit Suisse alone lost about five and a half billion dollars, by its own report. In twenty twenty-four, a New York jury convicted Hwang of fraud.
+
+Leverage did not cause those shares to fall. It turned a fall into a forced sale, and a forced sale into a collapse.
+
+[pause 1]
+
+Checkpoint. A fund controls five times its own money. Roughly what share of its own money does a ten percent fall wipe out?
+
+[pause 5]
+
+About half. Leverage of five multiplies the fall by five. So a ten percent fall costs about half of the fund's own money.
+
+[pause 1.2]
+
+So, is short selling good or bad? The case for it: short sellers hunt for overpriced and even fraudulent companies, and their selling pulls prices towards fair value. A study by Boehmer and Wu, published in twenty thirteen, found that more short selling makes prices more accurate.
+
+A German case. In February twenty nineteen, after the Financial Times questioned Wirecard's accounts, BaFin, the German supervisor, banned new short positions in Wirecard for two months. In June twenty twenty, Wirecard said one point nine billion euros on its books probably did not exist, and filed for insolvency within days. The short sellers had been right.
+
+In the two thousand and eight crash, many countries banned short selling. Beber and Pagano studied those bans in the Journal of Finance: they hurt liquidity, slowed price discovery, and mostly failed to hold up prices. The other side says short sellers can pile on in a panic or spread false rumours. So European rules, as of December twenty twenty-six, require large short positions to be reported, and let supervisors ban short selling for a limited time.
+
+[pause 1.2]
+
+Recap. A short seller borrows shares, sells them and buys them back later: the gain is capped, the loss is not, and a squeeze feeds itself, as at Volkswagen. Margin is buying with borrowed money: fall below the maintenance line and you get a margin call, or a forced sale. And leverage makes the bet bigger, not better: lenders can force you to sell at the worst moment, as Archegos learned.
+
+[pause 1.2]
+
+Interview corner. A real question for risk and portfolio roles: "What does leverage do to an investor's risk?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "Leverage multiplies gains and losses on the investor's own money, but does not make the investment better. The bigger danger is funding: when prices fall, lenders ask for more collateral, so a loss can become a forced sale, and forced selling pushes prices down further. Archegos in twenty twenty-one is the example: concentrated positions, money from several banks, margin calls it could not meet. So I would watch how much leverage, how concentrated, and what makes the lenders call."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. You short a share at one hundred euros. What is the most you can gain, and what is the most you can lose?
+
+[pause 6]
+
+At most one hundred euros, if the share falls to zero. The loss has no limit, because the price can keep rising.
+
+Question two. What is a short squeeze, and why did Volkswagen's in October two thousand and eight go so high?
+
+[pause 6]
+
+A rising price forces short sellers to buy back, and their buying pushes it higher still. At Volkswagen, Porsche and Lower Saxony together held almost all the ordinary shares, so very few were left for short sellers to buy.
+
+Question three. You buy shares with half your own money and half borrowed. The shares fall by a quarter. Roughly what happens to your own money?
+
+[pause 6]
+
+It halves. The loan stays the same size, so the whole fall comes out of your part.
+
+Question four, an older idea. Cue: a prime broker is a hedge fund's home base. Which of its services makes short selling possible?
+
+[pause 6]
+
+Lending securities: the prime broker finds shares the fund does not own and lends them for a fee, so the fund can sell them short.
+
+[pause 1.2]
+
+Tomorrow, Sunday, lesson seven of How markets really work: the life of a trade. What happens after you press "buy": clearing, settlement, custody, and corporate actions such as dividends.
+
+That's How markets really work, lesson six. See you in the next episode. Educational, not financial advice.

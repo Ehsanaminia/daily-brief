@@ -1,0 +1,163 @@
+Welcome back to your Daily Brief. This is episode eighty-one, on Friday, the eighteenth of December. Fridays are different: this week in review, then the Myth versus Math report, an On the Desk lesson, a mock interview, and a spaced review.
+
+A thirty-second recap of yesterday. A broker is your agent: it carries out your order and never owns the shares. A dealer trades from its own account, and a market maker is a dealer that always shows a price to buy and a price to sell. A market order guarantees the trade, not the price. A limit order guarantees the price, not the trade. And payment for order flow means a market maker pays your broker to send it your orders.
+
+[pause 1.2]
+
+Part one. The markets this week.
+
+Our data comes from the News Lab file, checked just after midnight, Berlin time. It was last saved early on Thursday morning. Its newest full closes are from Wednesday, the sixteenth of December. It has no Thursday closes yet for shares, bonds, oil or gold, so this review runs from last Friday's close to Wednesday's close.
+
+One update first. Yesterday I said the file's Tuesday rows for shares and bonds were saved before the close, so I didn't use them. They have now been replaced with real closes. Oil, gold, the euro and Bitcoin for Tuesday did not change, so there is nothing to correct.
+
+Now the week, Friday to Wednesday.
+
+The S and P 500 fell a little over one percent, to just under seven thousand. Monday and Tuesday were both down more than one percent. Wednesday won back a little more than one percent. The Associated Press called Monday's trading shaky: the index gave up a morning gain and fell. On Tuesday it closed at six thousand eight hundred and ninety-three, the same figure the Associated Press reported.
+
+The Nasdaq 100, the big technology shares, ended almost where it started. It fell on Monday and Tuesday, then jumped about two percent on Wednesday.
+
+Europe was weaker. The DAX and the Euro Stoxx 50 each lost about two percent, and Europe did not join Wednesday's rebound. Emerging market shares, through the fund our file follows, fell about two and a half percent.
+
+Bonds. The US ten-year Treasury yield fell on Monday and Tuesday, then rose on Wednesday. Over the whole week it ended almost exactly where it began, a little under four point nine percent.
+
+Gold slipped about one percent, to about three thousand seven hundred dollars an ounce. Brent oil rose about one percent over the week, to about eighty-six dollars a barrel. It fell on Tuesday, then jumped about three percent on Wednesday. The euro ended the week where it started, at about one dollar and eight cents.
+
+And Bitcoin, which trades every day, fell about seven percent from Friday to Wednesday, to about forty-four thousand dollars.
+
+[pause 1.2]
+
+Part two. The headlines. For each one, I name who reported it.
+
+Headline one: a shaky Monday, after last Thursday's big fall. The Associated Press wrote that last Thursday's slide came from, quote, "worries about higher interest rates and the resilience of the AI economy." On Monday it gave no single cause, only that trading was unsettled. So I won't give one either.
+
+Headline two, Tuesday: a Federal Reserve official spoke about next year. TheStreet reported that John Williams, the president of the New York Fed, said in prepared remarks that, quote, "some further tightening of the stance of policy will likely be appropriate next year." He also said that price pressure from the artificial intelligence boom had become a persistent driver of inflation. That is his reading, from one official, not a decision of the whole Fed.
+
+Headline three: Wednesday's rebound and oil's rise. I looked for a published reason for Wednesday's technology jump and for oil's three percent gain that day, and I did not find one I could check. So here, price data tells us what moved, not why.
+
+[pause 1.2]
+
+What to notice this week. Last week, the Fed raised rates and said more rises could come next year. This week, one of its officials repeated that message. Remember episode forty-three: in a nearly efficient market, mainly surprises move prices. A message that repeats what is already expected should move prices less than the first surprise did. It is a way of thinking, not proof of what moved this week.
+
+And a link to our lessons. In episode seventy-six we learned that when uncertainty rises, market makers widen their spreads and show smaller sizes. So on shaky days like Monday, trading usually gets more expensive, exactly when many people want to trade. That is a mechanism to watch for, not something our closing prices can show.
+
+One more thing to notice: on Wednesday, America and Europe parted ways. Technology shares in New York jumped, while the DAX and the Euro Stoxx 50 fell about one percent each. Keep the clock in mind when you compare them. European exchanges close in the late afternoon, Berlin time, while New York trades for several more hours. So news that arrives late in the day can reach American prices first, and Europe can only answer the next morning. Our closing prices can't tell us whether that happened this Wednesday, and I found no published reason for the split.
+
+[pause 1.2]
+
+Part three. In plain English: one word from this week's headlines.
+
+Tightening. When a central bank tightens, it makes money harder and more expensive to borrow, mainly by raising its key interest rate. Real-life example: it is like a parent who cuts the monthly allowance: spending slows, though not overnight. For a whole economy, the full effect can take a year or more to show.
+
+And the opposite is easing: cutting rates to make borrowing cheaper. When you hear an official say "further tightening", the message is that borrowing costs may rise again. A link from our lessons: when the expected path of rates rises, bond prices tend to fall, the see-saw, and shares whose profits lie far in the future tend to suffer most. Read it as "tends to", never as "must".
+
+[pause 1.2]
+
+Part four. The week in one chain. This week, we followed one share from its birth to your trade.
+
+A company sells new shares for the first time in the primary market, and the money goes to the company. Saudi Aramco did that in twenty nineteen. After that, the same shares change hands between investors in the secondary market, and the company gets nothing. But a liquid secondary market makes investors willing to pay more for new shares, so the company raises money more cheaply. Trading happens on lit exchanges, over the counter with dealers, or in dark pools. On an exchange, the day opens and ends with auctions, and the closing auction has become very crowded. Your order reaches the market through a broker. A market maker stands on the other side and earns the spread. Your order type decides whether you get certainty of trading or certainty of price. And if your broker is paid for your order flow, you need to ask whether you still got the best price. And from Monday's rules: none of this may be used for trading on secrets or faking prices.
+
+[pause 1.2]
+
+Part five. The vocabulary sprint, from this week's lessons. I say a word. You explain it out loud in one sentence before I do.
+
+Secondary market.
+
+[pause 4]
+
+Where investors trade existing securities with each other. The money goes to the other investor, not to the company.
+
+Rights issue. A cue: it protects existing owners.
+
+[pause 4]
+
+New shares offered first to existing owners, in proportion to what they already own, so they can avoid being diluted.
+
+Free float. A cue: Aramco sold only a small slice of its shares.
+
+[pause 4]
+
+The part of a company's shares that is actually available to trade, not locked up with a government, a family or a long-term owner.
+
+Dark pool.
+
+[pause 4]
+
+A venue where orders are not shown before they trade. Big traders use it so the market does not see them coming.
+
+Market impact.
+
+[pause 4]
+
+A big order moves the price against the trader just by being seen.
+
+Closing auction. A cue: it happens at the end of the exchange day.
+
+[pause 4]
+
+Orders are collected, then everyone trades at one single price. Index funds use it, because funds are valued at closing prices.
+
+Best execution.
+
+[pause 4]
+
+A broker's duty to take all sufficient steps to get the best overall result for the client: price, costs, speed and the chance the trade happens.
+
+Iceberg order.
+
+[pause 4]
+
+An order that shows only a small visible part, to limit market impact. The cost is a place further back in the queue.
+
+Stop-loss order.
+
+[pause 4]
+
+An order that sleeps until a set price is reached, then becomes a market order. It does not guarantee the price, so in a gap it can sell far below the stop.
+
+Payment for order flow.
+
+[pause 4]
+
+A market maker pays your broker to send it your orders. Small retail orders are less likely to be informed, so filling them is profitable. The risk is a conflict with best execution.
+
+Volatility interruption. A cue: a mistaken order just before the close.
+
+[pause 4]
+
+If an auction price would land too far from recent prices, the exchange extends the auction for a few minutes and tells everyone, so others can react.
+
+Underpricing. A cue: Aramco's first day.
+
+[pause 4]
+
+When new shares are sold below the price they first trade at. The first buyers gain, and the company or seller leaves money on the table.
+
+And four from Monday's lessons on ethics.
+
+Material nonpublic information. A cue: a takeover offer you hear about before it is announced.
+
+[pause 4]
+
+Information that would probably move the price, and that has not been released to the market. You must not trade on it, or pass it on.
+
+Mosaic theory. A cue: many small tiles make one picture.
+
+[pause 4]
+
+Putting together public information and small non-material pieces into a strong conclusion is allowed. A single material secret from an insider is not.
+
+Spoofing. A cue: fake orders in the order book.
+
+[pause 4]
+
+Placing big orders you never mean to fill, to push the price, then cancelling them before they trade.
+
+Misrepresentation. A cue: a fund advert.
+
+[pause 4]
+
+An untrue statement, or leaving facts out, in a way that misleads. For example, promising a return on an investment that can fall.
+
+[pause 1.2]
+
+That's the week in review. Next episode: the weekly Myth versus Math report, with three growth ideas. Then On the Desk, lesson seven: prime brokers, the banks behind hedge funds. And tomorrow, Saturday the nineteenth of December, the main course goes on with the bid-ask spread, liquidity and market impact, and what a trade really costs. See you there. Educational, not financial advice.
