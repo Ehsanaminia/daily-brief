@@ -1,0 +1,139 @@
+1|AAPL|Apple|8.15|IT
+2|NVDA|Nvidia|5.83|IT
+3|MSFT|Microsoft|5.71|IT
+4|AMZN|Amazon|4.01|CD
+5|GOOGL|Alphabet|4.93|CS
+6|AVGO|Broadcom|2.43|IT
+7|META|Meta Platforms|2.2|CS
+9|TSLA|Tesla|1.84|CD
+10|LLY|Eli Lilly|1.76|HC
+11|BRK.B|Berkshire Hathaway|1.69|FIN
+12|JPM|JPMorgan Chase|1.35|FIN
+13|MU|Micron|1.23|IT
+14|V|Visa|1.13|FIN
+15|AMD|AMD|1.1|IT
+16|XOM|ExxonMobil|1.05|EN
+17|JNJ|Johnson & Johnson|1.03|HC
+18|WMT|Walmart|0.91|CST
+19|MA|Mastercard|0.85|FIN
+20|ABBV|AbbVie|0.81|HC
+21|COST|Costco|0.76|CST
+22|CVX|Chevron|0.66|EN
+23|PG|Procter & Gamble|0.63|CST
+24|PLTR|Palantir|0.61|IT
+25|CSCO|Cisco|0.61|IT
+26|KO|Coca-Cola|0.59|CST
+27|HD|Home Depot|0.56|CD
+28|MRK|Merck|0.55|HC
+29|GE|GE Aerospace|0.54|IND
+30|PANW|Palo Alto Networks|0.52|IT
+31|UNH|UnitedHealth|0.5|HC
+32|BAC|Bank of America|0.5|FIN
+33|INTC|Intel|0.46|IT
+34|PM|Philip Morris|0.45|CST
+35|RTX|RTX|0.42|IND
+36|AMAT|Applied Materials|0.42|IT
+37|CAT|Caterpillar|0.42|IND
+38|TXN|Texas Instruments|0.41|IT
+39|NFLX|Netflix|0.4|CS
+40|TMO|Thermo Fisher|0.4|HC
+41|AMGN|Amgen|0.4|HC
+42|LRCX|Lam Research|0.39|IT
+43|WFC|Wells Fargo|0.39|FIN
+44|LIN|Linde|0.39|MAT
+45|GS|Goldman Sachs|0.38|FIN
+46|CRWD|CrowdStrike|0.38|IT
+47|IBM|IBM|0.36|IT
+48|DIS|Disney|0.35|CS
+49|GILD|Gilead|0.34|HC
+50|ORCL|Oracle|0.34|IT
+51|GEV|GE Vernova|0.33|IND
+52|MS|Morgan Stanley|0.32|FIN
+53|MCD|McDonald's|0.31|CD
+54|VZ|Verizon|0.31|CS
+55|APH|Amphenol|0.31|IT
+56|C|Citigroup|0.31|FIN
+57|PEP|PepsiCo|0.31|CST
+58|KLAC|KLA|0.3|IT
+59|ANET|Arista Networks|0.3|IT
+60|ABT|Abbott|0.29|HC
+61|QCOM|Qualcomm|0.29|IT
+62|UNP|Union Pacific|0.28|IND
+63|NEE|NextEra Energy|0.28|UT
+64|WELL|Welltower|0.28|RE
+65|ADI|Analog Devices|0.27|IT
+66|BLK|BlackRock|0.26|FIN
+67|AXP|American Express|0.26|FIN
+68|COP|ConocoPhillips|0.26|EN
+69|DE|Deere|0.26|IND
+70|PFE|Pfizer|0.26|HC
+71|CRM|Salesforce|0.25|IT
+72|T|AT&T|0.25|CS
+73|TJX|TJX|0.24|CD
+74|SCHW|Charles Schwab|0.24|FIN
+75|ISRG|Intuitive Surgical|0.24|HC
+76|ACN|Accenture|0.23|IT
+77|DHR|Danaher|0.23|HC
+78|SPGI|S&P Global|0.22|FIN
+79|BA|Boeing|0.21|IND
+80|PGR|Progressive|0.21|FIN
+81|UBER|Uber|0.21|IND
+82|LOW|Lowe's|0.21|CD
+83|CB|Chubb|0.21|FIN
+84|VRTX|Vertex|0.21|HC
+85|ETN|Eaton|0.2|IND
+86|STX|Seagate|0.2|IT
+87|MO|Altria|0.2|CST
+88|BMY|Bristol-Myers Squibb|0.2|HC
+89|MRVL|Marvell|0.2|IT
+90|MCK|McKesson|0.2|HC
+91|ADP|ADP|0.2|IND
+92|SBUX|Starbucks|0.2|CD
+93|LMT|Lockheed Martin|0.2|IND
+94|PLD|Prologis|0.19|RE
+95|PH|Parker-Hannifin|0.19|IND
+96|MDT|Medtronic|0.18|HC
+97|WDC|Western Digital|0.18|IT
+98|SYK|Stryker|0.18|HC
+99|CME|CME Group|0.18|FIN
+100|COF|Capital One|0.18|FIN
+101|BKNG|Booking|0.18|CD
+102|NEM|Newmont|0.18|MAT
+103|APP|AppLovin|0.17|IT
+104|SO|Southern Company|0.17|UT
+105|CVS|CVS Health|0.17|HC
+106|SNDK|Sandisk|0.17|IT
+107|MPC|Marathon Petroleum|0.16|EN
+108|MRSH|Marsh|0.16|FIN
+109|DUK|Duke Energy|0.16|UT
+110|BNY|BNY|0.16|FIN
+111|ICE|Intercontinental Exchange|0.16|FIN
+112|DELL|Dell|0.16|IT
+113|PSX|Phillips 66|0.15|EN
+114|MMM|3M|0.15|IND
+115|VLO|Valero|0.15|EN
+116|EQIX|Equinix|0.15|RE
+117|REGN|Regeneron|0.15|HC
+118|CSX|CSX|0.15|IND
+119|NOW|ServiceNow|0.15|IT
+120|GD|General Dynamics|0.15|IND
+121|USB|U.S. Bancorp|0.14|FIN
+122|BX|Blackstone|0.14|FIN
+123|WM|Waste Management|0.14|IND
+124|TT|Trane Technologies|0.14|IND
+125|EMR|Emerson Electric|0.14|IND
+126|CMCSA|Comcast|0.14|CS
+127|MRNA|Moderna|0.14|HC
+128|MSI|Motorola Solutions|0.14|IT
+129|ADBE|Adobe|0.14|IT
+130|MAR|Marriott|0.14|CD
+131|PWR|Quanta Services|0.14|IND
+132|FTNT|Fortinet|0.14|IT
+133|HWM|Howmet Aerospace|0.14|IND
+134|PNC|PNC Financial|0.14|FIN
+135|GLW|Corning|0.14|IT
+136|AMT|American Tower|0.14|RE
+137|MDLZ|Mondelez|0.13|CST
+138|UPS|UPS|0.13|IND
+139|JCI|Johnson Controls|0.13|IND
+140|CDNS|Cadence Design Systems|0.13|IT

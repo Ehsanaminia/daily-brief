@@ -2,11 +2,13 @@
 Two slots have their own numbering (meta "number" 1, 2, 3 ...), so they never collide with the course
 episodes written by the 00:17 writer:
   F = The Flow (FLOW.md, folders episodes/flow-NNN), S = Stories (STORIES.md, from 14 Dec 2026, folders episodes/story-NNN),
-  K = The Shelf, Sunday book episode (SHELF.md, from 3 Jan 2027, folders episodes/book-NNN).
+  K = The Shelf, Sunday book episode (SHELF.md, from 3 Jan 2027, folders episodes/book-NNN),
+  P = The Company File, weekday company profile (COMPANY_FILE.md, from 31 Dec 2026, folders episodes/company-NNN).
 Everything else keeps the old names (episodes/NNN, ep-NNN, daily-brief-NNN.mp3)."""
 
 # slot -> (file prefix, label letter, art tagline)
-OWN = {"F": ("flow", "F", "THE FLOW"), "S": ("story", "S", "STORIES"), "K": ("book", "K", "THE SHELF")}
+OWN = {"F": ("flow", "F", "THE FLOW"), "S": ("story", "S", "STORIES"), "K": ("book", "K", "THE SHELF"),
+       "P": ("company", "P", "COMPANY FILE")}
 
 
 def own(meta):
@@ -22,7 +24,7 @@ def is_story(meta):
 
 
 def label(meta):
-    """Number as shown in titles and art: 042, F003 or S003."""
+    """Number as shown in titles and art: 042, F003, S003, K003 or P003."""
     o = own(meta)
     return f"{o[1]}{meta['number']:03d}" if o else f"{meta['number']:03d}"
 
@@ -54,11 +56,12 @@ def tagline(meta):
     return o[2] if o else None
 
 
-# order inside one day: The Flow first, then A to E (E, the spaced review), then the Story, then the Sunday book (K)
-SLOT_ORDER = "FABCDESK"
+# order inside one day: The Flow first, then the Company File (P), then A to E (E, the spaced review),
+# then the Story, then the Sunday book (K)
+SLOT_ORDER = "FPABCDESK"
 
 
 def slot_rank(meta):
-    """F=0, A=1 ... E=5, S=6, K=7; a missing or unknown slot sorts with A."""
+    """F=0, P=1, A=2 ... E=6, S=7, K=8; a missing or unknown slot sorts with A."""
     slot = meta.get("slot") or "A"
-    return SLOT_ORDER.find(slot) if slot in SLOT_ORDER else 1
+    return SLOT_ORDER.find(slot if slot in SLOT_ORDER else "A")

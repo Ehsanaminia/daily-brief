@@ -1,7 +1,7 @@
 """Rebuild feed.xml and index.html from episodes/*/meta.json (newest 30 episodes). usage: make_feed.py [out_dir]
 Audio comes from meta.json (audio_url/audio_bytes/audio_seconds, set by publish.py) or, for old episodes, audio/*.mp3.
-Optional meta "slot" orders the episodes of one day: F (The Flow) first, then A to E, then S (Stories) last.
-Slots F and S have their own numbers and file names (build/names.py).
+Optional meta "slot" orders the episodes of one day: F (The Flow), P (Company File), A to E, S (Stories), K (The Shelf).
+Slots F, P, S and K have their own numbers and file names (build/names.py).
 Episodes dated after today (Berlin) stay out of the feed until their day: Stories are written a week ahead (STORIES.md)."""
 import datetime as dt, email.utils, json, pathlib, subprocess, sys
 from zoneinfo import ZoneInfo
@@ -42,7 +42,7 @@ eps, old = eps[:KEEP], eps[KEEP:]   # older episodes stay in GitHub Releases, ju
 
 items, rows = [], []
 for m, url, size, secs in eps:
-    # 03:00 UTC on the episode date; slots one minute apart so AntennaPod plays F, A, B, C, D, E, then S
+    # 03:00 UTC on the episode date; slots one minute apart so AntennaPod plays F, P, A, B, C, D, E, then S and K
     when = dt.datetime.fromisoformat(m["date"]).replace(hour=3, minute=slot_rank(m), tzinfo=dt.timezone.utc)
     title = f"{label(m)}: {m['title']}"
     items.append(f"""    <item>

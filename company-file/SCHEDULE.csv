@@ -1,0 +1,108 @@
+no,date,weekday,sector,type,title,companies,weight_in_VOO_pct_US_members_only
+P001,2026-12-31,Thu,-,primer,"How an analyst reads a company, part 1: the business and its people (pilot)",,
+P002,2027-01-04,Mon,-,primer,"How an analyst reads a company, part 2: the money, the debt and what could go wrong",,
+P003,2027-01-05,Tue,Information Technology,sector map,Information Technology: who is who in the sector,,
+P004,2027-01-06,Wed,Information Technology,giant,Apple part 1: the story,Apple,8.15
+P005,2027-01-07,Thu,Information Technology,giant,Apple part 2: the business today,Apple,8.15
+P006,2027-01-08,Fri,Financials,sector map,Financials: who is who in the sector,,
+P007,2027-01-11,Mon,Financials,solo,Berkshire Hathaway,Berkshire Hathaway,1.69
+P008,2027-01-12,Tue,Industrials,sector map,Industrials: who is who in the sector,,
+P009,2027-01-13,Wed,Industrials,solo,GE Aerospace,GE Aerospace,0.54
+P010,2027-01-14,Thu,Communication Services,sector map,Communication Services: who is who in the sector,,
+P011,2027-01-15,Fri,Communication Services,giant,Alphabet part 1: the story,Alphabet,4.93
+P012,2027-01-18,Mon,Communication Services,giant,Alphabet part 2: the business today,Alphabet,4.93
+P013,2027-01-19,Tue,Consumer Discretionary,sector map,Consumer Discretionary: who is who in the sector,,
+P014,2027-01-20,Wed,Consumer Discretionary,solo,Amazon,Amazon,4.01
+P015,2027-01-21,Thu,Consumer Staples,sector map,Consumer Staples: who is who in the sector,,
+P016,2027-01-22,Fri,Consumer Staples,solo,Walmart,Walmart,0.91
+P017,2027-01-25,Mon,Information Technology,giant,Nvidia part 1: the story,Nvidia,5.83
+P018,2027-01-26,Tue,Information Technology,giant,Nvidia part 2: the business today,Nvidia,5.83
+P019,2027-01-27,Wed,Information Technology,solo (non-US),TSMC,TSMC,0
+P020,2027-01-28,Thu,Information Technology,solo (non-US),ASML,ASML,0
+P021,2027-01-29,Fri,Energy,sector map,Energy: who is who in the sector,,
+P022,2027-02-01,Mon,Energy,solo,ExxonMobil,ExxonMobil,1.05
+P023,2027-02-02,Tue,Industrials,solo,RTX,RTX,0.42
+P024,2027-02-03,Wed,Information Technology,giant,Microsoft part 1: the story,Microsoft,5.71
+P025,2027-02-04,Thu,Information Technology,giant,Microsoft part 2: the business today,Microsoft,5.71
+P026,2027-02-05,Fri,Health Care,sector map,Health Care: who is who in the sector,,
+P027,2027-02-08,Mon,Health Care,giant,Eli Lilly part 1: the story,Eli Lilly,1.76
+P028,2027-02-09,Tue,Health Care,giant,Eli Lilly part 2: the business today,Eli Lilly,1.76
+P029,2027-02-10,Wed,Health Care,solo (non-US),Novo Nordisk,Novo Nordisk,0
+P030,2027-02-11,Thu,Financials,solo,JPMorgan Chase,JPMorgan Chase,1.35
+P031,2027-02-12,Fri,Financials,solo,Visa,Visa,1.13
+P032,2027-02-15,Mon,Health Care,solo,Johnson & Johnson,Johnson & Johnson,1.03
+P033,2027-02-16,Tue,Information Technology,giant,Broadcom part 1: the story,Broadcom,2.43
+P034,2027-02-17,Wed,Information Technology,giant,Broadcom part 2: the business today,Broadcom,2.43
+P035,2027-02-18,Thu,Consumer Discretionary,giant,Tesla part 1: the story,Tesla,1.84
+P036,2027-02-19,Fri,Consumer Discretionary,giant,Tesla part 2: the business today,Tesla,1.84
+P037,2027-02-22,Mon,Consumer Staples,solo,Costco,Costco,0.76
+P038,2027-02-23,Tue,Financials,solo,Mastercard,Mastercard,0.85
+P039,2027-02-24,Wed,Health Care,solo,AbbVie,AbbVie,0.81
+P040,2027-02-25,Thu,Industrials,solo,Caterpillar,Caterpillar,0.42
+P041,2027-02-26,Fri,Information Technology,solo,Micron,Micron,1.23
+P042,2027-03-01,Mon,Information Technology,solo (non-US),Samsung Electronics,Samsung Electronics,0
+P043,2027-03-02,Tue,Financials,solo,Bank of America,Bank of America,0.5
+P044,2027-03-03,Wed,Health Care,solo,Merck,Merck,0.55
+P045,2027-03-04,Thu,Communication Services,giant,Meta Platforms part 1: the story,Meta Platforms,2.2
+P046,2027-03-05,Fri,Communication Services,giant,Meta Platforms part 2: the business today,Meta Platforms,2.2
+P047,2027-03-08,Mon,Information Technology,solo,AMD,AMD,1.1
+P048,2027-03-09,Tue,Energy,solo,Chevron,Chevron,0.66
+P049,2027-03-10,Wed,Industrials,solo,GE Vernova,GE Vernova,0.33
+P050,2027-03-11,Thu,Information Technology,solo,Palantir,Palantir,0.61
+P051,2027-03-12,Fri,Consumer Staples,solo,Procter & Gamble,Procter & Gamble,0.63
+P052,2027-03-15,Mon,Financials,solo,Wells Fargo,Wells Fargo,0.39
+P053,2027-03-16,Tue,Health Care,solo,UnitedHealth,UnitedHealth,0.5
+P054,2027-03-17,Wed,Information Technology,solo,Cisco,Cisco,0.61
+P055,2027-03-18,Thu,Information Technology,solo,Palo Alto Networks,Palo Alto Networks,0.52
+P056,2027-03-19,Fri,Financials,solo,Goldman Sachs,Goldman Sachs,0.38
+P057,2027-03-22,Mon,Health Care,solo,Thermo Fisher,Thermo Fisher,0.4
+P058,2027-03-23,Tue,Industrials,group,Moving goods and people,Union Pacific; CSX; UPS; Uber,0.77
+P059,2027-03-24,Wed,Real Estate,sector map,Real Estate: who is who in the sector,,
+P060,2027-03-25,Thu,Real Estate,group,"Landlords: care homes, warehouses, data centres, towers",Welltower; Prologis; Equinix; American Tower,0.76
+P061,2027-03-26,Fri,Utilities,sector map,Utilities: who is who in the sector,,
+P062,2027-03-29,Mon,Utilities,group,Power companies,NextEra Energy; Southern Company; Duke Energy,0.61
+P063,2027-03-30,Tue,Materials,sector map,Materials: who is who in the sector,,
+P064,2027-03-31,Wed,Materials,group,"Gases, gold and mining",Linde; Newmont; BHP,0.57
+P065,2027-04-01,Thu,Information Technology,solo,Intel,Intel,0.46
+P066,2027-04-02,Fri,Information Technology,solo,Applied Materials,Applied Materials,0.42
+P067,2027-04-05,Mon,Financials,solo,Morgan Stanley,Morgan Stanley,0.32
+P068,2027-04-06,Tue,Health Care,solo,Amgen,Amgen,0.4
+P069,2027-04-07,Wed,Consumer Discretionary,solo,Home Depot,Home Depot,0.56
+P070,2027-04-08,Thu,Consumer Staples,solo,Coca-Cola,Coca-Cola,0.59
+P071,2027-04-09,Fri,Information Technology,solo,Texas Instruments,Texas Instruments,0.41
+P072,2027-04-12,Mon,Industrials,group,Machines and the power grid build-out,Deere; Eaton; Parker-Hannifin; Quanta Services,0.79
+P073,2027-04-13,Tue,Energy,group,Oil producers,ConocoPhillips; Saudi Aramco; Shell,0.26
+P074,2027-04-14,Wed,Information Technology,solo,Lam Research,Lam Research,0.39
+P075,2027-04-15,Thu,Communication Services,solo,Netflix,Netflix,0.4
+P076,2027-04-16,Fri,Financials,group,Card lenders and a global bank,American Express; Capital One; Citigroup,0.75
+P077,2027-04-19,Mon,Health Care,group,"Big pharma, second row",Pfizer; Bristol-Myers Squibb; Gilead,0.8
+P078,2027-04-20,Tue,Information Technology,solo,CrowdStrike,CrowdStrike,0.38
+P079,2027-04-21,Wed,Information Technology,solo,IBM,IBM,0.36
+P080,2027-04-22,Thu,Industrials,group,Defence and aerospace,Lockheed Martin; General Dynamics; Boeing; Howmet Aerospace,0.7
+P081,2027-04-23,Fri,Financials,group,Money managers and a broker,BlackRock; Blackstone; Charles Schwab,0.64
+P082,2027-04-26,Mon,Health Care,group,Medical devices,Abbott; Intuitive Surgical; Medtronic; Stryker,0.89
+P083,2027-04-27,Tue,Information Technology,solo,Oracle,Oracle,0.34
+P084,2027-04-28,Wed,Information Technology,solo (non-US),SAP,SAP,0
+P085,2027-04-29,Thu,Consumer Discretionary,group,"Burgers, coffee, bargains and DIY",McDonald's; Starbucks; TJX; Lowe's,0.96
+P086,2027-04-30,Fri,Consumer Staples,solo,Philip Morris,Philip Morris,0.45
+P087,2027-05-03,Mon,Communication Services,solo,Disney,Disney,0.35
+P088,2027-05-04,Tue,Information Technology,group,"Networks, connectors and security",Arista Networks; Fortinet; Motorola Solutions; Amphenol,0.89
+P089,2027-05-05,Wed,Financials,group,Exchanges and ratings,S&P Global; CME Group; Intercontinental Exchange,0.56
+P090,2027-05-06,Thu,Health Care,group,"Lab tools, drug wholesale and pharmacies",Danaher; McKesson; CVS Health,0.6
+P091,2027-05-07,Fri,Information Technology,group,"Chip tools, design software and specialty glass",KLA; Cadence Design Systems; Corning,0.57
+P092,2027-05-10,Mon,Industrials,group,"Payroll, rubbish and a conglomerate",ADP; Waste Management; 3M,0.49
+P093,2027-05-11,Tue,Information Technology,group,More chip designers,Qualcomm; Marvell; Analog Devices,0.76
+P094,2027-05-12,Wed,Energy,group,Refiners,Valero; Marathon Petroleum; Phillips 66,0.46
+P095,2027-05-13,Thu,Financials,group,Insurers and an insurance broker,Chubb; Progressive; Marsh,0.58
+P096,2027-05-14,Fri,Health Care,group,Biotech,Vertex; Regeneron; Moderna,0.5
+P097,2027-05-17,Mon,Information Technology,group,Business software,Salesforce; ServiceNow; Adobe,0.54
+P098,2027-05-18,Tue,Consumer Discretionary,group,Travel and luxury,Booking; Marriott; LVMH; Hermès,0.32
+P099,2027-05-19,Wed,Consumer Staples,group,"Snacks, food and cigarettes",PepsiCo; Mondelez; Altria; Nestlé,0.64
+P100,2027-05-20,Thu,Communication Services,group,Phones and cable,Verizon; AT&T; Comcast,0.7
+P101,2027-05-21,Fri,Information Technology,group,"Consulting, app ads and PCs",Accenture; AppLovin; Dell,0.56
+P102,2027-05-24,Mon,Industrials,group,Buildings and factories: climate and controls,Emerson Electric; Trane Technologies; Johnson Controls,0.41
+P103,2027-05-25,Tue,Financials,group,Regional banks and a custodian,PNC Financial; U.S. Bancorp; BNY,0.44
+P104,2027-05-26,Wed,Health Care,group,Europe's drug makers,Roche; AstraZeneca; Novartis,0
+P105,2027-05-27,Thu,Information Technology,group,Memory and storage,Seagate; Western Digital; Sandisk,0.55
+P106,2027-05-28,Fri,Mixed sectors,group,Nasdaq names outside the S&P 500,Arm; Shopify; MercadoLibre,0
+P107,2027-05-31,Mon,Mixed sectors,group,China's internet platforms,Tencent; Alibaba; PDD Holdings,0

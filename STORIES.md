@@ -6,11 +6,11 @@ Ehsan, 3 Dec 2026: approved "Stories" as launch 2 of the ideas report ("All thre
 | Day | Story |
 |---|---|
 | Mon, Thu | **Economy story**: a turning point in the economy or markets, timed with the course (Economics I from 17 Dec, then banks, money markets, bonds) |
-| Tue, Fri | **Company story**: founding, products, impact, year-by-year milestones from annual reports and filings |
+| Tue, Fri | **Company story** until Fri 1 Jan 2027 only. From Tue 5 Jan 2027: no story on Tuesday and Friday; companies are covered by the weekday Company File (COMPANY_FILE.md, Ehsan 20 Dec 2026) |
 | Wed, Sat | **Investor portrait**: life and ideas from published sources only |
 | Sun | No story |
 
-Six stories a week. Stories also run on the course's buffer days (24 to 26 Dec, 31 Dec, 1 Jan): they are not new lessons and nothing in them is quizzed. The topic list is `stories/TOPICS.md` (8 weeks at a time, critic-checked).
+Six stories a week until Sat 2 Jan 2027; from Mon 4 Jan, four a week (Mon, Wed, Thu, Sat). Stories also run on the course's buffer days (24 to 26 Dec, 31 Dec, 1 Jan): they are not new lessons and nothing in them is quizzed. The topic list is `stories/TOPICS.md` (8 weeks at a time, critic-checked).
 
 ## 2. Episode shape (about 10 to 12 minutes: 1,600 to 1,850 spoken words at +12%, plus the 60-second pause)
 1. Opening (two or three sentences): "Road to CIO Stories", story number, weekday and date, the story type, one line on the question the story answers. One link to the course where it fits (only to lessons already played).
@@ -47,9 +47,9 @@ Six stories a week. Stories also run on the course's buffer days (24 to 26 Dec, 
 - `stories/STATUS.md` is the Stories log (written, critic result, published, next). The Stories writer never edits STATUS.md, TAUGHT.md, GLOSSARY.md or the course episodes; the course writers never edit `episodes/story-*` or `stories/`.
 
 ## 6. The weekly Stories writer (needs Ehsan's yes before the scheduled task is created)
-Proposed: every **Saturday at 13:00 Berlin** (after 12:00, so publish.py never uses a backup voice for a story built a week early), a separate scheduled task writes the next week's six stories (Mon to Sat). It does not depend on the nightly course writer or on The Flow's writer, and it runs in daylight, so a slow voice service has the whole weekend.
+Proposed: every **Saturday at 13:00 Berlin** (after 12:00, so publish.py never uses a backup voice for a story built a week early), a separate scheduled task writes the next week's stories (Mon, Wed, Thu, Sat from 4 Jan 2027; six, Mon to Sat, before that). It does not depend on the nightly course writer or on The Flow's writer, and it runs in daylight, so a slow voice service has the whole weekend.
 1. Pull `main` of daily-brief. Read this file, `stories/TOPICS.md`, `stories/STATUS.md`, SOURCES.md, CRITIC.md, and SCHEDULE.csv/STATUS.md for the course position.
-2. For each of next week's six dates: if `episodes/story-NNN` already exists with `"publish": true`, skip it. Otherwise research (web search; filings and official pages first), write script.txt, notes.md and meta.json. Write and critic the six stories in parallel (one agent per story); if the run ends early, the unfinished stories are written on Sunday after 12:00 Berlin. Course links: only lessons already played on the writing day (STATUS.md), or due by the story's date with no buffer day in between; otherwise point back to an older lesson.
+2. For each of next week's story dates (the rows in stories/TOPICS.md): if `episodes/story-NNN` already exists with `"publish": true`, skip it. Otherwise research (web search; filings and official pages first), write script.txt, notes.md and meta.json. Write and critic the stories in parallel (one agent per story); if the run ends early, the unfinished stories are written on Sunday after 12:00 Berlin. Course links: only lessons already played on the writing day (STATUS.md), or due by the story's date with no buffer day in between; otherwise point back to an older lesson.
 3. Critic: for each story a fresh agent that did not write it checks it against CRITIC.md (checks 1 to 5, 7 to 10) and section 7 below and writes CRITIC_REPORT.md. Fix every FIX/FAIL after checking the critic's evidence; at most 2 rounds. Still failing: keep `"publish": false`, swap in a reserve topic if there is time, and note it in stories/STATUS.md. A swap after the previous story is published must keep the same story type and topic area, or the previous story's teaser is rewritten and rebuilt before its date.
 4. Set `"publish": true` on each story that passed, print each meta.json to confirm, update stories/STATUS.md, then one commit "Stories S0NN-S0NN for week of <date>", `git pull --rebase`, push to main (retry on network errors).
 5. Summary in 3 lines: numbers and titles, critic result, anything Ehsan should know.
