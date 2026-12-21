@@ -3,12 +3,13 @@ Two slots have their own numbering (meta "number" 1, 2, 3 ...), so they never co
 episodes written by the 00:17 writer:
   F = The Flow (FLOW.md, folders episodes/flow-NNN), S = Stories (STORIES.md, from 14 Dec 2026, folders episodes/story-NNN),
   K = The Shelf, Sunday book episode (SHELF.md, from 3 Jan 2027, folders episodes/book-NNN),
-  P = The Company File, weekday company profile (COMPANY_FILE.md, from 31 Dec 2026, folders episodes/company-NNN).
+  P = The Company File, weekday company profile (COMPANY_FILE.md, from 31 Dec 2026, folders episodes/company-NNN),
+  R = The Paper, Friday research paper (PAPERS.md, from 8 Jan 2027, folders episodes/paper-NNN).
 Everything else keeps the old names (episodes/NNN, ep-NNN, daily-brief-NNN.mp3)."""
 
 # slot -> (file prefix, label letter, art tagline)
 OWN = {"F": ("flow", "F", "THE FLOW"), "S": ("story", "S", "STORIES"), "K": ("book", "K", "THE SHELF"),
-       "P": ("company", "P", "COMPANY FILE")}
+       "P": ("company", "P", "COMPANY FILE"), "R": ("paper", "R", "THE PAPER")}
 
 
 def own(meta):
@@ -57,11 +58,11 @@ def tagline(meta):
 
 
 # order inside one day: The Flow first, then the Company File (P), then A to E (E, the spaced review),
-# then the Story, then the Sunday book (K)
-SLOT_ORDER = "FPABCDESK"
+# then the Story (or on Fridays the Paper, R), then the Sunday book (K)
+SLOT_ORDER = "FPABCDESRK"
 
 
 def slot_rank(meta):
-    """F=0, P=1, A=2 ... E=6, S=7, K=8; a missing or unknown slot sorts with A."""
+    """F=0, P=1, A=2 ... E=6, S=7, R=8, K=9; a missing or unknown slot sorts with A."""
     slot = meta.get("slot") or "A"
     return SLOT_ORDER.find(slot if slot in SLOT_ORDER else "A")

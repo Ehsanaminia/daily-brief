@@ -57,6 +57,8 @@ Proposed: every **Saturday at 13:00 Berlin** (after 12:00, so publish.py never u
 
 **From Sat 26 Dec 2026 the same run also writes the Sunday book episode** (The Shelf, `SHELF.md`): the Sunday right after next week's Saturday story, the next row of `shelf/LIST.md`, same steps (writer agent, fresh critic with SHELF.md section 5, at most 2 rounds), its own folder `episodes/book-NNN`, log in `shelf/STATUS.md`, in the same commit ("Stories S0NN-S0NN and Shelf K0NN for week of <date>").
 
+**From Sat 2 Jan 2027 the same run also writes the next Friday's paper episode** (The Paper, `PAPERS.md`, Ehsan 21 Dec 2026): the next ready row of `papers/SCHEDULE.csv` (its TAUGHT gate checked first), same steps (writer agent, fresh critic with PAPERS.md section 3 checks, at most 2 rounds), its own folder `episodes/paper-NNN`, log in `papers/STATUS.md`, in the same commit.
+
 ## 7. Critic checks for Stories (in addition to CRITIC.md)
 - S1 Sources: every claim in the claims table; portraits use only published sources; no gossip; living people treated fairly; disputed claims said as disputed.
 - S2 Company numbers match the filing (rounding included), latest full year said "as of"; no view on the shares.
