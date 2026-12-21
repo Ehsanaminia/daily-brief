@@ -5,7 +5,7 @@ W={}
 for l in open(sys.argv[1]):
     r,t,c,w,s=l.strip().split('|'); W[t]=(c,float(w),s)
 SECT={'IT':'Information Technology','CS':'Communication Services','FIN':'Financials','CD':'Consumer Discretionary',
- 'HC':'Health Care','CST':'Consumer Staples','IND':'Industrials','EN':'Energy','RE':'Real Estate','UT':'Utilities','MAT':'Materials','MIX':'Mixed sectors'}
+ 'HC':'Health Care','CST':'Consumer Staples','IND':'Industrials','EN':'Energy','RE':'Real Estate','UT':'Utilities','MAT':'Materials','MIX':'Mixed sectors','CASE':'Case file (sector checked by the writer)'}
 GIANTS=['AAPL','NVDA','MSFT','GOOGL','AVGO','META','TSLA','LLY']  # top 10 index lines (Alphabet has 2); Amazon solo (story told in Stories S002)
 IN_GROUPS={'LIN','GILD'}
 SOLO=[t for t,(c,w,s) in sorted(W.items(),key=lambda x:-x[1][1]) if w>=0.32 and t not in GIANTS and t not in IN_GROUPS]
@@ -71,8 +71,19 @@ for s,seq in order_in.items():
     n=len(seq)
     for i,u in enumerate(seq): keyed.append(((i+0.5)/n,-secw[s],i,u))
 keyed.sort(key=lambda k:(k[0],k[1]))
-AFTER={'Nvidia part 2: the business today':['TSMC','ASML'],'Micron':['Samsung Electronics'],'Oracle':['SAP'],'Eli Lilly part 2: the business today':['Novo Nordisk']}
 NU={u[2]:u for u in units if u[1]=='solo (non-US)'}
+AFTER={'Nvidia part 2: the business today':['TSMC','ASML'],'Micron':['Samsung Electronics'],'Oracle':['SAP'],'Eli Lilly part 2: the business today':['Novo Nordisk']}
+# Company stories dropped from Stories (Ehsan 21 Dec 2026: "also the stories"): case files next to the closest episode
+CASES={'Tesla part 2: the business today':[('CASE','BMW: the 1959 rescue and the premium car')],
+ 'Visa':[('CASE','Wirecard: the DAX company with missing money')],
+ 'Netflix':[('CASE','Kodak: it invented the digital camera, and still lost')],
+ 'Disney':[('CASE','Sony: Walkman, PlayStation and reinvention')],
+ 'Moving goods and people':[('CASE','Maersk: shipping boxes through boom and bust')],
+ 'Defence and aerospace':[('CASE','Boeing: the 737 MAX and a culture under pressure')]}
+for k,v in CASES.items():
+    AFTER.setdefault(k,[])
+    for sec_,title in v:
+        NU[title]=(sec_,'case file',title,[]); AFTER[k].append(title)
 # keep giant part1/part2 consecutive
 seen=[]
 for k in keyed:
