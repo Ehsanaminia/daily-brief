@@ -1,0 +1,151 @@
+Welcome back to your Daily Brief. This is episode one hundred, on Tuesday, the twenty-second of December. One hundred episodes. Well done for getting here. For the markets, listen to The Flow, first in your feed.
+
+[pause 1.2]
+
+A quick recap of the last lesson. More workers and more machines make an economy bigger, but over the long run it's productivity, more output from every hour, that makes people richer.
+
+Now lesson four of Economics one: inflation, and how it is really measured.
+
+You know what inflation is from episode thirteen: a general rise in prices, so your money buys less. Today, three ideas on top of that. One: the basket, and why the weights matter. Two: headline and core. Three: the three names you hear in the news, C P I, P C E and H I C P, and which one the central banks aim at.
+
+[pause 1]
+
+Idea one. The basket and its weights.
+
+The everyday picture. You go shopping with the same list every month: rent, food, travel, a haircut. You keep the receipts. How much more the same list costs than a year ago: that is your own inflation rate.
+
+A price index does this for a whole country. Statisticians fix a basket of the things people buy, and follow what the basket costs. The inflation rate is how much more the basket costs than one year ago.
+
+[pause 1]
+
+The mechanism is in the weights. The weight is the share of the money spent on each thing. If people spend a lot on something, its price moves the index a lot. If they spend little, it barely counts, even when its price jumps.
+
+First example, round numbers. A family spends one hundred euros. Fifty go on rent, and one goes on salt. If the rent rises ten percent, the family needs five euros more. If the price of salt doubles, it needs only one euro more. The salt price made a bigger jump, but the rent hurts more.
+
+Second example, where people get it wrong. Last year inflation was six percent. This year it is three percent. Did prices fall? No. Prices are still going up, only more slowly. Falling inflation means the car is slowing down. It does not mean the car is driving backwards. That's one reason people can still feel poor when the news says inflation is falling. The old price rises are still there.
+
+[pause 1]
+
+Why does an asset manager care? Because the first question about any inflation number is: what moved it, and how big is its weight?
+
+So in short: inflation is the price of a fixed basket against one year ago, and the big weights drive it.
+
+[pause 1.2]
+
+Idea two. Headline and core.
+
+The picture. You want to know if summer is coming. The temperature jumps up and down every day. So you look at the average, without the one wild day. The wild day was real. You still got wet. But it tells you little about the season.
+
+[pause 1]
+
+Headline inflation counts everything in the basket. Core inflation leaves out food and energy, because their prices jump around a lot. The euro area's core also leaves out alcohol and tobacco.
+
+[pause 1]
+
+The mechanism. The oil price can jump because of a storm or a war, and fall back a few months later. A central bank can't make more oil. But rents, haircuts and restaurant bills move slowly, and they depend a lot on wages at home. When they rise fast, it tends to last. So core is a better hint of where inflation is heading.
+
+First example, round numbers. Energy prices jump twenty percent in a year, and everything else rises two percent. Say energy is a tenth of the basket. Then headline inflation is close to four percent, but core is only two. Next year, energy stays flat at its new, high level. Headline falls back towards two percent all by itself, because energy is no longer rising.
+
+Second example, the real one. In November, inflation in the euro area was three point seven percent. Core was only two point four. Energy prices were almost eighteen percent higher than a year earlier, and energy alone added more than one and a half points to the headline number. America looked similar. Consumer prices rose three point seven percent in the year to November. Without food and energy, it was two point nine.
+
+And here is where core misleads. It is not the "true" inflation. People really do buy food and petrol. And a big energy shock can leak into core. The baker pays more for gas, so bread costs more. The delivery van pays more for diesel, so everything it brings costs more. Then workers ask for higher wages. So if you ignore energy completely, you can see the trouble too late.
+
+[pause 1]
+
+Why does an asset manager care? Because the two numbers can tell different stories. High headline with low core says: mostly energy, for now. High core says: the problem is at home, and rates may stay high for longer.
+
+So in short: headline is what people pay, core is a hint of what comes next.
+
+[pause 1]
+
+Quick checkpoint. Guess first. Petrol prices rose a lot last year, and this year they don't move at all. All other prices rise as before. What happens to headline inflation?
+
+[pause 3]
+
+It falls. Petrol is still expensive, but it's no longer rising, so it stops pushing the rate up.
+
+[pause 1.2]
+
+Idea three. Three names: C P I, P C E and H I C P.
+
+The picture. Three friends each weigh themselves, on three different scales. One wears shoes. One holds a bag. All three scales work. But you can't compare the numbers until you know who was holding the bag.
+
+[pause 1]
+
+The C P I is the consumer price index. It's the basket of what households pay out of their own pockets. Most countries have one, and it's the number in the evening news.
+
+[pause 1]
+
+The P C E price index is American. The letters stand for personal consumption expenditures. It covers more: also things bought for households by others, for example health care paid by an employer's insurance. And its basket is updated more often. So when beef gets expensive and people switch to chicken, P C E notices sooner.
+
+[pause 1]
+
+The H I C P is European. The letters stand for harmonised index of consumer prices. Harmonised means every country in the European Union follows the same rules, so you can compare France with Germany.
+
+[pause 1]
+
+The mechanism is idea one again: different baskets and different weights give different numbers. The biggest difference is housing. In America's C P I, housing is about a third of the basket. In P C E it is only about a sixth. And Europe's H I C P leaves out the biggest cost of owning a home: buying it. Rents, heating and small repairs are in it, but the price of the home itself is not, at least not yet.
+
+First example, round numbers. Housing costs rise six percent, and everything else rises two percent. A basket that is one third housing shows a bit more than three percent. A basket that is one sixth housing shows clearly less than three. Same country, same month, two honest answers.
+
+Second example, the real one. Take one country, Germany, in November. Its own C P I showed two point six percent. The European H I C P for Germany showed two point seven. Close, but not the same. And here is where it misleads. If you compare America's C P I with Europe's H I C P, part of the gap may only be housing. You are comparing a person in shoes with a person holding a bag.
+
+[pause 1]
+
+Why does an asset manager care? Because each central bank aims at its own number. America's Federal Reserve wants two percent on P C E, not on C P I. The European Central Bank wants two percent on H I C P, over the medium term. And both targets are about the headline number. Core is only a guide on the way.
+
+So where are we? As of today, P C E inflation in America was three point eight percent in October, the newest figure we have. The November number is due tomorrow, the twenty-third of December. So on both sides of the Atlantic, inflation is well above target.
+
+So in short: different baskets give different numbers, and the target number is P C E in America and H I C P in the euro area.
+
+[pause 1.2]
+
+Now the counter-view. Is any of this your inflation? Not really. A young renter in Munich and a retired couple who own their house have very different baskets. The index is an average that fits nobody exactly. And some economists say leaving out the cost of buying a home makes European inflation look too calm when house prices boom. The European Central Bank itself agreed in twenty twenty-one that these costs should be included one day. So use the index for policy and markets, but use your own basket for your own plans.
+
+[pause 1]
+
+A three-sentence recap. Inflation compares the cost of a basket with one year ago, and the things we spend most on move it most. Headline counts everything, and core leaves out food and energy, to show where things are heading. The Federal Reserve aims at P C E and the European Central Bank at H I C P, so always check which basket you are looking at.
+
+[pause 1.2]
+
+Interview corner. Cue: when inflation is too high, central banks usually raise interest rates. Higher rates make a company's interest bill bigger, and shrink what its future profits are worth today. Now a classic question: "How does inflation affect stock prices?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "Mostly through two doors: interest rates and profits. When inflation is high, central banks tend to raise rates. Higher rates make a company's future profits worth less today, and they raise its interest bill. That hurts most when the profits are far in the future. The second door is profits. Costs go up, so it matters who can pass them on. A company with pricing power, whose customers can't easily switch, can raise its prices and protect its profit. A company with many rivals can't. So moderate inflation is something good companies can live with. A sudden jump, well above what people expected, is what usually hurts, because rates and prices have to adjust all at once. I would look at core as well as headline, to judge how long it may last."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. Inflation falls from six percent to three percent. Are prices falling?
+
+[pause 6]
+
+No. Prices are still rising, only more slowly.
+
+Question two. Headline inflation is well above core inflation. What is the most likely reason?
+
+[pause 6]
+
+Food or energy prices have risen faster than the rest. Core leaves them out.
+
+Question three. Why can C P I and P C E give different answers for the same country?
+
+[pause 6]
+
+They use different baskets and weights. Housing, for example, counts about twice as much in C P I.
+
+Question four, an older idea. Cue: a bond pays a fixed amount every year, and when market interest rates rise, the price of an old bond falls. Core inflation comes in much higher than expected. What tends to happen to the price of an old government bond, and why?
+
+[pause 6]
+
+It tends to fall. Investors now expect the central bank to keep rates higher, so new bonds pay more, and the old bond with its smaller payments is worth less.
+
+[pause 1.2]
+
+Tomorrow's first lesson: central banks and their policy rate. How one interest rate, set in one room, reaches your mortgage and your shares. And coming up next today, a special lesson on futures: what net long and net short really mean.
+
+That's Economics one, lesson four. See you in the next episode. Educational, not financial advice.

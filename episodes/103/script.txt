@@ -1,0 +1,135 @@
+Good morning, and welcome back to your Daily Brief. This is episode one hundred and three, on Tuesday, the twenty-second of December. It's the last of today's lessons, made for your way to work. The markets are in The Flow, first in your feed.
+
+[pause 1]
+
+First the spaced review: seven ideas from the first weeks of the course. Then the Instrument Atlas, card four: dual-class shares, when some shares carry more votes than others. Let's go.
+
+[pause 1.2]
+
+One. From episode thirteen, volatility clustering. Big market days come in clusters. A stormy day is often followed by more stormy days. But you can't tell if the next big move goes up or down.
+
+Here is a quick question. Imagine the market fell four percent yesterday. What can you say about tomorrow: the direction, or the size of the move?
+
+[pause 5]
+
+The size. A bigger move than normal is more likely, because storms come in clusters. The direction stays open. So a risk manager gets more careful after a big day, whichever way it went.
+
+[pause 1]
+
+Two. From episode eighteen, measured betas drift toward one. Beta tells you how strongly a share moves with the market. But a very high beta was often partly luck in the data, and companies tend to become more ordinary over time.
+
+Here is a mechanism question. A small technology share had a beta of two over the last few years. What is your best guess for the next years, and why?
+
+[pause 6]
+
+Lower than two, but still above one. Part of the two was probably noise, and part of it may fade when the company grows up. So professionals often pull the measured beta a bit toward one.
+
+[pause 1]
+
+Three. From episode nineteen, reverse causation. Two things move together, and you think the first one causes the second. But the arrow can point the other way.
+
+Here is a quick question. Funds that get a lot of new money have often had good returns. Did the new money cause the good returns?
+
+[pause 5]
+
+Usually it's the other way round. Good returns come first, and then investors run after them. So lots of new money is a sign of past success, not a promise for the future.
+
+[pause 1]
+
+Four. From episode twenty-three, the log scale. On a normal chart, equal steps are equal amounts of money. On a log chart, equal steps are equal percentages.
+
+Here is a quick question. A share goes from ten to twenty, and years later from one hundred to two hundred. On which chart do the two moves look the same size?
+
+[pause 5]
+
+On the log chart, because both moves are a doubling. On a normal chart, the second one looks ten times bigger. That's why long charts are easier to judge on a log scale.
+
+[pause 1]
+
+Five. From episode twenty-seven, which risk is paid. If you hold only one share, you carry two kinds of risk: the risk of the whole market, and the risk of that one company. The second kind almost disappears when you hold many shares.
+
+Here is a mechanism question. A friend owns one single share. It swings far more than the market, so the friend says: "I take more risk, so I can expect a higher return." What is wrong with that?
+
+[pause 6]
+
+Part of that swing is the company's own risk, and the friend could remove it almost for free, by holding many shares. Nobody pays you for a risk you don't need to take. Only the part that moves with the whole market earns the premium. So more swing doesn't always mean more expected return.
+
+[pause 1]
+
+Six. From episode thirty-four, the capital-protected note. The bank takes your hundred euros. Most of it goes into a bond that grows back to a hundred. What's left buys an option, which gives you a part of the gains if shares rise.
+
+Here is a mechanism question. Interest rates fall. Why do new notes of this kind now offer you a smaller part of the gains?
+
+[pause 6]
+
+When rates are low, the bond needs almost the whole hundred today to grow back to a hundred. So little is left for the option, and your part of the gains gets smaller. And remember: the protection is only as good as the bank that promises it.
+
+[pause 1]
+
+Seven. From episode thirty-five, equal weights. A computer can look for the perfect mix of assets. Or you can simply put the same amount into each one.
+
+Here is a quick question. Why is the simple mix so hard to beat in real life?
+
+[pause 5]
+
+Because the computer needs estimates of future returns, and those are full of errors. It loves the assets that only looked good by luck. The equal mix needs no estimates, so it can't get them wrong.
+
+[pause 1.2]
+
+That's the seven. A quick recap. Storms come in clusters. Extreme betas drift toward one. New money follows good returns. A log chart shows percentages. Only market risk is paid. Low rates shrink the upside of a protected note. And simple mixes are hard to beat.
+
+[pause 1.5]
+
+Part two. The Instrument Atlas. Card number four: dual-class shares.
+
+This card builds on yesterday's card, common shares. You remember: a common share gives you a claim on what is left, a vote, and a loss that can't be bigger than what you paid. Today we change just one of the three: the vote.
+
+[pause 1]
+
+First, the recipe. A dual-class company has two or more kinds of shares. They usually have the same claim on the profits, but not the same number of votes. One kind might have one vote. The other might have ten. The shares with many votes usually stay with the founders. The normal ones are sold to the public.
+
+[pause 1]
+
+Second, why it was invented. A founder has a problem. The company needs a lot of money to grow, so new shares must be sold. But with every new share, the founder's part of the votes gets smaller. In the end, outsiders could throw the founder out. With two classes, the founder can take the money and keep the steering wheel. Families that own newspapers and carmakers have used it for a long time. Later the big technology companies made it famous.
+
+[pause 1]
+
+Third, how it works. A round-number example. A company has one hundred shares. The founder owns ten of them, and each carries ten votes. That makes one hundred votes. The public owns the other ninety shares, with one vote each. That makes ninety votes. So the founder owns a tenth of the company, and wins every vote that needs more than half. If the company pays a dividend, the founder gets only a tenth of it. Small part of the money, most of the power.
+
+Now a real one. Alphabet, the parent company of Google, has three kinds of shares. Class A has one vote. Class B has ten votes, and most of it belongs to the two founders, Larry Page and Sergey Brin. Class C has no vote at all. According to the company's report for its annual meeting this year, the two founders together held a little more than half of all votes. But they held only about a ninth of the shares that can vote. So even if every other shareholder said no, the two could still win a normal vote.
+
+[pause 1]
+
+Fourth, who uses it, and who can buy it. Founders use it, and family companies. Anyone with a broker account can buy the public class, and the normal costs apply: fees, the spread and taxes. There's no extra margin for a seller. For a small investor who never votes, it may not matter much in good times. It matters when things go wrong, and you want the owners to be able to change the boss. For an owner who wants a say, it's the wrong tool.
+
+The rules differ from country to country. Germany allowed shares with extra votes again in twenty twenty-three. As of today, the law allows at most ten votes per share. In a listed company, the extra votes end when the share is sold, and at the latest ten years after the listing, unless the owners vote to extend them. An end date like that is called a sunset clause. The European Union has also passed a law on this. Its member states had to open the way for companies joining smaller growth markets by the fifth of December this year.
+
+[pause 1]
+
+Fifth, the risks, in words. You carry the same price risk as with any share. On top comes the risk that the people in control don't act for you. They may pay themselves too much, buy a bad company, or refuse a good takeover offer, and you can't stop them. The board can't easily stop them either, because the same people elect the board. So you check three things. How many votes do the insiders have, compared with their part of the company? Is there a sunset clause? And how have they treated the other owners so far?
+
+What does research say? A study of American companies that went public over thirty-five years found something fair to both sides. At the start, companies with two classes were valued about eleven percent higher than similar companies with one. Investors seemed to like a strong founder. But six to nine years later, that extra value was gone. So a founder's control may help a young company, and cost something in an older one. That's the argument for a sunset clause.
+
+[pause 1]
+
+Sixth, a real case: WeWork, the company that rented out shared offices. In August twenty nineteen it published its plan to go public. The boss and co-founder, Adam Neumann, was to hold shares with twenty votes each. Investors also saw large losses, and business deals between the company and its own boss. They pushed back. In September, the twenty votes were cut to ten. That wasn't enough. Then they were cut to three, and Neumann gave up his job as chief executive. On the thirtieth of September, WeWork withdrew its plan to go public. In January, one investor had valued the company at forty-seven billion dollars. By September, there was talk of as little as ten billion.
+
+The votes were not the only reason. Investors also worried about the growing losses and the business model. But the case shows the mechanism. When a company is a success, investors accept weak votes. When they start to doubt the boss, votes suddenly have a price.
+
+[pause 1]
+
+So in short. Dual-class shares split the money from the power. You get the same claim on the profits, but less say, or none.
+
+[pause 1]
+
+Now the interview question. "Would you invest in a company where the founder owns a tenth of the shares, but controls most of the votes?" Think about a thirty-second answer.
+
+[pause 5]
+
+Here is a model answer, and yours can be different. "It's not an automatic no. A strong founder can plan for the long term, and doesn't have to fear every bad quarter. Research on American listings found that investors paid a bit more for such companies at the start, but the extra value faded within about six to nine years. The risk is that I can't change the management if things go wrong. So I'd check three things: how big is the gap between votes and ownership, is there a sunset clause, and how did the founder treat other owners in the past. The weaker the protection, the lower the price I'd be ready to pay."
+
+[pause 1.2]
+
+That's card four. Tomorrow's card: how to own a foreign share without leaving your home market. The names are A D R and G D R. Have a good day.
+
+Educational, not financial advice.

@@ -343,3 +343,18 @@
 | 96 | Break fee (reverse termination fee) | money a buyer pays the target if the deal fails, for example because regulators block it. Example: Microsoft, up to 4.5 bn dollars. (ep 096) |
 | 98 | Common share | a slice of ownership: a claim on what is left after lenders, a vote, and limited liability. Example: Hertz shareholders in 2021 got value only after every creditor was paid in full. (ep 098) |
 | 98 | Limited liability | the most an owner can lose is what they paid for the share. Example: like a sports club membership; if the club goes broke, nobody sends you its bills. (ep 098) |
+| 99 | Capital (economics) | the machines, buildings, roads and computers people work with. Example: a bakery's ovens. (ep 099) |
+| 99 | Diminishing returns | each extra machine for the same number of workers adds less than the one before. Example: the fifth oven for two bakers. (ep 099) |
+| 99 | Labour productivity | how much a worker makes in one hour. Example: US business output per hour grew about 2.3% a year from late 2019 to Q3 2026. (ep 099) |
+| 99 | Potential growth | the speed an economy can keep up for a long time without prices starting to rise too fast. Example: Germany about 0.4% a year (Bundesbank, December 2026). (ep 099) |
+| 100 | CPI (consumer price index) | the price of a basket of what households pay for out of their own pockets, against a year ago. Example: US +3.7% in November 2026. (ep 100) |
+| 100 | PCE price index | American price index with a wider basket, updated more often; the Federal Reserve's 2% target uses it. Example: +3.8% in October 2026. (ep 100) |
+| 100 | HICP | price index built with the same rules in every EU country; the ECB's 2% target uses it. Example: euro area 3.7% in November 2026. (ep 100) |
+| 100 | Core inflation | inflation without food and energy (in the euro area also without alcohol and tobacco), a hint of what lasts. Example: euro area 2.4% in November 2026. (ep 100) |
+| 101 | Long / short (futures) | long agrees to buy later, short agrees to sell later, at a price fixed today. (ep 101) |
+| 101 | Open interest | the number of futures contracts open right now; always one long and one short each. Example: couples on a dance floor. (ep 101) |
+| 101 | Net position | longs minus shorts. Example: 10,000 long and 4,000 short is net long 6,000. (ep 101) |
+| 101 | Hedge | a trade that makes a risk you already have smaller. Example: a farmer selling wheat futures. (ep 101) |
+| 101 | Speculation | taking on a new risk in the hope of earning from it. Example: a fund without wheat selling wheat futures. (ep 101) |
+| 103 | Dual-class shares | two or more kinds of shares with the same claim on profits but different votes. Example: Alphabet's class A, B and C. (ep 103) |
+| 103 | Sunset clause (shares) | a rule that ends extra votes after a set time or on sale. Example: Germany, at the latest ten years after listing unless extended. (ep 103) |

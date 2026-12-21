@@ -1,0 +1,7 @@
+# Ep 100 ledger: rows for TAUGHT.md
+
+| 490 | Price index basket and weights: big spending shares move inflation most | 100 (W8-4) | FULL (rent 50 vs salt 1) | 100 Q3; 102 review + Q | "The mechanism is in the weights." |
+| 491 | Falling inflation is not falling prices | 100 (W8-4) | FULL (car slowing; 6% to 3%) | 100 Q1 | "the car is slowing down" |
+| 492 | Headline vs core inflation (core leaves out food and energy; euro core also alcohol and tobacco); core hints at what lasts, but energy can leak into it | 100 (W8-4) | FULL (energy a tenth, +20%; euro area Nov 2026 3.7/2.4; US 3.7/2.9) → upgrades core inflation in row 290 (ep 053 LIGHT) | 100 checkpoint, Q2, interview; 102 review + Q, interview | "headline is what people pay, core is a hint of what comes next" |
+| 493 | CPI vs PCE vs HICP: different baskets; housing about a third of CPI, a sixth of PCE; HICP leaves out most owners' housing costs, above all buying the home (heating and small repairs are in); same rules across the EU | 100 (W8-4) | FULL (three scales; housing +6% example; Germany CPI 2.6 vs HICP 2.7) | 100 Q3; 102 review + Q (two neighbours) | "different baskets give different numbers" |
+| 494 | Inflation targets: Fed 2% on PCE, ECB 2% on HICP over the medium term, both headline | 100 (W8-4) | LIGHT (stated; mechanism of policy comes in W8-5) | 102 interview (2% only) | "each central bank aims at its own number" |

@@ -1,0 +1,8 @@
+# Ep 099 ledger: rows for TAUGHT.md
+
+| 484 | Labour growth: more workers make total GDP bigger, not each person richer; ageing and retirement turn it negative | 099 (W8-3) | FULL (bakery's third baker; workforce +1%; Germany labour force about -0.3% a year, Bundesbank Dec 2026) | 099 Q1, interview | "more workers make the country bigger, but not each person richer" |
+| 485 | Potential growth (speed an economy can keep up for a long time without prices rising too fast) | 099 (W8-3) | LIGHT (definition + Germany about 0.4%) | — | "the speed an economy can keep up for a long time" |
+| 486 | Capital and diminishing returns: each extra machine for the same workers adds less | 099 (W8-3) | FULL (fifth oven; second digger; South Korea 1960-2025) | 099 checkpoint, Q2, interview; 102 review + Q (translator's screens) | "Each extra machine for the same number of workers helps less" |
+| 487 | Labour productivity: output per hour; rises through better tools or better ideas; lets wages rise without higher prices | 099 (W8-3) | FULL (overnight dough; 1% vs 2% doubling; US since 2019 about 2.3% a year) | 099 Q3, interview; 102 review + Q (taxi app) | "how much a worker makes in one hour" |
+| 488 | Share of growth from ideas vs machines disputed (Solow 1957 about seven eighths; later work much less) | 099 (W8-3) | LIGHT (counter-view) | — | "the exact share is disputed" |
+| 489 | Country growth is not stock return (Ritter 2005, 16 countries, link negative but not statistically reliable) | 099 (W8-3) | FULL (definition of the claim, why: priced in, gains go to new firms, workers, customers; two bakeries for sale; study) | 099 interview | "fast growth does not mean good returns for shareholders" |

@@ -1,0 +1,6 @@
+# Ep 101 ledger: rows for TAUGHT.md
+
+| 495 | Futures long and short: long agrees to buy later, short agrees to sell later, one of each per contract, margin on both sides (extends row 354) | 101 (FP-1) | FULL (recap + farmer, bakery, fund examples) → upgrades row 354 | 101 all; 102 | "The person who agrees to buy later is long." |
+| 496 | Open interest: open contracts, one long and one short each, so the whole market nets to zero; rises with new pairs, falls when both close | 101 (FP-1) | FULL (dance couples; Anna, Ben, Carl; "more buyers than sellers") | 101 checkpoint, Q1 | "there are always as many longs as shorts" |
+| 497 | Net position (longs minus shorts), net long, net short; net can rise because shorts were closed; one group's net long = everyone else's net short | 101 (FP-1) | FULL (friends' debts; 10,000 vs 4,000; gold, managed money 16 Dec 2026) | 101 checkpoint, Q2, Q3; 102 review + Q (card game) | "net means longs minus shorts" |
+| 498 | Hedge vs bet (speculation): a hedge shrinks a risk you already have and gives up the good surprise; a bet adds a new risk; same contract, look at what the holder owns | 101 (FP-1) | FULL (fire insurance; farmer vs fund; Barrick 2009) | 101 Q4, interview; 102 review + Q (airline fuel) | "It depends on what the holder already owns." |

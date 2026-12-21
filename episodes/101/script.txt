@@ -1,0 +1,153 @@
+Welcome back to your Daily Brief. This is episode one hundred and one, on Tuesday, the twenty-second of December. For the markets, listen to The Flow, first in your feed.
+
+This is the first of three special lessons on futures positioning. In The Flow you hear lines like "asset managers are net long". After these three lessons, you will know exactly what that means, and what it doesn't mean.
+
+[pause 1.2]
+
+A one-minute recap first. A futures contract is a deal, made today, to buy or sell something later, at a price fixed today. The person who agrees to buy later is long. The person who agrees to sell later is short. Long gains when the price rises. Short gains when the price falls. Every contract has one of each. And both sides leave a deposit with the clearing house, called margin, so that nobody can walk away when it goes wrong.
+
+[pause 1]
+
+That was the known part. Now three new ideas. One: open interest, and why the whole market is always in balance. Two: net long and net short, which is called netting. Three: hedge or bet, and why the same short can mean two opposite things.
+
+[pause 1.2]
+
+Idea one. Open interest.
+
+The everyday picture. A dance evening. Every couple is two people, one leading and one following. If you count fifty couples on the floor, you know at once: fifty leaders and fifty followers. There can never be more leaders than followers. A new couple steps in, and there are fifty-one. A couple sits down, and there are fifty.
+
+Open interest is the number of couples on the floor. It is the number of futures contracts that are open right now, and not yet closed.
+
+[pause 1]
+
+The mechanism. When a new buyer meets a new seller, a new contract is born, and open interest goes up by one. When an old buyer and an old seller both get out by trading with each other, the contract disappears, and open interest goes down. And when someone old sells to someone new, the contract only changes hands. Open interest stays the same.
+
+And now the important part. Each contract has one long and one short. So the number of longs is always exactly the same as the number of shorts. If you add up everybody, the whole market is always at zero.
+
+First example, a small one. Anna buys one wheat contract from Ben. Both are new, so open interest is one. Then Anna sells her contract to Carl. Now Carl is long and Ben is still short. Open interest is still one. Finally Ben buys back from Carl. Both are out, and open interest is zero.
+
+Second example, where people get it wrong. You hear: "More buyers than sellers in gold futures today." That can't be true. Every contract bought was sold by someone. What the speaker means is that the buyers were more eager, so they had to pay a higher price. That eagerness shows up in the price, not in the count.
+
+[pause 1]
+
+Why does an asset manager care? Because open interest shows if new money is coming in. If the price rises and open interest rises too, new contracts are being opened. If the price rises while open interest falls, people are leaving. Some of the buyers may only be closing old shorts.
+
+So in short: open interest counts the open contracts, and there are always as many longs as shorts.
+
+[pause 1.2]
+
+Idea two. Netting.
+
+The picture. You and a friend often pay for each other. This month you paid forty euros for him, and he paid thirty for you. Nobody sends two payments. You just say: he owes me ten. That ten is the net.
+
+[pause 1]
+
+A net position is the same: the longs minus the shorts. More longs than shorts is called net long. More shorts than longs is called net short.
+
+[pause 1]
+
+The mechanism. The net tells you which way the wind blows for this trader. If you are net long and the price rises, you gain overall. If you are net short and the price rises, you lose overall. The part where longs and shorts are equal mostly cancels out: what one side gains, the other side loses.
+
+First example, round numbers. A fund is long ten thousand oil contracts for delivery in March, and short four thousand for delivery in June. It is net long six thousand. If oil rises across the board, the fund gains roughly like someone who simply holds six thousand longs.
+
+Second example, where it misleads. Next week the same fund closes three thousand of its shorts. Its net long jumps from six thousand to nine thousand. The headline says: "Fund raises its bet on oil." But the fund did not open a single new long. It only took back some shorts. So when a net number moves, there are always two possible reasons: more longs, or fewer shorts.
+
+[pause 1]
+
+Now put ideas one and two together. The whole market is at zero. So if one group is net long, everyone else together must be net short by exactly the same amount.
+
+Here is a real line. The American regulator, the C F T C, publishes who holds what. On the sixteenth of December, one group of funds held about one hundred and thirty-one thousand long contracts in gold. It also held about twenty-four thousand short contracts. So the group was net long by about one hundred and seven thousand. And who was on the other side? Everybody else in the gold market, together, net short by the same number.
+
+[pause 1]
+
+Checkpoint. Guess first. A headline says: "All investors are now net long in gold futures." Can that be right?
+
+[pause 3]
+
+No. If some are net long, others must be net short. All together it's always zero. The headline can only be about one group.
+
+[pause 1]
+
+Why does an asset manager care? Because "funds are net long" tells you only half of the story. The next question is always: who is on the other side, and why?
+
+So in short: net means longs minus shorts, and one group's net long is the others' net short.
+
+[pause 1.2]
+
+Idea three. Hedge or bet.
+
+The picture. Two people buy fire insurance. The first one owns the house. She pays so that a fire can't ruin her. Now imagine a stranger could buy the same insurance on her house. The stranger has nothing to protect. For him it is a bet that the house will burn. It's the same piece of paper, with the opposite purpose.
+
+[pause 1]
+
+A hedge is a trade that makes a risk you already have smaller. A bet, which professionals call speculation, takes on a risk you did not have, because you hope to earn from it.
+
+[pause 1]
+
+The mechanism. Start with a wheat farmer. She already owns wheat in the field. If the price falls, she loses. So she sells wheat futures. She is short. Now if the price falls, the wheat brings in less, but the futures bring a gain. If the price rises, the wheat brings in more, but the futures lose. The two cancel out, and she knows her price today. On the other side may be a bakery. It will need wheat next summer, and it's afraid of a rising price. So it buys futures. It is long, and it's also a hedge. Both can sleep better.
+
+First example, round numbers. The farmer sells futures at two hundred euros a tonne. By harvest, the price has dropped to one hundred and fifty. She gets fifty euros less for each tonne of wheat, and she gains fifty on the futures. So she still ends up with two hundred. Now a fund, without any wheat, sold the same futures at the same price. It also gains fifty on each tonne. But for the fund that is pure profit from a bet. Now suppose wheat had gone up by fifty instead. The farmer would still end up with two hundred. But the fund would have lost fifty on each tonne, with nothing to make up for it.
+
+So in the statistics, the farmer and the fund look the same: both short. But the farmer does not think wheat will fall. She just doesn't want to care.
+
+Second example, a real one, about the price of a hedge. Barrick, one of the largest gold miners in the world, had sold part of its future gold at prices fixed years earlier. These were private contracts, close cousins of futures. It was a hedge against a falling gold price. But gold went up and up. The mine still got only the old, fixed price for that gold. By September two thousand and nine, the fixed-price contracts were almost two billion dollars under water. Barrick raised money, mostly by selling new shares, and bought its way out. In December its boss said the company was now completely unhedged, and would fully benefit from a rising gold price.
+
+The hedge had not failed. It did exactly what it promised: a fixed price. But a hedge takes away the good surprise together with the bad one. And look at what Barrick did in the end. A miner that closes a hedge like this has to buy gold, or deliver its own. From outside, that can look like optimism. And in this case it was: the company said openly that it had a positive view on the gold price.
+
+[pause 1]
+
+Why does an asset manager care? Because a big short position is not automatically a bad sign. If it belongs to miners and farmers, it's mostly business as usual. If it belongs to funds, it may be a bet. And even that is not certain, as you will hear on Saturday.
+
+So in short: the same short can be a hedge or a bet. It depends on what the holder already owns.
+
+[pause 1.2]
+
+Now the counter-view. Is the line between a hedge and a bet really so clear? Not always. A farmer who sells only half of her harvest, because she thinks the price will rise, is hedging and betting at the same time. Big trading firms do both every day. The C F T C puts each trader into one group, by its main business, and that is only an approximation. So read positions as a hint, never as proof of what someone thinks.
+
+[pause 1]
+
+A three-sentence recap. Open interest counts the open contracts, and there are always exactly as many longs as shorts. Net means longs minus shorts, so if one group is net long, all the others together are net short. And a short can be a hedge or a bet, so first ask what the holder already owns.
+
+[pause 1.2]
+
+Interview corner. The question: "Two traders are both short the same wheat future. One is hedging, one is speculating. What is the difference?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "The difference is not in the contract. It's in what they already have. The hedger, for example a farmer, owns wheat and loses when the price falls. The short future gains in that case, so the total risk goes down. She gives up the extra profit if the price rises. The speculator has no wheat. The short future adds a new risk, because he hopes the price will fall. If it rises, he loses, and nothing makes up for it. So before I read a short position as pessimism, I would ask who holds it and what they own."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. A new buyer trades with a new seller. What happens to open interest?
+
+[pause 6]
+
+It goes up by one. A new contract is born.
+
+Question two. A fund holds eight thousand longs and five thousand shorts. Is it net long or net short, and by how much?
+
+[pause 6]
+
+Net long, by three thousand.
+
+Question three. A fund's net long goes up, but it did not buy any new longs. How can that be?
+
+[pause 6]
+
+It closed some of its shorts. Net is longs minus shorts, so fewer shorts also raise the net.
+
+Question four, an older idea. Cue: a short seller of shares borrows them, sells them, and must buy them back later. If the share price keeps rising, the loss has no upper limit. The fund that is short wheat futures without owning any wheat has the same problem. Why doesn't the farmer?
+
+[pause 6]
+
+Because she owns the wheat. When the price rises, her futures lose, but her harvest is worth more. The two cancel out.
+
+[pause 1.2]
+
+Tomorrow, part two: who is betting, and who is hedging. We open the regulator's report and meet the groups one by one: asset managers, leveraged funds, producers and managed money.
+
+See you there. Educational, not financial advice.

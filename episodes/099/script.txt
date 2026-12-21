@@ -1,0 +1,149 @@
+Welcome back to your Daily Brief. This is episode ninety-nine, on Tuesday, the twenty-second of December. From today, the markets news lives in its own episode, The Flow, first in your feed. This slot is now all lesson.
+
+[pause 1.2]
+
+A thirty-second recap. Yesterday, in episode ninety-five, we measured the economy. Real G D P is what a country makes, with price rises taken out. And the business cycle is the economy's good and bad seasons. Today we forget the seasons and look at the climate: what makes a country richer over thirty years?
+
+[pause 1]
+
+Today, three ideas. One: more workers. Two: more machines, and why each extra machine helps a bit less. Three: productivity, getting more out of the same hour of work. The third one matters most in the long run.
+
+[pause 1]
+
+Idea one. More workers.
+
+The everyday picture. A small bakery has two bakers. The owner hires a third. More hands, more bread. The bakery makes more, but each baker still takes home about the same.
+
+[pause 1]
+
+For a country, this is called labour growth: more people working, or people working more hours.
+
+[pause 1]
+
+The mechanism. When the number of workers rises, the country can make more, so G D P goes up. Where do extra workers come from? More births, more immigration, more people choosing to work, or people retiring later. When many people retire and few young people follow, it goes the other way. The number of workers falls, and it pulls growth down every single year.
+
+First example, round numbers. A country's workforce grows one percent a year, and each worker makes the same as before. Total G D P also grows about one percent. But the average worker is no richer. The pie is bigger, and it is shared by more people.
+
+Second example, a real one, where the engine runs backwards. Germany. On the eighteenth of December, the Bundesbank, Germany's central bank, said it expects the labour force to shrink by about zero point three percent a year over the next few years. It says immigration can no longer make up for the people who retire. It also puts Germany's potential growth at only about zero point four percent a year. Potential growth means the speed an economy can keep up for a long time without prices starting to rise too fast. So Germany can still have a good year, as part of the cycle. But its cruising speed is low.
+
+[pause 1]
+
+Why does an asset manager care? Because the number of workers is one of the few things you can forecast far ahead. Everyone who will be thirty years old in twenty years is already ten today.
+
+So in short: more workers make the country bigger, but not each person richer.
+
+[pause 1.2]
+
+Idea two. More machines.
+
+Back to the bakery. Two bakers share one oven, and they often wait for it. The owner buys a second oven. Now nobody waits, and they bake far more bread. So the owner buys a third oven, a fourth, a fifth. But there are still only two bakers. The fifth oven mostly stands there, cold.
+
+[pause 1]
+
+Economists call the ovens capital: the machines, buildings, roads and computers that people work with. And the cold fifth oven has a name too: diminishing returns. Each extra machine for the same number of workers helps less than the one before.
+
+[pause 1]
+
+The mechanism. When a country saves and invests more, each worker gets better tools, and output per worker goes up. That works brilliantly when workers have few tools. But the more they already have, the less the next one adds. And machines wear out, so more and more of the new investment only replaces the old. So growth that comes only from adding machines slows down.
+
+First example, round numbers. In a poor country, a builder has only a shovel. Give the builder a digger, and the work of a whole week is done in a day. In a rich country, the builder already has a digger. A second digger parked next to it adds almost nothing.
+
+Second example, a real one. South Korea. Measured in constant dollars, so without price rises, its G D P per person was about one thousand dollars in nineteen sixty. Ten years later it had almost doubled. By twenty twenty-five it was above thirty-seven thousand. That is one of the greatest catch-ups in history, and heavy investment was a big part of it. But look at the speed. In the last fifteen years, the figure grew by only about forty percent in total. Diminishing returns are one standard reason why fast growers slow down when they get rich.
+
+Here is where it misleads investors. People see ten years of fast growth, draw a straight line, and pay a high price for it. But growth from adding machines does not run in a straight line. It bends.
+
+[pause 1]
+
+Why does an asset manager care? When you hear that a country or a company grows quickly, ask: is it adding more machines, or getting better at using them?
+
+So in short: more machines per worker raise output, but each extra one helps less.
+
+[pause 1]
+
+Quick checkpoint. Guess first. A country keeps the same number of workers, and doubles the machines each worker has. Does output double as well?
+
+[pause 3]
+
+No. Output rises, but it less than doubles. The workers are the same, so each extra machine adds less than the one before.
+
+[pause 1.2]
+
+Idea three. Productivity.
+
+The bakery one last time. Same two bakers, same two ovens. But one baker finds a better plan: the dough rests overnight, and the ovens are never empty. The next morning they sell more bread. No new worker, no new machine, no longer day. Just a better way of doing it.
+
+[pause 1]
+
+Labour productivity is how much a worker makes in one hour. It can rise in two ways: better tools, that was idea two, or better ideas. And ideas are special. An oven can be used by one bakery at a time. A recipe can be used by every bakery in the world at once, and it never wears out. So growth from better ideas does not have to run into the cold fifth oven.
+
+[pause 1]
+
+The mechanism. When each hour makes more, there is more to share. Firms can pay higher wages without raising their prices, because each loaf costs no more to make. Profits can rise too. Real income goes up. When productivity stands still, higher wages must come out of profits, or be passed on in higher prices.
+
+First example, round numbers. You know the rule of seventy-two from episode six: it tells you roughly how long something takes to double. If output per hour grows one percent a year, living standards need about seventy years to double. At two percent, they need about thirty-six. So one small percentage point decides whether it's your children who live twice as well as you, or only your grandchildren.
+
+Second example, the real one. America, from the official figures of the eighth of December. Since the end of twenty nineteen, output of American businesses, outside farming, grew about two point seven percent a year. Hours worked grew only about zero point four. The rest, about two point three percent a year, was productivity. So most of the growth came from getting more out of each hour.
+
+And here is where productivity misleads. It is a noisy number. For the third quarter alone, the first estimate said productivity grew three point six percent, at an annual rate. One month later it was four point nine. So never build a story on one quarter. Look at five or ten years.
+
+[pause 1]
+
+Why does an asset manager care? Over decades, profits, wages and tax income all have to come out of what the economy makes. A country with weak productivity has a harder time paying its pensions and its debts.
+
+So in short: productivity is more output from the same hour, and in the long run it decides how rich a country gets.
+
+[pause 1.2]
+
+Now the counter-view. Two warnings.
+
+First: how much is ideas, and how much is machines? In nineteen fifty-seven, the economist Robert Solow studied America over forty years. He found that about seven eighths of the growth in output per hour could not be explained by more machines. Later researchers counted better education and better machines more carefully, and the unexplained part shrank a lot. So ideas matter, but the exact share is disputed.
+
+Second, and this one surprises people: fast growth does not mean good returns for shareholders. The finance professor Jay Ritter compared sixteen countries over more than a hundred years. The countries that grew faster per person did not have better stock returns. If anything, the link was negative, but too weak to be sure. Why? Often the growth is already in the price you pay. Picture two bakeries for sale. One grows fast, the other barely grows. Everyone can see it, so the fast one costs three times as much. You own the better bakery, but not always the better investment. And new growth often goes to new companies, to workers and to customers, not to the owners of today's shares.
+
+[pause 1]
+
+A three-sentence recap. More workers make an economy bigger, but not each person richer. More machines raise output per worker, but each extra one helps less. Productivity, getting more from every hour, is what makes people richer in the long run, but a fast-growing country is not automatically a good investment.
+
+[pause 1.2]
+
+Interview corner. The question: "A country's workforce is shrinking. Can its economy still grow? And does that make its shares a bad investment?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "It can still grow, if output per worker rises faster than the number of workers falls. That needs better tools or better ideas. Tools alone run into diminishing returns, so I would look at productivity over five to ten years, not one quarter. For the shares, I would be careful. Slow growth may already be in the price, and history shows no reliable link between a country's growth and its stock returns. So I would ask what is already priced in, and where the companies earn their money. A German exporter sells to the whole world."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. A country's workforce grows, but output per worker stays the same. What happens to total G D P, and what happens to the average worker?
+
+[pause 6]
+
+Total G D P grows. The average worker is no richer.
+
+Question two. Why does the fifth oven help the two bakers less than the second one did?
+
+[pause 6]
+
+Diminishing returns. With the same number of workers, each extra machine adds less than the one before.
+
+Question three. Why can firms pay higher wages without raising prices when productivity rises?
+
+[pause 6]
+
+Because each worker makes more in an hour. The wage is spread over more loaves, so each loaf costs no more to make.
+
+Question four, from yesterday. Cue: real G D P takes out the price rises. A country's G D P in money terms grew five percent, and prices rose four percent. Roughly how much more did it really make?
+
+[pause 6]
+
+About one percent. The rest was higher prices.
+
+[pause 1.2]
+
+And those price rises are our next lesson. Later today, in episode one hundred: inflation. How it is measured, why there are so many versions of it, and which one the central banks watch.
+
+That's Economics one, lesson three. See you in the next episode. Educational, not financial advice.

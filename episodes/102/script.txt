@@ -1,0 +1,169 @@
+Welcome back to your Daily Brief. This is episode one hundred and two, on Tuesday, the twenty-second of December. For the markets, listen to The Flow, first in your feed. This is the Tuesday review. No new lesson.
+
+Here's how it works. I re-explain an idea with a new picture. Then a question. Pause and answer out loud. Then the answer. First today's three lessons, then five more ideas from Monday, then one from last week.
+
+[pause 1.2]
+
+Part one. Today's lessons.
+
+First, from episode ninety-nine: more machines, and diminishing returns. Capital means the tools people work with. With the same number of workers, each extra tool helps less than the one before.
+
+A new picture. A translator works on an old laptop. You give her a second screen, and she works much faster. You give her a third, and it helps a little. A fourth one only blocks the window.
+
+Here is your question. Two countries both raise their investment in machines by the same amount per worker. One is poor, with few machines. The other is rich, with many. Where does output per worker rise more, and why?
+
+[pause 6]
+
+In the poor country. Its workers have few tools, so the next one makes a big difference. In the rich country, the workers already have most of what they can use.
+
+[pause 1]
+
+Second, also from episode ninety-nine: productivity. Labour productivity is how much a worker makes in one hour. When it rises, there is more to share, so wages can go up without prices going up.
+
+A new picture. A taxi driver spends half the day waiting at the station. Then an app sends the next customer while the driver is still on the road. Same car, same hours, almost twice as many trips.
+
+Here is your question. Wages in a country rise four percent a year, but output per hour does not rise at all. What must happen to prices or to profits?
+
+[pause 6]
+
+Something has to give. Either firms raise their prices to cover the higher wages, or their profits shrink. If output per hour had risen four percent as well, both could have stayed as they were.
+
+[pause 1]
+
+Third, from episode one hundred: headline and core. Headline inflation counts everything. Core leaves out food and energy, because they jump around. Core is a hint of what will last.
+
+A new picture. You want to know if your household spends too much. One month you had to repair the car. That month looks terrible. So you look at the months without the repair, to see your normal habits. But careful: if the car breaks down every month, it's no longer an exception.
+
+Here is your question. In country one, headline inflation is five percent and core is two. In country two, both are at four percent. Which central bank probably has the harder job, and why?
+
+[pause 6]
+
+Probably the second one. In country one, most of the problem is food or energy, and that can fade by itself. In country two, prices rise across the whole basket, rents and services too. That tends to last, so rates may have to stay high for longer.
+
+[pause 1]
+
+Fourth, also from episode one hundred: different baskets. C P I, P C E and H I C P give different numbers, because they put different things in the basket, with different weights.
+
+A new picture. Two neighbours both say: "My costs went up this year." One rents and takes the train. The other owns the house and drives a lot. Then petrol prices jump, and rents stand still.
+
+Here is your question. Whose own inflation is higher that year? And what does that tell you about comparing two inflation numbers?
+
+[pause 6]
+
+The driver's. Petrol has a big weight in that basket. So before you compare two inflation numbers, check that they use the same basket.
+
+[pause 1]
+
+Fifth, from episode one hundred and one: netting. A net position is longs minus shorts. And because every contract has one long and one short, the whole market always adds up to zero.
+
+A new picture. Four friends play cards for money. At the end of the evening, one of them is up thirty euros. You don't know who lost. But you know for certain that the other three together are down thirty.
+
+Here is your question. A report says that hedge funds are net short fifty thousand contracts in a bond future. What do you know for certain about everybody else?
+
+[pause 6]
+
+That all the others together are net long fifty thousand contracts. You don't know why. But you know the sum.
+
+[pause 1]
+
+And sixth, also from episode one hundred and one: hedge or bet. A hedge makes a risk you already have smaller. A bet takes on a new risk.
+
+A new picture. An airline needs fuel every day. A dearer barrel hurts it. So it buys oil futures. If oil rises, the fuel costs more, but the futures gain.
+
+Here is your question. The airline is long oil futures. Does that mean it expects the oil price to rise?
+
+[pause 6]
+
+No. It only wants to know its costs. It's a hedge. And if oil falls instead, the futures lose, but the fuel gets cheaper. The airline has given up the good surprise to be safe from the bad one.
+
+[pause 1.2]
+
+Part two. From Monday, five more ideas.
+
+From episode ninety-four, market structures. The fewer the sellers, and the harder it is for a new one to come in, the more power a seller has over the price.
+
+A new picture. A village with one pharmacy. Then a law changes, and anyone may open a pharmacy.
+
+Here is your question. The only pharmacy has been earning very high profits. What do you expect to happen to the number of pharmacies, and to the prices?
+
+[pause 6]
+
+New pharmacies will probably open, because high profits attract rivals. With more sellers, each one has less power over the price, so prices tend to fall. Unless the village is too small for two.
+
+[pause 1]
+
+From episode ninety-five, two rulers for growth. America reports growth at an annual rate: what you'd get if the quarter's pace lasted a whole year. Germany reports the growth of the quarter itself.
+
+A new picture. One runner tells you how far she ran in fifteen minutes. The other tells you how far he would get in an hour at the same pace.
+
+Here is your question. America reports growth of four percent, and Germany reports one percent, both for the same quarter. Which economy grew faster in that quarter?
+
+[pause 6]
+
+They grew about the same. Four percent at an annual rate is about one percent in the quarter.
+
+[pause 1]
+
+Also from episode ninety-five, the business cycle. Shares usually turn before the economy, because prices look ahead. Jobs usually turn last, because firms are slow to hire and slow to fire.
+
+A new picture. A restaurant street after a bad winter. First, investors buy the empty restaurants, because they expect the guests to come back. Then the guests come. Only much later do the owners dare to hire more waiters.
+
+Here is your question. The newspapers are full of bad news about jobs, and share prices have been rising for three months. Is the market crazy?
+
+[pause 6]
+
+Not necessarily. Share prices look at the profits of the future. Jobs tell you about the past. That's a normal order at the end of a recession. But it's no guarantee: the market can also be wrong.
+
+[pause 1]
+
+From episode ninety-six, the board. The owners elect the board to act for them, and to watch the managers. That matters most when the managers want something different from the owners.
+
+A new picture. A football club belongs to its members. They elect a small committee. One day the club's manager wants to sell the best player, and gets a bonus for every player sold.
+
+Here is your question. What should the committee ask before it says yes?
+
+[pause 6]
+
+Whether the sale is good for the members, or mostly for the manager. Is the price fair? Did they talk to other clubs? And how much does the manager earn if it goes through?
+
+[pause 1]
+
+Also from episode ninety-six, the fairness opinion. That's a letter from a bank to the board, saying the price of a deal is fair. The problem is that most of the bank's fee is often paid only if the deal closes.
+
+A new picture. You want to sell your old car, and you ask someone if the offer is fair. That person gets a hundred euros from you, but only if you say yes to the offer.
+
+Here is your question. Is the opinion worthless?
+
+[pause 6]
+
+No. But you read it with care, because the adviser gains when you say yes. So ask how the adviser is paid, and look for a second opinion from someone who earns the same either way.
+
+[pause 1.2]
+
+Part three. One from last week.
+
+From episode seventy-one, the rights issue. A company needs money and sells new shares. If only outsiders buy them, the old owners end up with a smaller slice. That's dilution. In a rights issue, the old owners get the first right to buy the new shares, in proportion to what they own.
+
+A new picture. A football club builds new seats, and season-ticket holders get a voucher to buy one cheaply. If you don't want the seat, you can sell the voucher to another fan.
+
+Here is your question. A company offers new shares well below the market price. Two old owners don't want to put in more money. One sells her rights. The other does nothing, and his rights expire. Who is worse off, and why?
+
+[pause 6]
+
+The one who did nothing. Both now own a smaller slice. But she was paid for her rights, and that makes up for it, at least roughly. He got nothing.
+
+[pause 1.2]
+
+Part four. The interview corner.
+
+Here is the question. "Inflation in the euro area was three point seven percent in November. Core was two point four. A client asks: should I be worried? What do you say?"
+
+Think about a thirty-second answer. Say it out loud now.
+
+[pause 15]
+
+A model answer. "The gap between the two numbers tells me that a big part of the problem is energy. Energy prices were almost eighteen percent higher than a year earlier. If energy stops rising, that part fades from the yearly rate, even if prices stay high. The central bank's target is two percent, and it's for the headline number. Core is only a hint of where headline is heading, and at two point four it isn't quite calm yet. So I wouldn't panic, and I wouldn't ignore it either. The risk is that expensive energy leaks into other prices and into wages. So I'd watch core, and wages, over the next few months. And I'd look at your own basket and your own plans, because the average may not fit you."
+
+[pause 1.2]
+
+That's the Tuesday review. Next comes the last episode of the day, for your way to work: the spaced review, and a card on shares that carry more votes than others. See you there. Educational, not financial advice.
