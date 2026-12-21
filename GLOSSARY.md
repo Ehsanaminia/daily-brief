@@ -324,3 +324,22 @@
 | 92 | Revenue synergy | extra sales a merger hopes to make together (selling each other's products to each other's customers); depends on customers and competitors, so it is missed more often. Example: AOL and Time Warner's plan to bring films and news to AOL's online audience. (ep 092) |
 | 92 | Divestiture | selling a business unit or assets; regulators often require one before approving a merger, so that competition survives where the two firms overlapped. Example: in 1999 the FTC made Exxon and Mobil sell about 2,400 petrol stations and the Benicia refinery. (ep 092) |
 | 92 | Competition regulator (antitrust authority) | a public body that can block a merger or approve it on conditions if it would weaken competition. Examples: the Federal Trade Commission (US), the European Commission (EU). (ep 092) |
+| 94 | Market-clearing price (equilibrium) | the price where the amount buyers want equals the amount sellers offer. Example: US egg prices after bird flu. (ep 094) |
+| 94 | Price elasticity of demand | how much the amount bought changes when the price changes; elastic = buyers react a lot, inelastic = they barely react. Example: salt vs crisps. (ep 094) |
+| 94 | Price taker | a seller too small to change the market price. Example: one wheat farmer. (ep 094) |
+| 94 | Oligopoly | a market with a few big sellers who watch each other's prices. Example: Airbus and Boeing. (ep 094) |
+| 94 | Monopoly | a market with a single seller and no close rival. Example: ASML's EUV chip machines. (ep 094) |
+| 95 | GDP (gross domestic product) | the value of all final goods and services a country produces in a period. Example: count the bread, not the flour inside it. (ep 095) |
+| 95 | Real GDP | GDP with price rises taken out. Example: same output, prices up 3%, real growth zero. (ep 095) |
+| 95 | Payrolls | the monthly change in the number of jobs, counted from a survey of employers. Example: US November 2026, about −6,000. (ep 095) |
+| 95 | Labour force | people who have a job or are looking for one. (ep 095) |
+| 95 | Unemployment rate | the share of the labour force with no job who are available and looked for one in the past four weeks. Example: 4.0% in the US, November 2026. (ep 095) |
+| 95 | Business cycle | the economy's rise and fall around its long-run path: expansion, peak, recession, trough. (ep 095) |
+| 95 | Recession (NBER) | a significant decline in economic activity, spread across the economy, lasting more than a few months. Example: Dec 2007 to Jun 2009. (ep 095) |
+| 96 | Board of directors | the people the owners elect to watch the managers for them. Example: Activision's board approved Microsoft's offer. (ep 096) |
+| 96 | Fairness opinion | an adviser's letter saying a deal price is fair to the owners from a financial point of view. (ep 096) |
+| 96 | Success fee | an adviser's fee paid only if the deal closes. (ep 096) |
+| 96 | Merger arbitrage | buying a target's share below the offer price, hoping to collect the full price when the deal closes. Example: Activision near 82 dollars vs a 95-dollar offer. (ep 096) |
+| 96 | Break fee (reverse termination fee) | money a buyer pays the target if the deal fails, for example because regulators block it. Example: Microsoft, up to 4.5 bn dollars. (ep 096) |
+| 98 | Common share | a slice of ownership: a claim on what is left after lenders, a vote, and limited liability. Example: Hertz shareholders in 2021 got value only after every creditor was paid in full. (ep 098) |
+| 98 | Limited liability | the most an owner can lose is what they paid for the share. Example: like a sports club membership; if the club goes broke, nobody sends you its bills. (ep 098) |

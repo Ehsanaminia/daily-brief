@@ -1,0 +1,161 @@
+Welcome back to your Daily Brief. This is episode ninety-four, on Monday, the twenty-first of December. First the markets, then a new block: economics. Lesson one: supply, demand and market structures.
+
+A thirty-second recap of the last lesson. A trade costs more than the fee you see. There's the spread, the market impact of a big order, and the cost of waiting or missing the trade. The full bill is the gap between the paper portfolio and the real one. And a fund's own trading costs sit outside its yearly fee.
+
+[pause 1.2]
+
+Part one. The markets.
+
+I'm writing this before Monday's markets have opened, so we use Friday's closes. Our News Lab file now has Friday's European closes too.
+
+On Friday the DAX rose a little more than one percent, to about twenty-five thousand four hundred and sixty-five. The Euro Stoxx 50 also rose a little more than one percent, to about six thousand one hundred and twenty. I found no published reason for Friday's rise.
+
+So Europe's week ends better than it looked on Thursday. Over the whole week both indexes rose, but by less than one percent.
+
+America, as you heard yesterday: over the week the S and P 500 rose about three percent. The Nasdaq 100, the big technology shares, rose almost six percent.
+
+Bitcoin: a Sunday afternoon snapshot, not a close, showed it at about forty-six thousand four hundred dollars, a little under one and a half percent below Saturday's snapshot.
+
+[pause 1]
+
+Oil and gold: our file and the published reports still disagree about Friday, so no oil or gold number today. When the file and a published source don't match, we wait.
+
+[pause 1]
+
+What to notice. A price is where buyers and sellers meet. When fewer sellers show up, the price must rise until enough buyers step back. That's today's lesson.
+
+One more thing. From tomorrow, the markets news lives in its own daily episode, The Flow, and this slot uses all its time for the lesson.
+
+[pause 1.2]
+
+Part two. The lesson.
+
+Every market, from eggs to oil to shares, runs on the same engine. Today, three ideas. One: supply and demand, and the price where they meet. Two: how strongly buyers react to a price change. Three: market structures: how many sellers there are, and why that decides who has power over the price.
+
+[pause 1]
+
+Idea one. Supply and demand.
+
+The everyday picture. A farmers' market, late on a Saturday. One stall has a mountain of strawberries left. The seller cuts the price until people buy them. Another stall has only a few boxes, and a queue. That seller could ask more, and the boxes would still go.
+
+Demand is how much buyers want to buy at each price. Supply is how much sellers want to sell at each price.
+
+[pause 1]
+
+The mechanism. When the price rises, buyers want less, and sellers want to sell more. When the price falls, the opposite. Somewhere in between is the price where the amount buyers want equals the amount sellers offer. Economists call it the market-clearing price, or equilibrium.
+
+[pause 1]
+
+Now the important part. If something changes the whole picture, the price must move to a new meeting point. Fewer sellers: price up. More buyers: price up. More sellers or fewer buyers: price down.
+
+First example, a real one. Eggs in America. Bird flu outbreaks wiped out more than thirty million egg-laying hens in early twenty twenty-five, according to the Associated Press. Most were culled to stop the virus spreading. Supply fell, but people still wanted eggs for breakfast. So the price rose until enough buyers cut back. In March twenty twenty-five, a dozen eggs cost a record of about six dollars and twenty-three cents on average. Then the flocks recovered. By February twenty twenty-six, the price was down to about two dollars fifty. That's roughly sixty percent lower.
+
+Second example, where the engine is blocked. A band sells concert tickets at a fixed, low price. Far more fans want tickets than there are seats. The price isn't allowed to rise, so something else does the job: tickets sell out in minutes, and resellers offer them at much higher prices. A price held below the meeting point creates a shortage.
+
+Why an asset manager cares: every price you see, a share, a bond, a barrel of oil, is a meeting point. When it moves, ask: did supply change, or demand?
+
+So in short: the price moves until buyers and sellers agree on the amount.
+
+[pause 1.2]
+
+Idea two. How strongly buyers react.
+
+The everyday picture. Petrol goes up ten percent. You still drive to work. Now your favourite café raises the price of its cake by ten percent. You may skip the cake, or walk to the café next door.
+
+Economists call this price elasticity of demand: how much the amount bought changes when the price changes.
+
+[pause 1]
+
+The mechanism. If buyers have no good substitute, or really need the thing, they barely react. Demand is called inelastic. If buyers can easily switch or do without, they react a lot. Demand is called elastic.
+
+And here's the link to idea one. When demand is inelastic, a small change in supply causes a big change in price, because the price has to climb a long way before buyers cut back.
+
+First example, simple. A cola maker raises its price by ten percent. Many shoppers grab the other brand on the shelf, and sales drop sharply.
+
+Second example, back to eggs. The hens lost were a fairly small share of the American flock, roughly one in ten. But people kept buying eggs, so the price had to jump very far before buyers cut back enough. Small change in supply, huge change in price. That's inelastic demand at work.
+
+Where this misleads. Inelastic is not forever. Given time, buyers find a way around a high price. When petrol jumps, people still drive next week, but over a few years some buy smaller cars or move closer to work. So demand usually reacts more over years than over weeks.
+
+[pause 1]
+
+Checkpoint. Guess first. Which price do you expect to swing more when supply is cut a little: salt, or one brand of crisps?
+
+[pause 3]
+
+Salt. Nobody stops salting their food, and there's no real substitute. For crisps, people switch brands, so that price can't climb far.
+
+[pause 1]
+
+Why an asset manager cares: a company whose customers can't easily switch can raise its prices without losing many of them. That's pricing power. It protects profits when costs rise.
+
+So in short: when buyers can't switch, small changes in supply move prices a lot, and sellers have power.
+
+[pause 1.2]
+
+Idea three. Market structures.
+
+The everyday picture. A street with ten cafés, against the only café on a train platform at six in the morning.
+
+Market structure describes how many sellers compete, and how easily new ones can join.
+
+[pause 1]
+
+The mechanism. At one end, many sellers sell the same thing, like wheat farmers. No single farmer can change the world price, so each is a price taker: they take the market price or sell nothing. Profits get competed down. In the middle, a few big sellers share the market. That's called an oligopoly. Each one watches the others before changing its price. At the other end, a single seller with no close rival. That's a monopoly. Fewer rivals means more power over the price, and usually higher profits. But high profits attract new rivals, and the regulators you met in episode ninety-two.
+
+First example, simple. The ten cafés can't charge much above each other. The platform café can charge more, because at six in the morning you have no other choice.
+
+Second example, a real one. A Dutch company, ASML, builds the machines that print the most advanced computer chips, using extreme ultraviolet light. Reuters describes ASML as holding a monopoly on these machines, which cost about two hundred and fifty million dollars each. In twenty twenty-five, ASML's sales were about thirty-three billion euros. Out of every hundred euros of sales, about fifty-three were left after the cost of making what it sold, by the company's own count. And for large passenger jets, two firms, Airbus and Boeing, build most of them: an oligopoly.
+
+Where this misleads. A monopoly today is not a monopoly forever. Reuters reports rivals in China and America trying to build alternatives. And ASML's buyers are a handful of giant chipmakers, who also have power. The economist William Baumol argued that what matters is not how many firms there are today, but how easily a new one could come in, and leave again without big losses. If that is easy, even a single seller has to keep its prices close to its costs.
+
+Why an asset manager cares: market structure tells you how long a company's profits can last. Many rivals: profits get competed away. Few rivals and hard entry: profits can last, until a new technology or a regulator changes the game.
+
+So in short: the fewer the sellers and the harder it is to enter, the more power the seller has over the price.
+
+[pause 1]
+
+Recap. Supply and demand meet at a price, and the price moves when either side changes. When buyers can't switch, small supply changes mean big price swings. And the fewer the sellers, the more power they have over the price, until rivals or regulators arrive.
+
+[pause 1.2]
+
+Part three. The interview corner.
+
+A question you might hear: "How would you judge whether a company has pricing power?"
+
+Take a moment and answer out loud.
+
+[pause 10]
+
+A model answer. First, the market structure: how many real rivals are there, and how hard is it for a new one to enter? Second, the customers: can they easily switch to another product, or do without it? Third, the evidence: has the company raised prices in the past without losing many customers, and did its profits hold up when costs rose? And a warning: very high profits attract rivals and regulators, so I'd ask what could change that in five years.
+
+[pause 1.2]
+
+Part four. The quiz. Four questions, with a pause after each.
+
+Question one. A disease kills many hens. What happens to the price of eggs, and why?
+
+[pause 6]
+
+It rises. Supply falls, but people still want eggs, so the price climbs until enough buyers cut back.
+
+Question two. A concert's tickets are sold at a fixed low price, far below what fans would pay. What do you expect to see?
+
+[pause 6]
+
+A shortage: tickets sell out fast, and resellers charge much more. The price isn't allowed to reach the meeting point.
+
+Question three. Which can raise prices more easily: one of ten cafés on a street, or the only café on a platform? And why?
+
+[pause 6]
+
+The platform café. Its customers have no other choice right then, so they react little to a higher price.
+
+Question four, an older idea. Cue: when two big rivals merge, the market has one competitor fewer. Why might a competition regulator make them sell some businesses before the deal can close?
+
+[pause 6]
+
+With one competitor fewer, the merged firm might raise prices. Selling the overlapping businesses to someone else keeps the competition alive.
+
+[pause 1.2]
+
+That's lesson one of economics. Next, later today in episode ninety-five: GDP, jobs and the business cycle. How do we measure an economy, and why does it move in waves? See you there. Educational, not financial advice.

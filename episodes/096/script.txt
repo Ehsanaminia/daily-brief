@@ -1,0 +1,135 @@
+Welcome back to your Daily Brief. This is episode ninety-six, on Monday, the twenty-first of December. For the markets, go back to episode ninety-four. Today's series lesson is the deal of the week, from Deals and Corporate Finance. Last week we saw a merger that failed and a merger that worked. Today we look at the people who decide whether a deal happens at all. The case: Microsoft buys Activision Blizzard, the maker of Call of Duty.
+
+[pause 1.2]
+
+A thirty-second primer of three ideas this lesson uses. First, a shareholder is an owner of the company. Second, the takeover premium: the amount a buyer offers above the target's market price. Third, a conflict of interest: the person acting for you gains from something that may not be best for you.
+
+[pause 1.2]
+
+Part one. Today's lesson. Who is in the room.
+
+Three ideas today: the board, the bankers, and the owners' vote.
+
+First, the deal in one minute. In January twenty twenty-two, Microsoft agreed to buy Activision Blizzard. It offered ninety-five dollars a share, all in cash. That valued the company at about sixty-nine billion dollars. The offer was about forty-five percent above Activision's last share price before the news. Activision's board approved it unanimously. Regulators then took almost two years. The deal closed in October twenty twenty-three.
+
+[pause 1]
+
+Idea one. The board works for the owners.
+
+Start with a picture. You own a house, but you live abroad. You hire a manager to run it, and you ask three trusted friends to watch over the manager. One day a buyer calls the manager with an offer. The manager may lose the job if the house is sold, or get a big bonus if it is. Either way, the manager's interest is not quite yours. Your friends make sure the decision is made for you.
+
+[pause 1]
+
+That is a company board. The shareholders elect the board of directors to act for them. The board hires and watches the managers. In law, directors owe the owners a duty of loyalty and care: put the owners first, and decide carefully.
+
+[pause 1]
+
+Here is the mechanism. When the managers and the owners want different things, the board stands in between. In a sale, that matters most. The owners want the best price they can reasonably get. A boss may also care about a job, pay, or reputation. So the board asks: did we talk to other possible buyers? Is the price fair? Is anyone in the room conflicted?
+
+Two round-number examples. Example one. A chief executive gets a payment of fifty million dollars only if the company is sold. That can push the boss to favour a sale, any sale. A good board knows this and tests the offer harder. Example two, where it breaks. A board can be unanimous and still be challenged. At Activision, a Swedish state pension fund, one of the shareholders, sued the directors. It argues that the boss, Bobby Kotick, was under pressure at the time over a California lawsuit about the treatment of staff, and steered the sale partly to protect his own job. In October twenty twenty-five, a judge in Delaware let much of that case go ahead. That is not a verdict: at that stage a judge only asks whether the claims could hold if the facts alleged are true. Nothing has been proven.
+
+[pause 1]
+
+So in short: the board is the owners' guard over the managers, and it matters most when the company is for sale.
+
+[pause 1.2]
+
+Idea two. The bankers are paid mostly if the deal happens.
+
+The picture. You sell your flat through an estate agent. The agent is paid only if the flat sells. So the agent wants a sale, and soon. A slightly higher price matters much more to you than to the agent.
+
+[pause 1]
+
+In a big deal, each side hires an investment bank as its adviser, and law firms to write the contract. The seller's bank usually also writes a fairness opinion. That is a letter to the board saying that, in the bank's view, the price is fair to the owners from a financial point of view.
+
+[pause 1]
+
+The mechanism. Most of the bank's pay is often a success fee, paid only if the deal closes. That rewards a finished deal more than the best possible deal. The opinion has real work behind it. But this is a conflict of interest. So in America, the proxy statement, the document sent to the owners before their vote, must say how the advisers are paid, and the owners can judge.
+
+Two examples. Example one, the real one. Activision's lead adviser was a bank called Allen and Company. The owners got the bank's fairness opinion in the proxy statement. The pension fund's lawsuit claims that document did not say enough about the bank's past ties to Activision's boss. Example two, where it misleads. Imagine a bank paid ten million whatever happens, against one paid ten million only if the deal closes. Both may write the same letter. But only the second has a reason to want the answer "fair". A fairness opinion is a judgment, not a promise of the best price.
+
+[pause 1]
+
+Checkpoint. Guess first. Why should an owner care how the seller's bank is paid?
+
+[pause 3]
+
+Because if most of the fee comes only when the deal closes, the bank gains from any deal going through. That is a conflict of interest the owner should weigh.
+
+[pause 1]
+
+So in short: advisers do real work, but a success fee tilts them toward a finished deal.
+
+[pause 1.2]
+
+Idea three. The owners vote, and the share price shows the fear of a "no".
+
+The picture. A friend promises to buy your old car for ten thousand euros, but only if his bank approves the loan, in a year. Would someone pay you ten thousand for that promise today? No. They would pay less, because the bank might say no, and because they wait a year for the money.
+
+[pause 1]
+
+A big deal needs two kinds of "yes". The target's owners must vote yes. And regulators must say yes. Until both arrive, the target's share trades below the offer. The gap is the market's price for the risk of a "no", and for the wait. Specialist investors who buy in that gap, hoping to collect the full price, are doing what is called merger arbitrage.
+
+[pause 1]
+
+The mechanism. When the fear of a block rises, the gap widens. When the fear falls, the gap shrinks toward the offer price.
+
+Two examples. Example one, the real one. On the day of the announcement, Activision's share closed around eighty-two dollars. That was about thirteen percent below the ninety-five on offer. The owners had no doubt: in April twenty twenty-two, more than ninety-eight percent of the votes cast were for the deal. The doubt was about regulators. In December twenty twenty-two, America's Federal Trade Commission sued to stop it. In April twenty twenty-three, Britain's Competition and Markets Authority blocked it, worried about cloud gaming, and Activision's share fell about a tenth when trading opened. Microsoft then sold the cloud streaming rights for these games, outside Europe, to the French company Ubisoft. Britain's regulator approved the new deal, and it closed that same day.
+
+[pause 1]
+
+Example two, where it misleads. Suppose an offer of a hundred is almost certain, but it will take a year. With interest rates around five percent, the share may still trade around ninety-five. So a gap is not only fear of a "no". Part of it is simply the price of waiting.
+
+One more protection for the seller sits in the contract: a break fee. Think of a deposit the buyer loses if the sale falls through. Microsoft agreed to pay Activision one if regulators killed the deal. It started at two billion dollars. After the deadline was pushed back in twenty twenty-three, it rose to four and a half billion. That made Microsoft pay for the regulatory risk it was asking Activision's owners to carry.
+
+[pause 1]
+
+So in short: the owners vote, and the gap between the share price and the offer is the market's live estimate of risk and waiting.
+
+[pause 1.2]
+
+The strongest counter-view. Do the owners really need all these guards? Some argue the vote settles it: if nearly all votes agreed, the board did well. The pension fund's reply is that a vote is only as good as the information behind it. It claims the owners were not told everything, including past ties between Allen and Company and Activision's boss. The court let much of the case go on. Fair summary: the owners clearly liked the price. Whether the process was clean is still being argued in court, as of the latest ruling we found.
+
+[pause 1]
+
+Quick recap. One: the board acts for the owners and guards against managers' own interests, most of all in a sale. Two: the bankers' success fee is a conflict of interest, so read how advisers are paid. Three: the owners vote, and the gap between share price and offer shows the fear of a regulator's "no", plus the cost of waiting.
+
+[pause 1.2]
+
+Part two. Interview corner. "You hold shares in a company that has agreed to be bought for cash. The board recommends the deal. What would you check before you vote?" Answer out loud, in thirty seconds.
+
+[pause 30]
+
+A model answer; yours can differ. First, the premium: how far above the old share price is the offer? Second, the process: did the board test the market, and do the managers gain personally from a sale? Third, the advisers: how is the bank that called the price fair paid, and are any conflicts disclosed? And fourth, the gap: how far below the offer does the share trade, and what does that say about the risk that regulators say no?
+
+[pause 1.2]
+
+Part three. The quiz. Four questions. Pause and answer out loud.
+
+Question one. Who elects a company's board, and whose interests must the board put first?
+
+[pause 6]
+
+The shareholders elect the board, and the board must put the owners first, above the managers' own interests.
+
+Question two. A seller's bank gets most of its fee only if the deal closes. Why is that a conflict of interest?
+
+[pause 6]
+
+Because the bank gains from any deal going through, not only from the best deal. So its view that the price is fair should be weighed with that in mind.
+
+Question three. A target's share trades well below the cash offer. Then a regulator raises new objections. What happens to the gap, and why?
+
+[pause 6]
+
+The gap widens. The risk of a "no" has gone up, so investors pay less for the promise of the offer price.
+
+Question four, from an earlier lesson. Cue: the takeover premium is what a buyer offers above the target's market price. Microsoft offered about forty-five percent above Activision's last price. If regulators had blocked the deal for good, where would you expect Activision's share to head, and why?
+
+[pause 6]
+
+Back down, toward its price before the offer, because the premium would disappear with the deal. Well done.
+
+[pause 1.2]
+
+Tomorrow's series lesson, from Founder to Investor: the first consultant's case, how to size a market. See you there. Educational, not financial advice.

@@ -1,0 +1,161 @@
+Welcome back to your Daily Brief. This is episode ninety-seven, on Monday, the twenty-first of December. For the markets, go back to episode ninety-four. This is the Monday review. No new lesson. One idea from each of today's three lessons, then one idea from each lesson of Friday to Sunday, and from last Monday.
+
+Here's how it works. I re-explain an idea in a sentence or two. Then a question. Pause and answer out loud. Then the answer.
+
+[pause 1.2]
+
+Part one. Today's lessons.
+
+First, from episode ninety-four: how strongly buyers react to a price. When buyers have no good substitute, or really need the thing, demand is called inelastic. They barely cut back when the price rises. So a small cut in supply makes the price jump a long way, because it has to climb far before enough buyers step back.
+
+A new picture. Think of a small island with one ferry a day. The ferry company cuts one sailing a week. The islanders still have to reach the doctor and the shops on the mainland. Compare that with a cinema in a big city that cuts one showing a week. Film fans just go to another cinema, or stay home.
+
+Here is your question. Which price do you expect to jump more after its supply is cut a little: the ferry ticket, or the cinema ticket? And why?
+
+[pause 6]
+
+The ferry ticket. Islanders have no substitute and must travel, so demand is inelastic, and the price has to climb a long way before enough of them stay home. Cinema-goers can switch, so that price can't climb far.
+
+[pause 1]
+
+Second, from episode ninety-five: two jobs numbers. Payrolls count jobs, from a survey of employers. The unemployment rate asks households: it's the share of the labour force with no job who looked for one recently. People who stop looking leave the count.
+
+A new picture. A city has two hundred thousand people in its labour force: everyone who has a job or is looking for one. Ten thousand of them are looking, so the rate is five percent. Then a big factory closes. Over the next months, many people who were out of work, including some from the factory, find nothing and give up looking.
+
+Here is your question. Jobs were lost, yet the city's unemployment rate fell. How is that possible?
+
+[pause 6]
+
+The people who gave up are no longer looking, so they leave the labour force and stop counting as unemployed. Fewer people are counted as unemployed, so the rate can fall even while jobs disappear. That's why you read payrolls and the unemployment rate together.
+
+[pause 1]
+
+Third, from episode ninety-six: the gap. When a company agrees to be bought for cash, its share trades below the offer until the owners and the regulators say yes. The gap is the market's price for the risk of a "no", and for the wait.
+
+A new picture. A company agrees to be bought at fifty euros a share, and its share trades at forty-seven. Then a regulator says it will open a long, deep review of the deal.
+
+Here is your question. What happens to the gap, and why?
+
+[pause 6]
+
+The gap widens: the share falls further below fifty. The risk that the deal is blocked has gone up, and the wait is longer, so investors pay less for the promise of fifty.
+
+[pause 1.2]
+
+Part two. Friday to Sunday.
+
+From episode eighty-three, prime brokers. A hedge fund pledges its securities to its prime broker as security for a loan. If the contract allows, the broker can pledge them again, or lend them on. That's called rehypothecation. Once they're re-used, the fund usually no longer owns those exact securities. It holds only a claim to get the same kind back.
+
+Here is your question. The prime broker collapses. Why can a fund whose securities were re-used be worse off than a fund whose securities were simply kept safe?
+
+[pause 6]
+
+The fund whose securities were kept safe still owns them and can ask for them back. The fund whose securities were re-used is only a creditor, waiting in line with everyone the broker owes. That's what happened to many clients of Lehman Brothers in London in two thousand and eight.
+
+[pause 1]
+
+From episode eighty-six, liquidity in a storm. Liquidity is like the exit door of a theatre: wide enough on a normal evening, far too narrow when everyone rushes out at once. When many want to sell together, market makers pull back, and selling gets dearer just when people need it most.
+
+Here is your question. Which market lost much of its liquidity in March twenty twenty, even though it's often called the safest and busiest in the world? And what did the central bank do?
+
+[pause 6]
+
+The market for United States government bonds, Treasuries. The New York Fed said liquidity deteriorated significantly. The Federal Reserve stepped in to buy Treasuries: first at least five hundred billion dollars' worth, then as much as needed.
+
+[pause 1]
+
+From episode eighty-seven, the case for short sellers. A short seller profits when a price falls, so short sellers have a reason to dig for overpriced and even fraudulent companies. In Germany, short sellers bet against Wirecard, and in twenty nineteen the regulator, BaFin, banned new short bets on it for two months.
+
+Here is your question. How did the Wirecard story end, and what does it suggest about banning short sellers?
+
+[pause 6]
+
+In June twenty twenty, Wirecard said that one point nine billion euros probably did not exist, and it went insolvent within days. The short sellers had been right. A ban can silence the people asking the hard questions.
+
+[pause 1]
+
+From episode eighty-eight, goodwill. When a buyer pays more than the target's assets minus its debts are worth, the extra is booked as goodwill: the part of the price paid for hopes. Every year it's tested. If the business is worth less than on the books, goodwill is written down.
+
+Here is your question. A company writes down ten billion of goodwill. Its profit for the year falls by ten billion. How much cash leaves the company that year because of the write-down?
+
+[pause 6]
+
+None. The cash or shares left at the time of the deal. The write-down is an admission: we paid too much. That's what A O L Time Warner admitted in twenty oh two.
+
+[pause 1]
+
+From Sunday's episode ninety, corporate actions. A company pays a dividend to whoever owns the share on a set date. Buy the share on or after the ex-dividend date, and you don't get that dividend.
+
+Here is your question. On the morning a share goes ex-dividend, what tends to happen to its price, and why?
+
+[pause 6]
+
+It tends to drop by roughly the size of the dividend. New buyers no longer get that payment, so they pay that much less. Before tax, the owner is no worse off: that value moves out of the share price and into the dividend they'll be paid.
+
+[pause 1]
+
+From episode ninety-one, taxes. In many countries, including Germany, the tax on a gain from a share is paid only when you sell. So holding lets the money that will one day go to tax keep growing for you.
+
+Here is your question. Two investors earn the same returns for thirty years. One sells and buys back every year. The other holds. Who ends up with more after tax, and why?
+
+[pause 6]
+
+The one who holds. The yearly seller pays tax every year, so that money stops growing for them. The holder pays once, at the end. In the lesson's example, with seven percent a year, the holder ends about thirty percent ahead. But don't let the tax tail wag the dog: sell when the reason to own is gone.
+
+[pause 1]
+
+From episode ninety-two, the premium. Every euro a buyer pays above the market price must come back later as extra profit. So the premium is the bar that synergy must clear.
+
+Here is your question. Buyer one pays fifteen percent above the market price. Buyer two pays seventy percent. Which deal needs everything to go right, and why?
+
+[pause 6]
+
+Buyer two. It must find savings and extra profit worth about seventy percent of the target's old value, just to break even. Buyer one leaves room for mistakes. That's the difference between Exxon's deal for Mobil and A O L's deal for Time Warner.
+
+[pause 1.2]
+
+Part three. Last Monday's lessons.
+
+From episode sixty-six, Standard one B. Independence means your view is your own. Objectivity means it rests on facts. Analysts at big Wall Street banks had praised shares in public that they doubted in private, to win banking business. In two thousand and three, ten firms settled. Together they paid about one point four billion dollars, and research was cut off from investment banking.
+
+Here is your question. Why does cutting research off from banking protect the reader of a research report? Which of the two words, independence or objectivity, does it guard?
+
+[pause 6]
+
+Independence. When analysts aren't paid for winning banking deals, the view is their own, so a rating reflects what the analyst believes, not what the bank wants to sell.
+
+[pause 1]
+
+From episode sixty-seven, the mosaic. You may combine public information with small pieces of private information that don't matter on their own, and reach a conclusion that does matter. That's allowed. A single important tip from an insider is not.
+
+Here is your question. An analyst counts trucks outside a factory, talks to customers, and reads public reports. She concludes that sales are falling, and tells clients to sell. Is that allowed? And what should she keep?
+
+[pause 6]
+
+Yes. No single tile was secret, but the picture is new: that's the mosaic. She should keep notes of how she formed the view, so she can show it later.
+
+[pause 1]
+
+From episode sixty-eight, who gets the money. In a primary offering, the company sells new shares, and the money goes to the company. In a secondary sale, existing owners sell their shares, and the money goes to them. The company gets nothing.
+
+Here is your question. In Saudi Aramco's listing, the government sold some of the shares it already owned. Did Aramco itself get the money? And why is it the first question to ask about any share sale?
+
+[pause 6]
+
+No. The money went to the seller, the government. The first question tells you whether the cash builds the business, or lets an owner cash out.
+
+[pause 1.2]
+
+Part four. The interview corner.
+
+Here is the question. "The economy enters a recession. Two companies sell to the same kind of customer. One has strong pricing power; the other has many rivals. What do you expect for each company's profits?"
+
+Think about a thirty-second answer. Say it out loud now.
+
+[pause 15]
+
+A model answer. "In a recession sales fall, so profits fall for both. But the company whose customers can't easily switch can hold its prices, or even pass on higher costs, so its profits tend to hold up better. The one with many rivals has to cut prices to keep customers, so its profits shrink faster. I'd check how many real rivals each has, how hard it is to enter, and what happened to their profits in the last downturn. And I'd remember that share prices often move before the recession is official."
+
+[pause 1.2]
+
+That's the Monday review. Tomorrow's first lesson: long-run growth, what makes an economy richer over decades. See you then. Educational, not financial advice.

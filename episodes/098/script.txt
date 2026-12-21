@@ -1,0 +1,133 @@
+Good morning, and welcome back to your Daily Brief. This is episode ninety-eight, on Monday, the twenty-first of December. It is the last of today's five episodes, made for your way to work. The markets update is in episode ninety-four, the first lesson of the day.
+
+[pause 1]
+
+Today the spaced review starts a new rhythm. From now on, lessons from about a month ago come back first. And one month ago was the very first episode. After that, six ideas from the lessons on clients and ethics. Then, after a long break, the Instrument Atlas is back, with card three: common shares, and what you really own. Let's go.
+
+[pause 1.2]
+
+One. From episode one, exactly one month ago. How does an asset manager earn money? Usually through a fee: a small percentage of the money it manages, taken every year. Take a firm that manages ten billion dollars and charges half a percent. It earns fifty million dollars a year.
+
+Here is a quick question. In a bad year, markets fall and the money that firm manages drops to eight billion dollars. It charges the same half a percent. What happens to its fee income?
+
+[pause 5]
+
+It falls, to forty million dollars. The fee is a percentage of the money managed, so when markets fall, the manager's income falls with them, even if it did nothing wrong. And when markets rise, its income rises, even if it did nothing special.
+
+[pause 1]
+
+Two. From episode fifty-six, the investment policy statement. Constraints shape the mix of assets. The longer until the money is needed, the more time there is to recover from a bad year. Money needed soon belongs in cash and short-term bonds.
+
+Here is a mechanism question. Two clients each have two hundred thousand euros. One is thirty-five and saving for retirement. The other must pay her child's university fees, starting next autumn. Why should their mixes be different?
+
+[pause 6]
+
+Because of the time horizon and the need for cash. The saver has about thirty years. If shares fall by a third next year, there is time to recover, so she can hold mostly shares and earn their higher expected return. The parent needs the money in under a year. A big fall now could not be made up in time, and the bills would still come. So her money belongs mostly in cash and short-term bonds, even though they are expected to earn less.
+
+[pause 1]
+
+Three. From episode fifty-seven, risk tolerance. Human capital is the value of all the money you will earn from work in the future. A stable salary behaves a bit like a bond. Pay that rises and falls with the markets behaves more like a share.
+
+Here is a mechanism question. Two thirty-year-olds have the same savings. One is a civil servant with a very safe salary. The other is a stockbroker who earns mostly bonuses, and those bonuses shrink when markets fall. Who has more ability to take share risk in their savings, and why?
+
+[pause 6]
+
+The civil servant. Her salary is like a big, safe bond she already owns, so her savings can carry more shares. The stockbroker already holds a lot of hidden share risk in his job. In a crash, his savings and his pay would fall at the same time. So his ability to take risk is lower, and his savings should hold fewer shares, not more.
+
+[pause 1]
+
+Four. From episode fifty-eight, choosing a broker. Shares in your account stay your property. Cash is different: it is a loan to someone.
+
+Here is a quick question. Your broker fails. What protects your cash if the broker is a bank, and what if it is a securities firm that is not a bank?
+
+[pause 5]
+
+At a bank, the legal deposit guarantee covers up to one hundred thousand euros per person, per bank. At a securities firm, the cash is usually kept in trust accounts at a bank, and the investor compensation scheme covers ninety percent of a claim, up to twenty thousand euros. That's as of this month. And neither one ever covers a fall in prices.
+
+[pause 1]
+
+Five. From episode sixty-two, trust is the product. Trust, but verify. A client should not have to rely on the manager's word. Independent custody, an outside audit and a regulator's checks make trust cheap. Bernie Madoff held his clients' assets himself and printed his own statements.
+
+Here is a mechanism question. A manager shows a gain of one percent, every single month, for years. He says: "We keep the assets ourselves, and we send you our own statements." What two things should worry you, and what would you ask for?
+
+[pause 6]
+
+First, the returns are too smooth. Real investments have bad months, so a perfect line is a warning sign. Second, nobody independent can confirm the assets exist. So ask for an independent custodian bank that holds the assets and confirms them to you directly, and for an outside auditor. If the manager refuses, that refusal is your answer.
+
+[pause 1]
+
+Six. From episode sixty-three, the C F A Code and Standards. Priority of transactions: client trades come first, and your own trade comes last.
+
+Here is a quick question. A portfolio manager is about to buy fifty million dollars of one share for her clients. She would like a few thousand dollars of it for herself too. Who buys first, and why does the order matter?
+
+[pause 5]
+
+The clients buy first. A big client order can push the price up. If she bought first, she would profit from her own clients' order, at their expense.
+
+[pause 1]
+
+Seven. From episode sixty-four, the bootstrap at work. Redrawing a short record's monthly returns again and again shows how wide the range of honest answers is.
+
+Here is a quick question. A fund has a three-year Sharpe ratio of about one point two, measured on returns above the safe rate. What did the bootstrap show about that number?
+
+[pause 5]
+
+That the range is very wide, roughly from zero point two to two point two. The same record fits a so-so fund and a superb one. A record four times longer makes the range only about half as wide. So three years tells you very little about skill.
+
+[pause 1.2]
+
+That's the seven. A quick recap. A manager's fee rises and falls with the markets. Money needed soon belongs in cash and short-term bonds. A job paid like a share means fewer shares in your savings. Shares at a broker stay yours, cash is a claim. Too-smooth returns and no independent custody are warning signs. Client trades come first. And three years of returns is a very short record.
+
+[pause 1.5]
+
+Part two. The Instrument Atlas. Card number three: common shares, what you really own.
+
+This card builds on episode two, what is a stock, and on episode ninety, the life of a trade.
+
+[pause 1]
+
+First, the recipe. A common share is the simplest piece in the Lego kit: one ownership claim, nothing added. You own a slice of a company. That slice gives you three things. A claim on whatever is left after everyone else is paid. A vote on how the company is run. And a loss that can never be bigger than what you paid.
+
+[pause 1]
+
+Second, why it was invented. Big ventures, like long sea voyages four hundred years ago, needed more money than one family had. Selling shares let many people put in a little each. The Dutch East India Company, in sixteen-oh-two, is often called the first company to sell shares to the public. But people only bought freely once their risk was capped. Think of joining a sports club. You pay your membership, and if the club goes broke, nobody sends you its bills. That idea is limited liability. Britain, for example, made it widely available by law in the mid eighteen-fifties.
+
+[pause 1]
+
+Third, how it works. Start with the claim on what is left. You know from episode two that owners are paid last: workers, suppliers and lenders come first. That's why the upside is open. Lenders get a fixed amount, however well the company does. Everything above that belongs to the owners. Say a company earns a hundred million euros after paying its lenders. The board might propose paying forty million out as dividends. The other sixty million stays in the company to grow it, and it should show up in the value of each share. In Germany, the annual meeting of shareholders then votes on that proposal. A dividend is a choice, not a promise. A bond's coupon is a promise.
+
+Next, the vote. Usually, one share means one vote at the annual meeting. Owners elect the board, in Germany the supervisory board that oversees the managers, decide on dividends and approve big changes. One small owner rarely changes a result. But big funds vote millions of shares, so for them, voting is real work.
+
+And finally, what you really hold. You remember the chain of records from episode ninety. Your share is not paper in a drawer. In Germany, shares are usually held together in one big pool at the central securities depository, and you own your part of that pool. Your broker's records show which part is yours. Dividends and voting papers flow down that chain to you.
+
+[pause 1]
+
+Fourth, who uses it. Almost everyone: pension funds, index funds, insurers, and people saving for the long run. Shares are the main engine of growth in most portfolios. They are the wrong tool for money needed next year, as in review item two today. Anyone with a broker account may buy them. There is no seller's margin built in, like in a packaged product. The costs are the ones from episode ninety-one: fees, the spread and taxes.
+
+[pause 1]
+
+Fifth, the risks, in words. The price swings, which you measure with volatility and with beta against the market. Being last in line means a share can go to zero when a company fails. New shares can dilute your slice. And the shares of small companies can be hard to sell in a hurry.
+
+[pause 1]
+
+Sixth, a real case: the car rental company Hertz. On the twenty-second of May, twenty twenty, with travel stopped by the pandemic, Hertz filed for bankruptcy in America. Its shares fell to forty cents during trading a few days later. Then many small investors started buying, and within about two weeks the price was above six dollars. Hertz then planned to sell up to five hundred million dollars of new shares, while warning that they could well end up worthless. The S E C, the American market regulator, said it would review the sale, and Hertz suspended it on the seventeenth of June.
+
+Here is the twist. Travel came back and used-car prices rose. The value of the business climbed above what it owed. In June twenty twenty-one, the court approved a plan that paid every creditor in full, in cash. Old shareholders got more than one billion dollars of value, by the company's count. That is rare. In most bankruptcies, like Lehman Brothers in two thousand and eight, shareholders get nothing. Hertz shows the rule, not an exception to it: owners got something only because every lender was paid first. Price data tells us what the share did. The court plan tells us why the owners got paid.
+
+[pause 1]
+
+So in short. A common share is a slice of ownership. You get what is left after the lenders, a vote, and a loss capped at what you paid.
+
+[pause 1]
+
+Now the interview question. "What does a common shareholder actually own, and where do they stand if the company gets into trouble?" Think about a thirty-second answer.
+
+[pause 5]
+
+Here is a model answer, and yours can be different. "A common shareholder owns a slice of the company. That means a claim on the profits and assets left after workers, suppliers and lenders are paid, a vote at the annual meeting, and limited liability: the most you can lose is what you paid. Dividends are decided each year, not promised. In practice, the share is an entry in a chain of records, held through a broker or custodian. If the company gets into trouble, shareholders are last in line. They usually lose everything in a bankruptcy, and only get something if every creditor is paid in full first, as Hertz shareholders did in twenty twenty-one."
+
+[pause 1.2]
+
+That's card three. Tomorrow's card: dual-class shares, when some shares carry more votes than others. Have a good day.
+
+Educational, not financial advice.

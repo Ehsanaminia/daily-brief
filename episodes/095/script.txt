@@ -1,0 +1,141 @@
+Welcome back to your Daily Brief. This is episode ninety-five, on Monday, the twenty-first of December. Today's markets update is in the first episode of the day, episode ninety-four.
+
+[pause 1.2]
+
+A quick recap. Earlier today, in episode ninety-four, we opened a new block, Economics one, with supply, demand and the shape of markets: how prices are set when buyers meet sellers.
+
+Today, lesson two of the block: the economy as a whole. G D P, jobs, and the business cycle.
+
+[pause 1]
+
+Today, three ideas. One: G D P, the size of the whole economy, and how to read it. Two: jobs, the two numbers everyone watches on the first Friday of the month. Three: the business cycle, the economy's good and bad seasons, and what shares and bonds tend to do in each.
+
+[pause 1]
+
+Idea one. G D P.
+
+The everyday picture. Think of a town with one bakery that buys flour from the mill. If you want to know how much the town made this year, you count the bread sold to customers. You do not count the flour as well, because the flour is already inside the bread. Count it twice, and the town looks richer than it is.
+
+G D P, short for gross domestic product, is that idea for a whole country. It is the value of all the final goods and services produced in a country in a period, usually a quarter or a year.
+
+[pause 1]
+
+How does it work? The easiest way in is to ask who buys. Households spend on food, rent and holidays. Firms spend on machines and buildings; economists call that investment. The government spends on schools and roads. Foreigners buy our exports, and our imports are subtracted, because they were made abroad. Add it up and you have G D P. One person's spending is another person's income, so G D P is also a measure of the income earned by making all of it.
+
+Now the most important word in any G D P headline: real. Prices change, so the money value of G D P can rise even when nothing more is made. You met inflation and real returns in episode six. Same idea here. Real G D P takes out the price rises, so it shows whether the country really made more.
+
+First example, round numbers. Say a country makes exactly the same amount of bread and haircuts as last year, but every price is three percent higher. In money terms, G D P grew three percent. In real terms, growth was zero. Nobody made anything more.
+
+Second example, where it can mislead. Headlines in the United States and in Europe use different rulers. America reports growth at an annual rate: what you would get if the quarter's pace lasted a whole year. Germany reports growth against the previous quarter. As of late November, America's third quarter grew at an annual rate of four point three percent. Germany's third quarter grew zero point one percent against the quarter before. So America's quarter alone was about one percent. Faster than Germany, but not forty times faster.
+
+[pause 1]
+
+Why does an asset manager care? Company profits are paid out of the economy's income. When real growth is strong, sales and profits tend to rise. And as you learned in episode forty-three, prices move on surprises, so what matters on release day is the number against what was expected.
+
+So in short: G D P is everything a country makes for final use, and the real figure is the one that counts.
+
+[pause 1]
+
+Idea two. Jobs.
+
+The everyday picture. You want to know how busy a gym is. You could count the names on the membership list. Or you could stand at the door and ask people whether they are working out, looking for a gym, or not interested. Some days the two disagree.
+
+America's monthly jobs report does both. Payrolls are the first number: the change in the number of jobs, counted from a survey of employers. The unemployment rate is the second. First, the labour force: everyone who has a job or is looking for one. The unemployment rate is the share of the labour force with no job who are available and looked for one in the past four weeks. It comes from a survey of households.
+
+[pause 1]
+
+The mechanism. Jobs bring income, income brings spending, and spending is most of G D P. So jobs are the engine of the economy. But firms are slow to hire and slow to fire. They wait until they are sure. So jobs often turn late, after sales have already turned.
+
+First example, round numbers. Imagine a town with one hundred people in the labour force. Four of them have no job and are looking, so the unemployment rate is four percent. Now one of the four gives up looking. That person no longer counts as unemployed, so the rate drops to about three percent. Nobody found a job, yet the rate fell.
+
+Second example, the real one. The November jobs report came out on the fourth of December. It showed payrolls fell by six thousand jobs. Economists had expected a gain of about ninety thousand. Yet the unemployment rate dipped to four percent, mainly because people stopped looking and left the labour force. Our gym again: fewer people at the door said they were looking. And there is a second lesson in the same report. September's jobs, first reported as sixty thousand, were revised down to three thousand. The first number is a draft.
+
+[pause 1]
+
+Why does an asset manager care? Jobs feed spending and wages, and wages feed inflation, which feeds what central banks do with rates. So one Friday number can move bond yields, the dollar and shares in seconds.
+
+So in short: payrolls count jobs from employers, the unemployment rate asks households, and you read them together.
+
+[pause 1]
+
+Quick checkpoint. Guess first. A country's money G D P rises four percent in a year, and prices rise four percent. Did the country make more?
+
+[pause 3]
+
+No. Real growth is about zero. All of the rise was higher prices.
+
+[pause 1]
+
+Idea three. The business cycle.
+
+The everyday picture. Think of the seasons, with a strange calendar. Summer can last ten years, and winter two months. Winter will come again, but you never know when.
+
+The business cycle is the economy's rise and fall around its long-run path. It has four phases: an expansion, when output and jobs grow; a peak; a recession, when activity falls; and a trough, the bottom, before the next expansion starts.
+
+[pause 1]
+
+Who decides when a recession starts? In America, a committee of economists at the National Bureau of Economic Research. Its definition: a significant decline in economic activity, spread across the economy, that lasts more than a few months. You often hear a shortcut: two quarters in a row of falling real G D P. It is only a rule of thumb. The committee says the twenty-oh-one recession did not have two falling quarters in a row, yet it was a recession.
+
+The mechanism for markets. In a recession, sales fall, so profits fall, and share prices fall with them. Central banks usually cut rates to help. Lower rates push up the price of existing bonds, the see-saw from episode three. That is why good bonds often cushion a portfolio in a recession. But markets look ahead. Share prices are a bet on future profits, so they often turn before the economy does.
+
+First example, the great recession. The committee dates it from December two thousand and seven to June two thousand and nine. The S and P 500 closed at its low on the ninth of March, two thousand and nine. That was three months before the recession ended. The unemployment rate peaked at ten percent in October two thousand and nine. That was four months after the recession ended. So the order was: shares first, the economy next, jobs last.
+
+Second example, where the label misleads. The twenty-twenty recession lasted only about two months, from February to April. It was the shortest on record. But the committee announced the end date in July twenty twenty-one, more than a year later. If you wait for the official stamp, the market has long moved on.
+
+[pause 1]
+
+Why does an asset manager care? Different assets tend to do well in different seasons, so the cycle shapes the mix of a portfolio. But nobody times it reliably.
+
+So in short: the cycle has four phases, markets move ahead of the economy, and jobs come last.
+
+[pause 1]
+
+The counter-view. Two warnings. First, these numbers are drafts. America's third quarter was first reported at three point four percent, then revised to four point three. Germany's went the other way, from zero point two to zero point one. A decision built on the first print can rest on sand. Second, G D P measures output, not well-being. It misses unpaid work at home, and it rises when we rebuild after a flood.
+
+[pause 1]
+
+A three-sentence recap. G D P adds up everything a country makes for final use, and the real figure strips out price rises. Payrolls count jobs from employers, while the unemployment rate asks households, so the rate can fall when people simply stop looking. The business cycle runs from expansion to peak, recession and trough, and shares usually turn before the economy, and jobs after it.
+
+[pause 1.2]
+
+Interview corner. Cue: higher interest rates make a company's interest bill bigger and shrink what its future profits are worth today. Now the question. "A strong G D P number comes out, well above forecasts, and share prices fall. How can that happen?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "Prices move on surprises, so a strong number can change what investors expect the central bank to do. If they now expect higher rates for longer, bond yields rise. Higher rates make a company's interest bill bigger and shrink the value today of its future profits, so share prices can fall even though the economy is doing well. I would look at what happened to bond yields that morning, and remember that the first number may be revised."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. Why does G D P count the bread but not the flour inside it?
+
+[pause 6]
+
+Because it counts only final goods and services. Counting the flour as well would count it twice.
+
+Question two. Payrolls fall, yet the unemployment rate falls too. How is that possible?
+
+[pause 6]
+
+The unemployment rate counts only people who are looking for work. If people stop looking, they leave the labour force, and the rate can fall even with fewer jobs.
+
+Question three. In the great recession, which turned first: shares, the economy, or jobs? And which came last?
+
+[pause 6]
+
+Shares turned first, in March two thousand and nine. The recession ended in June. Unemployment peaked last, in October.
+
+Question four, an older idea. Cue: a bond's price moves opposite to interest rates. Central banks usually cut rates in a recession. What does that tend to do to the price of a good government bond you already hold?
+
+[pause 6]
+
+It tends to push the price up. Lower rates make your existing bond, with its higher fixed payments, worth more.
+
+[pause 1.2]
+
+Tomorrow: what makes an economy richer over decades, not just over one cycle. Long-run growth: more workers, more machines, and the big one, productivity.
+
+That's Economics one, lesson two. See you in the next episode. Educational, not financial advice.
