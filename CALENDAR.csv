@@ -4,6 +4,13 @@ date,time_berlin,region,event,reference,call_it,confirmed,source
 2026-12-10,14:30,US,Consumer Price Index,Nov 2026,yes,yes,https://www.bls.gov/schedule/news_release/cpi.htm
 2026-12-15,14:30,US,Producer Price Index,Nov 2026,no,yes,https://www.bls.gov/schedule/2026/12_sched.htm
 2026-12-17,14:15,Euro area,ECB monetary policy decision (press conference 14:45),Dec 16-17 meeting,yes,check,https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+2026-12-23,14:30,US,GDP third estimate,Q3 2026,no,yes,https://www.bea.gov/index.php/news/schedule/full
+2026-12-23,14:30,US,Personal Income and Outlays (PCE prices),Nov 2026,no,yes,https://www.bea.gov/index.php/news/schedule/full
+2026-12-23,21:30,US,CFTC Commitments of Traders (positions Mon 21 Dec),21 Dec 2026,no,yes,https://cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm
+2026-12-24,19:00,US,NYSE early close (1 p.m. ET); Xetra closed,holiday,no,yes,https://www.nyse.com/trade/hours-calendars
+2026-12-25,,US/DE,NYSE and Xetra closed (Christmas Day),holiday,no,yes,https://www.cashmarket.deutsche-boerse.com/resource/blob/4481272/0b9e7b9077d51d574b42224af5f425c9/data/deutsche-Boerse-Handelskalender-2026.pdf
+2026-12-31,,DE,Xetra closed (New Year's Eve),holiday,no,yes,https://www.cashmarket.deutsche-boerse.com/resource/blob/4481272/0b9e7b9077d51d574b42224af5f425c9/data/deutsche-Boerse-Handelskalender-2026.pdf
+2027-01-01,,US/DE,NYSE and Xetra closed (New Year's Day),holiday,no,yes,https://www.nyse.com/trade/hours-calendars
 2027-01-05,16:00,US,JOLTS job openings,Nov 2026,no,yes,https://www.bls.gov/schedule/2027/01_sched.htm
 2027-01-08,14:30,US,Employment Situation (jobs report),Dec 2026,yes,yes,https://www.bls.gov/schedule/news_release/empSit.htm
 2027-01-13,14:30,US,Consumer Price Index,Dec 2026,yes,yes,https://www.bls.gov/schedule/news_release/cpi.htm

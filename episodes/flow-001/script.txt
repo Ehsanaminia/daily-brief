@@ -1,83 +1,97 @@
-Good morning. This is The Flow, from Road to CIO. It is Saturday the fifth of December, and this is the first one, a pilot. The Flow plays before the lessons every day. Its job is simple: where did money move yesterday, how sure are we, and what would a CIO check next.
+Good morning. This is The Flow, from Road to CIO. It is Monday the twenty-first of December, and this is the first live Flow.
 
-One rule runs through the whole show. Every claim goes into one of three boxes, and I will say which box out loud. Price says: what moved and by how much. Flow data says: counts of futures positions and of money into and out of funds, which always arrive later than prices. And published views: a reason or a forecast from a named source. If no source gives a reason, I will tell you that price data shows what happened, not why.
+Every claim goes into one of three boxes, said out loud. Price says: what moved, and how much. Flow data says: futures positions and fund flows, which arrive later. And published sources say: news and views from a named source.
 
-Here is Friday in one sentence, from price data. Stocks fell in New York, technology fell hardest, government bond yields came down, and gold went up.
-
-[pause 1]
-
-Let's start with the scoreboard. Price says.
-
-A quick word on how I pick what matters. I don't just look at the percent. I compare each move with that market's normal daily move over the last year. I call that the size. A move twice its normal size is a big day for that market. A one percent day is big for the dollar and ordinary for Bitcoin.
-
-United States. The S&P 500 closed Friday at about seven thousand three hundred, down one and a half percent. That is about one and a half times its normal daily move. So, a clearly bad day, but not an extreme one. The Nasdaq 100, the big technology index, fell about two and a half percent. That is close to twice its normal move, the biggest stock move on our board.
-
-Emerging markets. Our measure here is a US-listed fund that holds emerging market shares. It fell a bit more than two percent on Friday.
-
-Europe and Asia. Here I have to be honest about our data. The Friday closes for the Euro Stoxx 50, the DAX, the Nikkei and the Hang Seng are not in our file yet. The newest values are from Thursday, and on Thursday all four moved by less than their normal amount. I will not guess Friday. Monday's Flow will report it once the data is there.
-
-Bonds. The US ten-year Treasury yield fell to about five point zero two percent, down about five basis points. A basis point is one hundredth of a percentage point. Five basis points is roughly a normal day for this market, not a big one. In Germany, the ten-year Bund yield fell three basis points to about three point three percent. A Bund is a German government bond, the benchmark safe bond for the euro area. So on Friday, bond prices in both places went up, because yields and prices move in opposite directions.
-
-Inflation expectations. The US ten-year breakeven inflation rate slipped to about two point one percent. Breakeven inflation is the rate at which an ordinary Treasury and an inflation-protected Treasury pay the same. Read it as a rough market guess of inflation, blurred by risk and liquidity effects, so it can sit above or below what investors really expect.
-
-Credit spreads and the fear gauge. Here our data has not caught up with Friday. The newest values are from Thursday. A credit spread is the extra yield a company pays over a government bond of the same length, for the risk of not being paid back. On Thursday, spreads for both safer and riskier companies were steady. The VIX, which measures how big a swing in the S&P 500 option buyers are paying to protect against, was about eighteen and a half on Thursday. I can't tell you yet what either did on Friday's sell-off. That is the first thing I'll check on Monday.
-
-The dollar. The dollar index, which measures the dollar against six currencies, more than half of it the euro, was almost unchanged. The euro slipped about three tenths of a percent, to about one dollar and eight cents. The dollar was steady against the yen, at about one hundred sixty-one yen.
-
-Commodities. Gold rose about one point three percent, to about three thousand eight hundred twenty dollars an ounce. Brent oil fell about one point six percent, to about ninety-one dollars a barrel. Both are normal-sized moves for these two. One note: our gold and oil prices come from the nearest futures contract, so on the day a contract rolls over a jump can be the switch, not a real move. Nothing suggests that on Friday.
-
-Crypto. Crypto trades every day, so I use full days in world time. The big number is Thursday: Bitcoin fell about ten percent in that one day, to about fifty-three thousand dollars. That is more than four times its normal daily move, the largest move by size on our whole board this week. Friday's full day is not in our file, so I won't add to it. Ether fell only about two percent on Thursday.
-
-So what's the pattern? On Friday, stocks fell, technology most, bond yields fell, and gold rose. That is a pattern in prices. It does not tell us who sold, or why.
+Friday in one sentence, from price data: stocks rose in New York, Europe and Tokyo, gold slipped, and the German ten-year yield rose. And the headlines this morning: the US Senate votes to tighten chip exports, a threat to Saudi Red Sea ports, and China holds its lending rates.
 
 [pause 1]
 
-Now the one published number of the day. On Friday, the US Bureau of Labor Statistics released the November jobs report. Published, official, and here is what it says. Total nonfarm payrolls, the count of jobs at US employers, were essentially unchanged: minus six thousand. Over the past twelve months, the average monthly gain was sixty-seven thousand. The unemployment rate changed little, at four percent. And the two months before were revised down. September went from sixty thousand to just three thousand. October went from one hundred sixty-five thousand to one hundred forty-four thousand.
+The headlines. Published sources say.
 
-What I can't tell you is whether that beat or missed the forecast. For this pilot I did not find a published consensus forecast I could read and verify, so I won't claim one. And I can't tell you that the jobs report caused Friday's sell-off. Stocks and yields fell on the same day as a weak jobs number. That is timing, not proof. If a named source links them, I will quote it. Until then, price data shows what happened, not why.
+Story one. According to the Associated Press, the US Senate passed a package of three export-control bills without objection, in an overnight session early on Sunday. The bills would make exported chips carry a way to check where they are, tighten limits on selling advanced AI chips to China, and work with allies to keep chipmaking machines away from countries of concern. The House of Representatives is expected to take up similar bills today. The AP says this follows congressional investigations into how Nvidia's most advanced chips reached China despite US rules. Bloomberg also reported the Senate vote this morning.
 
-[pause 1]
+Why it can matter. Rules that limit who a company may sell to can shrink its future sales. So chipmakers that sell a lot to China usually come under pressure when such rules get tighter. Separately, price says: our data has not traded on this yet, because it passed on Sunday. Bloomberg reported that US stock futures were little changed in early Asian trading, and quoted Kyle Rodda of Capital dot com: the move to restrict chips to China more heavily "could water down the rebound in equities". That is his view, not a fact.
 
-Next, where the money went. Flow data says.
+Story two. According to Reuters, on Saturday Yemen's Houthis told workers and ships to leave Saudi Red Sea ports. Reuters said this came after the Saudi-led coalition targeted the Houthi-held port of Ras Isa and acted against three ships it accused of smuggling. Reuters reported a threat, not an attack on a port.
 
-Our flow data is the weekly Commitments of Traders report from the CFTC, the US regulator for futures. A futures position is a contract to buy, called long, or sell, called short, later, at a price fixed now. The newest report shows positions as of Tuesday the first of December. So it is already four days old, and it does not include Friday.
+Why it can matter. The Red Sea leads to the Bab el-Mandeb strait, which Reuters calls a key route for Gulf oil. When a shipping route for oil looks less safe, oil prices usually rise, because buyers fear barrels arriving late or not at all. Separately, price says: our data ends on Friday, before the threat. Bloomberg reported that Brent oil rose slightly, about four tenths of a percent, in early Asian trading on Monday after Iran intensified attacks on shipping and the Houthis targeted a Saudi port. That reason is Bloomberg's.
 
-Three things stand out. First, asset managers added to their bets on a stronger euro. Their net long position in euro futures rose by about thirty-eight thousand contracts in the week, to about one hundred eighty-eight thousand. Second, they cut their net long in yen futures by about the same amount, to about fifty-three thousand. Third, in gold, the group called managed money, mostly hedge funds and trading advisers, trimmed its net long by about nine thousand contracts, to about ninety-two thousand.
+Story three. According to Reuters and Investing dot com, China kept its two benchmark lending rates unchanged this morning, for the nineteenth month in a row. All twenty-six market watchers in a Reuters survey expected this. Reuters says that rate rises in big economies abroad limit Beijing's room to cut, and notes that the US Federal Reserve raised rates this month and signalled more for next year.
 
-What this can and cannot tell you. A futures position can be a hedge, or half of a paired trade, not a bet on direction. The biggest example is US Treasury futures. Leveraged funds hold a huge net short there, about two and a half million contracts. That is mostly the basis trade: they own the actual bonds and sell the futures, to earn a small price gap between the two. So it is not a giant bet on falling bond prices. And one week is noisy.
-
-US fund flows from the Investment Company Institute are not in this pilot. Their website blocks our automatic downloads, and I didn't get a reading I could verify. From Monday, I'll read the Institute's weekly release directly.
+Why it can matter. Lower rates in China would make borrowing cheaper for its firms and home buyers, and usually help Chinese shares. They would also usually weaken the yuan, because cash earns less there. A hold that everyone expected usually moves little. Separately, price says: Bloomberg reported the offshore yuan was little changed this morning.
 
 [pause 1]
 
-Now the calendar for next week, from the official schedules. All times are Berlin time.
+In plain English. Three words from today's stories.
 
-Wednesday the ninth: the US Federal Reserve announces its interest rate decision at about eight in the evening, with fresh projections from its members. Thursday the tenth: US consumer prices for November, at half past two in the afternoon.
+Export controls. These are government rules about what may be sold abroad, and to whom. It's like a shop that is told it may not sell certain tools to certain customers. Today's story: the Senate wants tighter rules on AI chips going to China.
 
-The mechanism for Thursday's inflation number. If prices rose faster than expected, the market expects the Fed to keep rates higher for longer. The two-year Treasury yield, which tracks expected Fed rates, usually rises. A higher US yield tends to pull money toward the dollar. And stocks often fall, because future profits are worth less when rates are higher. A cooler number usually pushes the other way. Usually, not always.
+Loan prime rate. This is China's benchmark interest rate for bank loans, set each month from what big banks quote. It's like the base price list that each bank adds its own margin to. Today: unchanged, for the nineteenth month.
 
-On Tuesday's Flow you'll get the first Call it question, for the Fed decision. On Wednesday's Flow, the one for consumer prices.
-
-[pause 1]
-
-What would a CIO check next? Three questions.
-
-One. When Friday's credit spreads and VIX arrive on Monday: did they confirm the stock sell-off? If stocks fell but spreads stayed calm, the bond market saw less danger than the stock market. If spreads widened too, the worry was broader.
-
-Two. The jobs report revisions. Two months were revised down by about eighty thousand jobs in total. Was that a one-off, or the start of a trend? The next jobs report, on the eighth of January, will show it.
-
-Three. Bitcoin's ten percent drop on Thursday. Did it spread? So far, Ether fell much less, and stocks were calm on Thursday. Next Friday's futures report will show whether positions in Bitcoin futures changed.
+Tightening. When a central bank tightens, it raises interest rates or makes money harder to get, to cool inflation. It's like gently pressing the brake on a car. Today's story: tightening abroad, Reuters says, makes it harder for China to cut.
 
 [pause 1]
 
-Desk Talk. Two phrases a trader would have used about Friday.
+The scoreboard. Price says. These are Friday's closes, the eighteenth of December.
 
-The first: "Treasuries were bid." Bid means buyers were keen, so prices went up. For bonds that means yields went down, which is what our data shows for Friday. It's like an auction where people keep raising their hands. A portfolio manager might say: "Stocks sold off, but Treasuries were bid, and the ten-year yield is still near five percent."
+I judge each move by its size: the move compared with that market's normal daily move over the last year. Twice normal is a big day.
 
-The second: "net short." Net short means you have more contracts to sell than to buy, so overall you gain if the price falls. Think of a shop that has sold more umbrellas in advance than it has in stock. A portfolio manager might say: "Leveraged funds are still hugely net short Treasury futures, but most of that is the basis trade, not a view on rates."
+United States. The S&P 500 closed at about seven thousand three hundred, up about one and a half percent. That is about one and a half times its normal move, a clearly strong day. Over the whole week, it rose about three percent. The Nasdaq 100 also rose about one and a half percent on Friday, an ordinary day for that index. Over the week, it gained almost six percent. Bloomberg's wrap said good news last week from Anthropic, Apple and other big companies, including Samsung's large plans to build chip factories in the US, lifted markets, and outweighed a weak sales forecast from Micron. That is Bloomberg's reading.
+
+Europe. The Euro Stoxx 50 and the DAX both rose a bit more than one percent, a normal-sized day. For the week, both were up less than one percent.
+
+Asia. The Nikkei rose about one percent on Friday, and about five percent over the week. The Hang Seng rose about half a percent on Friday, but fell about one percent over the week.
+
+Emerging markets. Our measure is a US-listed fund of emerging market shares. It fell almost one percent on Friday, a normal move.
+
+Bonds. The German ten-year Bund yield rose four basis points to about three point two percent. A basis point is one hundredth of a percentage point. Four is a normal day for Bunds. The US ten-year Treasury yield was almost unchanged at about four point nine eight percent. Over the week it rose about ten basis points. One honest note: our other US bond and stress numbers, the two-year yield, credit spreads and the VIX, have not updated since the third of December. I won't use stale values.
+
+Currencies. The euro rose about half a percent, to about one dollar and seven cents. That is one and a half times its normal move. The dollar slipped a little against the yen, to about one hundred sixty-one and a half. The dollar index, which measures the dollar against six currencies, more than half of it the euro, oddly edged up in our data. Those two usually move opposite ways, so I treat Friday's dollar index with care.
+
+Commodities. Gold fell about one and a half percent, to about three thousand six hundred eighty dollars an ounce. That is a normal-sized move for gold. Brent oil needs care. Our data switched to the next futures contract on Friday, so it shows a fall that is not a real move. According to Newsquawk, that March contract settled almost unchanged, at about eighty-eight dollars a barrel. Bloomberg reported that Brent rallied more than six percent over the week.
+
+Crypto, over the weekend. Crypto trades every day, so I use full days in world time, and our newest full day is Saturday. Bitcoin rose about three percent on Saturday, to about forty-seven thousand dollars. Ether did much the same, and ended Saturday at about one thousand five hundred sixty dollars. Normal-sized moves for both. Our Sunday numbers were taken in the afternoon, before the day ended, so I leave them out.
+
+The pattern on Friday: stocks up in the US, Europe and Japan, gold down. That is a pattern in prices. It does not tell us who bought, or why.
 
 [pause 1]
 
-That's the first Flow. This was a pilot. Tell me what to keep, cut or add. Monday's Flow covers the weekend, the full calendar for the week, and the Friday closes for Europe and Asia.
+Where the money went. Flow data says.
+
+First, something new. From this month, the CFTC, the US regulator for futures, publishes its positions report twice a week. Friday's report shows positions as of Wednesday the sixteenth. A futures position is a contract to buy, called long, or sell, called short, later, at a price fixed now. I compare with the eighth of December, so we see about one week.
+
+Three things stand out. First, the yen. Leveraged funds, mostly hedge funds, went from almost flat to a clear net short in yen futures, about twenty-eight thousand contracts. Net short means they gain if the yen weakens. Second, S and P 500 futures. Asset managers trimmed their large net long, by about thirty-nine thousand contracts, while leveraged funds cut their net short. Third, gold. The group called managed money added about eight thousand contracts to its net long.
+
+What this can and cannot tell you. A futures position can be a hedge, or half of a paired trade, not a bet on direction. Asset managers often hold stock futures just to keep cash invested. And in Treasury futures, leveraged funds' huge net short is mostly the basis trade: own the bond, sell the future, earn a small price gap. Also, stock index futures had a quarterly expiry on the eighteenth, and positions moving into the next contract around that date can blur the picture.
+
+Fund flows. The Investment Company Institute's newest weekly estimate covers the week to the ninth of December. US long-term funds, including ETFs, had net outflows of about eleven billion dollars. Stock funds lost about three billion: money went into funds of US shares, and out of funds of world shares. Bond funds lost about four and a half billion. One week, and only US funds.
+
+[pause 1]
+
+The calendar for the whole week. All times Berlin time, from the official schedules.
+
+Wednesday the twenty-third, at half past two in the afternoon: two US releases at once. The third estimate of growth for the third quarter, and personal income and spending for November, which includes the PCE price index. That is the inflation measure the Fed watches most. According to Newsquawk, Oxford Economics expects core PCE prices to rise about two tenths of a percent in the month. The mechanism: a hotter number usually makes markets expect more Fed rate rises. Then the two-year Treasury yield usually goes up, the dollar tends to strengthen, and stocks often fall. A cooler number usually pushes the other way.
+
+Also Wednesday, at half past nine in the evening, the next CFTC positions report, for Monday's positions.
+
+Thursday the twenty-fourth, Christmas Eve: the German Xetra exchange is closed, and New York stocks close early, at seven in the evening our time. Friday the twenty-fifth, Christmas Day: Xetra and the New York Stock Exchange are closed. Looking a week ahead: on Thursday the thirty-first, New Year's Eve, Xetra is closed again.
+
+No Call it this week. The next one is on Thursday the seventh of January, the day before the US jobs report.
+
+[pause 1]
+
+What would a CIO check next? Two questions.
+
+One. On Wednesday, if PCE inflation comes in hot, do the two-year yield and the dollar rise, and does the Nasdaq keep last week's gain? If stocks hold while yields jump, the stock market is less worried about more rate rises than the bond market.
+
+Two. Oil and the Red Sea. If oil keeps rising on shipping risk while stocks keep rallying, one of them is reading the risk wrong. Which one? Watch whether the rise in oil lasts beyond a day or two.
+
+[pause 1]
+
+Desk Talk. One phrase: "the rally had breadth." Breadth means how many shares or sectors joined a move, not just how far the index went. It's like a football team scoring: one star scoring all the goals is fragile, eleven players chipping in is sturdier. Xinhua reported that all eleven sectors of the S&P 500 closed higher on Friday. A portfolio manager might say: "Friday's rally had breadth: every sector was up, not only the chipmakers."
+
+[pause 1]
+
+That's today's Flow. Tomorrow: whether the House passes the chip-export bills, and the lead-up to Wednesday's inflation number.
 
 Educational, not financial advice.
