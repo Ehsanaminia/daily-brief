@@ -4,6 +4,7 @@ date,time_berlin,region,event,reference,call_it,confirmed,source
 2026-12-10,14:30,US,Consumer Price Index,Nov 2026,yes,yes,https://www.bls.gov/schedule/news_release/cpi.htm
 2026-12-15,14:30,US,Producer Price Index,Nov 2026,no,yes,https://www.bls.gov/schedule/2026/12_sched.htm
 2026-12-17,14:15,Euro area,ECB monetary policy decision (press conference 14:45),Dec 16-17 meeting,yes,check,https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html
+2026-12-22,16:00,US,Conference Board Consumer Confidence,Dec 2026,no,yes,https://conference-board.org/topics/consumer-confidence/
 2026-12-23,14:30,US,GDP third estimate,Q3 2026,no,yes,https://www.bea.gov/index.php/news/schedule/full
 2026-12-23,14:30,US,Personal Income and Outlays (PCE prices),Nov 2026,no,yes,https://www.bea.gov/index.php/news/schedule/full
 2026-12-23,21:30,US,CFTC Commitments of Traders (positions Mon 21 Dec),21 Dec 2026,no,yes,https://cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm

@@ -5,8 +5,10 @@ Written only by the Flow writer and this launch thread; the course writer keeps 
 | Ep | Date | Title | Critic | Notes |
 |---|---|---|---|---|
 | F001 | 2026-12-21 | The Flow: chip export bill, Red Sea threat, China holds rates | PASS after round 2 (round-2 fixes applied verbatim) | First live run; reuses pilot folder. Brent 18 Dec row is a contract switch (H7), not spoken as a move; Sunday crypto row a snapshot, not used. |
+| F002 | 2026-12-22 | The Flow: chip bill goes to Trump, ships hit, US yield above 5% | PASS after round 2 | Beginner mode. No 21 Dec rows for SX5E, DAX, EEM (DAX from AP). Brent and crypto 21 Dec rows not usable (Reuters, Bloomberg used). |
 
 ## Open items
+- 22 Dec 2026 (F002 run): FRED series are current again (to 18 Dec), so the gap below is closed. The 00:05 UTC News Lab run had not fired by 03:15 Berlin; the writer started it by hand (workflow_dispatch). Still open: flow_data.py compares Monday with Sunday-evening futures/FX ticks instead of Friday, and News Lab's Brent row is on a different contract from the settled front month.
 - 21 Dec 2026 (F001 run): News Lab macro.csv FRED series stop at 3-4 Dec (DGS2, DGS10, T10YIE, IG/HY OAS, VIX) and 27 Nov (broad dollar): US 2-year, spreads and VIX could not be spoken. Needs a fix in market-news-lab (FRED fetch). DXY vs EURUSD inconsistent on 18 Dec (different closing times?). CFTC is now twice weekly (Wed = Monday positions, Fri = Wednesday positions, from 16 Dec; release 9336-26); flow_data.py still labels the report 'as of Tuesday', counts a mid-day crypto row as a finished day, and does not flag futures contract switches (Brent 18 Dec).
 - 20 Dec 2026: Ehsan approved The Flow going live (PR 6 merged). First live run Mon 21 Dec 03:15 Berlin reuses F001 (unpublished pilot) with fresh numbers. Slot A drops its news from Tue 22 Dec.
 - 10 Dec 2026: Ehsan chose to upgrade The Flow into his one daily news episode: headlines block (3 to 5 market-moving stories, sourced), writer moved to 03:15 Berlin (push by 04:35; at 04:25 switch to a fallback without headlines, push by 04:50).

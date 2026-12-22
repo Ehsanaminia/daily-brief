@@ -1,0 +1,115 @@
+Good morning. This is The Flow, from Road to CIO. It is Tuesday the twenty-second of December.
+
+Quick reminder of our three boxes. Price says: what moved, and how much. Flow data says: who holds what, always a little older. And published sources say: news and views, from a named source.
+
+Monday in one sentence, from price data: stocks rose in New York and Tokyo, government bond yields went up, and gold fell. And the headlines this morning: the chip export bill reaches President Trump's desk, more ships are hit near the Strait of Hormuz, and the US ten-year yield is back above five percent.
+
+[pause 1]
+
+The headlines. Published sources say.
+
+Story one: chips. Yesterday I told you that the Senate had passed new limits on chip exports, and that the House was next. Now it has happened. According to the Associated Press, the House passed the bill by three hundred thirty-one votes to zero. It goes to President Trump, who can sign it into law. ABC News reported the same vote. The AP says the bill bans sales of Nvidia's advanced Blackwell chips to China. Exported chips must also carry a way to check where they are.
+
+Why it can matter, in three steps. Step one: a company may sell to fewer customers. Step two: investors usually expect lower sales and profits from it. Step three: they usually pay less for its shares. Here is a picture. A bakery sells one hundred loaves a day, and twenty go to one big hotel. Now a rule says: no more bread for the hotel. Unless the bakery finds new customers, a fifth of its sales is gone. The shares that usually react first are chipmakers, and then indexes with many technology companies, like the Nasdaq 100.
+
+But there is another side. Bloomberg reported that the law largely writes down limits that already exist. If the hotel was already off the list, the new rule changes less.
+
+Separately, price says: the reports of the House vote came after New York had closed, so our price data has not traded on it yet.
+
+[pause 0.7]
+
+Story two: ships and oil. A British navy-linked agency, called UKMTO, warns ships about danger at sea. According to the news service Newsquawk, it said a tanker was hit yesterday by an unknown projectile, close to Sohar in Oman. Gulf News, also citing the agency, reported two more ships hit on Sunday in the Strait of Hormuz. Both caught fire, and no casualties were reported.
+
+Why it can matter. Step one: when a sea route gets dangerous, some ships wait, and insurance usually costs more. Step two: oil arrives later, or costs more to bring, so buyers usually pay more for oil they can get now. Step three: petrol and heating usually get more expensive, and that can push up inflation. Think of the one bridge into a town. If the bridge becomes unsafe, bread in the town gets more expensive, even though the bakers outside bake as much as before. Oil producers usually gain from this. Airlines usually suffer, because fuel is one of their big costs.
+
+Reuters reported that Brent oil settled at ninety dollars and sixty-one cents, up a bit more than half a percent. Reuters says attacks on tankers and on Saudi energy sites pushed the price up, while forecasts of too much oil next year pushed it down. So two forces are pulling against each other.
+
+[pause 0.7]
+
+Story three: the five percent line. The AP reported that the yield on the ten-year US Treasury rose to five point zero one percent, from four point nine eight on Friday. Why now? Newsquawk named three things: traders betting on more rate rises by the US central bank, the Fed; higher energy prices; and a day when investors preferred shares to bonds. Those reasons are Newsquawk's, not proven facts.
+
+Why it can matter. Step one: the ten-year yield is what the US government pays to borrow for ten years. Step two: many other interest rates usually follow it, such as house loans and company loans. Step three: shares then face tougher competition. If a very safe bond pays five dollars a year on every hundred, a risky share has to promise more to be worth the trouble. So when yields rise, share prices usually feel pressure, above all for companies whose profits lie far in the future.
+
+Separately, price says: on Monday, shares and yields rose together.
+
+Notice how stories two and three can connect. Dearer oil can lift inflation. Higher inflation can mean more rate rises. And expected rate rises usually lift yields. That's the usual chain, not a forecast.
+
+[pause 1]
+
+In plain English. Four words from today.
+
+Codify. It means to write an existing rule into law. At home, everyone already takes off their shoes. Codifying is putting the sign on the door. Today: Bloomberg says the chip bill largely does that.
+
+Chokepoint. A narrow place that a lot of traffic must pass through, like the only bridge into town. The Strait of Hormuz is a chokepoint for oil.
+
+Settle. The settlement price is the official price of a futures contract at the end of the day. It's like the final score, not the score at half time.
+
+Treasury yield. A Treasury is a loan to the US government. The yield is what you earn per year if you buy that loan today and keep it to the end. Price and yield sit on a see-saw: when the price of the bond falls, its yield rises. So "yields rose" and "bond prices fell" are the same news.
+
+[pause 1]
+
+The scoreboard. Price says. These are Monday's closes, the twenty-first of December, unless I say another date.
+
+No market in our data had an unusually big day. The S&P 500 rose about two thirds of a percent, to about seven thousand three hundred fifty. That is a bit less than its normal daily move. The Nasdaq 100 rose only about a quarter of a percent, which is very quiet for that index.
+
+Tokyo's Nikkei rose almost one and a half percent, and Hong Kong's Hang Seng almost one percent. Both are normal days.
+
+Europe is missing in our own data for Monday. The AP reported that Germany's DAX rose one point three percent. Our emerging markets fund is missing for Monday too, so I leave it out.
+
+Bonds. The US ten-year yield rose about three basis points. A basis point is one hundredth of a percentage point, so this is a small step. The German ten-year Bund yield rose two basis points, to three and a quarter percent. A Bund is a German government bond.
+
+Gold fell a bit more than one percent, to about three thousand six hundred thirty dollars. That is a normal move for gold. The dollar index was almost unchanged. It measures the dollar against six other currencies, like one team's score against six opponents.
+
+Bitcoin: our own Monday number looks like an early snapshot, so I don't use it. Bloomberg had it just below forty-five thousand dollars late on Monday.
+
+One repair. Yesterday I said that our numbers for market stress were stuck in early December. They are back, up to Friday the eighteenth. The VIX shows how big a swing in the S&P 500 people are paying to protect against. It's like the price of storm insurance. It closed on Friday at about seventeen, down from about twenty-six on the tenth of December. The credit spread on riskier companies is the extra interest they pay compared with the government. On Friday it was about three point six five percentage points, down from about three point nine on the fifteenth. So by Friday, storm insurance was cheaper, and lenders asked for less extra.
+
+The pattern on Monday: shares up, yields up, gold down. That's a pattern in prices. It does not tell us who bought, or why.
+
+[pause 1]
+
+Where the money went. Flow data says. One item today, and it fits the oil story.
+
+Twice a week, the US futures regulator, the CFTC, shows who holds which futures. The group today is called managed money. These are mostly hedge funds and professional trading advisers. The market is US crude oil. The date is Wednesday the sixteenth of December, so before the latest ship attacks, but not before the first ones.
+
+First, the word net. Net means buy contracts minus sell contracts. A group with one hundred buys and sixty sells is net long forty. And net can rise in two ways: more buys, or fewer sells.
+
+Now the real numbers. This group held about one hundred forty-three thousand buys, and about one hundred forty-four thousand sells. So the net was almost zero. At the end of September, it was net long by about eighty thousand.
+
+What does almost zero mean? It does not mean nobody cares. It's like a tug of war with equally strong teams: a lot of pulling, and the rope stays still. Lots of funds sat on both sides.
+
+Hedge or bet? A hedge protects something you already own, like insurance. Managed money usually doesn't own oil wells or refineries, so here a bet on the price is the likelier reading. But the report can't tell us for sure.
+
+For today, it means this group as a whole wasn't leaning either way on US oil, as of last Wednesday. New numbers come tomorrow evening.
+
+Fund flows, meaning money that savers put into funds or take out. The newest weekly estimate from the Investment Company Institute is still the one I gave you yesterday, for the week to the ninth of December: about eleven billion dollars out of US long-term funds, meaning stock, bond and mixed funds.
+
+[pause 1]
+
+The calendar. All times are Berlin time.
+
+Today at four in the afternoon: US consumer confidence for December, from the Conference Board. It asks households how they feel about jobs and money. November was one hundred three point three. The news site Oninvest, citing Barron's, says economists expect a small fall, to one hundred one point five. The mechanism: confident households usually spend more. That usually helps company sales, but it can also keep inflation and yields up.
+
+Tomorrow, Wednesday, at half past two: the big one this week. The PCE price index for November, the inflation number the Fed uses for its two percent target. Oninvest, again citing Barron's, says economists expect three point seven percent over the year, after three point eight in October. A hotter number usually lifts the two-year yield and the dollar, and stocks often fall. A cooler number usually does the opposite. The final look at US growth in the third quarter comes at the same minute.
+
+Also tomorrow, at half past nine in the evening: the next CFTC positions report.
+
+Thursday, Christmas Eve: the German exchange Xetra is closed, and New York closes early, at seven in the evening. Friday, Christmas Day: both are closed.
+
+[pause 1]
+
+What would a CIO check next? Two questions.
+
+One. Do shares and yields keep rising together? If yields keep climbing and shares start to fall, the five percent line has begun to hurt. If both keep rising, investors may be more focused on growth than on the cost of money.
+
+Two. Is the oil move about ships, or about something bigger? If oil stays up when there are no new attacks, the worry about supply may run deeper than the latest attacks.
+
+[pause 1]
+
+Desk Talk. One phrase: "thin trading." It means few shares are changing hands. Picture a street market with only three customers. One big order can move the price a lot, because there are few others to trade with. Bloomberg reported that trading in S&P 500 shares on Monday was about twenty percent below its thirty-day average, and that thin holiday trading could make swings bigger. A portfolio manager might say: "It's thin out there this week, so I read less into each move."
+
+[pause 1]
+
+That's today's Flow. Tomorrow's main event: PCE inflation, at half past two.
+
+Educational, not financial advice.
