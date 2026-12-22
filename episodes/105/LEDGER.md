@@ -1,0 +1,7 @@
+# Ep 105 ledger: rows for TAUGHT.md
+
+| 506 | QE (quantitative easing): central bank buys large amounts of long bonds to push long rates down; price up, yield down | 105 (W8-6) | FULL (30 of 100 houses; pension fund swaps a 100 m bond for cash; US after 2008) | 105 Q1; 107 review + Q (record players) | "Q E swaps long bonds for bank reserves" |
+| 507 | Bank reserves: money only banks hold, at the central bank; why QE need not raise shop prices, and why that is not a law of nature | 105 (W8-6) | FULL (definition, mechanism, 2010s vs pandemic) | 105 Q2 | "You can't pay for bread with bank reserves." |
+| 508 | QT (quantitative tightening): bonds run off and are not replaced; more bonds for private buyers, reserves drained; danger of scarce reserves | 105 (W8-6) | FULL (bathtub; 1,000 bn to 900 bn; Sept 2019; Fed 8.9 to 6.5 trn) | 105 checkpoint, Q3, interview; 107 review + Q (restaurant), interview | "Q T lets the bonds go and drains reserves" |
+| 509 | Portfolio rebalancing: QE pushes investors from safe to riskier assets, credit spreads narrow; QT tends to do the reverse, never the only force | 105 (W8-6) | FULL (full train; 4/6% to 3/4.5%; shares up about two thirds during US QT) | 105 Q4, interview | "the ripple runs from safe to risky" |
+| 510 | Size of the QE effect disputed (0.3 to 1 point on the ten-year term premium vs modest and fading) | 105 (W8-6) | LIGHT (counter-view) | 105 interview | "the direction is widely accepted. The size is not." |

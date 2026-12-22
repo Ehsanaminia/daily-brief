@@ -1,0 +1,165 @@
+Welcome back to your Daily Brief. This is episode one hundred and six, on Wednesday, the twenty-third of December. For the markets, listen to The Flow, first in your feed.
+
+This is part two of our three special lessons on futures positioning.
+
+[pause 1.2]
+
+A quick recap of yesterday. Every futures contract has one long and one short, so the whole market always adds up to zero. Net means longs minus shorts. And the same short can be a hedge or a bet. It depends on what the holder already owns.
+
+So when The Flow says "asset managers are net long", the next question is: who are they, and who is on the other side? Today we open the report and meet them.
+
+The report is called Commitments of Traders. It comes from the C F T C, the American regulator for futures. Brokers must report the positions of their big clients, and the C F T C adds them up by group.
+
+Three ideas today. One: what a group label tells you, and what it doesn't. Two: the groups in financial futures, like shares and government bonds. Three: the groups in commodities, like gold and oil.
+
+[pause 1]
+
+Idea one. The label is the job, not the reason.
+
+The everyday picture. You stand at the door of a hardware shop, and you put everyone who goes in into a group. The one in work clothes: builder. The one with a child: family. By the evening you know that builders bought most of the paint. But one of the builders was only painting his own bedroom. You wrote down who he is. You don't know why he bought.
+
+That is how the report works. The C F T C puts each big trader into one group, by its main business. In its own words, it classifies traders, not their trading activity.
+
+[pause 1]
+
+The mechanism. Some jobs come with a risk that is already there. A gold miner has gold in the ground. A bank that sold a product to a client has a promise to keep. When people like that use futures, it's usually a hedge. Other jobs are about earning from price moves. When they use futures, it's more often a bet. So the label shifts the odds. It isn't proof.
+
+First example, round numbers. A miner is short one thousand gold futures, and a hedge fund is short one thousand too. From the labels, you'd guess: the miner hedges, the fund bets. And you'd be right most of the time.
+
+Second example, where it misleads. A hedge fund owns bonds worth one hundred million, and is short futures on the same bonds, for the same amount. In the report, you only see the short. It looks as if the fund expects bond prices to fall. In fact, a fall in bond prices hardly touches it. The other half of the trade is not in the report.
+
+[pause 1]
+
+Why does an asset manager care? Because the report shows you one pocket of the jacket, and never the whole suit.
+
+So in short: the group tells you the job of the trader, and only hints at the reason for the trade.
+
+[pause 1.2]
+
+Idea two. Financial futures: four groups.
+
+The picture. Think of a big wedding. The caterer is there to serve. The family has come to stay for the whole party. The professional dancers move fast and change partners all the time. And then there are some guests that nobody can place.
+
+[pause 1]
+
+The caterer is the dealer. Dealers are mostly large banks. They sell products to clients, and use futures to get rid of the risk that this leaves them with. Usually a hedge.
+
+[pause 1]
+
+The family is the asset manager: pension funds, insurers and mutual funds. They invest other people's savings for years. They mostly want to own the market, so they're often net long.
+
+[pause 1]
+
+The dancers are the leveraged funds: mostly hedge funds. They often work with borrowed money, and trade faster. Here you find many bets, but also many paired trades, where one half cancels most of the other.
+
+[pause 1]
+
+The guests nobody can place are called other reportables: big traders who don't fit into the first three, for example a company's own treasury. And whoever is too small to report is simply left over at the end.
+
+The mechanism, and it's yesterday's rule: the groups are linked. If the family wants to be long, someone has to be short. Usually that's not someone who hates the market. It's someone who gets paid for taking the other side.
+
+First example, round numbers. A pension fund gets one billion in new savings. It wants to be in shares today, not in three weeks. So it buys share futures, and it's long. A bank sells them. The bank is short now, but it doesn't want to bet against shares. So it buys the real shares for the same amount. If shares rise, the bank loses on the futures and gains on the shares. In the report, you see one long and one short. In fact, only one of the two has a view.
+
+Second example, a real one. Futures on the S and P 500, on Wednesday the sixteenth of December. Asset managers were net long by about eight hundred and ninety thousand contracts. And dealers were net short by almost the same number, about eight hundred and ninety-six thousand. Leveraged funds were net short too, but much less, by about one hundred and seventy-six thousand. And the rest was net long, so it all adds up to zero.
+
+Now imagine the headline: "Big banks bet nine hundred thousand contracts against American shares." It would be a scary headline, and it would most likely be wrong. We can't see what the banks own elsewhere. But this is what it looks like when dealers serve clients who want to be long.
+
+[pause 1]
+
+Checkpoint. Guess first. In a futures market, asset managers are net long. Leveraged funds are net short. Can you say that the hedge funds are pessimistic?
+
+[pause 3]
+
+No. They may be. But somebody has to stand on the other side of the asset managers, and the funds may own something else that balances the short.
+
+[pause 1]
+
+Why does an asset manager care? Because the interesting news is not that a group is long or short. It often is, for years. The news is a big change against its own normal level.
+
+So in short: dealers mostly serve, asset managers mostly own, leveraged funds mostly trade, and one group's long is the others' short.
+
+[pause 1.2]
+
+Idea three. Commodities: four different groups.
+
+The picture. Now you're at a fish market. There are fishermen and restaurants, who have to do with real fish. There are wholesalers, who sell price guarantees to others. And there are people who never touch a fish, and only want to earn from the price.
+
+[pause 1]
+
+The fishermen and the restaurants are called producers and merchants, and also users. They dig, grow, store or use the real thing. They hedge.
+
+[pause 1]
+
+The wholesalers are the swap dealers. Mostly banks. They make private price deals with clients, and cover their own risk with futures. So behind a swap dealer there's usually someone you can't see.
+
+[pause 1]
+
+The ones who never touch a fish are called managed money: hedge funds and professional futures traders who manage money for clients. When The Flow talks about gold or oil, this is usually the group you hear about. For gold, they are the ones who mostly bet on the price.
+
+[pause 1]
+
+And again there are the others, who don't fit.
+
+The mechanism. Managed money often follows the price. When gold rises, trend followers buy, and that can push the price a bit further. If most of them are already long, there are fewer left to buy. And if the price turns, many want to get out at the same time. So a very high net long is not a forecast. It tells you how many people could run for the same door. Picture one hundred funds, and ninety of them are already long. Only ten are left to buy, but all the others can sell.
+
+First example, a real one: gold, also on the sixteenth of December. Managed money was net long by about one hundred and seven thousand contracts. And who was on the other side? You might guess: the gold miners. But the producers were almost exactly at zero. The big short was with the swap dealers: net short by about one hundred and ninety thousand. The rest of the longs were with the other groups. So the miners may well have hedged through a bank. Then their hedge shows up under the bank's label. Or the banks' clients were somebody else. The report doesn't say.
+
+Second example, where the headline misleads. Between the first and the sixteenth of December, managed money's net long in gold rose by almost fifteen thousand contracts. "Funds make fifteen thousand new bets on a higher gold price", you could say. That's only partly true. A bit more than ten thousand were new longs. The rest came from closing shorts: old bets on a fall that ended. That's yesterday's lesson: net can rise for two reasons, so always look at both sides.
+
+[pause 1]
+
+Why does an asset manager care? Because a crowded group is a risk for everyone who holds the same asset. Even if you never touch a future.
+
+So in short: producers hedge, swap dealers pass on the deals of their clients, and managed money mostly bets.
+
+[pause 1.2]
+
+Now the counter-view. Is this report useful at all? Some professionals say: hardly. It's two days old when it comes out. The groups are rough. Half of the picture is missing. And extreme positions can stay extreme for months. Others say: it's one of the few places where you can see real positions, and not just opinions. Both are right. So use it as a map of who is standing where. Don't use it as a clock that tells you when to jump.
+
+[pause 1]
+
+A three-sentence recap. The report sorts traders by their job, not by the reason for the trade. In financial futures, dealers mostly serve, asset managers mostly own, and leveraged funds mostly trade. In commodities, producers and swap dealers mostly hedge, and managed money mostly bets.
+
+[pause 1.2]
+
+Interview corner. The question: "You read that asset managers hold a record net long position in share futures. Is that a warning sign?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "Not by itself. Asset managers are pension funds, insurers and mutual funds. They mostly want to own the market, so being net long is their normal state. And a record number can simply mean that the market has grown. So I'd compare it with open interest, and with their own history. Then I'd look at the change: is it new longs, or closed shorts? And I'd ask who is on the other side. If it's dealers, they are probably hedged, and not betting against shares. If the position is really extreme, I'd read it as a risk of a crowded exit, and not as a signal for when it happens."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. Dealers are heavily net short in share futures. Why is that usually not a bet against shares?
+
+[pause 6]
+
+Because they sell futures to clients who want to be long, and usually hold something else that balances the short.
+
+Question two. In the gold report, who is managed money, and do they mostly hedge or bet?
+
+[pause 6]
+
+Hedge funds and professional futures traders. They mostly bet on the price. They usually have no gold in the ground to protect.
+
+Question three. You see a hedge fund that is short bond futures. What is missing before you can call it pessimistic?
+
+[pause 6]
+
+What else it owns. If it holds the bonds themselves, the short may just balance them.
+
+Question four, an older idea. Cue: herding means doing what the others do, and buying lifts the price, which brings in more buyers. Managed money is extremely net long in some market. What is the danger if the price turns?
+
+[pause 6]
+
+Many want to sell at the same time, with few buyers left. So the fall can feed on itself.
+
+[pause 1.2]
+
+On Saturday, part three: paired trades, when a big net short is not a bet on falling prices. You'll hear why hedge funds are short millions of contracts in American government bonds, and what happened to that trade in March twenty twenty.
+
+Next today, the Wednesday review. See you there. Educational, not financial advice.

@@ -1,0 +1,141 @@
+Welcome back to your Daily Brief. This is episode one hundred and four, on Wednesday, the twenty-third of December. For the markets, listen to The Flow, first in your feed.
+
+[pause 1.2]
+
+A quick recap of the last Economics lesson. Headline inflation counts everything in the basket. Core leaves out food and energy, as a hint of what may last. And the big central banks aim at two percent.
+
+Now lesson five of Economics one: central banks and their policy rate. And it fits the day. Last week the European Central Bank raised its rate, and the new rate starts today.
+
+A central bank sets just one kind of interest rate: a very short one, for banks. You will never borrow at that rate. And still it reaches your savings, your mortgage and your shares. How?
+
+Three ideas. One: how a central bank makes one short rate stick. Two: why long rates have a mind of their own. Three: how a higher rate slows down prices, and why that takes so long.
+
+[pause 1]
+
+Idea one. The policy rate.
+
+The everyday picture. A village where farmers sell apples. The town hall makes an offer that never ends: "We buy any amount of apples, always, for two euros a kilo." Would a farmer sell to you for one euro fifty? No. She can always walk to the town hall. So two euros becomes the lowest price in the village. The town hall doesn't check a single stall. The open offer is enough.
+
+A central bank does this with money. Banks keep accounts at the central bank, and money parked there overnight earns interest. That is the policy rate: the short-term interest rate the central bank sets, to steer all the others.
+
+[pause 1]
+
+The mechanism. No bank likes to lend money to someone else for less than it gets at the central bank, with no risk at all. So the policy rate works like a floor. When the floor goes up, short-term rates go up with it: loans between banks, short-term company loans, many savings accounts. When it goes down, they tend to follow it down.
+
+First example, round numbers. A bank earns three percent at the central bank. A company asks for a three-month loan at two and a half. The bank says no. It wants three, plus something extra for the risk. Now the central bank raises its rate to four. Tomorrow, the same company hears a higher price, although nothing about the company has changed.
+
+Second example, where it misleads. The central bank raises its rate by one point, and you look at your savings account. Nothing. Or a tiny step. Why? Your bank earns more at once on the money it parks. But it only pays you more if it's afraid that you will leave. If savers are lazy, the bank keeps the difference. So the floor holds for the banks. It does not hold for you.
+
+[pause 1]
+
+Here are the real numbers, as of today. The European Central Bank pays banks two point seven five percent, from this morning on. Until yesterday it was two and a half. In America, the Federal Reserve works with a range. On the ninth of December, it raised that range to between four and four and a quarter percent.
+
+Why does an asset manager care? Because the policy rate is close to the return on money without risk. Every other investment has to beat it. When it's high, cash is a real competitor.
+
+So in short: a central bank pays a rate on parked money, and other short rates stay close to it.
+
+[pause 1.2]
+
+Idea two. Long rates look ahead.
+
+The picture. You need a flat for ten years. You can sign ten contracts, one year each. Or you sign one contract for ten years, at a fixed rent. If everybody expects rents to fall, nobody will sign the long contract at today's high rent. If everybody expects rents to rise, the landlord will ask for more. So the long rent contains a forecast.
+
+A long interest rate works the same way. It's roughly the average short rate that people expect over all those years, plus something extra for tying up money for so long.
+
+[pause 1]
+
+The mechanism. A ten-year government bond competes with parking money for ten years, a short time each. If investors expect the central bank to raise rates again and again, they want more from the bond today. So its price falls and its yield goes up, before the central bank has done anything. And if they expect cuts, the long yield falls early.
+
+First example, round numbers. The policy rate is four percent. Everybody expects it to go down to two over the next two years, and to stay there. Then a ten-year bond will not pay four. It will pay something closer to two, plus the extra. Long rates can be lower than short rates, and that is not a mistake.
+
+Second example, a real one, where it surprises people. On the ninth of December, the Federal Reserve raised its rate. What happened to the average thirty-year mortgage in America? In the week of the decision, it cost seven point two three percent. A week later, it was seven point one five. The central bank went up, and the mortgage went down.
+
+How can that be? A thirty-year mortgage follows long government bonds, not the overnight rate. And the chief economist of America's association of estate agents said the hike was expected, and already mostly in the mortgage rates. And a mortgage trade magazine reported that ten-year yields had slipped, as investors moved from shares to safer investments.
+
+[pause 1]
+
+Checkpoint. Guess first. A central bank raises its rate by a quarter point. Everyone had expected half a point. What do bond yields probably do on that day?
+
+[pause 3]
+
+They probably fall. The rate went up, but by less than was already in the price. Markets move on the surprise, not on the step itself.
+
+[pause 1]
+
+Why does an asset manager care? Because on decision day, the number matters less than the surprise, and the hints about what comes next.
+
+So in short: the central bank sets the short rate, and the market sets the long rate, by guessing the road ahead.
+
+[pause 1.2]
+
+Idea three. From a rate to the prices in the shop.
+
+The picture. An old shower in a guest house. You turn the tap to hot, and nothing happens, because the pipe is long. You turn it further. Still cold. You turn it again. And then all the hot water arrives at once. Now you jump back, and turn it the other way, too far.
+
+A central bank is standing in that shower. This path, from the policy rate to spending and prices, is called transmission.
+
+[pause 1]
+
+The mechanism, step by step. The policy rate goes up. Loans get dearer, and saving pays more. So families put off the new kitchen, and companies put off the new machine. Shares and houses tend to be worth less, so people feel poorer and spend less. The currency often gets stronger, because money comes in to earn the higher rate, and that makes imports cheaper. With less demand, shops find it harder to raise prices. In the end, inflation slows down.
+
+First example, round numbers. A family borrows three hundred thousand euros. At three percent, the interest is about nine thousand euros a year. At five percent, it is about fifteen thousand. The six thousand in between is a holiday, a sofa and a lot of restaurant dinners. But if the family has fixed its rate for ten years, it feels nothing until the contract ends. That's one reason why the pipe is so long. The San Francisco Fed says the main effect on the economy can take up to two years, and on inflation perhaps one to three years, or even more.
+
+Second example, where the tool is weak. Oil gets expensive because of a war or a blocked sea route. A higher interest rate doesn't bring one more barrel to Europe. So why did the European Central Bank raise its rate last week, when the cause was energy? It said it wants to limit how far energy prices spread into all the other prices. The rate can't stop the first wave. It's aimed at the second one: the baker, the delivery van, and then the wages.
+
+[pause 1]
+
+Why does an asset manager care? Because the effects arrive one after the other. Bonds and shares react within minutes. Building and hiring react over many months. Prices in the shop come last.
+
+So in short: higher rates cool down spending first and prices later, and nobody knows exactly how much later.
+
+[pause 1.2]
+
+Now the counter-view. If the pipe is so long, should a central bank steer at all? The economist Milton Friedman warned that the effects come with long and variable lags. By the time the medicine works, the illness may be over, and the medicine does the harm. He wanted a simple, steady rule instead of clever steering. Central banks today don't follow a rule like that. But the European Central Bank itself speaks of long, variable and uncertain delays. So steer, yes. But with patience.
+
+[pause 1]
+
+A three-sentence recap. A central bank sets one short rate, and it works as a floor, because banks can always park their money there. Long rates are the market's guess about the road ahead, so they can fall on the day the policy rate goes up. And a higher rate slows down spending first and prices later, through a long pipe.
+
+[pause 1.2]
+
+Interview corner. The question: "The central bank raised its policy rate last week, and mortgage rates went down. A client says that makes no sense. What do you answer?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "It makes sense when you separate short rates from long rates. The central bank sets the overnight rate. A long mortgage follows long-term bonds, and their yield depends mostly on what investors expect for the years ahead. If the rise was expected, it was already in the price. Then long yields can even fall, for example because the bank did less than people feared, or because investors want safe bonds that week. So a rate rise is not a promise that all rates go up. For a loan with a variable rate, the policy rate matters a lot. For a long fixed rate, I'd watch the bond market."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. Why won't a bank lend to another bank for less than the central bank pays it?
+
+[pause 6]
+
+Because it can park the money at the central bank, without risk, and earn more. That's why the policy rate is a floor.
+
+Question two. The policy rate is four percent, and the ten-year bond yields three. What do investors probably expect?
+
+[pause 6]
+
+That the central bank will cut its rate. The long rate holds the average of the short rates people expect.
+
+Question three. Inflation is too high, and the central bank raises its rate today. Should you expect lower inflation next month?
+
+[pause 6]
+
+No. Spending has to slow down first, and many loans are fixed for years. The effect on prices can take one to three years.
+
+Question four, an older idea. Cue: markets only move on what they didn't know yet. A central bank raises its rate exactly as everyone expected, and shares hardly move. Is that strange?
+
+[pause 6]
+
+No. The expected step was already in the prices. Only a surprise would have moved them.
+
+[pause 1.2]
+
+Next, in episode one hundred and five: what does a central bank do when its rate is already close to zero? It buys bonds. That's called Q E, and going backwards is called Q T.
+
+That's Economics one, lesson five. See you in the next episode. Educational, not financial advice.

@@ -358,3 +358,15 @@
 | 101 | Speculation | taking on a new risk in the hope of earning from it. Example: a fund without wheat selling wheat futures. (ep 101) |
 | 103 | Dual-class shares | two or more kinds of shares with the same claim on profits but different votes. Example: Alphabet's class A, B and C. (ep 103) |
 | 103 | Sunset clause (shares) | a rule that ends extra votes after a set time or on sale. Example: Germany, at the latest ten years after listing unless extended. (ep 103) |
+| 104 | Policy rate | the short-term interest rate a central bank sets to steer all the others. Example: the ECB pays banks 2.75% on parked money from 23 December 2026. (ep 104) |
+| 104 | Transmission | the path from the policy rate to spending and prices. Example: dearer loans, fewer new kitchens, and slower price rises one to three years later. (ep 104) |
+| 105 | QE (quantitative easing) | a central bank buys large amounts of long-term bonds to push long rates down. Example: the Federal Reserve after 2008. (ep 105) |
+| 105 | QT (quantitative tightening) | a central bank lets its bonds run off and does not replace them. Example: the Federal Reserve from June 2022 to December 2025. (ep 105) |
+| 105 | Bank reserves | money that only banks hold, in their accounts at the central bank. (ep 105) |
+| 105 | Portfolio rebalancing (QE) | investors whose safe bonds were bought move on to other assets such as company bonds and shares. (ep 105) |
+| 106 | Commitments of Traders | the CFTC report on who holds which futures, sorted by the main business of the trader. (ep 106) |
+| 106 | Dealer (futures report) | mostly large banks that sell products to clients and use futures to cover the risk. (ep 106) |
+| 106 | Leveraged funds | mostly hedge funds in financial futures. Example: net short S&P 500 futures, December 2026. (ep 106) |
+| 106 | Managed money | hedge funds and professional futures traders in commodity futures; mostly bet on the price. (ep 106) |
+| 106 | Swap dealers | mostly banks that make private price deals with clients and cover them with futures. (ep 106) |
+| 108 | ADR / GDR (depositary receipt) | a receipt from a bank that holds the real foreign share. Example: one Alibaba receipt stands for eight shares. (ep 108) |

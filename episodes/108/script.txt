@@ -1,0 +1,137 @@
+Good morning, and welcome back to your Daily Brief. This is episode one hundred and eight, on Wednesday, the twenty-third of December. It's the last of today's lessons, made for your way to work. The markets are in The Flow, first in your feed.
+
+[pause 1]
+
+First the spaced review: seven ideas from the first weeks of the course. Then the Instrument Atlas, card five: A D Rs and G D Rs, or how to own a foreign share at home. Let's go.
+
+[pause 1.2]
+
+One. From episode fourteen, correlations in a crisis. Correlation tells you how closely two investments move together. In calm times, many markets go their own way. In a big fall, they tend to fall together.
+
+Here is a mechanism question. Your portfolio holds shares from five countries. In calm years, they balance each other nicely. Why should you not count on that in a crash?
+
+[pause 6]
+
+Because in a crash, frightened investors sell everything that is risky, at the same time. So the correlations rise just when you need them to be low. The five countries suddenly behave almost like one.
+
+[pause 1]
+
+Two. From episode seventeen, multiple testing. If you test many things that don't work, some will look good by pure luck.
+
+Here is a quick question. Someone tries two hundred trading rules on old data, and proudly shows you the best one. What is your first question?
+
+[pause 5]
+
+"How many did you try?" With two hundred attempts, a few will look brilliant by chance. The best of many is not proof of anything, until it works on data it has never seen.
+
+[pause 1]
+
+Three. From episode twenty-two, survivorship bias in a backtest. A backtest tries out a rule on past data. Survivorship bias means you only look at the winners that are still around.
+
+Here is a quick question. You test a rule on the shares that are in the S and P 500 today, going back twenty years. Why will the result look too good?
+
+[pause 5]
+
+Because the companies that failed or shrank are no longer in today's list. Twenty years ago, you couldn't have known who would survive. So the test quietly leaves out the losers.
+
+[pause 1]
+
+Four. From episode thirty-four, a hidden option in a mortgage. In Germany, if you fix your loan for longer than ten years, the law lets you pay it back after ten years, without a penalty. You only give six months' notice.
+
+Here is a mechanism question. You've fixed your rate for fifteen years, and ten years have passed. When is this right worth a lot: if rates have gone up, or if they have gone down?
+
+[pause 6]
+
+If they have gone down. Then you pay back the old, expensive loan and take a new, cheaper one. If rates have gone up, you simply keep your cheap loan. The right is yours, and the bank carries the risk. That's why the bank usually builds a price for it into long fixed rates.
+
+[pause 1]
+
+Five. From episode thirty-six, the security market line. It shows the return investors expect for each level of beta. Beta is how strongly a share moves with the market. The line starts at the safe rate.
+
+Here is a mechanism question, and it fits today's lesson on central banks. The safe rate goes up by one point, and nothing else changes. What happens to the expected return on a share, and to its price today?
+
+[pause 6]
+
+The whole line moves up. Investors now ask for about one point more from every share. And the only way to get more from the same future profits is to pay less today. So the price falls.
+
+[pause 1]
+
+Six. From episode thirty-seven, gross margin. That's the part of each euro of sales that is left after the direct cost of delivering the product.
+
+Here is a quick question. Two companies each sell for one hundred million. One keeps seventy cents of every euro, the other twenty. Both win ten million of new sales. Who gains more, and why?
+
+[pause 6]
+
+The first one. It has about seven million more to pay for everything else, and the other only two. That's why investors look at the quality of growth, and not only at its speed.
+
+[pause 1]
+
+Seven. From episode forty-four, the stress test. You choose a bad scenario, for example a rerun of two thousand and eight, and you ask what it would do to your portfolio.
+
+Here is a quick question. Your risk model is built on the last two years, and they were calm. Why is a stress test useful here?
+
+[pause 5]
+
+Because it doesn't care that the last two years were calm. A model fed with quiet data thinks the world is quiet. A stress test makes you look at the storm anyway.
+
+[pause 1.2]
+
+That's the seven. A quick recap. Markets fall together in a crash. The best of many tests may be luck. Today's index leaves out yesterday's losers. The right to repay early is worth most when rates fall. A higher safe rate lowers share prices. A high gross margin makes growth worth more. And a stress test looks beyond the calm years.
+
+[pause 1.5]
+
+Part two. The Instrument Atlas. Card number five: A D Rs and G D Rs. In full: American depositary receipts, and global depositary receipts.
+
+This card builds on card three, common shares, and on episode fifty-eight, where you met custody: a firm holds and keeps safe the securities you own.
+
+[pause 1]
+
+First, the recipe. It's a common share, plus a wrapper. A bank holds real foreign shares in safe custody in their home country. Then it issues receipts for them. The receipt trades on another market, in another currency. Think of the cloakroom at the theatre. The coat hangs at the back. You're holding the ticket. But this ticket can be bought and sold.
+
+[pause 1]
+
+Second, why it was invented. In nineteen twenty-seven, Americans wanted shares in Selfridges Provincial Stores, a British group of department stores. But that meant a foreign market, foreign money and foreign paperwork. So the American bank J P Morgan created the first A D R. The investor got something that felt like an American share. A D R means the receipt is made for America. G D R is the same idea, sold to investors in several countries. Many G D Rs have been listed in London or Luxembourg.
+
+[pause 1]
+
+Third, how it works. A round-number example. A share costs ten euros at home. One receipt stands for one share. One euro costs one dollar ten. So the receipt should cost about eleven dollars in New York.
+
+What keeps it there? If the receipt costs twelve dollars, a professional buys the share at home for the equivalent of eleven, brings it to the bank, gets a receipt, and sells that. He does it until the gap is almost closed. If the receipt is too cheap, it works the other way round: he hands in the receipt and gets the share. That's arbitrage, from episode forty. The bank makes it possible, because it swaps in both directions.
+
+One receipt doesn't have to be one share. For the German software company S A P, it's one to one. For the Chinese company Alibaba, one receipt stands for eight shares. So never compare the two prices before you know that number.
+
+When the company pays a dividend, the bank receives it in the home currency, changes it into dollars, and passes it on, usually minus a fee.
+
+[pause 1]
+
+Fourth, who uses it, and who can buy it. Companies use it to reach more investors, and some also raise new money that way. Investors use it because it's simple: their own broker, their own trading hours, their own currency. Anyone with a broker account can buy the listed A D Rs. New G D Rs are mostly sold to large professional investors. In America there are levels. At the lowest level, the receipt only trades over the counter, and the company has fewer duties. At the highest, the company can sell new shares, and has to report much more to the American regulator. Some receipts are even set up by a bank without the company's help. Those are called unsponsored.
+
+The costs: the usual spread and broker fee, plus a small fee for the bank that holds the shares. The American regulator gives an example of two to five cents for each receipt. For a German who wants S A P shares, the receipt is the wrong tool. The real share trades at home.
+
+[pause 1]
+
+Fifth, the risks, in words. First, all the risks of the share itself. Second, currency. And here is the classic trap. The receipt costs dollars, so people think there is no currency risk. But the company is still priced in euros at home. If the share stands still and the euro falls by ten percent, your receipt falls by about ten percent too. The wrapper changes the label on the price. It doesn't remove the currency. Third, the chain. Between you and the share there is a bank, and a custodian in another country. As long as everybody works together, you don't notice them.
+
+[pause 1]
+
+Sixth, a real case, where the chain broke. Sberbank, Russia's largest bank, had depositary receipts in London. In February twenty twenty-two, Russia invaded Ukraine, and the West answered with sanctions. On the second of March, the receipts fell to around one cent. They had lost more than ninety-nine percent since the start of the year. The next day, the London exchange suspended trading in Russian receipts, more than twenty of them. In April, Russia passed a law that ended most of these programmes. On paper, holders had the right to swap their receipts for the real shares. But in June, the news agency Reuters reported that many were stuck. The brokers and the depositories in between were under sanctions, or were afraid to touch the deal.
+
+The bank behind the shares still existed. The shares still existed. But the bridge between the owner and the share was closed. That's the lesson of this case: with a receipt, you also depend on the bridge.
+
+[pause 1]
+
+So in short. A depositary receipt is a foreign share in a local wrapper. It makes buying easy, but it doesn't take away the currency risk, and it adds a bridge that has to hold.
+
+[pause 1]
+
+Now the interview question. "An American client owns the A D R of a German company. She says: I have no currency risk, because I bought it in dollars. What do you tell her?" Think about a thirty-second answer.
+
+[pause 5]
+
+Here is a model answer, and yours can be different. "The dollar is only the label on the price. The receipt stands for shares that trade in euros at home. If the euro falls against the dollar, the receipt falls too, even if the share doesn't move in Europe. That's because professionals swap receipts and shares in both directions, and so keep the two prices together. The dividend is also paid in euros first, and then changed. So the currency risk is the same as with the share itself. What the A D R really gives you is convenience: your own broker, your own trading hours, and dollars in your account. In return, you pay a small fee to the bank, and you depend on the link between the two countries staying open."
+
+[pause 1.2]
+
+That's card five. The next card comes after the holidays: I P O allocations, or who gets the shares when a company goes public. Have a good day.
+
+Educational, not financial advice.

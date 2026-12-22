@@ -1,0 +1,143 @@
+Welcome back to your Daily Brief. This is episode one hundred and five, on Wednesday, the twenty-third of December. For the markets, listen to The Flow, first in your feed.
+
+[pause 1.2]
+
+A quick recap of the last lesson. A central bank sets one short interest rate, and it works like a floor. Long rates are set by the market, which guesses the road ahead.
+
+Now lesson six of Economics one. Imagine the central bank has cut its rate almost to zero, and the economy is still weak. The short rate is used up. But mortgages and company loans depend on long rates, and those are still higher. Can a central bank push long rates down too? It can try. It buys bonds, a lot of them.
+
+That's called Q E, for quantitative easing. Going backwards is called Q T, for quantitative tightening. Three ideas today. One: what really happens when a central bank buys bonds. Two: what happens when it lets them go again. Three: how all this can reach shares and company bonds, and how sure we are about it.
+
+[pause 1]
+
+Idea one. Q E, the big buyer.
+
+The everyday picture. A small town has one hundred houses that people buy and sell. One day a very rich buyer arrives, and buys thirty of them, just to keep them. Seventy are left for everyone else. The same families are now bidding for fewer houses. What happens to the price? It goes up.
+
+Q E is the same with bonds. The central bank buys large amounts of long-term bonds, mostly government bonds, to push down long-term interest rates.
+
+[pause 1]
+
+The mechanism. A big buyer lifts the price of the bonds. And you know the see-saw: when the price of a bond goes up, its yield goes down. Lower yields on government bonds then pull down the rates on mortgages and company loans.
+
+And where does the central bank get the money? It creates it. It pays by adding a number to the account that the seller's bank holds at the central bank. That kind of money is called bank reserves. It's money that only banks can hold, in their accounts at the central bank.
+
+First example, round numbers. A pension fund sells the central bank a bond for one hundred million dollars. The fund now has a hundred million in its bank account. Its bank has a hundred million more in reserves. And the central bank owns the bond. The fund didn't get a present. It swapped a bond for cash. Then it has to decide what to do with that cash.
+
+Second example, where people get it wrong. "They print money, so prices in the shops must explode." Look at America after two thousand and eight. In three rounds of Q E, the Federal Reserve's holdings grew to about four and a half trillion dollars by twenty fourteen. That was several times more than before the crisis. And inflation? For most of the years that followed, it stayed below the two percent target. Why? The new money sat in the banks' accounts at the central bank. You can't pay for bread with bank reserves. For Q E to lift prices in the shops, people and companies also have to borrow or spend more.
+
+But careful, that's not a law of nature. In the pandemic, there was Q E again. This time the government also sent money straight to families, while factories stood still. After that, inflation did jump. Economists still argue about how much of it came from Q E.
+
+[pause 1]
+
+Why does an asset manager care? Because one very big buyer, who doesn't care about profit, changes the price of the safest asset in the world. And all other prices are measured against it.
+
+So in short: Q E swaps long bonds for bank reserves, and aims to push long rates down.
+
+[pause 1.2]
+
+Idea two. Q T, the way back.
+
+The picture. A bathtub. Q E is the open tap: water runs in. Q T is pulling the plug: the water runs out, slowly. And the risk is easy to see. You can't tell exactly how much water you need, until you're suddenly sitting on the dry bottom.
+
+Q T means the central bank lets its bond holdings shrink. Usually it doesn't even sell. It simply waits until a bond is paid back, and does not buy a new one.
+
+[pause 1]
+
+The mechanism. When the bond is paid back, the government often needs a new loan. Before, the central bank took part of that. Now someone else has to. More bonds for private buyers means they can ask for a better price, so yields tend to go up. And at the same time, reserves disappear, because the government pays the central bank back, and that money is gone. There is less water in the tub.
+
+First example, round numbers. The central bank holds bonds worth one thousand billion. This year, one hundred billion are paid back. If it buys a new hundred, nothing changes. If it doesn't, its holdings drop to nine hundred. In this simple picture, reserves drop by the same amount. And private investors have to find room for another hundred billion of bonds.
+
+Second example, a real one, where it went too far. By September twenty nineteen, America's central bank had shrunk its holdings for almost two years, and had just stopped. One Monday that month, companies had to pay their taxes, and new government bonds had to be paid for. Both took cash out of the banks. On the next day, the price of borrowing cash overnight, with government bonds as a pledge, shot up above five percent. That was more than twice the central bank's own rate. There were several reasons, but one was that reserves had become scarce. The central bank had to rush in and lend money that same morning. The tub had looked full. It wasn't.
+
+[pause 1]
+
+Checkpoint. Guess first. A central bank says: "From today, we no longer buy new bonds when old ones are paid back." It sells nothing. Is that Q T?
+
+[pause 3]
+
+Yes. Its holdings shrink all by themselves, and the bonds have to find other buyers.
+
+[pause 1]
+
+So where are we today? At the peak, in twenty twenty-two, the Federal Reserve held almost nine trillion dollars. Then came Q T, until December last year, when it stood at about six and a half trillion. That was the lesson of twenty nineteen: stop before the tub is empty. As of last week, it was a bit larger again, at about six and three quarter trillion, because the bank buys short-term government bills. That is not the same as Q E. It only keeps enough water in the tub. It isn't meant to push long rates down.
+
+And the European Central Bank? It is still letting its bonds run off, at what it calls a measured and predictable pace.
+
+Why does an asset manager care? Because Q T works in the background. It rarely makes headlines, until cash gets scarce, and then it can happen in one day.
+
+So in short: Q T lets the bonds go and drains reserves, and the danger is draining too much.
+
+[pause 1.2]
+
+Idea three. The ripple into other markets.
+
+The picture. A full train. Someone puts big suitcases on thirty seats in second class. The people who wanted to sit there don't disappear. Some pay a little more and move to first class. Soon first class is full as well.
+
+Professionals call this portfolio rebalancing. Careful: here it doesn't mean bringing a mix back to its target. It means moving on to other assets. When safe bonds are bought away, or pay too little, investors move on to the next thing.
+
+[pause 1]
+
+The mechanism. The pension fund from idea one has cash now, but it still needs a return. Government bonds pay less than before. So it buys company bonds. Their price goes up, and the extra yield over government bonds, the credit spread, gets smaller. The person who sold those company bonds has cash too, and may buy shares. So the ripple runs from safe to risky. With Q T, it tends to run the other way: more safe bonds to choose from, at a better yield, so less reason to take risk.
+
+First example, round numbers. Before Q E, a government bond pays four percent, and a company bond pays six. After it, the government bond pays three. Now the company bond at six looks generous, so people buy it, until it pays perhaps four and a half. The extra yield was two points, and now it's one and a half. The company can borrow more cheaply, although nobody at the central bank ever bought its bonds.
+
+Second example, where it misleads. If Q E lifts shares, then Q T must pull them down. Right? Look at the facts. Q T in America ran from June twenty twenty-two to the start of December last year. In that time, the S and P 500 rose by about two thirds. That does not prove that Q T is harmless. Without it, shares might have done even better. Prices alone can't tell us. But it shows that Q T is one force among many. Whoever sells shares only because of Q T can be wrong for years.
+
+[pause 1]
+
+Why does an asset manager care? Because the ripple explains why different assets can rise together when a big buyer is at work. And that means less diversification than you think.
+
+So in short: Q E can push investors from safe to riskier assets, and Q T can pull them back, but it's never the only force.
+
+[pause 1.2]
+
+Now the counter-view. How strong is Q E, really? Researchers at the New York Fed studied the first round. They looked at ten-year bonds, and at the extra that investors want for tying up money for so long. They found that it fell by somewhere between three tenths of a point and one full point. Another group of economists looked at many announcements over the years. They said that the common view overstates it: the effects were more modest, and tended not to last. So the direction is widely accepted. The size is not. If someone gives you one exact number for the effect of Q E, be careful.
+
+[pause 1]
+
+A three-sentence recap. With Q E, a central bank buys long bonds and pays with new bank reserves, to push long rates down. With Q T, it lets the bonds run off, and the danger is that cash gets scarce. The ripple can reach company bonds and shares, but how strong it is remains disputed.
+
+[pause 1.2]
+
+Interview corner. A classic question: "How does quantitative tightening affect markets?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "There are two channels. The first is bonds. The central bank stops replacing the ones that are paid back, so private investors have to hold more of them. They want a better yield for that, so long rates tend to rise a bit. That can also weigh on company bonds and shares, because safe bonds become a stronger competitor. The second channel is cash. Bank reserves shrink. For a long time nobody notices, but if they get scarce, overnight borrowing rates can jump, as in September twenty nineteen. The size of the first effect is disputed, and shares have risen during Q T. So I'd treat it as a headwind, not as a signal to sell. And I'd watch overnight rates as the warning light."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. A central bank buys a huge amount of long-term government bonds. What happens to their price and to their yield?
+
+[pause 6]
+
+The price tends to go up, so the yield goes down.
+
+Question two. After two thousand and eight, America's central bank created trillions of dollars. Why didn't prices in the shops explode?
+
+[pause 6]
+
+The banks got reserves, and nobody can shop with those. The sellers got cash, but mostly moved it into other investments. For shop prices to rise, people and companies also have to borrow or spend more.
+
+Question three. In September twenty nineteen, overnight borrowing suddenly got very expensive. What does that teach us about Q T?
+
+[pause 6]
+
+That reserves can get scarce before anyone sees it coming. So a central bank has to stop in time.
+
+Question four, an older idea. Cue: the credit spread is the extra yield a company bond pays over a government bond. In a round of Q E, investors move from government bonds into company bonds. What happens to that spread?
+
+[pause 6]
+
+It tends to get smaller. More buyers lift the price of company bonds, so their extra yield shrinks.
+
+[pause 1.2]
+
+After the holidays, Economics one goes on with government budgets, deficits and debt: the people who issue all those bonds. And coming up next today: part two of futures positioning. Who is betting, and who is hedging?
+
+That's Economics one, lesson six. See you in the next episode. Educational, not financial advice.

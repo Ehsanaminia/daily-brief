@@ -1,0 +1,143 @@
+Welcome back to your Daily Brief. This is episode one hundred and seven, on Wednesday, the twenty-third of December. For the markets, listen to The Flow, first in your feed. This is the Wednesday review. No new lesson.
+
+Here's how it works. I re-explain an idea with a new picture. Then a question. Pause and answer out loud. Then the answer. First today's three lessons, then three ideas from last Wednesday.
+
+[pause 1.2]
+
+Part one. Today's lessons.
+
+First, from episode one hundred and four: the policy rate as a floor. Banks can park money at the central bank and earn interest without risk. So they won't lend to anyone for less.
+
+A new picture. You work as a babysitter. One family in your street always has work for you, at fifteen euros an hour. Now a neighbour offers you twelve. You say no, politely. The first family has set the lowest price in the street, without talking to the neighbour at all.
+
+Here is your question. The central bank cuts the rate on parked money from three percent to two. What happens to the short-term loans that banks give to companies, and why?
+
+[pause 6]
+
+They tend to get cheaper. Parking the money now earns less, so lending at a lower rate is worth it again. The floor has moved down.
+
+[pause 1]
+
+Second, also from episode one hundred and four: long rates look ahead. A long rate is roughly the average of the short rates that people expect, plus something extra for tying up money for so long.
+
+A new picture. In November you book a holiday flat for next August. The price doesn't depend on the weather today. It depends on how many people the owner expects in August.
+
+Here is your question. The central bank leaves its rate unchanged. But in the press conference, its president says that several rate rises may be needed next year. Nobody expected that. What does the ten-year yield probably do, although nothing was changed?
+
+[pause 6]
+
+It probably goes up at once. Investors now expect higher short rates in the years ahead, and the long yield holds that average. The words were the surprise.
+
+[pause 1]
+
+Third, once more from episode one hundred and four: the long pipe. A higher rate cools down spending first, and prices much later.
+
+A new picture. You turn the wheel of a huge ship. For a long time it goes straight on. If you lose patience and turn harder and harder, it will swing round too far in the end.
+
+Here is your question. A central bank has raised its rate four times in one year, and inflation is still high. A newspaper writes: "The rate rises have failed." What is wrong with that?
+
+[pause 6]
+
+It's too early to say. The effect on prices can take one to three years. If the bank keeps on raising because it sees nothing yet, it may end up doing too much.
+
+[pause 1]
+
+Fourth, from episode one hundred and five: Q E. The central bank buys long-term bonds and pays with bank reserves, money that only banks can hold, in their accounts at the central bank.
+
+A new picture. At a flea market, a collector buys every old record player he can find. The other buyers now fight over the few that are left. The price goes up, although nobody listens to more music than before.
+
+Here is your question. The central bank buys large amounts of long bonds. Why can a family's new thirty-year mortgage get cheaper, although the family never sold a bond?
+
+[pause 6]
+
+Because the buying lifts the price of long bonds, and that pushes their yield down. Banks look at that yield when they set the rate for a long mortgage. So the lower yield is passed on, at least in part.
+
+[pause 1]
+
+Fifth, also from episode one hundred and five: Q T. The central bank lets its bonds run off, and does not replace them.
+
+A new picture. A restaurant has one guest who takes ten tables every Friday. One Friday he writes: "I'm not coming any more." The restaurant is not empty. But it has to find new guests for ten tables, and maybe it needs a better offer.
+
+Here is your question. Who is the restaurant, what is the better offer, and what does it mean for bond yields?
+
+[pause 6]
+
+The restaurant is the government, which still has to sell its bonds. The better offer is a higher yield, so that private investors take what the central bank no longer buys. So yields tend to rise, though nobody knows exactly how much.
+
+[pause 1]
+
+Sixth, from episode one hundred and six: the label is the job. The futures report puts each big trader into a group by its main business. It doesn't say why the trade was made.
+
+A new picture. A man in a doctor's coat buys ten packs of cigarettes. The label on the coat says doctor. It doesn't tell you if they are for him, for a film set, or for his neighbour.
+
+Here is your question. The report says that hedge funds are net short share futures. A friend says: "The smartest people expect a crash." Give two reasons for being careful.
+
+[pause 6]
+
+One: the funds may own shares elsewhere, and the short only balances them. The report shows one half. Two: somebody has to be on the other side when asset managers want to be long. So the label hedge fund doesn't tell you what they expect.
+
+[pause 1]
+
+And seventh, also from episode one hundred and six: who hedges and who bets in commodities. Producers use the real thing and mostly hedge. Swap dealers, mostly banks, cover the deals they made with clients. Managed money mostly bets on the price.
+
+A new picture. A concert is sold out months ahead. Some tickets belong to fans who really want to go. Others belong to people who only hope to sell them for more. If the singer catches a cold, the second group runs first, and all at once.
+
+Here is your question. Imagine a market where managed money has never been so net long. The price has gone up for months. Does that tell you that the price will fall soon?
+
+[pause 6]
+
+No. It doesn't tell you when. It tells you that the exit is crowded. If bad news comes, many want to sell at the same time, and the fall can be sharper.
+
+[pause 1.2]
+
+Part two. From last Wednesday, three ideas.
+
+From episode seventy-two, counterparty risk. That's the risk that the other side of a private deal doesn't pay or deliver.
+
+A new picture. You swap apartments with a stranger for the summer, without any agency. In June you hand over your keys. In July you stand in front of a closed door.
+
+Here is your question. A fund has made a private bet on the oil price, with one single bank. The bet went well, and the bank now owes the fund fifty million. Then the news says that the bank may be in trouble. Why is the good result suddenly a worry?
+
+[pause 6]
+
+Because the gain is only a promise until the bank pays. The bigger the gain, the more the bank owes, and the more the fund can lose if the bank fails. If the bet had gone badly, the fund would owe the bank, and this worry would be much smaller.
+
+[pause 1]
+
+From episode seventy-three, the random end. In an exchange auction, orders are first collected, and nobody trades. Then one price is set for everybody. The collecting ends at a moment that nobody knows in advance.
+
+A new picture. A game of musical chairs. If you could see the music player, you would stroll around, and jump at the last second. But you can't see it. So you'd better behave sensibly all the time.
+
+Here is your question. What would a cheater do if he knew the exact second when the auction ends?
+
+[pause 6]
+
+He would throw in a huge order at the very last moment, to push the price, and nobody would have time to react. With a random end, he might come too late. And if he comes early, the others see the price move and have time to react.
+
+[pause 1]
+
+Also from episode seventy-three, why the closing price matters so much. An index is calculated from closing prices. A fund that copies the index wants to buy at exactly that price.
+
+A new picture. Your class photo is judged by one single picture, taken at three o'clock. So everyone combs their hair at five to three, and not at noon.
+
+Here is your question. An index fund has to buy a new share, because it joins the index today. The price is attractive at eleven in the morning. Why does the fund often wait for the closing auction anyway?
+
+[pause 6]
+
+Because the index takes the share in at the closing price. If the fund buys at eleven and the price then falls, it does worse than its index. If the price rises, it does better. But its job is to follow the index, not to be lucky.
+
+[pause 1.2]
+
+Part three. The interview corner.
+
+Here is the question. "Inflation is above target. The central bank raises its rate, and at the same time it lets its bond holdings shrink. A client asks: what does that mean for my bonds? What do you say?"
+
+Think about a thirty-second answer. Say it out loud now.
+
+[pause 15]
+
+A model answer. "Both steps push in the same direction, but at different ends. The higher policy rate lifts short-term rates almost directly. Letting the bonds run off means that private investors have to hold more long bonds, and that tends to push long yields up a bit. When yields rise, the price of the bonds you already own falls. But much of this may already be in the price, because markets look ahead. If investors believe that inflation will come down, long yields can even fall. So I wouldn't sell only because of the announcement. I'd ask when you need the money. If it's soon, you might have to sell a long bond just after its price has fallen, so short-term bonds fit better. And if you can wait, higher yields also have a good side: the money that comes back is invested at a better rate."
+
+[pause 1.2]
+
+That's the Wednesday review. Next comes the last episode of the day, for your way to work: the spaced review, and a card about owning a foreign share without leaving your home market. See you there. Educational, not financial advice.
