@@ -4,6 +4,10 @@ Two phrases a day, each tied to a real move in that day's data or a published ma
 
 | Date | Phrase | Plain meaning | A PM would say (about that day) | Episode | Source |
 |---|---|---|---|---|---|
+| 2026-12-23 | drag ("the biggest drag on the index") | A share that pulls the whole index down; big companies count more | "The index was down less than half a percent, and Nvidia was the biggest drag." | F003 | AP 22 Dec: Nvidia the heaviest weight on the S&P 500 |
+| 2026-12-23 | credit rating, downgrade (In plain English) | A grade for how likely a borrower is to pay back its debts; a downgrade is a worse grade | (headline word) | F003 | S&P Global Ratings on Nvidia, 22 Dec |
+| 2026-12-23 | consumer confidence (In plain English) | A survey of how households feel about jobs, business and money | (headline word) | F003 | Conference Board 22 Dec |
+| 2026-12-23 | consensus (In plain English) | The typical forecast of economists before a number comes out | (headline word) | F003 | Newsquawk 22 Dec |
 | 2026-12-22 | thin trading ("it's thin out there") | Few shares change hands, so single orders move prices more | "It's thin out there this week, so I read less into each move." | F002 | Bloomberg wrap 21 Dec via swissinfo: S&P 500 volume about 20 % below its 30-day average |
 | 2026-12-22 | codify (In plain English) | To write an existing rule into law | (headline word) | F002 | Bloomberg 21 Dec |
 | 2026-12-22 | chokepoint (In plain English) | A narrow place that a lot of traffic must pass through | (headline word) | F002 | Strait of Hormuz story, 21 Dec |

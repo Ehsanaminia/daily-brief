@@ -1,0 +1,107 @@
+Good morning. This is The Flow, from Road to CIO. It is Wednesday the twenty-third of December.
+
+Our three boxes, as always. Price says: what moved, and how much. Flow data says: who holds what, always a little older. And published sources say: news and views, from a named source.
+
+Tuesday in one sentence, from price data: American technology shares fell, the wider US market slipped a little, and government bond yields hardly moved in New York. And the headlines this morning: President Trump won't say if he will sign the chip bill, oil jumps after more attacks in the Middle East, and American households are suddenly much less confident.
+
+[pause 1]
+
+The headlines. Published sources say.
+
+Story one: chips, day three. Yesterday I told you that the bill against selling advanced chips to China was on its way to President Trump. New today: he may not sign it. Reuters reports that he was asked, and answered: "We'll see." He also told the Wall Street Journal that the bill could hurt the American chip industry.
+
+Separately, there was bad news for Nvidia. The rating company S and P Global lowered Nvidia's credit rating by one step. Its reasons were weak control by the company's management, and possible breaches of export rules. It still rates Nvidia as a very safe borrower. I explain the word rating in a minute.
+
+Why it can matter, in three steps. Step one: nobody knows the rule yet, so nobody knows how many chips can be sold next year. Step two: when future profits get harder to guess, investors usually want a lower price before they buy. Step three: when the doubt gets smaller, part of that discount usually disappears again. Picture a food truck that waits to hear if it may park at the stadium. With the permit, it sells two hundred meals a day. Without it, one hundred. Until the letter comes, a buyer won't pay the full price for that truck.
+
+Separately, price says: the Nasdaq 100, which is full of technology companies, fell about one and a third percent on Tuesday. And here we do have a published reason. The Associated Press reported that chip shares fell on worries that the bill would limit the industry's sales, and that China could hit back. Nvidia lost four point six percent. This morning, Bloomberg reported that Asian shares rose in early trading, after Trump's doubts about the bill. Our closing prices don't include that yet.
+
+[pause 0.7]
+
+Story two: oil. Reuters reports that the Houthis, an armed group in Yemen, said they attacked several energy sites in Saudi Arabia. And Iran's Revolutionary Guards said that four tankers were set on fire by explosives in the Strait of Hormuz. These are claims by the groups themselves. The AP reported that Brent oil rose three point six percent, to ninety-three dollars and ninety cents a barrel. Reuters linked the rise to these attacks.
+
+Then came the other side. After meeting Israel's prime minister, Trump said there was "no immediate plan" for new action against Iran. Reuters reported that Brent slipped about half a percent, to a bit above ninety-three dollars, at ten to three this morning, Berlin time.
+
+Why it can matter. Step one: when supply is in danger, buyers usually pay more to have oil now. Step two: petrol, heating and flights usually cost more. Step three: that usually lifts inflation, and central banks may keep interest rates high for longer. A picture: ten fish vans supply a town, and two stay at home because the road is dangerous. Ten restaurants now compete for eight vans of fish. The price goes up for all of them. Shares of oil producers usually gain from this. Airlines usually suffer.
+
+[pause 0.7]
+
+Story three: the American mood. Yesterday I told you that this number was coming. The Conference Board's consumer confidence index fell to ninety-two point two in December. Economists had expected about one hundred one and a half. So the index is now about ten points lower than in November. The Conference Board's own economist said this probably reflected losses in the stock market, higher interest rates signalled by the central bank, high prices, and a feeling that fewer jobs are being created.
+
+Why it can matter. Step one: worried families usually wait with big purchases. Step two: shops, car makers and hotels then usually sell less. Step three: company profits usually come under pressure. Say a family spends one hundred dollars a month in restaurants. It gets nervous, and spends eighty. The restaurants lose a fifth of that money. Shares of shops and travel companies are usually the first to feel it. Weaker spending can also cool inflation, and that usually pulls bond yields down. A yield is what you earn per year if you buy a bond today and keep it to the end.
+
+But be careful. What people say and what they spend are not always the same. And the survey ended on the sixteenth of December.
+
+Separately, price says: the ten-year US yield did not fall on Tuesday. It hardly moved.
+
+[pause 1]
+
+In plain English. Three words from today.
+
+Credit rating. A school grade for borrowers. It says how likely a company is to pay back its debts. A downgrade is a worse grade. It's about the debts, not about the share price. Nvidia went from double A to double A minus: from a very good grade to one that is still very good.
+
+Consumer confidence. A survey that asks households how they feel about jobs, business and money. It's a thermometer for the mood, not for spending.
+
+Consensus. The typical forecast of economists before a number comes out. Markets usually react to the gap between the number and the consensus, not to the number itself. When everyone expects rain, nobody is surprised by it.
+
+[pause 1]
+
+The scoreboard. Price says. These are Tuesday's closes, the twenty-second of December, unless I say another date.
+
+The S&P 500 fell a bit less than half a percent, to about seven thousand three hundred twenty. That is a small move, less than half of a normal day. The fall in the Nasdaq 100 was close to a normal day for that index.
+
+Under the surface, it was split. Newsquawk reported that technology shares in the S&P 500 fell about two percent, while energy shares rose about one and a half.
+
+Our two Asian markets were quiet. Tokyo's Nikkei fell about two thirds of a percent, and Hong Kong's Hang Seng rose a little. But the AP reported that Seoul fell more than two percent. Europe is missing in our own data for Tuesday. The AP says European indexes edged higher. Our fund for emerging markets, meaning developing economies like India or Brazil, is missing too.
+
+Bonds. The US ten-year yield stayed at about five percent. The German ten-year Bund yield rose three basis points, to about three and a quarter percent. A basis point is one hundredth of a percentage point. A Bund is a German government bond.
+
+Gold fell a bit more than half a percent, to about three thousand six hundred dollars. The dollar index was flat. It measures the dollar against six other currencies, like one team's score against six opponents.
+
+Bitcoin made the biggest jump, but this is a high point during the day, not a close. Bloomberg reported a rise of as much as five point seven percent on Tuesday afternoon in New York, to around forty-seven thousand four hundred dollars. A normal full day is about two and a half percent. Bloomberg linked it to new research from the AI company Anthropic, about how digital wallets could be protected against future quantum computers. Those are a new kind of machine that may one day break today's digital locks.
+
+The stress numbers are from Monday, one day older. The VIX is the price of storm insurance for the S&P 500. It closed at seventeen. The credit spread on riskier companies is the extra interest they pay compared with the government. It narrowed to about three point six percentage points, a slightly bigger step than normal.
+
+[pause 1]
+
+Where the money went. Flow data says. One item: American government bonds.
+
+The source is the CFTC, the US futures regulator. The date is Wednesday the sixteenth of December. The group is asset managers: pension funds, insurers and investment funds. The market is futures on ten-year US Treasuries, which are US government bonds.
+
+Net means buy contracts minus sell contracts. One hundred buys and sixty sells is net long forty. And net can rise in two ways: more buys, or fewer sells.
+
+Now the real numbers. Asset managers held almost four million buys, and less than eight hundred thousand sells. So they were net long by about three point two million contracts. In early September, it was about two point six million. This time, the net rose because of more buys.
+
+Hedge or bet? For this group, often neither. A pension fund must pay pensions for decades, so it needs bonds that pay for many years. Futures are a quick way to get that, like reserving a flat before you move in. But the report can't tell us the reason for sure.
+
+For today, it means this: this group is on the side that loses when yields rise, because then bond prices fall.
+
+Fund flows, meaning money that savers put into funds or take out. The newest weekly estimate from the Investment Company Institute is still the one for the week to the ninth of December: about eleven billion dollars out of US stock, bond and mixed funds together.
+
+[pause 1]
+
+The calendar. All times are Berlin time.
+
+Today at half past two: the big one. The PCE price index for November. That's the inflation number the Fed, the US central bank, uses for its two percent target. Newsquawk gives the consensus: three point seven percent over the year, after three point eight in October. But the core number, without food and energy, is expected to rise, from three point three to three point four percent. So look at both. A hotter number usually lifts the two-year yield and the dollar, and stocks often fall. A cooler one usually does the opposite. Newsquawk says markets see a chance of about eighty-three percent that the Fed raises rates again in January.
+
+At the same minute comes the third estimate of US growth for the third quarter. At half past four, the weekly report on US oil stocks. And at half past nine this evening, new CFTC positions, as of Monday.
+
+Tomorrow, Christmas Eve: the German exchange Xetra is closed, and New York closes early, at seven in the evening. Friday, Christmas Day: both are closed. For Monday, there is nothing on our official list so far.
+
+[pause 1]
+
+What would a CIO check next? Two questions.
+
+One. Does the weakness stay with the chip companies? If only chip shares fall, it may be one industry's problem. If banks and shops start to fall too, the worry may be about the whole economy.
+
+Two. Does dearer oil reach inflation expectations? Here you can look at breakeven inflation. That's a rough guess, read from bond prices, of the inflation that investors expect. On Tuesday it was about two point two percent for the next ten years, almost unchanged. If oil stays high and this number starts to climb, bond investors may be starting to take the oil shock seriously. If it stays calm, they may see it as passing.
+
+[pause 1]
+
+Desk Talk. One word: "drag." A drag is a share that pulls the whole index down. In the S&P 500, big companies count more than small ones. Picture a rowing boat where the strongest rower stops. The AP reported that Nvidia was the heaviest weight on the index on Tuesday. A portfolio manager might say: "The index was down less than half a percent, and Nvidia was the biggest drag."
+
+[pause 1]
+
+That's today's Flow. The main event is today at half past two: PCE inflation. Tomorrow, you'll hear how it came out.
+
+Educational, not financial advice.
