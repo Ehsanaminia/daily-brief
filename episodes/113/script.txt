@@ -1,0 +1,85 @@
+Good morning, and welcome back to your Daily Brief. This is episode one hundred and thirteen, on Thursday, the twenty-fourth of December. It's the last of today's episodes. The markets are in The Flow, first in your feed.
+
+[pause 1]
+
+This is the spaced review: seven ideas from the first weeks of the course. I repeat each one briefly, then I ask, then you answer out loud. There's no Instrument Atlas card today. The next one comes after the holidays.
+
+[pause 1.2]
+
+One. From episode two, exactly a month ago: what a share price is. It's what people together think that the future profits of a company are worth. So the price already contains their hopes.
+
+Here is a mechanism question. A company reports ten percent more profit than last year. It's a record. And on the same morning, the share falls by eight percent. How can that be?
+
+[pause 6]
+
+Because people had hoped for more. If everyone expected twenty percent, then ten is a disappointment, although it's a record. The price doesn't ask: "Was it good?" It asks: "Was it better than we thought?" And sometimes the past was fine, but the company says that next year will be harder.
+
+[pause 1]
+
+Two. From episode twenty-four, two ranges that people mix up. A confidence interval says how unsure we are about a number we have measured, for example the true average return of a fund. A simulation range says how far the future could spread out, if our assumptions are right.
+
+Here is a mechanism question. You have ten years of data about shares. Now you collect fifty more. Which of the two ranges gets much narrower, and which one hardly changes?
+
+[pause 6]
+
+The confidence interval gets narrower. With more data, you know the average better. But next year can still be very good or very bad. Knowing the climate precisely doesn't tell you if it will rain tomorrow.
+
+[pause 1]
+
+Three. From episode twenty-six, the equity risk premium: the extra return that investors expect from shares, compared with a safe investment. You can estimate it from history. Or you can estimate it from today's prices: what will the company pay out, compared with what the share costs now?
+
+Here is a mechanism question. Share prices have doubled in a few years, but profits have hardly grown, and safe rates are where they were. One analyst looks at history, the other at today's prices. Which of them now expects a lower premium?
+
+[pause 6]
+
+The one who looks at today's prices. If you pay twice as much for almost the same profits, there's less left for you in the future. History tells the opposite story, because those good years are now part of the average. So the two methods can point in different directions, exactly when prices are high.
+
+[pause 1]
+
+Four. From episode thirty-two, the candlestick on a price chart. The thick body shows where the price opened and where it closed. The thin lines, called wicks, show the highest and the lowest price of the day.
+
+Here is a quick question. You see a candle with a tiny body and a very long wick at the bottom. What happened on that day?
+
+[pause 6]
+
+The price fell a long way during the day, and then came nearly all the way back. At the close, it was almost where it had started. If you only look at the closing prices, you see a boring day. The candle tells you that it wasn't boring at all.
+
+[pause 1]
+
+Five. From episode forty-eight, loss aversion. For most people, a loss hurts about twice as much as a gain of the same size feels good.
+
+Here is a mechanism question. Two investors own the same share fund. One looks at it every day, the other once a year. Shares go up and down on many single days, but over a whole year they rise more often than they fall. Who feels worse about the same investment?
+
+[pause 6]
+
+The one who looks every day. He sees many more small losses, and each of them hurts about twice as much as a gain of the same size feels good. The other one mostly sees the sum, and the sum is more often a plus. The fund is the same. Only the number of painful moments is different.
+
+[pause 1]
+
+Six. From episode forty-nine, mental accounting. That means sorting money into separate jars in your head, each with its own rules. In a portfolio, the most expensive jar is the single position, judged alone. Remember: positions that don't move together make the whole portfolio calmer.
+
+Here is a mechanism question. A client looks at his list and says: "Everything is green, only this one position is red. Please sell it." In what situation would that be a mistake?
+
+[pause 6]
+
+When the red position is the one that is there for bad times. Fire insurance also looks like a loss in every year without a fire. If you sell it because it's red, then everything in the portfolio rises and falls together. So ask what the position does for the whole, and not only what colour it has today. But if the reason for buying it is gone, then selling is right.
+
+[pause 1]
+
+Seven. From episode fifty, free tools and their limits. A free version is not worse by nature. But you have to know what's missing.
+
+Here is a mechanism question. You need a long chart of German government bond yields. An expensive screen offers one. The Bundesbank, Germany's central bank, offers one for free. Why can the free one be the better choice?
+
+[pause 6]
+
+Because the Bundesbank calculates those numbers itself. The screen only passes them on. At the source, you get a long history, and you can read exactly how the number is made. So what's missing in the free version? Mostly live prices and comfort. For a long chart, you don't need them. For a trader who acts within minutes, it would be the other way round.
+
+[pause 1.2]
+
+That's the seven. A quick recap. A price contains hopes, so a record can disappoint. More data makes the average clearer, but not the future calmer. High prices mean a lower premium ahead, even if history looks great. A long wick shows a day that went far and came back. If you look less often, you see fewer painful losses. A red position can be doing its job. And free can be the better choice, if you know what's missing.
+
+[pause 1]
+
+Tomorrow there's another easy day: a look back, and replay two, factor models and simulations, slowly. Have a good day.
+
+Educational, not financial advice.

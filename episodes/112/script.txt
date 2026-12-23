@@ -1,0 +1,131 @@
+Welcome back to your Daily Brief. This is episode one hundred and twelve, on Thursday, the twenty-fourth of December. For the markets, listen to The Flow, first in your feed. This is the Thursday review. No new lesson.
+
+Here's how it works. I re-explain an idea with a new picture. Then a question. Pause and answer out loud. Then the answer. First this morning's ideas, then one idea from each lesson of last Thursday.
+
+[pause 1.2]
+
+Part one. This morning.
+
+First, from episode one hundred and nine: why central banks aim at two percent inflation, and not at zero. Two percent keeps a distance from falling prices, and it leaves room to cut rates in a crisis.
+
+A new picture. You lend your neighbour a ladder that ends exactly at the roof. If he has to go one step higher, there's nothing left. A slightly longer ladder looks like a waste on most days. On the bad day, it's what counts.
+
+Here is your question. For years, inflation in a country has been close to zero, and so has the policy rate. Now a recession begins. What is the central bank's problem?
+
+[pause 6]
+
+It can hardly cut its rate, because the rate is already near zero. The ladder has no steps left. And if prices now start to fall, debts get heavier and people wait with their spending, just when the economy needs the opposite.
+
+[pause 1]
+
+Second, also from episode one hundred and nine: the speed limit. Potential growth is the speed that an economy can keep up for a long time without prices starting to rise too fast.
+
+A new picture. A delivery service has ten drivers. In a normal week, they manage all the parcels. Before the holidays, orders jump by a third. Ten drivers can't deliver a third more. So the boss pays for extra hours, and soon he charges his customers more.
+
+Here is your question. The news says that growth was stronger than anyone expected, and unemployment is very low. Why might bond prices fall on such good news?
+
+[pause 6]
+
+Because the economy may be growing above its limit. Investors then expect more inflation, and a central bank that raises its rate, or cuts it later than they had hoped. Yields go up, and the prices of existing bonds go down.
+
+[pause 1]
+
+Third, once more from episode one hundred and nine: the cushion. Government bonds tend to rise when shares fall, if the bad news is about growth. If it's about inflation, both can fall together.
+
+A new picture. You have a raincoat, and it's a good one. In the rain it does its job. In a heatwave, it makes everything worse.
+
+Here is your question. Two headlines on two different days. Monday: "Factories report the weakest orders in ten years." Thursday: "Inflation far above all forecasts." Shares fall on both days. On which day do your government bonds probably help you?
+
+[pause 6]
+
+On Monday. Weak orders point to a recession and to lower rates, so bonds tend to rise. On Thursday, investors expect higher rates, and that pushes down bonds and shares together.
+
+[pause 1]
+
+Fourth, from episode one hundred and eleven: the Sharpe ratio. It's the extra return above a safe investment, for each unit of swing.
+
+A new picture. Two taxi drivers earn more than they would in a safe office job. The first earns a little more, and nearly the same every week. The second earns a bit more than the first, but some weeks he takes home almost nothing. He is paid more in total, and less for each bad night's sleep.
+
+Here is your question. Safe government paper suddenly pays four percent, instead of one. A fund goes on earning six percent a year, with the same swings. What happens to its Sharpe ratio?
+
+[pause 6]
+
+It falls. The extra return shrinks from five points to two, and the swings stay the same. The fund hasn't changed. But the safe alternative has become much better, so the risk is now paid worse.
+
+[pause 1]
+
+Fifth, also from episode one hundred and eleven: which risk counts? Sortino counts only the bad swings, returns below a target. Treynor counts only the swings that come with the whole market, measured by beta.
+
+A new picture. A loud drummer moves in. If he lives in the flat next door, you hear every beat. If he plays in an orchestra of eighty people, you mostly hear the orchestra. The drummer is the same. What matters is where he plays.
+
+Here is your question. A large fund with hundreds of shares adds a small position in a very jumpy medical company. Its price moves with the market about as much as other shares do. But on top of that, it jumps with every test result. Which measure fits better here, Sharpe or Treynor?
+
+[pause 6]
+
+Treynor. In a large, broad fund, the company's own swings are mostly balanced by all the others. What the fund really feels is the part that moves with the market. But if you put all your savings into that one company, you'd live next door to the drummer. Then every swing counts.
+
+[pause 1]
+
+Sixth, the last one from episode one hundred and eleven: M-squared. It gives a fund the same swing as the market, on paper, and then compares the returns in percent.
+
+A new picture. Two runners. One ran five kilometres, the other ten. It makes no sense to compare their total times. So you ask: at the same pace, how long would the first one need for ten kilometres? Then you compare two times.
+
+Here is your question. A calm fund earned less than the market last year. Its manager says: "At the same swing, we would have beaten the market." Can both be true?
+
+[pause 6]
+
+Yes. The fund took much less risk, so it earned less in total. But for each unit of swing, it earned more. Stretched to the swing of the market, it would have been ahead. Only don't forget: that's one year, and one year proves very little.
+
+[pause 1.2]
+
+Part two. From last Thursday.
+
+From episode seventy-six, designated sponsors. On Frankfurt's Xetra exchange, these are market makers with a contract. They promise to show a buying and a selling price for most of the trading day, and there are rules for how good those prices must be. In return, they get their fees back, if they keep the rules.
+
+A new picture. A village has one bus line. In the city, buses compete for passengers, and nobody has to order them to drive. In the village, the mayor has to pay a company, so that a bus comes at all.
+
+Here is your question. A quiet share trades at about ten euros. Its sponsor is there all day, but it offers to buy at five and to sell at fifteen. Has it kept its promise?
+
+[pause 6]
+
+No. Being there isn't enough. The rules also set a maximum gap between the two prices, and a minimum size. Otherwise the bus would come, but the ticket would cost a fortune. The promise is worth something because you can trade at a sensible price for most of the day, even in a share that few people look at.
+
+[pause 1]
+
+From episode seventy-seven, two kinds of stop orders. Both sleep until the price reaches a trigger. The stop-loss then becomes a market order: it sells at any price it can get. The stop-limit becomes a limit order: it sells only at your limit or better.
+
+A new picture. The fire alarm goes off in a theatre. One guest runs through the first door he can find, wherever it leads. The other one says: "I'll only leave through the main entrance." If the main entrance is blocked, he stays inside.
+
+Here is your question. Bad news arrives during the night, and in the morning a share opens far below both orders. Which owner is out, which one is still in, and what does each of them regret?
+
+[pause 6]
+
+The one with the stop-loss is out, but at a much lower price than he had in mind. The one with the stop-limit still owns the share, and if it goes on falling, he loses more. One gave up control of the price. The other gave up the certainty of getting out.
+
+[pause 1]
+
+From episode seventy-eight, price improvement. When a trading firm fills your small order at a slightly better price than the public quote, that's called price improvement. It's the best argument for free trading apps. But the size differs from broker to broker.
+
+A new picture. Two exchange booths both write "no commission" in the window. One gives you ninety-nine euros for your dollars. The other gives you ninety-seven. Nobody has lied to you.
+
+Here is your question. After every order, a friend's app writes: "You got a better price than the public quote." He says: "So I have the best broker." What is wrong with that?
+
+[pause 6]
+
+A better price isn't the best price. Perhaps another broker would have got him even more for the same order, and his app won't tell him that. The study you heard about sent the same orders at the same time through different broker accounts, and the prices really did differ. So free of commission doesn't mean free.
+
+[pause 1.2]
+
+Part three. The interview corner.
+
+Here is the question. "A client says: in twenty twenty-two, my bonds lost as much as my shares. So bonds are useless as protection. Please sell them all. What do you say?"
+
+Think about a thirty-second answer. Say it out loud now.
+
+[pause 15]
+
+A model answer. "I understand the anger. That year was one of the worst for the mix of shares and bonds in about a century. But I'd first ask what kind of shock it was. It was an inflation shock, and rates rose much faster than expected. That hurts both. In a recession, it's usually different: shares fall, investors expect lower rates, and government bonds gain. In two thousand and eight, that worked very well. Since nineteen twenty-eight, the ten-year American government bond has gained in about four out of five years in which shares fell. So bonds protect against one kind of storm, not against every storm. There's another point. If you sell after yields have gone up, you sell at a low price, and you give up the higher yield that bonds offer from here. So I wouldn't sell everything because of one year. I'd ask what you need the money for, and when. And then I'd check whether the portfolio also holds something for an inflation shock."
+
+[pause 1.2]
+
+That's the Thursday review. Next comes the last episode of the day, the spaced review: seven ideas from the first weeks of the course. See you there. Educational, not financial advice.

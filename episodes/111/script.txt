@@ -1,0 +1,161 @@
+Welcome back to your Daily Brief. This is episode one hundred and eleven, on Thursday, the twenty-fourth of December. For the markets, listen to The Flow, first in your feed.
+
+[pause 1.2]
+
+This is a replay. In episode thirty-nine you heard four measures of return for the risk taken: Sharpe, Sortino, Treynor and M-squared. It was a lot for one morning. So today, the same subject again, but slowly, and with new examples.
+
+And here is the good news. It isn't four ideas. It's one idea, and three small changes. If you understand the Sharpe ratio really well, you get the other three almost for free.
+
+So we go in three steps. One: the Sharpe ratio, properly. Two: change the kind of risk you count. Three: change the unit, so that a client understands it.
+
+[pause 1.2]
+
+Step one. The Sharpe ratio.
+
+The everyday picture. You have three job offers. The first is a safe office job. It pays two thousand euros a month, always. The second is a sales job. On average, it pays two thousand six hundred, but some months are better and some are worse. They swing by about three hundred. The third is a sales job with bigger bets. It pays two thousand eight hundred on average, but the months swing by about eight hundred.
+
+Which one pays best? If you only look at the average, it's the third. But first ask a different question. What do I get on top of the safe job, for all this up and down?
+
+[pause 1]
+
+The second job gives you six hundred extra, for swings of three hundred. So that's two euros extra for every euro of swing. The third gives you eight hundred extra, for swings of eight hundred. That's only one euro extra for every euro of swing. The third job pays more. But it pays badly for the stress.
+
+That is the Sharpe ratio. The extra return above a safe investment, for each unit of swing.
+
+[pause 1]
+
+Three words matter here. "Extra": we first take away what you'd get without any risk, for example from short-term government paper. "Swing": that's volatility, how far the returns usually land from their average. And "each": so that you can compare a calm fund with a wild one.
+
+The mechanism. The ratio goes up if the extra return rises. It also goes up if the swings get smaller. And it goes down if you simply take more risk, but don't get paid enough for it.
+
+First example, round numbers. A safe investment pays three percent. Fund A returns eight on average, and swings ten. Fund B returns eleven, and swings twenty. Fund A has five points of extra return for a swing of ten. So its Sharpe ratio is one half. Fund B has eight points extra for a swing of twenty. That gives four tenths.
+
+So B earned more, but A was paid better for its risk.
+
+[pause 1]
+
+You may say: "I don't care. I want the eleven percent." Then listen to this. Imagine you take fund A, borrow some money at the safe rate, and buy twice as much of it. Now the extra return doubles, and the swing doubles too. So the Sharpe ratio stays the same. You swing as much as fund B, but you earn about thirteen percent, two points more. That's why professionals look at the ratio first. The size of the bet is a separate decision.
+
+[pause 1]
+
+Second example, where the ratio misleads. It is a real one. Take large American shares, and measure the Sharpe ratio for the ten years from twenty ten to twenty nineteen. You get about one point one. That's excellent. Now take exactly the same kind of shares, but the ten years before that. Two crashes, almost no return. The ratio is slightly below zero.
+
+The same investment. One decade it looks brilliant, the other decade it looks useless. So a Sharpe ratio always belongs to a period. And even ten years are a short time.
+
+[pause 1]
+
+Checkpoint. Guess first. A fund is three years old. In these three years, markets were calm and went up. Its Sharpe ratio is two. Is the manager twice as good as someone with a ratio of one over thirty years?
+
+[pause 3]
+
+You can't say that. Three calm years tell you a lot about the weather, and little about the driver. The thirty-year number has been through several storms.
+
+[pause 1]
+
+Why does an asset manager care? Because clients see returns, but you have to explain what risk they paid with.
+
+So in short: the Sharpe ratio is the extra return for each unit of swing, and it always belongs to a period.
+
+[pause 1.2]
+
+Step two. Keep the extra return. Change the kind of risk.
+
+The Sharpe ratio counts every swing. But is every swing equally bad?
+
+The picture. You wait for a train. Sometimes it comes ten minutes late. Sometimes it's there ten minutes early, and simply waits for you. For a statistician, both are swings. For you, only the late train is a problem.
+
+The first small change is called the Sortino ratio. It's the extra return for each unit of bad swing. It only counts returns below a target, for example below the safe rate.
+
+[pause 1]
+
+An example. Two funds have the same extra return and the same total swing. In the first, the big surprises are mostly gains. In the second, the big surprises are mostly losses. The Sharpe ratio can't tell them apart. The Sortino ratio can: the first one looks better.
+
+And where does it mislead? Take a young fund that hasn't had a single bad year yet. There's no bad swing to count. So the ratio becomes enormous. It doesn't tell you that the fund is safe. It tells you that nothing has happened yet.
+
+[pause 1]
+
+Now the second small change. The picture: a very hot chilli pepper. Eat it alone, and you suffer. Put it into a big pot of soup for twenty people, and you only notice a little warmth. So how hot is it? That depends on whether you eat it alone, or in the soup.
+
+It's the same with a fund. If it is all you own, you feel every swing. If it's a small part of a large portfolio, many of its own swings are cancelled by the others. What is left is the part that moves with the whole market. You know the measure for that. It's called beta: how strongly something moves when the market moves.
+
+The Treynor ratio is the extra return for each unit of beta.
+
+[pause 1]
+
+An example with round numbers. A pension fund holds hundreds of shares, and it wants to add one more share fund. Two are on offer, and both have earned six points extra a year. The first has a beta of one. The second has a beta of one and a half. The first brought the same reward with less market risk. So for the pension fund, it's the better piece.
+
+And where does it mislead? Take a fund that only holds gold mines. Its beta is low, say one half, because gold mines often go their own way. But the fund itself swings wildly, by forty percent. For a big pension fund with a small slice of it, the Treynor ratio is the right question, and it may look good. For a man who puts all his savings into it, the Treynor ratio is dangerous. He eats the chilli alone. He should look at the Sharpe ratio, because it counts every swing.
+
+[pause 1]
+
+Why does an asset manager care? Because the first question isn't "which ratio is best?" It's "is this fund the whole meal, or one spice?"
+
+So in short: Sortino counts only the bad swings, Treynor counts only the swings that come from the market.
+
+[pause 1.2]
+
+Step three. Keep the Sharpe ratio. Change the unit.
+
+The picture. In the supermarket, one coffee costs six euros, the other nine. But the packets have different sizes. So you look at the small print on the shelf: the price per kilo. Now both numbers speak the same language, and you can compare them in one second.
+
+M-squared does that with funds. It asks: if this fund swung exactly as much as the market, what would it have returned? Then you simply compare two percentages.
+
+[pause 1]
+
+How do you give a calm fund the swing of the market? On paper, you borrow at the safe rate and buy more of it. How do you calm down a wild fund? On paper, you mix it with a safe investment. As in step one, the extra return and the swing change together, so the Sharpe ratio stays the same. So M-squared puts funds in the same order as the Sharpe ratio. It only tells the story in percent.
+
+First example, round numbers, with our fund A. It returned eight percent and swung ten. The market returned nine, and swung sixteen. A client says: "The market was better." Now stretch fund A until it swings sixteen, like the market. Then it would have returned eleven percent. So for the same swing, fund A was two points a year better than the market. That's a sentence a client understands. "A Sharpe ratio of one half" is not.
+
+Second example, where it breaks. A very quiet fund swings only two percent a year. To give it the swing of the market, you'd have to borrow seven euros for every euro of your own. On paper, that's no problem. In real life, nobody lends you so much at the safe rate. And if something goes wrong, the lender wants his money back at the worst moment. So for a very quiet fund, M-squared describes something that you can't really do.
+
+[pause 1]
+
+Why does an asset manager care? Because a good number is worth nothing if the client can't use it.
+
+So in short: M-squared is the Sharpe ratio, translated into percent.
+
+[pause 1.2]
+
+A three-sentence recap. The Sharpe ratio is the extra return above a safe investment, for each unit of swing. Sortino counts only the bad swings, and Treynor counts only the swings that come from the market. And M-squared gives every fund the same swing, so that you can compare in percent.
+
+[pause 1.2]
+
+Interview corner. The question: "Fund A returned eight percent a year, and fund B eleven. Your client wants to buy B. What do you ask before you agree?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "First I'd ask how much each fund swung, and what a safe investment paid in the same years. Eleven percent may be only the reward for much more risk. With the Sharpe ratio, I can see which fund was paid better for each unit of swing. Then I'd ask over which years that was measured. A few good years prove little. Then I'd ask what else the client owns. If the fund will be most of their money, the total swing counts. If it's a small part of a broad portfolio, I'd look more at its beta, so at the Treynor ratio. And to explain it, I'd put both funds at the same swing and compare the percentages. The answer may still be B. But then the client knows what they're paying with."
+
+[pause 1.2]
+
+A short quiz. Four questions.
+
+Question one. What are the two parts of the Sharpe ratio, in plain words?
+
+[pause 6]
+
+The extra return above a safe investment, and the swing. It's how much of the first you get for each unit of the second.
+
+Question two. You double your position in a fund with money borrowed at the safe rate. What happens to the Sharpe ratio?
+
+[pause 6]
+
+Nothing. The extra return doubles, and so does the swing.
+
+Question three. Someone puts all their savings into one small, wild fund with a low beta. Why is the Treynor ratio the wrong measure for them?
+
+[pause 6]
+
+Because it only counts the swings that come from the market. But with no other investments, they feel all the swings of the fund.
+
+Question four. Why does a client often understand M-squared better than the Sharpe ratio?
+
+[pause 6]
+
+Because it's in percent. Both investments get the same swing, and then you just compare their returns.
+
+[pause 1.2]
+
+That's replay one. Tomorrow comes replay two: factor models and simulations, at the same slow pace. Next today is the Thursday review, episode one hundred and twelve. See you there. Educational, not financial advice.

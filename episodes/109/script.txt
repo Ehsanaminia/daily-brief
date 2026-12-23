@@ -1,0 +1,149 @@
+Welcome back to your Daily Brief. This is episode one hundred and nine, on Thursday, the twenty-fourth of December. For the markets, listen to The Flow, first in your feed.
+
+[pause 1.2]
+
+Over the holidays the course slows down. No new block of lessons until Monday. Instead we tie up loose ends, and we repeat what was hard.
+
+A quick recap. Yesterday, in episode one hundred and four, you heard how a central bank sets one short rate. A higher rate slows down spending first, and prices later.
+
+This episode ties up three loose ends. I mentioned each of them before, and then moved on too fast. One: why central banks aim at two percent inflation, and not at zero. Two: the speed limit of an economy. Three: when bonds protect you from falling shares, and when they don't.
+
+[pause 1]
+
+Idea one. Why two percent?
+
+The everyday picture. You drive on a mountain road, and on the right there is a cliff. Nobody drives exactly along the edge. You keep some distance, so that a small mistake doesn't kill you.
+
+For a central bank, the cliff is deflation. Deflation means that prices in general fall, month after month.
+
+[pause 1]
+
+That sounds nice. Cheaper every month! But think it through. If the new kitchen will be cheaper next year, you wait. Your neighbour waits too. The kitchen company sells less, so it cuts jobs. And your loan doesn't shrink along with the prices. You owe the same amount, while wages may stand still or fall. So debt gets heavier.
+
+So central banks keep a distance. An inflation target is the rate of price rises that a central bank promises to aim for. In America and in the euro area, that's two percent a year.
+
+[pause 1]
+
+Now the mechanism, and this is the part that professionals ask about. A little inflation gives the central bank room to cut. In normal times, savers want some return on top of inflation. So when inflation is a bit higher, normal interest rates are a bit higher too. And a rate that starts higher can be cut further when a crisis comes.
+
+First example, round numbers. Savers want one percent on top of inflation. With inflation at two, the normal rate is about three. In a crisis, the central bank can take away three points before it reaches zero. With inflation at zero, the normal rate is only one. Then the central bank has almost no brake pedal left to release.
+
+Second example, where the target misleads. In November, inflation in the euro area was three point seven percent. In America, the measure the Federal Reserve aims at was three point eight. That number came out yesterday. So is the two percent just a fairy tale? No. The European Central Bank says it aims at two percent over the medium term. That means years, not months. An energy shock can push inflation far away for a while. The target tells you where the bank will steer. It doesn't tell you where inflation is today.
+
+[pause 1]
+
+Is two a magic number? No. One of the first countries with a target was New Zealand, around nineteen ninety, and it chose a range from zero to two. And after the financial crisis, some economists asked if four percent would be better, because it leaves even more room to cut. The answer from others: people would notice higher inflation much more, and a central bank that moves its own goal may not be believed next time.
+
+Why does an asset manager care? Because the target is the anchor for long interest rates. If investors believe in two percent, they accept a lower yield for ten years. If they stop believing, they want more, and bond prices fall.
+
+So in short: two percent keeps a distance from falling prices, and leaves room to cut rates.
+
+[pause 1.2]
+
+Idea two. The speed limit.
+
+The picture. A restaurant kitchen can cook one hundred meals an evening. If sixty guests come, there's no problem with twenty more. If the kitchen is already full, twenty more guests don't mean twenty more meals. They mean longer waiting, tired cooks, and soon, higher prices.
+
+An economy also has a kitchen. Potential growth is the speed at which an economy can keep growing for a long time, without prices starting to rise too fast.
+
+[pause 1]
+
+The mechanism. The speed limit comes from how many people work, and from how much they produce in an hour. Those are the three engines from episode ninety-nine: more workers, more machines, better ideas. If spending grows faster than that for a while, firms run out of people. They pay more to get them, and they raise their prices. Then the central bank steps on the brake. If spending grows more slowly, machines and people stand idle, and inflation tends to fall.
+
+First example, round numbers. Two countries both grow by two percent this year, and in both, the kitchen is already nearly full. In the first, the speed limit is three. In the second, it is one. The same headline, and the opposite story. In the first country, the kitchen grows faster than the number of guests, so its central bank can relax. The second is running too hot.
+
+Second example, a real one, where a small number is not bad news. Germany's central bank puts the speed limit there at only about zero point four percent a year. One big reason is that so many people are retiring. So growth of one percent sounds weak. But for Germany, it would be above the limit.
+
+In America, the number is higher. In December, the officials of the Federal Reserve expected growth of about two point nine percent this year. For the long run, they expect about two point two.
+
+[pause 1]
+
+Checkpoint. Guess first. A country grows by three percent, and its speed limit is two. Nearly everybody who wants a job has one. What will its central bank probably worry about?
+
+[pause 3]
+
+About inflation. Spending is growing faster than the kitchen can cook. So the talk will be about higher rates, although the growth number looks wonderful.
+
+[pause 1]
+
+One warning. You can't look up the speed limit anywhere. It's an estimate, and it gets revised, sometimes years later. A central bank that has the wrong number in its head can brake too late, or too hard.
+
+Why does an asset manager care? Because good news about growth can be bad news for bonds. The question is not only "how fast?" It's "how fast, compared with the limit?"
+
+So in short: growth above the speed limit tends to push up prices and rates, growth below it tends to do the opposite.
+
+[pause 1.2]
+
+Idea three. The cushion, and when it fails.
+
+Remember, a classic mix holds shares and government bonds. The hope is that bonds go up when shares fall.
+
+The picture. A shop at the beach sells ice cream and umbrellas. If it rains, the ice cream stays in the freezer, but the umbrellas sell. If the sun shines, it's the other way round. The owner sleeps well. Then one day the power fails. The till is dead, the freezer is warm, and nobody can pay. Both products are useless at the same time.
+
+Bonds are a cushion against rain. They're not a cushion against a power cut.
+
+[pause 1]
+
+The mechanism. Ask what the bad news is about. If it's about growth, for example a recession, profits fall, so shares fall. But investors expect the central bank to cut its rate. So yields fall, and the bonds you already own go up. That's the rain.
+
+If the bad news is about inflation, it's different. Investors expect higher rates. Higher rates push the price of existing bonds down. And they push shares down too, because future profits are worth less today. That's the power cut.
+
+First example, the rain. In two thousand and eight, large American shares lost about thirty-seven percent. The ten-year American government bond gained about twenty.
+
+Second example, the power cut. In twenty twenty-two, inflation was at a forty-year high, and rates went up fast. Shares lost about eighteen percent. And the ten-year bond also lost about eighteen. A mix of the two protected nobody that year.
+
+Which one is normal? Since nineteen twenty-eight, American shares have had twenty-six losing years. In twenty-one of them, the ten-year government bond still made money. In five, both lost. So the cushion was usually there. But not always.
+
+[pause 1]
+
+Now the counter-view. Counting only the bad years for shares hides something. Some researchers looked at all the ups and downs since nineteen hundred. They found that shares and bonds tended to move in the same direction through much of the twentieth century. The strong cushion that investors got used to belongs mostly to the years after two thousand. What matters most, they say, isn't how high inflation is. It's which surprises are bigger: surprises about inflation, or surprises about growth. When inflation surprises are the bigger ones, shares and bonds tend to move together.
+
+Why does an asset manager care? Because "I have bonds, so I'm safe" is only half a sentence. The other half is: safe from what?
+
+So in short: bonds help when the bad news is about growth, and they can hurt together with shares when it's about inflation.
+
+[pause 1.2]
+
+A three-sentence recap. Central banks aim at two percent to stay away from falling prices, and to have room to cut. An economy has a speed limit, and growth above it tends to bring inflation and higher rates. And bonds usually cushion a growth shock, but not an inflation shock.
+
+[pause 1.2]
+
+Interview corner. The question: "Why do central banks aim at two percent inflation, and not at zero?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "Because zero is too close to falling prices. When prices fall across the whole economy, people put off spending, and debts get heavier, so a downturn can feed itself. A small positive rate keeps a safety margin. It also leaves more room to cut. If inflation is normally two percent, interest rates are normally higher too, so the central bank can cut further in a crisis. The number itself isn't magic. Some economists have argued for four. But a target only works if people believe it, so changing it has a price. For investors, that belief matters most. It's what holds long-term yields down."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. Why do falling prices sound good, and still worry a central bank?
+
+[pause 6]
+
+Because people wait with their spending, firms sell less and cut jobs, and debts get heavier compared with incomes.
+
+Question two. Two countries grow by two percent. One central bank relaxes, the other gets nervous. How can that be?
+
+[pause 6]
+
+Their speed limits differ. In the first, the limit is above two percent, so there's still room. In the second, growth is above what the economy can keep up.
+
+Question three. The news says that inflation is much higher than anyone expected. You hold shares and long government bonds. Does the cushion help you that day?
+
+[pause 6]
+
+Probably not. Investors expect higher rates, and that pushes down both at once.
+
+Question four, an older idea. Cue: productivity means how much a worker produces in one hour. What happens to the speed limit of a country if productivity grows faster for many years?
+
+[pause 6]
+
+The limit goes up. The kitchen can cook more meals with the same cooks, so the economy can grow faster without prices running away.
+
+[pause 1.2]
+
+Next, in episode one hundred and ten, we take one real year, twenty twenty-two, and walk through it with everything you've learned about the economy. See you there. Educational, not financial advice.

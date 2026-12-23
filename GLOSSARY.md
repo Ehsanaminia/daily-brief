@@ -370,3 +370,6 @@
 | 106 | Managed money | hedge funds and professional futures traders in commodity futures; mostly bet on the price. (ep 106) |
 | 106 | Swap dealers | mostly banks that make private price deals with clients and cover them with futures. (ep 106) |
 | 108 | ADR / GDR (depositary receipt) | a receipt from a bank that holds the real foreign share. Example: one Alibaba receipt stands for eight shares. (ep 108) |
+| 109 | Inflation target | the rate of price rises a central bank promises to aim for, two percent in America and the euro area. It keeps a distance from falling prices and leaves room to cut rates. (ep 109) |
+| 109 | Deflation | prices in general fall, month after month; people wait with spending and debts get heavier. (ep 109) |
+| 109 | Potential growth | the speed an economy can keep up for a long time without prices rising too fast. Example: Germany about 0.4 percent a year, December 2026. (ep 109) |

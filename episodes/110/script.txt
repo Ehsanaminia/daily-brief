@@ -1,0 +1,185 @@
+Welcome back to your Daily Brief. This is episode one hundred and ten, on Thursday, the twenty-fourth of December. For the markets, listen to The Flow, first in your feed.
+
+[pause 1.2]
+
+This is a review, but a different one. We take one real year, and we walk through it, step by step, with the tools you already have. The year is twenty twenty-two. In one year, energy, prices, interest rates, bonds, shares, the euro and even British pension funds were all pulled by the same rope.
+
+Here's how it works. I tell you what happened. Then I stop and ask you what comes next, or why. Say your answer out loud. You know everything you need.
+
+[pause 1]
+
+Where we start. It's January, twenty twenty-two. The economy has recovered from the pandemic. Prices are already rising quickly. The American policy rate is still close to zero. And in the euro area, the rate for parked money is even below zero. Banks pay to park their money.
+
+One more fact, and please remember it. At the start of the year, markets expected the Federal Reserve to raise its rate only three times that year, each time by a quarter of a point.
+
+[pause 1.2]
+
+Step one. The energy shock.
+
+In February, Russia invades Ukraine. Russia is one of the world's largest sellers of oil and gas. Suddenly nobody knows how much of it will still arrive.
+
+A reminder from episode ninety-four. Demand is inelastic when people need something and can't easily replace it.
+
+Here is your question. The supply of gas falls only by a part. Why can the price go up several times over?
+
+[pause 6]
+
+Because people still have to heat, and factories still have to run. They can't switch to something else in a week. So nobody gives up much, and buyers bid against each other for what is left. A small gap in supply, a huge jump in price.
+
+[pause 1]
+
+Step two. The number in the news.
+
+In June, American consumer prices are nine point one percent higher than a year before. It's the biggest rise in about forty years. In October, the euro area reaches ten point six percent. Energy alone adds almost four and a half points of that.
+
+A reminder from episode one hundred. Headline inflation counts everything. Core leaves out food and energy.
+
+Here is your question. In that same October, core inflation in the euro area is five percent. If the shock came from energy, why isn't core still at two?
+
+[pause 6]
+
+Because energy leaks. The baker needs gas, the delivery van needs diesel, and at some point the bread and everything in the van cost more. And energy was not the only cause. In America, the Federal Reserve also pointed to supply and demand that were still out of balance after the pandemic. So a high core number told the central banks: this is more than petrol.
+
+[pause 1.2]
+
+Step three. The central banks brake.
+
+The Federal Reserve raises its rate again and again. By December, it stands between four and a quarter and four and a half percent. The European Central Bank starts in July. By the end of the year, it pays two percent on parked money.
+
+Here is your question. A higher rate doesn't bring back one cubic metre of gas. So why do the central banks raise it anyway?
+
+[pause 6]
+
+They can't stop the first wave. They aim at the second one. If shops and workers start to believe that prices will always rise quickly, they build it into every price and every wage. A higher rate cools down spending, so that it's harder to pass on higher costs. And it tells people: we mean our two percent.
+
+[pause 1]
+
+Now think back to January. Markets expected three small steps. In the end, the rate rose by more than four points.
+
+Here is your question. Why was that gap between expected and real so important for prices on the markets?
+
+[pause 6]
+
+Because expected steps are already in the price. Only the surprise moves the market. And this was one surprise after another, always in the same direction. If everyone had expected four points in January, most of the pain would have come before the first step.
+
+[pause 1.2]
+
+Step four. Bonds.
+
+The yield on the ten-year American government bond starts the year at about one and a half percent. It ends the year at about three point nine.
+
+A reminder. When yields go up, the price of the bonds you already own goes down.
+
+Here is your question. The ten-year government bond lost about eighteen percent that year. The American government paid every cent, on time. So how can a safe bond lose so much?
+
+[pause 6]
+
+Safe means: you get your money back at the end. It doesn't mean: the price stands still on the way. If a new bond pays almost four percent, nobody pays the full price for your old one, which pays one and a half for years to come. You can sell it only at a discount. The more years are left, the more low payments the buyer has to accept, and the bigger the discount.
+
+[pause 1]
+
+Step five. Shares.
+
+Large American shares also lost about eighteen percent, dividends included. But not all of them lost the same.
+
+Here is your question. Take two companies. One earns a lot of money today. The other hardly earns anything yet, but promises huge profits in ten years. Which one tends to fall more when rates go up fast?
+
+[pause 6]
+
+The second one. Money that comes in ten years loses the most value today when rates go up. Money that comes this year hardly loses any. It fits with what happened: the big technology shares did worse than the broad market. And one group went the other way. Energy companies gained more than half, in a year when oil and gas were scarce.
+
+[pause 1]
+
+Guess first, and now with this morning's lesson in mind. An investor held a classic mix: sixty percent shares, forty percent government bonds. Did it lose clearly less than shares alone, or about the same?
+
+[pause 4]
+
+About the same: roughly eighteen percent. Both halves lost equally, so mixing them didn't help. This was the power cut from this morning: bad news about inflation hits both. In two thousand and eight, the same mix lost about fourteen percent, while shares alone lost about thirty-seven. That time, the bonds went up.
+
+[pause 1.2]
+
+Step six. The currency.
+
+In January, one euro costs about one dollar fourteen. By late September, it costs only ninety-six cents. For the first time in about twenty years, a euro is worth less than a dollar.
+
+Here is your question. America raised its rate earlier and faster than Europe. What does that do to the euro, and why?
+
+[pause 7]
+
+It pushes the euro down. A dollar in the bank earned more than a euro, and money moved to where it earned more. But there were other reasons too. Europe had to buy expensive energy from abroad, and its economy was closer to the war. Besides, in frightening times, many investors want dollars, because they see them as safe. In a survey of economists, more than half named the gap in interest rates as the main cause.
+
+And here's a link for an investor in Germany. American shares lost about eighteen percent in dollars. But the dollar gained against the euro. So counted in euros, the loss was clearly smaller. The currency can be a cushion too, but nobody promises it.
+
+[pause 1.2]
+
+Step seven. Something breaks.
+
+It's late September, in London. British pension funds have promised pensions for decades to come. To match those promises, many of them hold long British government bonds, partly through special funds that work with borrowed money. That's leverage.
+
+On the twenty-third of September, the British government announces large tax cuts, paid for with borrowed money, and without the usual independent forecast. Within days, the yields on long British bonds jump.
+
+A reminder from episode eighty-seven. If you hold something with borrowed money, and its price falls, the lender asks for more security. That's a margin call.
+
+Here is your question. The funds have to find cash within days. What do they sell, and what does that do to the market?
+
+[pause 6]
+
+They sell what they have: long British government bonds. All of them at the same time. So prices fall further, yields go up further, and the next margin call arrives. A circle that feeds itself. On the twenty-eighth of September, the Bank of England stepped in and promised to buy long bonds for a limited time. That broke the circle.
+
+Notice what was special here. Few people doubted that the British government would pay. The safest asset in the country became dangerous, because it was held with borrowed money.
+
+[pause 1.2]
+
+Step eight. Was it a recession?
+
+In the summer, the official figures said that American G D P had fallen two quarters in a row. The newspapers were full of the word recession. But at the end of the year, unemployment was only three and a half percent.
+
+Here is your question. Why did the official committee in America never call it a recession?
+
+[pause 6]
+
+Because it doesn't only count quarters. It looks for a significant fall in activity, spread across the economy, for more than a few months. Jobs were still growing strongly. Two weak quarters are a rule of thumb, and not the definition. And the figures themselves changed. Two years later they were revised, and the second quarter turned into a small gain.
+
+[pause 1.2]
+
+Now the counter-view, and it's a warning about this whole episode. I have told you a tidy story: one rope, one chain, everything fits. That's easy, four years later. In January of that year, very few people expected it. The markets were expecting three small rate rises. And economists still argue about how much of the inflation came from the supply of energy and goods, and how much from too much spending. So use the chain to ask good questions. Don't use it to feel sure about next year.
+
+[pause 1]
+
+The recap, as one chain. Energy became scarce, and people couldn't do without it, so prices jumped. The price rises spread, so central banks raised rates, much more than expected. Higher rates pushed down bonds and shares together. The dollar rose, because America moved first. And where people had borrowed, falling prices turned into forced sales.
+
+[pause 1.2]
+
+Interview corner. The question: "Walk me through what happened to bonds, shares and the dollar in twenty twenty-two."
+
+Pause and answer out loud.
+
+[pause 15]
+
+A model answer. "The starting point was inflation. An energy shock met an economy that was already short of goods and full of demand. Central banks raised their rates much faster than markets had expected. That pushed yields up, so the prices of existing bonds fell, long ones most. Shares fell too, because future profits were worth less, and companies with profits far in the future suffered more. So the usual cushion failed: American shares and ten-year government bonds both lost about eighteen percent. The dollar gained, mainly because the Federal Reserve moved earlier and faster, and because investors look for safety in dollars. The lesson for a portfolio: ask what kind of shock each part protects you from, and be careful with borrowed money, even in safe assets."
+
+[pause 1.2]
+
+Three quick quiz questions.
+
+Question one. Markets expect four rate rises this year. Four rate rises come, exactly as planned. Do bond prices have to fall?
+
+[pause 6]
+
+No. The expected rises are already in the price. Only a surprise moves it.
+
+Question two. Why can a government bond that is certain to be paid back still lose value on the way?
+
+[pause 6]
+
+Because new bonds pay a higher yield. So a buyer only takes your old bond at a lower price.
+
+Question three. What turned a fall in British bonds into a spiral?
+
+[pause 6]
+
+Borrowed money. Margin calls forced funds to sell, and their selling pushed prices down further.
+
+[pause 1.2]
+
+Next, in episode one hundred and eleven: the Sharpe ratio and its friends, once more, but slowly. See you there. Educational, not financial advice.
