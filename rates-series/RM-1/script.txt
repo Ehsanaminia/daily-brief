@@ -1,0 +1,179 @@
+Welcome back to your Daily Brief. This is a special one. It's the first of five slow episodes about interest rates.
+
+[pause 1]
+
+In Wednesday's review, there was an interview question about inflation, a central bank and your bonds. It asked for a long chain of steps, and we had never walked that chain together. So let's do it now, slowly.
+
+There will be thirty scenarios, six in each episode. I tell you what happens, and I explain every step. You don't have to guess anything. There's no quiz today. Just listen.
+
+[pause 1.2]
+
+First, the people. There are four players.
+
+Player one: the politicians. The government decides what to spend. When its taxes don't cover that, it borrows, by selling bonds. The government does not set interest rates.
+
+[pause 1]
+
+Player two: the central bank. This is where the policymakers sit, the people who decide on the interest rate. They meet about every six weeks and vote. In America, twelve people have a vote. In the euro area, it's the Governing Council of the European Central Bank. The rate they steer is the rate for one night. In our stories, that's just one number.
+
+[pause 1]
+
+Player three: the ordinary banks. They look at that rate, add something on top, and lend to families and companies.
+
+[pause 1]
+
+Player four: the investors. Pension funds, insurers, fund managers, and also you. They buy and sell long bonds with each other, all day long. And by doing that, they make the ten-year rate. Nobody announces it. It comes out of the trading.
+
+[pause 1]
+
+So remember this picture. A hotel room can be rented for one night, or for ten years. The central bank decides the rent for one night. The investors decide the rent for the ten-year contract. That rent is the interest rate.
+
+[pause 1.2]
+
+Now, how do investors arrive at that ten-year rate? They add up two parts.
+
+The first part, I'll call the road. That's the one-night rate they expect, on average, over the next ten years.
+
+The second part, I'll call the extra. That's what they want on top, because their money is tied up for so long, and a lot can go wrong.
+
+The road, plus the extra. That's the ten-year rate. Professionals say expected policy path, and term premium. We'll stay with the road and the extra.
+
+[pause 1]
+
+One last thing before we start. You own a bond in all these stories. It's a ten-year bond from a strong government, and it pays you four euros a year for every hundred. You know the see-saw. When the ten-year rate goes up, new bonds pay more than yours. So the price of yours goes down. When the ten-year rate goes down, yours is suddenly the better one. So its price goes up.
+
+[pause 1.2]
+
+Scenario one. A quiet day.
+
+Nothing happens. The one-night rate is three percent. The ten-year rate is four. Why aren't they the same?
+
+Investors expect the one-night rate to stay around three. So the road is three. And they want one more point for tying up their money. So the extra is one. Put them together, and you get the ten-year rate: four percent.
+
+And your bond? It pays four, and new bonds pay four. So yours is worth one hundred.
+
+This is our starting world. We come back to it every time.
+
+So in short: two rates, two different makers. The central bank makes the short one, and investors make the long one.
+
+[pause 1.5]
+
+Scenario two. The central bank raises its rate, and everybody knew it.
+
+For weeks, the policymakers have been saying that a rise is coming. Now they meet, and they raise the one-night rate from three percent to three and a quarter.
+
+The short rate goes up at once, because the central bank sets it. A short loan for a company gets a little dearer.
+
+And the ten-year rate? It hardly moves. Why not? Because the road already had this step in it. When the policymakers started to talk, investors changed their road that same day. The ten-year rate moved weeks ago. Today brings nothing new.
+
+So your bond hardly moves today, either. Its price fell a little, weeks ago.
+
+[pause 1]
+
+A real case. On the ninth of December this year, America's central bank raised its rate by a quarter point. Did the ten-year rate go up that day? No. It even slipped a little, from about five percent to a bit above four point nine. The rise was no surprise.
+
+So in short: the short rate moves on the day of the decision. The long rate moves earlier, when people start to expect it.
+
+[pause 1.5]
+
+Scenario three. The government wants to borrow much more.
+
+Back to our starting world. Three for one night, four for ten years. Now the government announces a huge plan. New roads, new railways, more money for the army. It will pay for that with new bonds.
+
+What does the central bank do? Nothing. So the one-night rate stays at three.
+
+But look at the investors. Soon there will be many more bonds for sale. To place them all, the government has to offer a better deal. So investors ask for a bigger extra. They may also think that all this spending makes the economy run faster, and that the central bank will have to keep its rate higher. Then the road goes up a bit as well.
+
+So the ten-year rate tends to go up. Let's say from four percent to four and a half. New bonds now pay more than yours. So the price of yours falls, to about ninety-six.
+
+[pause 1]
+
+A real case, from Germany. In March twenty twenty-five, the parties that were about to form a government announced a plan. More borrowing for defence, and five hundred billion euros for infrastructure. On the next day, the German ten-year rate jumped by about three tenths of a point. That was the biggest jump in one day since nineteen ninety.
+
+And now the interesting part. One day after that jump, the European Central Bank cut its own rate. So in the same week, the short rate went down, and the long rate went up. That's no contradiction. Two different players, two different reasons.
+
+So in short: the government doesn't set the ten-year rate, but it can move it, by borrowing more.
+
+[pause 1.5]
+
+Scenario four. The investors get frightened.
+
+Our starting world again. Three and four. Then bad news arrives. A big bank is in trouble, and people are afraid of a crisis.
+
+The central bank hasn't met yet. So the one-night rate is still three.
+
+But investors act within minutes. They sell risky things, and they look for something safe. That's often the bond of a strong government. Many buyers come at the same time, so the price of these bonds goes up. And when the price goes up, the rate goes down. In our picture, the extra gets smaller. People accept less, because they want safety.
+
+There's a second reason. If a crisis comes, the central bank will probably cut its rate. So the road goes down as well.
+
+The ten-year rate falls, let's say from four percent to three and a half. And your bond? It rises, to about one hundred and four. You did nothing, and you own the thing that everybody wants.
+
+[pause 1]
+
+A real case. In March twenty twenty-three, Silicon Valley Bank in America collapsed. On the Monday after, the ten-year rate fell by almost two tenths of a point, to about three and a half percent. Nine days later, the central bank still raised its rate by a quarter point, because inflation was too high. Again, the short rate went up, while the long rate had come down.
+
+There is an exception, when people are so frightened that they sell even the safest bonds. That happened in March twenty twenty. We'll come to it in episode four.
+
+So in short: fear usually pushes the long rate down, and lifts the price of safe bonds.
+
+[pause 1.5]
+
+Scenario five. The banks get nervous.
+
+Starting world. Three and four. This time, the ordinary banks are worried. They think that more companies may fail to pay back their loans.
+
+The central bank does nothing. One night still costs three percent. The government still pays about four for ten years. So nothing has changed? Ask a small company that needs a loan.
+
+Last month, its bank wanted five percent. Now it wants six. And it asks for more security. Another company hears a simple no.
+
+What has grown is the bank's own mark-up, the part it puts on top because it might not get its money back. Your government bond hardly notices, as long as investors stay calm. But the company pays more, almost as if the central bank had raised its rate.
+
+[pause 1]
+
+A real case. In early twenty twenty-three, the European Central Bank asked the banks how they were lending to companies. Many more banks had become stricter than easier. It was the sharpest tightening since the debt crisis of twenty eleven. Part of the reason was the central bank's own higher rates. But the main reason the banks gave was risk.
+
+So in short: the rate you see in the news is not the rate a company pays. The bank stands in between, and its mood matters.
+
+[pause 1.5]
+
+Scenario six. The politicians want a lower rate, now.
+
+This time, inflation is already high, and it's still rising. The policymakers would normally raise the one-night rate. But the head of the government wants cheap loans, and puts them under pressure. So they cut.
+
+The short rate goes down. The central bank decides that, so it happens at once.
+
+Now watch the investors. They think: "Inflation is high, and nobody is fighting it. One day, somebody will have to raise the rate a lot." So the road goes up. And nobody knows how much their money will still buy in ten years. So they want more for that risk, and the extra grows too.
+
+So the ten-year rate goes up, although the central bank has cut. And your bond? Its price falls.
+
+[pause 1]
+
+A real case. Turkey, in the autumn of twenty twenty-one. Inflation was close to twenty percent, and rising. The president was calling for lower rates. Between September and December, the central bank cut its rate from nineteen percent to fourteen. What did the ten-year rate do? It rose by more than seven points, to almost twenty-five percent at the end of December.
+
+That's why many countries keep their central bank independent. The politicians set the goal by law. But they don't vote on the rate.
+
+So in short: politicians can push the short rate down. But as long as investors are free to choose, that doesn't make long loans cheap.
+
+[pause 1.5]
+
+Let's put the six side by side, with one line each.
+
+A quiet day: the long rate is the road, plus the extra.
+
+A rise that everyone expected: the short rate goes up, and the long one hardly moves.
+
+A government that borrows more: the short rate stays, the long one goes up, and your bond falls.
+
+Frightened investors: the short rate stays at first, the long one goes down, and your bond rises.
+
+Nervous banks: both rates stay, but a company pays more for its loan.
+
+And politicians who force a cut while inflation is high: the short rate goes down, the long one goes up, and your bond falls.
+
+[pause 1.2]
+
+Did you notice something? In none of these stories did the two rates move in the same direction at the same moment. That's why "interest rates went up" is only half the story. Always ask: which one? And who moved it?
+
+Of course, they often do move together. When that happens, and when it doesn't, is the next episode. Six more scenarios: short against long.
+
+You don't have to remember all of this today. The starting world and the road and the extra will come back every time. See you there. Educational, not financial advice.
