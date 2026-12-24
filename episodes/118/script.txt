@@ -1,0 +1,85 @@
+Good morning, and welcome back to your Daily Brief. This is episode one hundred and eighteen, on Friday, the twenty-fifth of December. It's the last of today's episodes. The markets are in The Flow, first in your feed.
+
+[pause 1]
+
+This is the spaced review: seven ideas from the first weeks of the course. I repeat each one briefly, then I ask, then you answer out loud. There's no Instrument Atlas card today. The next one comes on Monday.
+
+[pause 1.2]
+
+One. From episode three, exactly a month ago: credit risk. That's the danger that a borrower doesn't pay you back. The bigger the danger, the higher the interest that lenders ask for.
+
+Here is a mechanism question. A strong company pays four percent on its bond. A weak one pays eight. A friend says: "I'll take the eight. Twice as much for the same thing." What is he forgetting?
+
+[pause 6]
+
+That it isn't the same thing. The extra four points are the pay for a danger. In most years, nothing happens, and he looks clever. But if the weak company fails, he can lose a large part of what he lent, and that can eat up many years of extra interest. So eight percent is what he was promised. It's not what he can count on.
+
+[pause 1]
+
+Two. From episode six, the rule of seventy-two. It tells you roughly how long something takes to double. You divide seventy-two by the yearly growth in percent. At six percent, that's about twelve years.
+
+Here is a quick question. The rule also works for things that you don't like. If prices rise by six percent a year, what happens to money that lies under your mattress for twelve years?
+
+[pause 6]
+
+Prices double. So the same money buys only about half as much. The notes under the mattress are all still there. But half of what they could do is gone.
+
+[pause 1]
+
+Three. From episode nine, two kinds of average. You can add up all the yearly returns and share them out evenly over the years. That's the simple average. Or you can ask: which steady return would have brought me to the same place? The second one is never higher than the first. And the wilder the ride, the bigger the difference.
+
+Here is a mechanism question. A fund advert says: "Plus twenty percent a year on average." In the first year, the fund gained one hundred percent. In the second, it lost sixty. Did its clients get rich?
+
+[pause 7]
+
+No, they lost money. One hundred euros became two hundred. Then sixty percent of that was gone, and eighty were left. The simple average really is plus twenty. But nobody can spend a simple average. So when you see an average return, ask: is that the steady rate that the investor really got?
+
+[pause 1]
+
+Four. From episode ten, the blended benchmark. If a portfolio holds both shares and bonds, you compare it with a mix of a share index and a bond index, in the same proportions.
+
+Here is a mechanism question. A careful fund holds half shares and half bonds. In a very good year for shares, it earned less than the share index. The newspaper writes: "Manager fails to beat the market." Is that fair?
+
+[pause 6]
+
+No. Half of the money was in bonds, because the clients wanted it that way. So the manager never had a chance to keep up with pure shares, and that wasn't the job. Compare the fund with half shares and half bonds. Then you see what the manager really added. And in a bad year, the same rule stops the manager from looking like a genius, just because the bonds held up better.
+
+[pause 1]
+
+Five. From episode forty-eight, the disposition effect. People tend to sell their winners too early, and to keep their losers too long. A sale at a loss hurts, because it makes the loss feel final.
+
+Here is a mechanism question. A fund manager's report shows that every share the fund sold this year was sold at a gain. The manager is proud of it. Why might you be worried?
+
+[pause 6]
+
+Because you'd like to know what's still in there. Maybe there really were only winners. But maybe the losers were simply not sold, and nobody mentions them. A list of happy sales tells you nothing about the ones that the manager is holding on to. So ask for all positions, and for the reason why each of them is still there.
+
+[pause 1]
+
+Six. From episode forty-nine, herding. That means doing what the others do, instead of looking for yourself. When many people buy, the price goes up. And the rising price brings in even more buyers.
+
+Here is a mechanism question. In your office, five colleagues have bought the same share. Each of them says: "It must be good, the others have it too." How many independent opinions do you have there?
+
+[pause 6]
+
+Perhaps just one. If four of them only copied the first, then you have one opinion, and four echoes. It looks like a lot of proof. So ask each one: "What did you check yourself?" If nobody has an answer, you've learned something about the office, and nothing about the share.
+
+[pause 1]
+
+Seven. From episode fifty-five, the network effect. A product becomes more useful for everyone, the more people use it. That's one reason why many traders stay with an expensive terminal: the people they need to talk to are on it.
+
+Here is a mechanism question. Two companies both have a million users. One runs a messenger. The other sells a weather app. Next year, a rival comes, with a product that's slightly better and cheaper. Which of the two will find it easier to keep its users?
+
+[pause 6]
+
+The messenger. If you change your weather app, you do it alone, and it takes a minute. If you change your messenger, your friends have to come along. So a slightly better product isn't enough there. But be careful: that protection isn't forever. If a whole group moves at once, the same effect starts to work for the rival.
+
+[pause 1.2]
+
+That's the seven. A quick recap. A high interest rate is the pay for a danger. Something that grows by six percent a year doubles in about twelve years, and that goes for prices, too. A simple average can hide a loss. Compare a mixed fund with a mix. Ask about the shares that weren't sold. Five people who copy each other are one opinion. And a network protects a product, until the whole group moves.
+
+[pause 1]
+
+Tomorrow, the slow series on interest rates begins. No guessing, no quiz, one step at a time. Have a good day.
+
+Educational, not financial advice.

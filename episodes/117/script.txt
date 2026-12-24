@@ -1,0 +1,101 @@
+Welcome back to your Daily Brief. This is episode one hundred and seventeen, on Friday, the twenty-fifth of December. For the markets, listen to The Flow, first in your feed.
+
+This is the Friday mock interview. Five questions, the kind you could really hear in an asset management interview. All of them are built on lessons from the last seven days. For each one, I give you a short reminder first. Then the question. You answer out loud in the pause, as if you were in the room. Then you hear a model answer. Yours can be different and still be good.
+
+There's no question about interest rates today. The slow series on rates starts tomorrow, and that comes first.
+
+And the same tip as always. Answer first, in one sentence. Then say why. Then give a short example. And at the end, name the limit: when would it be wrong, or what would you still check?
+
+[pause 1.2]
+
+Question one. The reminder, from episode one hundred. An inflation rate is the price of a basket, compared with one year ago. And the things people spend most on count the most. America publishes two well-known ones, C P I and P C E.
+
+Here is the question. "America has two official inflation numbers, and they're often different. Is one of them wrong?"
+
+[pause 40]
+
+Here is a model answer. "No, both can be right. They measure two different baskets. The C P I follows what households pay out of their own pockets. P C E is wider. It also counts things that others pay for them, for example health care through an employer. And the weights are different. Housing is about a third of the C P I, but only about a sixth of P C E. So when rents rise faster than everything else, C P I tends to show more inflation. It's like two families in the same street. One rents, the other one owns the house. When rents go up, they feel it differently, and both are telling the truth.
+
+For an investor, one difference matters most. The Federal Reserve sets its two percent target on P C E. So if I want to know how far away the central bank is from its goal, I look at that one. The limit: neither number is the inflation of one single person. And I'd never compare one country's C P I with another country's number, before I've checked what's in the basket."
+
+[pause 1]
+
+What made that answer good? It started with a clear "no", and it gave one reason, with one example. And it said which number to use for what.
+
+[pause 1.2]
+
+Question two. The reminder, from episode ninety-five. A recession is a clear drop in economic activity, across the whole economy, for more than a few months. And a share price is a bet on future profits.
+
+Here is the question. "The committee that dates America's recessions announces: the recession is over. A client says: good, now it's safe to buy shares again. What do you say?"
+
+[pause 40]
+
+Here is a model answer. "I'd say: that announcement is about the past, and share prices are about the future. The committee waits until it's sure. The recession of twenty twenty ended in April of that year. The committee announced it only in July twenty twenty-one, more than a year later. By then, the market had long moved on.
+
+Waiting for good news about jobs doesn't help much either, because jobs come late. Companies wait before they fire people, and they wait again before they hire. The example I'd give is the great recession. American shares reached their lowest closing price in March two thousand and nine. The recession ended about three months later, in June. And unemployment was at its highest only in October. So it was shares first, then the economy, then jobs.
+
+The limit: that's a pattern, and not a timetable. In a recession, there are often rallies that fail, and shares fall to a new low. From inside, nobody can see which one is the real turn. So I wouldn't tell the client to guess the turn. I'd say that the official stamp isn't a safety signal, and I'd ask when they need the money."
+
+[pause 1]
+
+Notice the last part. "It's a pattern, not a timetable." A sentence like that shows judgment, and interviewers remember it.
+
+[pause 1.2]
+
+Question three. The reminder, from episode eighty-seven. To sell a share short, you borrow it, sell it, and buy it back later. You gain if the price falls.
+
+Here is the question. "Buying a share and selling it short are just two directions of the same bet. So the risk is the same. Do you agree?"
+
+[pause 40]
+
+Here is a model answer. "I don't agree. The two are not mirror images. If I buy a share for one hundred euros, the worst case is that I lose the hundred. The price can't go below zero. If I sell it short at one hundred, my best case is a gain of one hundred. But the price has no ceiling. If it goes to three hundred, I've lost two hundred, and it can still go on.
+
+There's a second difference: time. If I own a share and I'm patient, I can simply wait. A short seller can't always do that. The shares are borrowed, and that costs a fee. And when the price rises, the broker asks for more money as security. If I can't pay, I have to buy the shares back at the worst moment.
+
+And that's how a short squeeze starts. Many short sellers have to buy back at the same time, and that pushes the price up even more. The famous case is Volkswagen, in two thousand and eight. On a Friday, the share closed at about two hundred and ten euros. By the next Tuesday, it had passed one thousand.
+
+The limit: a short position isn't always a bold bet. A fund can use it to protect something that it already owns. Then the gain on one side balances the loss on the other. So I'd first ask what else is in the portfolio."
+
+[pause 1.2]
+
+Question four. The reminder, from episode ninety-six. When a company agrees to be bought, its share usually trades a bit below the offer, until the deal is done.
+
+Here is the question. "A buyer offers ninety euros in cash for a company. The share trades at eighty. I can buy it today, and earn ten euros. That's free money, isn't it?"
+
+[pause 40]
+
+Here is a model answer. "No. The ten euros are the pay for a risk, and for waiting. The offer is only worth ninety if the deal really happens. The owners have to vote for it, and the regulators have to agree. If one of them says no, there won't be ninety euros. And the share may fall back to where it was before the offer. Say that was sixty. Then I'd lose twenty. And I took that risk to win only ten.
+
+So I read the gap like a thermometer. If it's small, the market thinks the deal is nearly safe. If it's large, many people are afraid of a no. The example I'd give is Microsoft and Activision. The offer was ninety-five dollars. After the news, the share traded at only about eighty-two. The owners were clearly in favour. The big open question was the regulators, and they took almost two years. In the end, the deal closed, and the owners got their ninety-five.
+
+The limit: that one ended well, and you only know that afterwards. So before I buy, I'd ask three things. Who could still say no? How long could it take? And how far would the share fall, if it goes wrong? Some funds do this for a living. They spread their money over many deals, because a single no can cost more than several yeses bring in."
+
+[pause 1]
+
+One tip for questions like this. When an interviewer says "free money", or "no risk", it's nearly always an invitation. Ask who is on the other side, and what they are paying you for.
+
+[pause 1.2]
+
+Question five. And this one is from today, from episode one hundred and sixteen. A factor is a common force that moves many investments at once, for example the dollar. And exposure is how strongly one of them reacts. One more reminder, from episode twenty-five: a short record proves little, because luck can be large.
+
+Here is the question. "Two funds both beat the same benchmark by two points last year. So they're equally good, and it doesn't matter which one we take. Do you agree?"
+
+[pause 45]
+
+Here is a model answer. "No. The result is the same, but the ingredients can be very different. Maybe the first fund simply took more of a common force than the benchmark did. For example, it held many exporters, and the dollar rose. Then its extra return came from the dollar, and any investor could have had it with a cheap fund. If the dollar falls, it can turn around. Maybe the second fund had the same exposures as the benchmark, and it chose better companies.
+
+So I'd use a factor model. It compares each fund with a mix that has the same exposures. What's still left after that belongs to the manager's own choices, or to luck. For the first fund, the two points may shrink to almost nothing. For the second one, a good part may be left. Then it gets interesting.
+
+But then comes the second question: how long? One year is far too short. In one year, luck can easily bring two points, or take them away. So I'd want to see many years, after fees, and I'd want to know if each manager can explain in advance what they do, and why it should work.
+
+The limit is the list. A factor model only knows the forces that somebody has put into it. If one is missing, a hidden risk can look like skill. So a good result in the model is a reason to keep asking. It's not a certificate."
+
+[pause 1.2]
+
+That's the five. Now the self-check. Did you answer first, in one sentence? Did you say why? Did you give an example? And did you name a limit? If you did all four in three answers or more, that's a strong interview. If not, choose just one question, and answer it again tonight, out loud.
+
+There was one thread in today's questions. Every one of them began with something that sounds obvious. Two numbers differ, so one is wrong. The recession is over, so now it's safe. A short is just a buy the other way round. A gap is free money. Two equal results, so two equal funds. And the good answer was always the same first step: slow down, and ask what's behind it.
+
+[pause 1.2]
+
+Next, the last episode of the day, one hundred and eighteen: a short spaced review with seven ideas from the first weeks. See you there. Educational, not financial advice.

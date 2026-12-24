@@ -1,0 +1,195 @@
+Welcome back to your Daily Brief. This is episode one hundred and fourteen, on Friday, the twenty-fifth of December. If you celebrate today, merry Christmas. If you don't, enjoy the quiet roads. For the markets, listen to The Flow, first in your feed.
+
+[pause 1.2]
+
+This is the week in review, and it's an easy one. Nothing new. First, the week in five pictures. Then four pairs that people mix up. And at the end, a vocabulary sprint.
+
+It was a heavy week. Growth, inflation, central banks and futures, all in two days. So if some of it is still foggy, that's normal. You don't need to remember every detail. If you keep the five pictures, you keep the week.
+
+[pause 1.2]
+
+Part one. The week in five pictures.
+
+Picture one. The bakery with the ovens. That was Tuesday, long-run growth.
+
+A bakery can make more bread in three ways. It hires more bakers. It buys more ovens. Or it finds a better way of working. More bakers make the bakery bigger, but each baker is no richer. More ovens help, but the fifth oven helps less than the second. A better way of working is the one that keeps on giving. For a country, that's productivity: more output from every hour of work.
+
+[pause 1]
+
+Picture two. The shopping list. That was inflation.
+
+Take the same list to the shop every month, and see how much more it costs than a year ago. The things you spend a lot on count a lot. Rent moves the number. Salt doesn't, even if its price doubles. And there are two ways to read the receipt. The whole list is called headline inflation. Leave out food and energy, because their prices jump around, and you get core.
+
+[pause 1]
+
+Picture three. The village with the open offer. That was Wednesday, central banks.
+
+The town hall buys apples from anyone, at any time, for two euros. So nobody in the village sells for less. A central bank does that with money. It pays a rate on money that banks park there. So no bank lends for less. That's how one rate becomes the floor for the other short rates.
+
+But a long rate is different. Think of a rent that you fix for ten years. It depends on what people expect for all those years, and not only on today. So the central bank makes the short rate, and investors make the long one.
+
+[pause 1]
+
+Picture four. The dance floor. That was futures.
+
+Every couple on the floor is one leader and one follower. So there are always as many of one as of the other. In futures, there are always as many longs as shorts. If one group is net long, all the others together are net short. And from the door, you can see who is dancing, but not why. A farmer who is short wants to be safe. A fund that is short may be hoping for a fall.
+
+[pause 1]
+
+Picture five. The beach shop with ice cream and umbrellas. That was yesterday.
+
+When it rains, the umbrellas sell. When the sun shines, the ice cream does. But in a power cut, the shop sells nothing. Government bonds are the umbrellas. They usually help when shares fall because the economy is weak. But if the bad news is about inflation, that's the power cut. Then both can fall together.
+
+[pause 1]
+
+Five pictures. The bakery, the shopping list, the village, the dance floor, and the beach shop.
+
+[pause 1.2]
+
+Part two. Four pairs that people mix up. For each one, I tell you a sentence that sounds right and is wrong. Say out loud what's wrong with it. Then I'll explain.
+
+Pair one. Falling inflation, and falling prices.
+
+The sentence: "Inflation went down from six percent to three, so things are getting cheaper."
+
+[pause 5]
+
+They aren't. They're getting more expensive, only more slowly. The car has slowed down, but it's still driving forward. Prices only fall when inflation is below zero. That's called deflation, and it's exactly what central banks want to stay away from.
+
+[pause 1]
+
+Pair two. The short rate, and the long rate.
+
+The sentence: "The central bank raised its rate, so a thirty-year mortgage must get more expensive."
+
+[pause 5]
+
+"Must" is the wrong word. The central bank moves the rate for one night. A long mortgage follows long bonds, and those already contain what people expect. In America, the central bank raised its rate on the ninth of December. In the week after, the average thirty-year mortgage got slightly cheaper. The rise was expected, so most of it was already in the price. And it was reported that investors were moving from shares into safer bonds that week, which tends to pull long rates down.
+
+If this pair still feels slippery, wait for tomorrow. I'll come back to that at the end.
+
+[pause 1]
+
+Pair three. A hedge, and a bet.
+
+The sentence: "The gold miners are selling gold futures, so they think that gold will fall."
+
+[pause 5]
+
+You can't know that. A miner already has gold in the ground. If the price falls, she loses. By selling futures, she fixes her price today. She isn't betting on a fall. She is protecting herself from one. The question is always: what does the seller already own?
+
+[pause 1]
+
+Pair four. A return, and a good return.
+
+The sentence: "This fund made eleven percent, and that one only eight. So the first one is better."
+
+[pause 5]
+
+Not yet. First ask how much each of them swung, and what you'd have earned without any risk. That's the Sharpe ratio: the extra return above a safe investment, for each unit of swing. The fund with eight percent may have been paid better for its risk. And then ask: over how many years? A few calm years prove very little.
+
+[pause 1.2]
+
+Part three. The vocabulary sprint. I give you a cue and a word. You explain the word out loud, in one sentence. Then you hear mine.
+
+First cue: the shopping list. The word: weight.
+
+[pause 4]
+
+How much one item counts in the price index. It's the share of the money that people spend on it.
+
+A cue: more hours are not the point. The word: productivity.
+
+[pause 4]
+
+How much a worker makes in one hour. It rises with better tools, or with better ideas.
+
+A cue: the fifth oven. The word: diminishing returns.
+
+[pause 4]
+
+Each extra machine helps less than the one before, if the number of workers stays the same.
+
+A cue: a kitchen that can cook only so many meals. The word: potential growth.
+
+[pause 4]
+
+The speed an economy can keep up for a long time, without prices starting to rise too fast.
+
+A cue: a cliff beside the road. The word: deflation.
+
+[pause 4]
+
+Prices in general fall, month after month. People wait with their spending, and debts get heavier.
+
+A cue: the lowest price in the village. The word: policy rate.
+
+[pause 4]
+
+The short-term interest rate that the central bank sets, to steer all the others.
+
+A cue: money that you can't take to the bakery. The word: bank reserves.
+
+[pause 4]
+
+Money that only banks can hold, in their accounts at the central bank.
+
+A cue: one very big buyer of bonds. The word: quantitative easing, or Q E.
+
+[pause 4]
+
+The central bank buys large amounts of long-term bonds, to push long interest rates down.
+
+A cue: the plug in the bathtub. The word: quantitative tightening, or Q T.
+
+[pause 4]
+
+The central bank lets its bonds run off, and does not buy new ones in their place.
+
+A cue: how many couples are dancing. The word: open interest.
+
+[pause 4]
+
+The number of futures contracts that are open right now, and not yet closed.
+
+A cue: he owes you forty, you owe him thirty. The word: net position.
+
+[pause 4]
+
+Longs minus shorts. What's left when you cancel one against the other.
+
+A cue: people at the fish market who never touch a fish. The word: managed money.
+
+[pause 4]
+
+Hedge funds and professional futures traders. In commodities, they mostly bet on the price.
+
+A cue: a ticket from the cloakroom. The word: depositary receipt.
+
+[pause 4]
+
+A paper that stands for a foreign share. A bank keeps the real share, and the receipt trades in another country.
+
+And the last one. A cue: the founder owns few shares and has most of the votes. The word: dual-class shares.
+
+[pause 4]
+
+Shares of the same company with the same claim on the profits, but with different voting power.
+
+[pause 1.2]
+
+How many did you get? If it was ten or more, that's a very good week. If it was fewer, don't start over. Pick two words, and explain them to somebody at the table today. That works better than hearing them again.
+
+[pause 1.2]
+
+One look back, and one look ahead.
+
+Looking back. On Wednesday, in the last question of the review, you were asked to join up a whole chain: inflation, the central bank, its shrinking bond holdings, and your own bonds. We had looked at every link that same day, but we had never walked along the chain together. That was too much at once.
+
+So, looking ahead. Tomorrow, a slow series on interest rates begins. Five episodes, one a day, until Wednesday. In each one, you hear six short scenarios. I tell you what happens, and I explain every step. No guessing, and no quiz. You can just listen.
+
+[pause 1]
+
+And still today, in the next episode: the weekly Myth versus Math report. One video did much better than the others, and there's a good lesson in it. After that comes replay two, factor models and simulations, at a slow pace.
+
+See you there. Educational, not financial advice.
