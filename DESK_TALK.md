@@ -4,6 +4,11 @@ Two phrases a day, each tied to a real move in that day's data or a published ma
 
 | Date | Phrase | Plain meaning | A PM would say (about that day) | Episode | Source |
 |---|---|---|---|---|---|
+| 2026-12-24 | to give back gains | A price rose and then lost that rise again | "Oil gave back nearly all of Tuesday's gains, so over two days, almost nothing happened." | F004 | Reuters 23 Dec: oil erased Tuesday's gains |
+| 2026-12-24 | core inflation (In plain English) | Inflation without food and energy, whose prices jump around a lot | (headline word) | F004 | BEA 23 Dec |
+| 2026-12-24 | tariff (In plain English) | A tax on goods that come in from another country | (headline word) | F004 | AP 23 Dec |
+| 2026-12-24 | truce (In plain English) | A pause in a fight, not a peace treaty | (headline word) | F004 | AP 23 Dec |
+| 2026-12-24 | oil stocks, inventories (In plain English) | Barrels in storage, not shares | (headline word) | F004 | Reuters 23 Dec |
 | 2026-12-23 | drag ("the biggest drag on the index") | A share that pulls the whole index down; big companies count more | "The index was down less than half a percent, and Nvidia was the biggest drag." | F003 | AP 22 Dec: Nvidia the heaviest weight on the S&P 500 |
 | 2026-12-23 | credit rating, downgrade (In plain English) | A grade for how likely a borrower is to pay back its debts; a downgrade is a worse grade | (headline word) | F003 | S&P Global Ratings on Nvidia, 22 Dec |
 | 2026-12-23 | consumer confidence (In plain English) | A survey of how households feel about jobs, business and money | (headline word) | F003 | Conference Board 22 Dec |

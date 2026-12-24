@@ -1,0 +1,109 @@
+Good morning. This is The Flow, from Road to CIO. It is Thursday the twenty-fourth of December, Christmas Eve.
+
+Our three boxes, as always. Price says: what moved, and how much. Flow data says: who holds what, always a little older. And published sources say: news and views, from a named source.
+
+Wednesday in one sentence, from price data: shares rose in New York, Frankfurt and Hong Kong, Tokyo fell, and US government bonds hardly moved. And the headlines this morning: American inflation comes in a touch hotter than expected, Washington says its trade truce with China gets six more months, and oil gives back Tuesday's jump.
+
+[pause 1]
+
+The headlines. Published sources say.
+
+Story one: the inflation number we waited for. The US Bureau of Economic Analysis says that PCE prices in November were three point eight percent higher than a year before. That is the inflation measure the Fed, the US central bank, uses for its two percent target. The consensus, meaning economists' typical forecast, was three point seven, according to Newsquawk, so this was slightly hotter than expected. October was also corrected, from three point eight to three point nine percent.
+
+Core inflation leaves out food and energy. It rose from three point three to three point four percent, just as Newsquawk's consensus said. So the total went down a little, and the core went up a little.
+
+Why it can matter, in three steps. Step one: when inflation stays far above two percent, the central bank usually keeps interest rates high, or raises them. Step two: then new bonds usually pay more, so older bonds with lower interest usually lose value. Step three: loans cost more, and shares often suffer. A picture: you want to borrow one hundred thousand for a small café. At four percent, the interest is four thousand a year. At five percent, it's five thousand. That's one thousand less for you, every year.
+
+Separately, price says something different from the textbook. A hot number usually lifts yields and the dollar, and pushes shares down. A yield is what you earn per year if you buy a bond today and keep it to the end. On Wednesday, US yields and the dollar rose only a touch, and shares went up. The Associated Press reported that cheaper oil helped to hold yields down. And market prices quoted by Newsquawk point to a chance of about eighty-five percent that the Fed raises rates again in January.
+
+[pause 0.7]
+
+Story two: the US and China. The Associated Press reports that the Trump administration has extended the trade truce with China by six months, to the tenth of July. It was going to end on the tenth of January. In this truce, both sides promised to keep tariffs lower, and to ease limits on exports, for example on rare earths. Those are metals used in electric cars and fighter jets. One caution: Al Jazeera wrote this morning that China had not confirmed it yet.
+
+And the chip bill, against selling advanced chips to China, is still open. Reuters explains that President Trump has until the first of January. He can sign it. He can veto it, which means he says no. Or he can do nothing, and then it becomes law without his signature. Reuters has also reported that China is thinking about new limits on rare earths if the bill becomes law.
+
+Why it can matter. Step one: lower tariffs usually keep imported goods cheaper. Step two: companies can usually plan and invest more easily when the rules stay the same. Step three: that usually helps the shares of firms that sell to both countries, such as chip makers and car makers. A picture: a toy costs ten dollars at the port. With a tariff of ten percent, the importer pays eleven. With one hundred percent, twenty. Somebody has to pay that: the shop, the factory, or you.
+
+Separately, price says: the Nasdaq 100, which is full of technology companies, rose about one and a quarter percent on Wednesday. The AP reported that Nvidia rose four point four percent, after losing four point six on Tuesday. It also said that the gains picked up late in the day, after the news about the truce.
+
+[pause 0.7]
+
+Story three: oil turns around. Yesterday I told you about a jump of more than three percent. On Wednesday, it was gone. Reuters reports that Brent oil fell about three and a half percent, to ninety dollars and sixty-five cents a barrel. Reuters gives several reasons. Trump said that no attack on Iran is planned for now. American oil stocks rose, when a fall was expected. The dollar was strong. And trading was thin before the holidays.
+
+But the danger is not gone. Reuters also says that three tankers were hit near Basra, in Iraq.
+
+Why it can matter. Step one: when buyers are less afraid of a shortage, they usually pay less to have oil now. Step two: petrol and flights usually get cheaper, with some delay. Step three: that usually takes some pressure off inflation, and off the central bank. A picture: the night before a storm, everybody buys water, and the shop raises the price. The storm turns away, and the price comes down again. Airlines usually gain when oil falls. Oil producers usually suffer. And the AP did report that airline shares rose on Wednesday.
+
+[pause 1]
+
+In plain English. Four words from today.
+
+Core inflation. Inflation without food and energy, because those prices jump around a lot. It's like judging your weight without your heavy winter coat. You see the slower trend underneath.
+
+Tariff. A tax on goods that come in from another country. It's like an entrance fee at the border. The importer pays it first.
+
+Truce. A pause in a fight, not a peace treaty. Two neighbours stop shouting until July, but the fence is still in the wrong place.
+
+Oil stocks. Not shares. Here it means barrels in storage, like the food in your pantry. When the pantry gets fuller, you usually don't pay extra to shop today.
+
+[pause 1]
+
+The scoreboard. Price says. These are Wednesday's closes, the twenty-third of December, unless I say another date.
+
+The S&P 500 rose about eight tenths of a percent, to about seven thousand three hundred eighty. That's a little less than a normal day's move. It more than made up for Tuesday's fall.
+
+Europe did well. Our own data is missing for that day, so I use Newsquawk. The German DAX rose about one point four percent, a bit more than a normal day. The Euro Stoxx 50, fifty big companies from the euro area, rose about one point one.
+
+Asia was split. Hong Kong's Hang Seng rose almost two percent, clearly more than normal. Tokyo's Nikkei fell about one and a quarter percent. This morning, Bloomberg reported that Asian shares rose in early trading. Our closing prices don't include that yet. Our fund for emerging markets, meaning developing economies like India or Brazil, is only complete to Tuesday. It fell about one and a half percent that day.
+
+Bonds were quiet. The US ten-year yield stayed around five percent. The yield on the German ten-year Bund, a German government bond, rose two basis points, to three point three percent. A basis point is one hundredth of a percentage point.
+
+Gold rose a bit less than one percent, to about three thousand six hundred forty dollars. The dollar index hardly moved. It measures the dollar against six other currencies, like one team's score against six opponents. Bitcoin fell about two percent, to about forty-seven thousand dollars. For Bitcoin, that's a normal day.
+
+The stress numbers are from Tuesday, one day older. The VIX is the price of storm insurance for the S&P 500. It was calm, at about seventeen. The credit spread on riskier companies is the extra interest they pay compared with the government. It stayed at about three point six percentage points.
+
+[pause 1]
+
+Where the money went. Flow data says. One item, and it's brand new: American share futures.
+
+The source is the CFTC, the US futures regulator. The date is Monday the twenty-first of December. The group is called leveraged funds. That mostly means hedge funds. The market is futures on the S&P 500.
+
+Net means buy contracts minus sell contracts. Sixty buys and one hundred sells is net short forty. And a net short can grow in two ways: more sells, or fewer buys.
+
+Now the real numbers. These funds held about one hundred thirty-six thousand buys, and about five hundred thirteen thousand sells. So they were net short by about three hundred seventy-six thousand contracts. Only five days before, it was about one hundred seventy-six thousand. So the net short more than doubled. Most of that came from fewer buys. The buys were cut by about half.
+
+That sounds dramatic. But in between, on Friday the eighteenth, the December contracts ended. Then every fund must decide: take a new contract, or let it go. And in early October, the net short was even bigger, above four hundred thousand.
+
+Hedge or bet? For hedge funds, it's often half of a pair. A picture: a fund owns shares for one hundred dollars, and sells futures for one hundred dollars. If the market falls by ten percent, it loses ten on the shares, and wins about ten on the futures. That fund isn't betting on a crash. The report shows only the futures half, so it can't tell us for sure.
+
+For today, it means this: a big net short is not proof that hedge funds expect falling shares.
+
+Fund flows, meaning money that savers put into funds or take out. New numbers from the Investment Company Institute, for the week to the sixteenth of December. About eighty-two billion dollars left long-term US mutual funds, the kind that hold shares and bonds. They have one price a day. And about fifty-nine billion went into ETFs, which are funds you can trade all day, like a share. Together, about twenty-three billion more went out than came in. These are estimates, for one single week.
+
+[pause 1]
+
+The calendar. All times are Berlin time.
+
+Today, the German exchange Xetra is closed. New York closes early, at seven in the evening.
+
+Tonight, half an hour after midnight: December inflation for Tokyo. The news site investingLive says economists expect three point two percent without fresh food, after two point nine. A hotter number usually makes a rate rise by the Bank of Japan more likely, and that usually helps the yen.
+
+Tomorrow, Christmas Day, both Xetra and New York are closed. On Monday, both are open again, and there is nothing on our official list so far. Next Wednesday, at eight in the evening, the Fed publishes the minutes of its December meeting. Minutes are the written summary of what was discussed.
+
+[pause 1]
+
+What would a CIO check next? Two questions.
+
+One. Which inflation number leads? If oil keeps falling, total inflation may cool. But if the core keeps climbing, price rises may be spreading beyond energy. That would be harder for the Fed to ignore.
+
+Two. Does Beijing confirm the truce? If China confirms it, one big worry for trade is pushed back to July. If it stays silent, or answers the chip bill with new limits, the calm may be short.
+
+[pause 1]
+
+Desk Talk. One phrase: "to give back gains." It means a price rose, and then lost that rise again. Picture climbing three steps up a ladder, and coming three steps down. Oil did almost exactly that. Brent rose more than three dollars on Tuesday, and lost more than three on Wednesday. A portfolio manager might say: "Oil gave back nearly all of Tuesday's gains, so over two days, almost nothing happened."
+
+[pause 1]
+
+That's today's Flow. Tomorrow's main event is Tokyo's inflation, while New York and Frankfurt are closed. If you celebrate, merry Christmas.
+
+Educational, not financial advice.
