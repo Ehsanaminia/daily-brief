@@ -1,4 +1,4 @@
-"""Rebuild feed.xml and index.html from episodes/*/meta.json (newest 30 episodes). usage: make_feed.py [out_dir]
+"""Rebuild feed.xml and index.html from episodes/*/meta.json (all episodes). usage: make_feed.py [out_dir]
 Audio comes from meta.json (audio_url/audio_bytes/audio_seconds, set by publish.py) or, for old episodes, audio/*.mp3.
 Optional meta "slot" orders the episodes of one day: F (The Flow), P (Company File), A to E, S (Stories), R (The Paper), K (The Shelf).
 Slots F, P, S, R and K have their own numbers and file names (build/names.py).
@@ -11,7 +11,6 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "build"))
 from names import art_name, guid, label, mp3_name, slot_rank
 BASE = "https://ehsanaminia.github.io/daily-brief"
-KEEP = 45   # about a week at 6 to 7 episodes a day
 TODAY = dt.datetime.now(ZoneInfo("Europe/Berlin")).date().isoformat()
 
 
@@ -38,7 +37,7 @@ for p in sorted((ROOT / "episodes").glob("*/meta.json")):
     if got:
         eps.append((m, *got))
 eps.sort(key=lambda e: (e[0]["date"], slot_rank(e[0]), e[0]["number"]), reverse=True)  # newest day first
-eps, old = eps[:KEEP], eps[KEEP:]   # older episodes stay in GitHub Releases, just not in the feed
+# all episodes stay in the feed, so a new listener can start at episode 1 (Ehsan, 25 Dec 2026)
 
 items, rows = [], []
 for m, url, size, secs in eps:
