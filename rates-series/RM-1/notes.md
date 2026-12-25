@@ -1,4 +1,4 @@
-# RM-1 notes: who sets which rate? (planned Sat 26 Dec 2026, slot C)
+# RM-1 notes: who sets which rate? (planned Tue 29 Dec 2026, moved from Sat 26 Dec, slot C)
 Series "Rates, slowly", 1 of 5 (`../PLAN.md`). HARD. No markets news. By Ehsan's ask of 24 Dec: every step explained, no guess-first checkpoint, no quiz, no interview corner. New ideas: four players; road plus extra. The rest builds on eps 104 and 105. No researcher named on air.
 
 ## Claims and sources

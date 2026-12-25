@@ -10,7 +10,9 @@ Ehsan, 3 Dec 2026: approved "Stories" as launch 2 of the ideas report ("All thre
 | Wed, Sat | **Investor portrait**: life and ideas from published sources only |
 | Sun | No story |
 
-Six stories a week until Sat 2 Jan 2027; from Mon 4 Jan, four a week (Mon, Wed, Thu, Sat). Stories also run on the course's buffer days (24 to 26 Dec, 31 Dec, 1 Jan): they are not new lessons and nothing in them is quizzed. The topic list is `stories/TOPICS.md` (8 weeks at a time, critic-checked).
+**Pause (Ehsan, 25 Dec 2026):** no story on 26, 27 and 28 Dec 2026. New dates for S012 to S018 are in `stories/TOPICS.md` and `stories/STATUS.md`; they win over the rotation above and include two one-off Tuesday company stories (5 and 12 Jan). The Saturday 26 Dec run still happens and writes ahead.
+
+Six stories a week until Sat 2 Jan 2027; from Mon 4 Jan, four a week (Mon, Wed, Thu, Sat). Stories also run on the course's buffer days (24, 25, 31 Dec, 1 Jan): they are not new lessons and nothing in them is quizzed. The topic list is `stories/TOPICS.md` (8 weeks at a time, critic-checked).
 
 ## 2. Episode shape (about 10 to 12 minutes: 1,600 to 1,850 spoken words at +12%, plus the 60-second pause)
 1. Opening (two or three sentences): "Road to CIO Stories", story number, weekday and date, the story type, one line on the question the story answers. One link to the course where it fits (only to lessons already played).

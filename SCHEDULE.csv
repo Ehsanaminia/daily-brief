@@ -61,9 +61,9 @@ date,weekday,slot,series,lesson,level
 2026-12-21,Mon,C,DC,DC-04 A merger that worked,1
 2026-12-22,Tue,C,FP,FP-1 Net long / net short and netting (Ehsan 21 Dec; inserted),1
 2026-12-23,Wed,C,FP,FP-2 Trader groups in the CFTC report: who hedges and who bets (inserted),1
-2026-12-26,Sat,C,RM,RM-1 Rates slowly: who sets which rate (inserted; buffer day),1
-2026-12-27,Sun,C,RM,RM-2 Rates slowly: short against long (inserted; buffer day),1
-2026-12-31,Thu,C,FP,FP-3 Paired trades: the basis trade (moved from 26 Dec; buffer day),1
+2026-12-29,Tue,C,RM,RM-1 Rates slowly: who sets which rate (inserted; moved from 26 Dec by the pause),1
+2026-12-30,Wed,C,RM,RM-2 Rates slowly: short against long (inserted; moved from 27 Dec by the pause),1
+2027-01-03,Sun,C,FP,FP-3 Paired trades: the basis trade (inserted; moved from 26 Dec),1
 2026-12-22,Tue,A,MM,W9 #1,1
 2026-12-22,Tue,B,MM,W9 #2,1
 2026-12-22,Tue,C,OD,"OD-08 A real trade walk-through: buying an ETF, from order to settlement, with costs",2

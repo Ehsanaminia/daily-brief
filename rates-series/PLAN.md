@@ -73,16 +73,18 @@ New idea: a futures contract on a rate or a bond is a price agreed today for lat
 ## Dates (slot C, one a day)
 | Date | Slot C | What it moves |
 |---|---|---|
-| Sat 26 Dec | RM-1 | FP-3 (basis trade) moves to Thu 31 Dec: it needs this mechanism |
-| Sun 27 Dec | RM-2 | a review slot |
-| Mon 28 Dec | RM-3 | DC-06 to Mon 4 Jan |
-| Tue 29 Dec | RM-4 | FI-02 to Tue 5 Jan |
-| Wed 30 Dec | RM-5 | the Wednesday series lesson to the next open C slot |
-| Thu 31 Dec | FP-3 | a review slot |
+| Tue 29 Dec | RM-1 | FI-02 to Tue 5 Jan |
+| Wed 30 Dec | RM-2 | the Wednesday series lesson to the next open C slot |
+| Thu 31 Dec | RM-3 | a review slot |
+| Fri 1 Jan | RM-4 | a review slot |
+| Sat 2 Jan | RM-5 | the Saturday series lesson to the next open C slot |
+| Sun 3 Jan | FP-3 | the Sunday series lesson; it needs this mechanism, so it plays after RM-5 |
+
+Moved from 26 to 31 Dec by Ehsan's pause (25 Dec 2026: no episodes on 26, 27 and 28 Dec). DC-06 stays Mon 4 Jan.
 
 ## After the series
-- D reviews may re-explain one RM scenario a day, fully told, no question, until RM-5 has played. From Sat 2 Jan, D may ask about single scenarios already told.
-- Ep 107's interview question comes back as a question no earlier than Sat 9 Jan.
+- D reviews may re-explain one RM scenario a day, fully told, no question, until RM-5 has played. From Tue 5 Jan, D may ask about single scenarios already told.
+- Ep 107's interview question comes back as a question no earlier than Tue 12 Jan.
 
 ## Checked sources for the real cases
 - Fed 9 Dec 2026, ECB 17 Dec 2026, run-off dates, Sept 2019, size of the buying effect: notes of eps 104 and 105.

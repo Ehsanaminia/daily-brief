@@ -8,6 +8,7 @@ Night runs retry Andrew every 10 minutes until 04:40 Berlin. Last resort (from 0
 then a female voice (edge Ava, then Piper lessac), then Piper ryan ("Brian"), so Ehsan has audio at 05:30.
 Ehsan, 29 Nov: "use Brian or someone else only as last resort; instead of Brian try a girl first".
 One failing episode does not stop the others; failures are listed in failed.txt and the next run retries them.
+"rebuild": true in meta.json (script changed after its MP3 was uploaded) skips the reuse of the old Release MP3 and overwrites it.
 Episodes without "publish": true are never built (a draft stays a draft).
 Needs: GH_TOKEN and GITHUB_REPOSITORY (both set automatically inside Actions), ffmpeg, edge-tts."""
 import json, os, pathlib, subprocess, sys, time
@@ -55,7 +56,7 @@ def build(meta_path, meta):
 def publish(meta_path, meta):
     tag = release_tag(meta)
     mp3 = ROOT / "audio" / mp3_name(meta)
-    if not mp3.exists():
+    if not mp3.exists() and not meta.get("rebuild"):
         # an earlier run may have uploaded the MP3 but failed before saving meta.json: reuse it
         mp3.parent.mkdir(exist_ok=True)
         subprocess.run(["gh", "release", "download", tag, "-p", mp3.name, "-D", str(mp3.parent), "-R", REPO],
@@ -72,6 +73,7 @@ def publish(meta_path, meta):
     else:
         run("gh", "release", "create", tag, str(mp3), "-R", REPO,
             "--title", f"Road to CIO {label(meta)}: {meta['title']}", "--notes", meta["description"])
+    meta.pop("rebuild", None)
     meta.update(audio_url=f"https://github.com/{REPO}/releases/download/{tag}/{mp3.name}",
                 audio_bytes=mp3.stat().st_size, audio_seconds=secs)
     meta_path.write_text(json.dumps(meta, ensure_ascii=False) + "\n")

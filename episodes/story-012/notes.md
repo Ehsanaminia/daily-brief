@@ -1,5 +1,5 @@
 # S012 (Stories, portrait P04): Harry Markowitz: the man who priced diversification
-Date: Sat 26 Dec 2026 (course buffer day). Written 19 Dec 2026 by the weekly Stories writer.
+Date: Tue 29 Dec 2026 (moved from Sat 26 Dec by the pause). Written 19 Dec 2026 by the weekly Stories writer.
 Course links (all already played): ep 027 diversification math (027/script.txt line 9 names Markowitz 1952 and the Nobel), ep 035 efficient frontier (035/script.txt lines 33-37 frontier, sell-off correlations, line 57 optimiser instability), ep 036 CAPM (036/script.txt line 19: Sharpe, Lintner, Mossin; 1990 Nobel with Markowitz and Miller), ep 057 risk tolerance, ability vs willingness (057/script.txt lines 9, 33-35).
 Overlap check (S4): ep 035 owns the frontier mechanics and ep 036 owns CAPM. This story tells the human history (library moment, Friedman objection, RAND, people map, the 50/50 savings story) and points back; it does not re-teach the frontier or CAPM.
 Stories are not lessons: no TAUGHT.md rows, no quiz. Markowitz is not a listed-company leader in this story (CACI named only as "a company he co-founded"), so no "view on its shares" line is needed.

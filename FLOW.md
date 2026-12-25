@@ -1,5 +1,7 @@
 # THE FLOW: slot F, the daily "where did the money move" episode
 
+**PAUSE (Ehsan, 25 Dec 2026): no Flow on Sat 26, Sun 27 and Mon 28 Dec 2026.** If today (Berlin) is one of these dates, write nothing, push nothing and end with "Pause day". Next Flow: **Tue 29 Dec = F005**, see FLOW_STATUS.md Open items.
+
 Ehsan approved on 3 Dec 2026 ("All three, in order", idea 1 of the report "Road to CIO: five new ideas, honest take and launch plan"). Pilot: Sat 5 Dec 2026 from Friday 4 Dec's close. Live: Mon 7 Dec 2026, **only after Ehsan approves the pilot**. Until then slot A keeps its markets news; once he approves, slot A drops the news part (WRITER.md and STATUS.md say so on that day).
 
 ## What it is
