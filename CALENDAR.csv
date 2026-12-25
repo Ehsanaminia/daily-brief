@@ -11,6 +11,7 @@ date,time_berlin,region,event,reference,call_it,confirmed,source
 2026-12-24,19:00,US,NYSE early close (1 p.m. ET); Xetra closed,holiday,no,yes,https://www.nyse.com/trade/hours-calendars
 2026-12-25,,US/DE,NYSE and Xetra closed (Christmas Day),holiday,no,yes,https://www.cashmarket.deutsche-boerse.com/resource/blob/4481272/0b9e7b9077d51d574b42224af5f425c9/data/deutsche-Boerse-Handelskalender-2026.pdf
 2026-12-25,00:30,Japan,Tokyo consumer prices (Ku-area),Dec 2026,no,yes,https://www.stat.go.jp/english/data/cpi/1582.html
+2026-12-28,00:50,Japan,Bank of Japan Summary of Opinions,Dec 17-18 meeting,no,yes,https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
 2026-12-30,20:00,US,FOMC minutes,Dec 8-9 meeting,no,yes,https://www.federalreserve.gov/newsevents/2026-december.htm
 2026-12-30,21:30,US,CFTC Commitments of Traders (positions Mon 28 Dec),28 Dec 2026,no,yes,https://cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm
 2026-12-31,,DE,Xetra closed (New Year's Eve),holiday,no,yes,https://www.cashmarket.deutsche-boerse.com/resource/blob/4481272/0b9e7b9077d51d574b42224af5f425c9/data/deutsche-Boerse-Handelskalender-2026.pdf
