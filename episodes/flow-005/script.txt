@@ -1,0 +1,109 @@
+Good morning. This is The Flow, from Road to CIO. It is Friday the twenty-fifth of December. If you celebrate, merry Christmas.
+
+Our three boxes, as always. Price says: what moved, and how much. Flow data says: who holds what, always a little older. And published sources say: news and views, from a named source.
+
+Thursday in one sentence, from price data: shares rose a little in New York, Tokyo and Hong Kong, and US government bonds stood still. And the headlines this morning: President Trump says he will sign the chip bill, China confirms the trade truce, and prices in Tokyo rise faster.
+
+[pause 1]
+
+The headlines. Published sources say.
+
+Story one: the chip bill. Yesterday I said that President Trump had not decided. Now he has told the American broadcaster NBC News: "I'm going to sign it." Both the Associated Press and Politico report this. He also said that the bill can cause lots of problems. Politico adds that he will sign it when it is sent to him, and that he could still change his mind.
+
+The bill limits the sale of advanced computer chips to China. China's foreign ministry wants the US to stop the bill. Otherwise, it says, China will answer with, quote, "resolute countermeasures." That means steps to hit back. According to Reuters, China is thinking about new limits on selling rare earths if Trump signs. Those are metals that are needed for electric cars, for example.
+
+Why it can matter, in three steps. Step one: when a government closes a market, the companies that sold there usually lose some customers. Step two: fewer customers usually means lower future profits, so the price of those shares usually comes under pressure. Step three: if the other side hits back, factories that need its metals can also get into trouble. A picture: a baker sells to ten cafés. The town forbids him to deliver to two of them. He loses about a fifth of his orders. Then the owner of those two cafés, who also owns the flour mill, stops selling him flour.
+
+Separately, price says: the Nasdaq 100, which is full of technology companies, rose half a percent on Thursday. That is a small move for this index. New York closed early, and it is closed today. So the first full day of trading on this news is Monday.
+
+[pause 0.7]
+
+Story two: the truce is now confirmed by both sides. Yesterday, one question was open: does Beijing agree? Reuters and the Turkish news agency Anadolu report that China's commerce ministry has said yes. The trade truce now runs until the tenth of July. The ministry says that both sides will publish the details, quote, "in due course."
+
+Why it can matter. Step one: a truce is a pause in a fight, not a peace treaty. It usually keeps tariffs from jumping. A tariff is a tax on goods from another country. Step two: when companies know the rules, they usually find it easier to order goods and build factories. Step three: that usually helps shares, and it usually lowers the demand for safe places such as government bonds. A picture: you rent a shop, and the landlord says, "The rent stays the same until July." You don't know about August, but you can plan the spring.
+
+Separately, price says: the S&P 500, five hundred large American companies, rose about seven tenths of a percent on Thursday. Here we have a published reason. Reuters names the truce, and gains in the very biggest companies. But Reuters also reports that far fewer shares than usual were traded. On a short, quiet day, I would not read too much into the move.
+
+[pause 0.7]
+
+Story three: Tokyo's inflation, the number we waited for. Prices in Tokyo, without fresh food, were three point one percent higher in December than a year before. In November it was two point nine. Reuters says that economists expected three point two. So inflation went up, but a touch less than expected. Still, it is the fastest rise since June twenty twenty-five.
+
+Tokyo's number matters because it comes out about four weeks before the number for all of Japan. And the Bank of Japan, the country's central bank, wants two percent. It raised its interest rate last week, to one and a half percent. Reuters calls that a thirty-one-year high.
+
+Why it can matter. Step one: when inflation stays above the target, a central bank usually raises rates further. Step two: higher Japanese rates usually make it more attractive to keep money in yen, so the yen usually gets support. Step three: a stronger yen usually hurts Japan's exporters. A picture: a Japanese car maker sells a car in America for ten thousand dollars. At one hundred sixty yen per dollar, that is one point six million yen. At one hundred forty, it is one point four million. It's the same car, but less money at home.
+
+Separately, price says: the yen hardly moved. In our data from early this morning, one dollar still bought about one hundred sixty-two yen. And the Swedish news site Sweden Herald reported that Tokyo's Nikkei share index was down about half a percent at midday. That is not a closing price.
+
+[pause 1]
+
+In plain English. Four words from today.
+
+Countermeasure. A step you take to hit back. Your neighbour parks in front of your garage, so you park in front of his.
+
+Rare earths. A group of metals used in small amounts in many machines. Think of yeast in bread. You need very little, but without it, the bread doesn't rise.
+
+Inflation without fresh food. The price of vegetables and fish jumps with the weather. So Japan also counts without them. It's like judging a student by the whole year, without the one day they were ill.
+
+Exporter. A company that sells its goods to other countries. Think of a farm that sells its apples abroad. It is paid in foreign money, so the exchange rate changes what it earns at home.
+
+[pause 1]
+
+The scoreboard. Price says. These are Thursday's closes, the twenty-fourth of December, unless I say another date.
+
+It was a quiet day. The S&P 500 closed at about seven thousand four hundred thirty. Over the whole week, it rose about one and three quarter percent.
+
+In Europe, Frankfurt was closed. The Euro Stoxx 50, fifty big companies from the euro area, rose about a quarter of a percent in our data. In Asia, Tokyo's Nikkei rose seven tenths of a percent, and Hong Kong's Hang Seng about half a percent. Our fund for emerging markets, meaning developing economies like India or Brazil, rose three tenths. All of these moves are smaller than on a normal day.
+
+Now bonds. A yield is what you earn per year if you buy a bond today and keep it to the end. The US ten-year yield stayed at about five percent. The German ten-year yield was three point three percent, as of Wednesday.
+
+Gold rose a bit less than one percent, to about three thousand six hundred fifty dollars. The dollar index, which measures the dollar against six other currencies, fell about three tenths of a percent. Oil stood still after two wild days. Reuters reports that Brent oil closed at ninety dollars and eighty cents a barrel, only fifteen cents higher.
+
+Bitcoin rose less than one percent on Thursday. But early this morning, our data showed it at about forty-nine thousand five hundred dollars. That's more than four percent above Thursday's close. It's a snapshot, not a close, and I have not found a checked reason for it.
+
+The stress numbers are from Wednesday. The VIX is the price of storm insurance for the S&P 500. It fell to a bit under sixteen, from a bit over seventeen. The credit spread on riskier companies is the extra interest they pay compared with the government. It was a little over three and a half percentage points, almost unchanged.
+
+[pause 1]
+
+Where the money went. Flow data says. One item today, and it fits story three: futures on the Japanese yen.
+
+The source is the CFTC, the US futures regulator. The date is Monday the twenty-first of December. So this is from before the Tokyo number. The group is called leveraged funds. That mostly means hedge funds: private funds for wealthy and professional investors, which can also bet on falling prices.
+
+First, the word net. Net means buy contracts minus sell contracts. A group with sixty buys and one hundred sells is net short forty. Now watch what happens if it closes ten of its sells. It has sixty buys and ninety sells. It's net short thirty. The net short got smaller, but nobody made a new bet on a rising yen. Some only ended an old bet.
+
+That is almost exactly what the real numbers show. On the sixteenth of December, these funds were net short by about twenty-eight thousand yen contracts. Five days later, it was about eighteen thousand. Their buys hardly changed. Their sells went down by about ten thousand.
+
+In between, on the eighteenth, the Bank of Japan raised its rate. The two things happened in the same week. The report doesn't tell us if one caused the other.
+
+Hedge or bet? For hedge funds in currency futures, a bet on the direction is quite likely. But it can also be one half of a pair. For example, a fund may own Japanese shares and sell yen futures, to protect itself if the yen falls. The report shows only the futures, so it can't tell us for sure.
+
+For today, it means this: on the twenty-first, hedge funds still leaned against the yen, but less than they did five days before. And this number jumps around a lot. On the eighth of December, it was close to zero.
+
+And one line on savings. US money market funds held about eight point one trillion dollars on Wednesday the twenty-third of December. That's about thirteen billion more than a week before, says the Investment Company Institute. These funds are like a parking place for cash. The total also grows from interest, so it's not all new money.
+
+[pause 1]
+
+The calendar. All times are Berlin time.
+
+Today, New York and Frankfurt are closed. Then comes the weekend. On Monday, both are open again. Very early that day, ten minutes before one, the Bank of Japan publishes a summary of what its policymakers said at last week's meeting. If they sound keen on more rate rises, the yen usually gets support. For Tuesday, there is nothing on our official list.
+
+On Wednesday the thirtieth, at eight in the evening, the Fed, the US central bank, publishes the minutes of its December meeting. Minutes are the written summary of what was discussed. If they show more worry about inflation than investors expected, US yields and the dollar usually rise, and shares often suffer. If they sound calmer, it's usually the other way round. Later that evening, we get new futures positions from the CFTC.
+
+On Thursday the thirty-first, New Year's Eve, Frankfurt is closed. And on New Year's Day, New York and Frankfurt are both closed.
+
+[pause 1]
+
+What would a CIO check next? Two questions.
+
+One. What does China do after the signature? If it only uses strong words, the truce probably still holds. If it limits rare earths, the truce exists on paper, but the trade fight is back. So check actions, not words.
+
+Two. Does the yen react to higher Japanese rates? Rates went up, and inflation went up, but the yen stayed weak. One thing to compare is the US ten-year yield, at five percent, with Japan's one and a half percent central bank rate. They are not the same kind of rate, but they show how big the gap still is.
+
+[pause 1]
+
+Desk Talk. One phrase: "Santa Claus rally." It's the old idea that shares often rise in the last five trading days of the year and the first two of the new year. Yahoo Finance says that this year's window started on Thursday, and ends on the fifth of January. Think of a football fan who says, "We always win at Christmas." It was often true. But Yahoo Finance also says that the S&P 500 fell in each of the last three windows. So it's a habit in old results, not a promise. An article on Nasdaq's website says that some studies find the effect, and others find nothing. A portfolio manager might say: "Everybody is talking about the Santa Claus rally, but one good Thursday with few traders doesn't prove anything."
+
+[pause 1]
+
+That's today's Flow. The markets rest today, and the next big date is Wednesday evening, with the Fed minutes.
+
+Educational, not financial advice.

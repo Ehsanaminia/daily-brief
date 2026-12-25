@@ -4,6 +4,11 @@ Two phrases a day, each tied to a real move in that day's data or a published ma
 
 | Date | Phrase | Plain meaning | A PM would say (about that day) | Episode | Source |
 |---|---|---|---|---|---|
+| 2026-12-25 | Santa Claus rally | The idea that shares often rise in the last five trading days of the year and the first two of the new year; a habit in old results, not a promise | "Everybody is talking about the Santa Claus rally, but one good Thursday with few traders doesn't prove anything." | F005 | Yahoo Finance 24 Dec; Nasdaq.com |
+| 2026-12-25 | countermeasure (In plain English) | A step you take to hit back | (headline word) | F005 | Politico 24 Dec |
+| 2026-12-25 | rare earths (In plain English) | A group of metals used in small amounts in many machines | (headline word) | F005 | Reuters 24 Dec |
+| 2026-12-25 | inflation without fresh food (In plain English) | Japan's core measure: leaves out fresh food, whose prices jump with the weather | (headline word) | F005 | Reuters 25 Dec |
+| 2026-12-25 | exporter (In plain English) | A company that sells its goods to other countries | (headline word) | F005 | Tokyo inflation story |
 | 2026-12-24 | to give back gains | A price rose and then lost that rise again | "Oil gave back nearly all of Tuesday's gains, so over two days, almost nothing happened." | F004 | Reuters 23 Dec: oil erased Tuesday's gains |
 | 2026-12-24 | core inflation (In plain English) | Inflation without food and energy, whose prices jump around a lot | (headline word) | F004 | BEA 23 Dec |
 | 2026-12-24 | tariff (In plain English) | A tax on goods that come in from another country | (headline word) | F004 | AP 23 Dec |
