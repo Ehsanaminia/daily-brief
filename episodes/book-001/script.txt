@@ -1,0 +1,129 @@
+Hello, and welcome to Road to CIO, The Shelf. This is book number one, for Sunday, the third of January, twenty twenty-seven. The Shelf is new: every Sunday, one famous book about money, its main ideas, what its critics say, and one claim tested on real data.
+
+We start with the classic. The Intelligent Investor, by Benjamin Graham, first published in nineteen forty-nine. It gets two Sundays. Today is part one.
+
+[pause 1]
+
+The book in sixty seconds.
+
+You met Graham in Stories number three: the crash that cost his clients most of their money, and his famous student, Warren Buffett. I won't retell his life. Today is only about the book.
+
+He wrote it for ordinary people, not for professionals. Buffett called it the best book about investing ever written. Graham revised it several times, and the last version he worked on himself came out in nineteen seventy-three. That is the text we follow. It is still in print: the Third Edition, from twenty twenty-four, keeps Graham's words and adds comments by the journalist Jason Zweig after each chapter.
+
+The question the book answers is this. How can a normal person invest sensibly, without being ruined by excitement and fear? Part one has four ideas.
+
+[pause 1]
+
+Idea one. Know when you are investing and when you are speculating.
+
+Graham's definition is one sentence. "An investment operation is one which, upon thorough analysis, promises safety of principal and an adequate return." Principal just means the money you put in. Anything that doesn't pass that test, he argues, is speculation.
+
+So, three checks. Did you study it? Is your money reasonably safe? Is the return good enough?
+
+An everyday picture. Two people each buy a small flat for two hundred thousand euros. The first has checked the building, the rent and the costs. After costs, the rent brings in about eight thousand a year. That's four percent, and it is enough for them. The second hasn't looked at the rent at all. They only hope that somebody will pay more next year. Same price, but the first is investing, and the second is speculating.
+
+So the label sits on how you buy, and at what price, not on the thing itself. In a lecture in nineteen sixty-three, Graham criticised the comfortable belief that a good company's shares are always a sound investment, whatever the price. Even with a great company, a high price can bring speculation in.
+
+He didn't say speculation is evil. In the same lecture: "Speculation is not bad in itself; overspeculation is." The book's warning is about speculating while you think you are investing. If you want to speculate, he argues, keep that money in a separate, limited pot. Think of an evening at a casino. You take a hundred euros in cash, and you leave the bank card at home.
+
+[pause 1]
+
+Idea two. Mr. Market.
+
+You know him from Graham's story. He is your imaginary business partner. Every day he offers to buy your share of the business, or to sell you more of his. Some days he is thrilled, some days he is in despair. And you are free to say no.
+
+So what is that picture for? The author argues that a price is useful to you in two moments: when it is far too low, and when it is far too high. The rest of the time, you can leave it alone, and look at the business instead: its profits, and its dividends, the cash it pays its owners.
+
+Imagine a neighbour who shouts a price for your house over the fence every morning. On Monday, three hundred thousand. On Tuesday, two hundred and forty thousand. Did your house lose a fifth of its value overnight? The roof and the street are the same. Only the shout changed. You would never sell your home because of one gloomy shout.
+
+The danger is to treat Mr. Market as your adviser. He only makes offers.
+
+[pause 1]
+
+Idea three. Decide which kind of investor you are.
+
+Graham describes two kinds. The defensive investor wants to avoid serious mistakes, and wants little effort and little worry. The enterprising investor is willing to give time and care to choosing investments that are better than average.
+
+Here is the surprise. The line between them is not courage. It is effort.
+
+Picture two people who want good bread. The first buys a decent loaf at the shop, every week. The second bakes: learns about flour, gets up early, keeps notes. Both can eat well. The trouble starts with the person who bakes for ten minutes and expects a master's loaf.
+
+Graham is encouraging about the simple road, though. "To achieve satisfactory investment results is easier than most people realize," he wrote. To do better than that, he argues, is harder than it looks.
+
+[pause 1]
+
+Idea four. Always hold some shares and some bonds.
+
+How should the defensive investor split the money? Graham's answer is a band. Never less than a quarter in shares, and never more than three quarters. The rest goes into good bonds. A bond, remember, is a loan that pays you interest.
+
+And the simplest choice inside the band is half and half.
+
+When may you move away from the middle? In that nineteen sixty-three lecture, he said: only for reasons of value. More shares when the market looks low compared with value. Fewer when it looks high. Not because prices have been rising.
+
+A round-number example. You have one hundred thousand euros, split half and half. Now shares fall by a third, while the bonds stay where they are. Shares are now only about two fifths of your pot. In the lecture, that was the kind of gap where Graham would act: move some money from bonds into shares, back to half and half. After a big rise, you do the reverse. You sell some shares.
+
+You met this in episode fifty-six. It's called rebalancing. It fits Mr. Market neatly: you buy a little when he is gloomy, and sell a little when he is cheerful.
+
+Why not everything in shares? Because, he said, the future is uncertain, and another large and disturbing fall was likely some day. Why not everything in bonds? Because even a portfolio of only government bonds, he said, carries some speculative risk.
+
+[pause 1]
+
+What is out of date?
+
+This is as of late December, twenty twenty-six.
+
+First, the examples. The book talks about railway companies and the markets of nineteen seventy-two.
+
+Second, the tools. When Graham finished his last version, an ordinary person could not simply buy an index fund, one fund that holds all the shares in an index. Vanguard opened its first index fund for the public in nineteen seventy-six. Today, a cheap index fund does much of the defensive investor's work in one step. In the new edition, according to a Bloomberg review, Zweig explains how good our times are for defensive investing with cheap index funds.
+
+Third, the band. One quarter to three quarters is a rule of thumb, not a law of nature. In episode fifty-seven, on risk tolerance, we started from the person: their job, their age, their bills. A single band can't know any of that. And bonds don't always cushion a fall. In twenty twenty-two, as you heard in episode one hundred and nine, shares and bonds fell together.
+
+[pause 1]
+
+And what do the critics say?
+
+John Rekenthaler of Morningstar, a research firm, wrote in twenty twenty that he no longer believes in a neat split between good investors, who study the business, and foolish ones, who don't. That picture is, in his words, "hopelessly oversimplified". Many people who trade on news, he says, are looking at company profits too. And more often than not, he says, the real victim is the overconfident investor.
+
+The economist John Cochrane gives a deeper objection. In a famous lecture, published in twenty eleven, he agreed that prices swing much more than dividends can explain. But that need not be a mood. It can mean that the reward people demand for taking risk goes up and down. Say you worry about your job in a recession, so you only buy shares if they are cheap. That isn't madness. And he points out that the two explanations, mood and risk, can look the same in the prices.
+
+You know this argument from episode forty-three, on market efficiency. It is still open.
+
+[pause 1]
+
+The data check.
+
+The claim behind Mr. Market: prices swing far more than the business behind them.
+
+I used Robert Shiller's long history of big American companies, after inflation, from eighteen eighty-one to twenty twenty-six. Shiller is a Nobel prize winner at Yale. For every month, I asked one question. How much had things changed compared with a year earlier?
+
+Share prices first. They were up or down by at least a fifth in more than one in four of those yearly comparisons.
+
+Dividends moved that much in only about one in sixteen.
+
+And the average profit of the past ten years, a rough measure of lasting earning power? It never moved by a fifth in a year. Not once.
+
+One example. Look at the year up to October nineteen seventy-four. Share prices fell by more than two fifths, after inflation. Dividends slipped by about three percent. The ten-year average profit even rose a little. The shout changed much more than the house.
+
+Now the honest footnotes. A ten-year average is smooth by design, so it was always going to look calm. And if you take the profits of a single year, the claim fails. They moved by a fifth about as often as prices did. In the year to March two thousand nine, they fell by almost nine tenths, far more than prices.
+
+So the verdict. True for dividends and for long-run profits. False for the profits of a single year. And the data shows that prices swing. It can't tell you whether the reason is mood or risk.
+
+[pause 1]
+
+Three lines for a conversation.
+
+One. "Graham's point is that investing is about how you buy, not what you buy. The same share can be an investment at one price and a gamble at another."
+
+Two. "He splits investors by effort, not by courage. The simple road is respectable."
+
+Three. "I like Mr. Market, but Cochrane has a good answer: maybe he isn't moody, maybe he just wants more pay for risk in bad times."
+
+[pause 1]
+
+Should you read it yourself? Read some chapters, not the whole book. For today's ideas, start with chapter one, on investment versus speculation. Then chapter four, on the defensive investor. Then chapter eight, on market fluctuations. If you have the new edition, read Zweig's comments after each one.
+
+Next Sunday, the tenth of January, comes part two: the margin of safety, and how Graham chooses shares.
+
+Today's episode rests on the publisher's pages, Graham's nineteen sixty-three lecture, articles about the book, and Shiller's data, not on a reading of every page. The sources are in the show notes.
+
+Educational, not financial advice.

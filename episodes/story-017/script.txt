@@ -1,0 +1,121 @@
+Hello, and welcome to Road to CIO Stories. This is story number seventeen, for Tuesday, the twelfth of January. It's a company story, told mainly from the company's own reports and academic studies. A table of the yearly numbers is in the show notes.
+
+Today: Nokia. It began as a wood pulp mill, became the world's biggest maker of mobile phones, lost that crown, and carried on as a network company. The question running through the story: how can a company look strongest just before its hardest years?
+
+[pause 1]
+
+Part one. Paper, rubber and cable.
+
+Nokia's own report to the American market regulator tells how it started. In eighteen sixty-five, a wood pulp mill was founded in Finland. Wood pulp is the soft, wet material that paper is made from. The company took its name from the nearby Nokia River.
+
+Two other Finnish firms belong to the story. One made rubber, the other made cables. In nineteen sixty-seven, they all merged into a single company, Nokia Corporation.
+
+It grew into what's called a conglomerate. That means one company that owns many businesses with little in common. Picture a village shop that also repairs shoes, sells tyres and fixes televisions. If one counter is quiet, another may be busy. But the owner has to understand them all.
+
+Nokia's list included paper, personal computers, rubber, footwear, chemicals, power plants, cables, aluminium and televisions.
+
+[pause 1]
+
+Part two. One counter stays open.
+
+In the early nineteen nineties, Nokia made a choice. Telecommunications would be its core business. That meant phones, and the networks behind them.
+
+The other counters closed. Between nineteen eighty-nine and nineteen ninety-six, Nokia sold every business on that list.
+
+The timing met a new technology. G S M was a shared digital standard for mobile phones. A standard is an agreed set of rules, like a common plug and socket, so that equipment from different makers works together. In nineteen ninety-one, the world's first G S M call was made on Nokia equipment, over a Finnish network that Nokia had built.
+
+Then came the climb. The research firm Dataquest named Nokia the number one mobile phone vendor for nineteen ninety-eight. That year, Nokia's sales were about thirteen billion euros. Only two years later, they were about thirty billion.
+
+[pause 1]
+
+Part three. The top of the mountain.
+
+Now jump to two thousand seven. Nokia's sales reached about fifty-one billion euros. Its operating profit, the profit from running the business before interest and tax, was about eight billion. To be fair, that year's sales were lifted by a new networks business shared with Siemens, which Nokia counted from April.
+
+According to figures in the study we'll meet in a moment, Nokia sold thirty-eight percent of all the world's mobile phones that year. In smartphones, its share was about half.
+
+But two thousand seven was also the year the first iPhone shipped. Phones running Google's Android software followed.
+
+In two thousand eight, Nokia's operating profit fell to about five billion euros. By two thousand ten, it was about two billion. And its share of smartphones had dropped from about half to about a third.
+
+Sales, though, were still above forty-two billion euros in two thousand ten.
+
+[pause 1]
+
+Part four. The burning platform.
+
+In February two thousand eleven, a memo by the chief executive, Stephen Elop, leaked to the press. The technology site Engadget published it. At first the site could not vouch for it. Later it said several trusted sources had confirmed it.
+
+The memo tells of a man working on an oil platform in the North Sea. The platform is burning. In the memo's words, "He decided to jump."
+
+Then it turns to Nokia. "The first iPhone shipped in two thousand seven," it says, "and we still don't have a product that is close to their experience." And one more line, which became famous: "The battle of devices has now become a war of ecosystems."
+
+An ecosystem, here, means the phone plus everything around it: the apps, the services, and the people who build them. You met the idea behind it in episode fifty-five, the network effect. The more people use a system, the more useful it becomes. More users attract more app makers, and more apps attract more users. For a system that falls behind, the same wheel turns the wrong way.
+
+That same month, Nokia announced a broad partnership with Microsoft. Its new smartphones would run Microsoft's Windows Phone software. The first ones came out in October, under the name Lumia.
+
+The partnership did not turn things round. Nokia made an operating loss of about one billion euros in two thousand eleven. The next year, the loss was more than two billion. Sales that year were about thirty billion euros, roughly the same as a decade earlier.
+
+In September two thousand thirteen, Microsoft agreed to buy nearly all of Nokia's phone business, and to license its patents. The price was about five and a half billion euros. About thirty-two thousand people were expected to move across. That business had brought in almost half of Nokia's sales the year before. The sale closed in April two thousand fourteen. The phone king had left the phone business.
+
+[pause 1]
+
+Part five. Why did the phones lose?
+
+There is no single agreed answer.
+
+The memo gives one view, from the top: this was now a war of ecosystems, not of devices.
+
+Two researchers, Timo Vuori and Quy Huy, looked inside. Their study came out in Administrative Science Quarterly in two thousand sixteen. They carried out seventy-six interviews, with managers, engineers and outside experts. The study covers two thousand five to two thousand ten.
+
+Their view is about fear. Top managers, they write, were afraid of competitors and shareholders. Middle managers were mainly afraid of people inside the company, including their own bosses. So, the authors argue, middle managers misled the top about how things were going. And the top stayed too hopeful about how quickly the software could be fixed.
+
+Here is my own picture, not one from the study. A restaurant owner is worried about the new place across the street, and wants a new menu by Friday. The cooks know the oven is broken. But they are afraid of the owner. So they say, "It's going fine." The owner promises the guests a feast.
+
+Now the other side. The two authors themselves write: "we do not claim that fear was the only factor contributing to Nokia's decline." It is one company. And the interviews were done from late two thousand twelve, when people already knew the phones were in deep trouble. Another team, led by Juha-Antti Lamberg, argued in the journal Business History that researchers should look at Nokia's choices about technology and organisation, rather than at fear. And the fear study itself quotes a plain technical problem: Symbian, the software inside Nokia's smartphones, had an old-fashioned design, and a new system takes years to make. So fear, choices, old software and strong rivals may all have played a part.
+
+[pause 1]
+
+Part six. The other half of the house.
+
+Remember the networks: the equipment that carries calls and data. In August two thousand thirteen, Nokia finished buying out Siemens from their shared networks business.
+
+In January two thousand sixteen, Nokia began operating together with another network company, Alcatel-Lucent. For that first year, it reported an operating loss of about one billion euros. The costs in that result included the purchase itself, and joining the two companies.
+
+And the recent chapter, as of late December twenty twenty-six. In February twenty twenty-five, Nokia completed its purchase of Infinera, an optical network company. Optical means sending data as light through glass fibre. The same month, it named a new chief executive, Justin Hotard, who came from the chip maker Intel.
+
+In October that year, the chip company Nvidia agreed to invest one billion dollars in newly created Nokia shares. That gave it a stake of just under three percent. But by the end of September twenty twenty-six, it had sold more than half of those shares, according to press reports on its filing.
+
+For twenty twenty-five, the latest full year, sales were reported at nearly twenty billion euros. That is less than half of the two thousand seven peak. In its October twenty twenty-six report, Nokia said that quarterly sales to artificial intelligence and cloud customers had more than doubled from a year earlier. They were still only about one eighth of the total.
+
+[pause 1]
+
+What it teaches.
+
+One. A company's accounts look backwards. Two thousand seven has the highest sales and profit in our table, and it was the very year the iPhone arrived. Good numbers tell you how the last race went. They don't tell you who is training for the next one.
+
+Two. Leadership in one kind of product may not carry over to the next. When buyers start choosing a whole system instead of a device, the old strengths count for less.
+
+Three. Bad news has to travel upwards. A boss who hears only good news is making decisions with half a map. A useful question about any management team is: how would they find out that something is going wrong?
+
+And one limit. Nokia chose one counter in the nineteen nineties, and for years it looked brilliant. It's tempting to say, "Always focus." But we mostly hear about the bets that worked. That is survivorship bias, from episode seventeen. And focus cuts both ways: when phones went wrong, there was no rubber or paper business left to lean on.
+
+[pause 1]
+
+Now it's your turn. The sixty-second tell it back.
+
+Tell the story of Nokia out loud, in three parts. One: the situation. What was Nokia before phones, and what did it choose? Two: the problem. What changed after two thousand seven, and what are two views on why Nokia lost? Three: what happened to the company, and what it teaches. Use the words conglomerate, ecosystem and fear once each. Go.
+
+[pause 60]
+
+Here's one way to tell it. Nokia started as a Finnish pulp mill and became a conglomerate, selling everything from rubber to televisions. In the nineties, it chose telecoms, and became the world's biggest phone maker. In two thousand seven, its profit was about eight billion euros. Then the iPhone and Android arrived. One view is that rivals had built a whole ecosystem. Another is that fear inside Nokia stopped bad news from reaching the top. It sold the phones to Microsoft, and lives on as a network company. The lesson: strong numbers describe yesterday, and leaders need to hear bad news early.
+
+[pause 1]
+
+Tomorrow, Wednesday the thirteenth of January, is an investor portrait: George Soros. You'll hear his idea of reflexivity, and the story of Black Wednesday, in nineteen ninety-two.
+
+Today's facts come from Nokia's annual reports and company releases; Microsoft's release of September two thousand thirteen; the studies by Vuori and Huy and by Lamberg and colleagues; the memo as published by Engadget; and press reports on Nvidia's stake. The sources are in the show notes.
+
+This is a story about a company, not a view on its shares today.
+
+Educational, not financial advice.

@@ -1,0 +1,111 @@
+Hello, and welcome to Road to CIO Stories. This is story number thirteen, for Wednesday, the thirtieth of December. This story was moved from Monday, the twenty-eighth of December. It's an economy story, told from official records and economic historians. Today's question: how did money in Germany become almost worthless in nineteen twenty-three, and why does the country's central bank still talk about it?
+
+In story seven, about Paul Volcker, you heard that inflation lives in expectations. Today is the extreme case. Hyperinflation means prices rise so fast that people stop trusting money itself.
+
+One thing first. In nineteen twenty-three, Germany's central bank was the Reichsbank. The Bundesbank came much later.
+
+[pause 1]
+
+Part one. A war on credit.
+
+The story begins in August nineteen fourteen, with the First World War. Until then, the Reichsbank had to swap its banknotes for gold if you asked. In the first days of the war, that duty was lifted, and a brake on printing was gone.
+
+Germany paid for the war mostly with debt, not with taxes. Many people lent it their savings by buying war bonds. The plan, says the German parliament's own history of the period, was to pay the debt back after a victory, with money from the losers.
+
+Then Germany lost. In November nineteen eighteen, the state owed about a hundred and fifty billion marks. And now the winners demanded reparations, which means payments for war damage. They had to be paid in foreign money or in marks tied to gold, not in ordinary paper marks.
+
+According to the economic historian Carl-Ludwig Holtfrerich, more than half of the state's spending in the years after the war was not covered by its normal income.
+
+Who filled the gap? The Reichsbank did. The government wrote short-term I O Us, called Treasury bills, and the Reichsbank took them and paid with new money. Picture a family that pays every bill from a printing press in the cellar.
+
+[pause 1]
+
+Part two. The year of the handcart.
+
+In June nineteen twenty-two, the foreign minister, Walther Rathenau, was murdered. After that, the parliament's history says, foreign trust in Germany increasingly broke down.
+
+In January nineteen twenty-three came the next blow. In a dispute over late reparations, French and Belgian troops marched into the Ruhr, Germany's great coal and steel region. The government called for passive resistance: don't work for the occupiers. And it paid the wages of the people who stayed away from work. Less was produced, and still more new money was made.
+
+Now watch the price of bread. In January, it cost about two hundred and fifty marks. In September, about one and a half million. In November, about two hundred billion.
+
+That last number is bigger than the whole debt of the German state at the end of the war, five years earlier.
+
+Wages were paid every week, then every day, and in the end at lunchtime. Some workers fetched their pay with a handcart. By the afternoon, the parliament's history says, the money had lost about half its value. Farmers and shopkeepers held back their goods. There were riots and looting.
+
+[pause 1]
+
+Part three. Who lost, and who won.
+
+Inflation also moves wealth from one group to another. The losers were people who were owed a fixed number of marks. Savers. Pensioners. Everyone who had bought war bonds. In episode six, you met the real return: what is left after inflation. For these people, it was close to losing everything.
+
+The winners were people who owed marks. Imagine you borrowed the price of a house, and you pay it back with the price of a sandwich. The industrialist Hugo Stinnes built a business empire by taking on large debts. Farmers and landowners gained too. And one of the winners was the state itself. It could repay its own citizens in almost worthless money.
+
+[pause 1]
+
+Part four. The end, almost overnight.
+
+On the fifteenth of November, nineteen twenty-three, a new money arrived: the Rentenmark. One Rentenmark was worth one trillion paper marks. That's a one with twelve zeros. Five days later, the dollar was fixed at four point two of the new marks, the same as before the war.
+
+What stood behind the new money? On paper, a mortgage: a claim on Germany's economy. But the economist Thomas Sargent points to something else. The amount of Rentenmarks had a hard limit, and so did the part that could be lent to the government. After that, the central bank gave the government no more new credit.
+
+The state also cut its spending. About four hundred thousand public employees lost their jobs, around a quarter of the total.
+
+Prices stopped rising within weeks. The amount of central bank money kept growing strongly for months, Sargent shows. Yet prices held. A reasonable reading is that people wanted to hold money again, because they believed the state would no longer live from the printing press.
+
+[pause 1]
+
+Part five. What caused it? The argument.
+
+One side blamed reparations. The German politician Karl Helfferich argued like this. Reparations push down the mark. A weak mark makes imports dear. Then all prices rise, and the bank must print more money, so that people can pay. Printing is the result, not the cause. The head of the Reichsbank, Rudolf Havenstein, argued that while reparations went on, taking the government's I O Us was the only way to fund the state.
+
+Other economists turned the arrow around. One classic name is the Italian Costantino Bresciani-Turroni. In his account, the state covered its spending with new money, and the Reichsbank drove prices up.
+
+Holtfrerich gives reparations real weight. He puts the burden of reparations at about ten percent of national income. Germany, he argues, could not have raised the needed sums with direct taxes. So it used an inflation tax instead: the state spends freshly printed money, and everyone who holds the old notes pays, because each note buys less. It's like adding water to the soup: every bowl gets weaker.
+
+The American economist Robert Hetzel puts it this way: creating money was the economic cause. The political cause was a fragile democracy that couldn't raise the taxes for reparations.
+
+And the debate goes on. A paper from twenty twenty, in the Financial History Review, starts with foreign investors. In the middle of nineteen twenty-two, after bad political news, they suddenly stopped sending money. In that paper's view, this set off a currency crisis. Prices and wages then chased each other, and the Reichsbank made it explosive by supplying the money.
+
+[pause 1]
+
+Part six. The bank that came later.
+
+After the Second World War, money broke down again. The Nazi government and the Reichsbank had created far too much of it. In June nineteen forty-eight, the western zones got the Deutsche Mark, and many savers faced ruin.
+
+The new central bank was built so that the government could not use it to pay its bills. A law alone isn't enough: the Reichsbank became independent in May nineteen twenty-two, yet kept funding the state. In nineteen fifty-seven, the job of keeping money stable passed to a new institution, the Bundesbank.
+
+In twenty seventeen, its president at the time, Jens Weidmann, used the hyperinflation as a warning about central banks that fund a government's surging debts. He also pointed to the record. In the four decades up to nineteen ninety-eight, Germany's average inflation was the lowest in the G seven, the group of big rich democracies.
+
+Why is the memory so strong? The historian Gerald Feldman saw the inflation as a lasting trauma in Germany's collective memory. But not everyone agrees. The researchers David Barkhausen and Sebastian Teupe studied old memoirs and parliament speeches. In almost half of the memoirs, the inflation came up only in passing, or not at all. They conclude that today's trauma was largely put together later. They also cite the historian Simon Mee, who argues that the Bundesbank deliberately used the memory to defend its independence. And that independence, other research says, came from the plans of the Allies, against heavy resistance from German politicians.
+
+It's easy to think that hyperinflation brought Hitler straight to power. But he took power in nineteen thirty-three, after years of falling prices, not rising ones. In nineteen thirty-two, on average, more than a quarter of workers were unemployed. Hetzel links Hitler's rise to this deflation, this long fall in prices. Even after the hyperinflation, he notes, the Nazis had little electoral support until the Depression. But the inflation had already damaged trust in the republic.
+
+The researchers Lukas Haffert, Nils Redeker and Tobias Rommel asked Germans about the two crises. Many remembered them as one, with high prices and mass unemployment together. In a related report by Redeker, only about one in twenty-five named falling prices as a key problem of the Great Depression.
+
+[pause 1]
+
+What it teaches.
+
+One. Money is a promise. When people see no end to new money, they spend it at once, and prices run even faster. In episode one hundred and five, you heard that you can't pay for bread with bank reserves. This is the other case. Here, new money went straight into people's wages.
+
+Two. Inflation takes from lenders and gives to borrowers. Bonds and savings with fixed payments suffer.
+
+Three. The cure was not only a new banknote. It was a limit people believed in.
+
+And four, the limit of the lesson. Inflation is not the only danger. In episode one hundred and nine, you heard why central banks also stay away from falling prices. Germany lived through both within ten years. If you only remember the first, you may miss the second.
+
+[pause 1]
+
+Now, the sixty-second tell it back. Tell this story in your own words, in three parts. One: the situation. How did Germany pay for the war, and what bill came afterwards? Two: the problem. What did the Reichsbank do, and what happened to bread? Three: how did it end, and what does it teach? Use three key words: Reichsbank, inflation tax, Rentenmark. Go.
+
+[pause 60]
+
+Here's one way to tell it. Germany paid for the First World War with debt, lost, and then owed reparations. The Reichsbank filled the hole in the budget with new money. That worked like an inflation tax on everyone who held marks. In nineteen twenty-three, after the Ruhr was occupied, prices exploded, and bread cost about two hundred billion marks. Savers lost almost everything, and debtors won. In November, the Rentenmark came, with a strict limit, and the bank stopped lending to the state. Historians still argue about reparations and printing. The lesson: money lives on trust. But falling prices, less than ten years later, did damage too.
+
+[pause 1]
+
+Tomorrow is Thursday, the thirty-first of December, and we stay with money. You'll hear about the birth of the euro: from a report by a committee under Jacques Delors, to the first of January, nineteen ninety-nine.
+
+Today's facts come from the German parliament's history pages; the Bundesbank; Thomas Sargent's study of how four big inflations ended; Robert Hetzel's monetary history of Germany; and the papers named today. The sources are in the show notes.
+
+Educational, not financial advice.

@@ -1,0 +1,101 @@
+Hello, and welcome to Road to CIO Stories. This is story number fourteen, for Tuesday, the fifth of January. It's a company story, told mainly from the company's own reports and announcements. The full year-by-year table is in the show notes.
+
+Today: BioNTech, from Mainz in Germany. A research firm with no product of its own on the market became, almost overnight, one that earned billions. Then the sales fell nearly as fast as they came. The question running through the story: what do you do with a win that may never repeat?
+
+In episode thirty-seven, you met the one-off sale: every sale has to be won again, and a great year does not carry into the next. This is that lesson on a giant scale. One ground rule: this story is about the business. It is not medical advice.
+
+[pause 1]
+
+Part one. Twelve quiet years.
+
+BioNTech was founded in two thousand eight by Ugur Sahin, Özlem Türeci and Christoph Huber. Sahin and Türeci are husband and wife. The company's own history says the two of them had been working on mRNA since the mid nineteen nineties, when most researchers had overlooked it.
+
+So what is mRNA? Think of a recipe card sent down to a kitchen. The card is not the meal. It tells the cooks what to make, they make it, and soon the card is thrown away. In the body, mRNA carries instructions like that. It tells cells which protein to build.
+
+The early trials were not about a virus. They were about cancer. In twenty twelve, BioNTech started testing a personalised cancer treatment based on mRNA in people for the first time.
+
+This kind of work eats money for years before anything is sold. According to BioNTech's history, backers including Andreas and Thomas Strüngmann put in one hundred and eighty million dollars at the start. In twenty nineteen, the company sold shares to the public for the first time, on the Nasdaq exchange in New York.
+
+That year, revenue, the money coming in from customers and partners, was about one hundred and ten million euros. The loss was about one hundred and eighty million. Up to then, the company had lost money in every year of its life except one.
+
+[pause 1]
+
+Part two. Ten months.
+
+In twenty twenty, as the pandemic emerged, BioNTech started work on a vaccine. It called the programme Project Lightspeed. And in the spring, it teamed up with a giant: the American drug maker Pfizer.
+
+On the ninth of April, Pfizer and BioNTech published the terms of their deal. Pfizer paid one hundred and eighty-five million dollars at the start, part of it cash and part an investment in BioNTech's shares. The two would split the development costs equally. But Pfizer would pay the whole bill first. BioNTech would pay back its half later, once the vaccine was being sold.
+
+Imagine a young baker and a big supermarket chain. The baker has the recipe. The chain has the money, the lorries and the shops. The chain says: I'll pay for the new oven now, and you pay me back your half when the bread sells.
+
+There was also a bet on factories. The partners said they would build up production "at risk". That means spending on capacity before knowing if the product would be approved. That autumn, BioNTech bought a factory in Marburg, in Germany. Remember that name.
+
+In December twenty twenty, theirs became the first mRNA vaccine approved, or authorised for emergency or conditional use. BioNTech's history says it was developed within ten months. In its annual filing for that year, the company put its own position plainly: "Prior to this, we had not sold or marketed any products in our pipeline."
+
+[pause 1]
+
+Part three. The flood.
+
+In twenty twenty-one, the partners delivered about two point six billion doses around the world. BioNTech's revenue reached about nineteen billion euros. Two years earlier it had been about a tenth of one billion. The profit in that single year was more than ten billion.
+
+How can a company of that size earn so much? Part of the answer is the deal. In Pfizer's sales territories, BioNTech mostly did not book the full price of each dose. It booked its share of the profit. That share arrives with most of the costs already taken off, so a large part of it can fall through to BioNTech's own profit.
+
+Now a detail worth noticing. At the end of that record year, BioNTech had less than two billion euros of cash. Yet it had just reported a profit of more than ten. Where was the rest? Mostly, it was still on its way. More than twelve billion was owed to the company, mainly because its share of the profit from Pfizer is paid with a delay. Think of a wedding caterer in a wonderful summer. The invoices are written, but the money hasn't landed yet. Profit is not the same as cash in the bank.
+
+The cash did come. By the end of twenty twenty-two, after a second huge year, there were almost fourteen billion euros in the bank.
+
+[pause 1]
+
+Part four. The tide goes out.
+
+Then came the turn. In twenty twenty-two, revenue was still about seventeen billion euros. A year later, it was less than four. One reason the company gave was that Pfizer had written down the value of its stock of vaccines. A write-down means admitting that goods in the warehouse are worth less than you thought. Because BioNTech shares the profit, it shares that pain too. In that one year, Pfizer's write-downs took about nine hundred million euros off BioNTech's revenue.
+
+There was still a profit that year, of a little under one billion. In twenty twenty-four, it became a loss.
+
+The latest full year, as of today, is twenty twenty-five. Revenue was just under three billion euros. The loss was about one point one billion. A large part of that loss came with legal proceedings and settlements. The company also publishes an adjusted figure, which leaves such items out, and on that measure the loss was about a tenth of one billion. When you see two numbers like that, ask what was left out.
+
+But compare the spending. In twenty nineteen, BioNTech put a bit over two hundred million euros into research and development. By twenty twenty-five, it was roughly nine times as much. Sales came down, but research stayed high. The company was now spending on the field it started with: cancer.
+
+[pause 1]
+
+Part five. A second act, and a goodbye.
+
+In June twenty twenty-five, BioNTech signed another partnership, this time with the American drug maker Bristol Myers Squibb. The subject was an experimental cancer medicine, an antibody still in trials. Bristol Myers agreed to pay one and a half billion dollars at the start, and two billion more in fixed payments over the following years. Costs and profits are to be shared broadly half and half. This time, BioNTech already had billions of its own. It still chose to share the risk.
+
+The same year, it bought CureVac, another German mRNA company, in a share deal valued at about one and a quarter billion dollars.
+
+Then came the cuts. In twenty twenty-six, it set out to leave several factories, because demand for the vaccine had dropped sharply. In September, the trade press reported that the search for buyers had failed for three German sites. One of them is Marburg, the factory bought in the race of twenty twenty. It is due to close at the start of twenty twenty-eight.
+
+And the founders? In March twenty twenty-six, Sahin and Türeci announced they would leave to build a new, independent company for the next generation of mRNA. It was to use technology licensed from BioNTech. At the end of November, both left BioNTech's management board. In December, the plan changed. The two companies said they had "mutually agreed" not to go ahead with their deal. As of mid-December, the next chief executive, Guido Oelkers from the drug maker Sobi, was due to start on the eleventh of January.
+
+The latest results came out in November. BioNTech made a profit in the third quarter, but a loss over the first nine months. At the end of September, it held about sixteen billion euros in cash and securities.
+
+[pause 1]
+
+What it teaches.
+
+First: a one-off win is not a steady income. A subscription starts each year with customers already on board. A pandemic product does not. When demand falls, revenue can drop quickly, but factories and staff take years to wind down. Losses can grow in that gap.
+
+Second: sharing a risk also means sharing the reward. With Pfizer, BioNTech gave up part of the upside, and in return it did not have to pay the whole bill first.
+
+Third: a pile of cash buys time, not success. It lets a company keep doing research through years of losses. But money cannot make a medicine work.
+
+Now a counter-view. You could argue: if the win can't be repeated, give more of the money back to the owners. BioNTech did some of that, with a special dividend proposed after the record year and with share buybacks. How much to return and how much to risk on research is a fair debate, and the answer isn't known yet.
+
+And one warning. You met survivorship bias in episode twenty-two, on backtesting. We tell the story of the firm whose vaccine worked. The research firms that spent everything and sold nothing rarely get an episode.
+
+[pause 1]
+
+Now, the sixty-second tell it back. Tell this story in your own words, in three parts. One: the situation. What was BioNTech before twenty twenty, and how did it share the risk with Pfizer? Two: the problem. What happened to sales after the record year? Three: what the company did with the money, and what it teaches. Use two or three key words: one-off win, shared risk, buys time. Go.
+
+[pause 60]
+
+Here's one way to tell it. BioNTech was a German research firm, founded in two thousand eight, working on mRNA and cancer. It lost money almost every year. In twenty twenty it teamed up with Pfizer, which paid the development bill first and shared the profit. Their vaccine arrived within ten months. A year later, revenue was about nineteen billion euros. But it was a one-off win. Sales collapsed, and by twenty twenty-four the company was making losses again. It spent heavily on cancer research, found a new partner, and set out to close factories. The lesson: cash buys time, but it cannot promise a second success.
+
+[pause 1]
+
+Tomorrow, Wednesday, the sixth of January, we meet an investor: David Swensen, and the Yale model.
+
+Today's facts come mainly from BioNTech's annual filing and results releases, its official history, and the partnership announcements with Pfizer and Bristol Myers Squibb. The sources are in the show notes. This is a story about a company, not a view on its shares today.
+
+Educational, not financial advice.
