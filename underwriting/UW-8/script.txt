@@ -1,0 +1,131 @@
+Welcome back to your Daily Brief. It's Wednesday, the thirteenth of January, and this is part eight of Inside Insurance. For the markets, listen to The Flow.
+
+In the first part, there was a valley with one thousand houses, and a flood that hit them all in the same night. I promised that it would come back. Today it does. The question is: who protects the insurer?
+
+Three ideas. One: sharing everything, like partners. Two: paying only for the big ones. Three: the hidden heap, many risks that fall together.
+
+The first two are types of reinsurance. That's insurance for insurers. The insurer passes on a part of its risk to another company, the reinsurer, and pays a premium for it. The biggest names are Munich Re and Swiss Re. Both words end in R E, and that stands for reinsurance.
+
+[pause 1.2]
+
+Idea one. Sharing everything.
+
+Two friends open a food truck. They agree: you get thirty percent of everything. Thirty percent of the sales, and thirty percent of every broken fridge. There's nothing to argue about.
+
+[pause 1]
+
+In insurance, this is called a quota share. The reinsurer takes a fixed share of every contract, for example thirty percent. It gets thirty percent of the premiums, and it pays thirty percent of every claim. The large ones and the tiny ones.
+
+Why would an insurer do that? Because it can sell more without carrying everything itself. It needs less of its own capital. And in return, it gives away a part of its profit.
+
+[pause 1]
+
+Example one. A young insurer wants to grow, but its capital is small. With a quota share of fifty percent, it can take on twice as many customers with the same capital behind them. Roughly, at least.
+
+Example two, where it doesn't help enough. The insurer carries a factory worth two hundred million euros, and passes on thirty percent. The factory burns down. The insurer still has to pay one hundred and forty million. That can be far too much. A quota share makes everything smaller. But a giant that's a bit smaller is still a giant.
+
+So in short: in a quota share, the reinsurer is a partner in everything, good and bad.
+
+[pause 1.2]
+
+Idea two. Only the big ones.
+
+Now think of your health costs. Plasters and cough syrup you pay yourself. But if you need an operation, you want someone else to pay.
+
+[pause 1]
+
+This is called excess of loss. The insurer pays every loss up to an agreed amount by itself. Above that, the reinsurer pays, up to a limit. If you remember the deductible from Monday, you already understand it. It's a deductible for insurers.
+
+The mechanism: the small claims stay at home, where they're predictable. Only the rare and large ones travel on. So the insurer keeps most of its premium, and sleeps better.
+
+[pause 1]
+
+Example one. The insurer pays the first ten million of any fire. The reinsurer pays what's above, up to one hundred million. A fire costs sixty. The insurer pays ten, and the reinsurer pays the rest.
+
+Example two, where it breaks. A storm brings five thousand small claims of twenty thousand euros each. Together, that's one hundred million. But no single claim reaches the ten million. If the contract counts each claim separately, the reinsurer pays nothing at all. For that, the insurer needs another version, one that adds up everything from the same event. It's called catastrophe cover.
+
+[pause 1]
+
+You'll also hear two other words. A treaty covers a whole book of contracts automatically, for a year. Facultative means that one single risk is offered to the reinsurer, and it can say yes or no. An underwriter with an unusually large factory on the desk often needs the second kind.
+
+So in short: excess of loss takes away the big shocks, and you have to ask what is counted, each risk or the whole event.
+
+[pause 1.2]
+
+A checkpoint. An insurer has a hundred thousand cars in one city. It's afraid of hail. Which protection fits: one that looks at each car, or one that adds up the whole event?
+
+[pause 3]
+
+The one that adds up the event. No single car is a big loss. But fifty thousand dented cars on one afternoon are.
+
+[pause 1.2]
+
+Idea three. The hidden heap.
+
+You put one book on a shelf. No problem. You add another, and another. Each book is light, and nobody ever decided to put a hundred kilos on that shelf. One night, it falls off the wall.
+
+[pause 1]
+
+In insurance, this is called accumulation. Many risks, each one fine on its own, can be hit by the same event. The danger isn't in any single contract. It's in the heap.
+
+[pause 1]
+
+How does it happen? One underwriter insures a factory by the river. A colleague insures a warehouse in the same street, and a third the ships in the harbour. Each of them made a good decision. Nobody saw the whole. So large insurers collect the addresses of their risks, run a flood or a storm through a computer model, and set limits: so much in this area, and no more.
+
+[pause 1]
+
+A real example. In August two thousand and five, Hurricane Katrina hit the American Gulf coast. It's still the most expensive natural catastrophe that insurers have ever had. In the prices of twenty twenty-four, it cost them about one hundred and five billion dollars. Houses, factories, ships and oil platforms were hit by the same storm. And the models had a hole: before Katrina, they mostly looked at the wind, not at the water. The reinsurers did their job. By their own association's estimate, they carried about half of the losses from that autumn's three great hurricanes. So the damage in Louisiana was paid, in part, in Munich, Zurich and Bermuda.
+
+[pause 1]
+
+And a modern example, where a map doesn't help. In July twenty twenty-four, a security company called CrowdStrike sent out a faulty update. Computers crashed all over the world, in airports, hospitals and banks, on the same morning. There was no storm and no hacker. The insured damage was estimated at somewhere between a few hundred million and one and a half billion dollars. That was still bearable. But it showed that cyber risks can also share one valley, without being anywhere near each other. The valley is the software they all use.
+
+An asset manager knows this feeling. It's what happens when shares that looked independent all fall on the same day.
+
+So in short: don't only ask whether a risk is good. Ask what else goes wrong on the same day.
+
+[pause 1.2]
+
+What about prices today? Reinsurance has its own wave. After several profitable years for reinsurers, there's a lot of capital, so prices have been falling. In August, the rating agency Fitch expected them to fall further in twenty twenty-seven, unless a very large catastrophe came first. Many of these contracts start on the first of January. So the new prices are just coming out. For an underwriter, one thing matters: when reinsurance gets cheaper, insurers can offer more, and that pushes prices down for everybody.
+
+And our example company? Large groups often pass risks around inside the family first. Allianz Re, for example, takes on risks from the group's own companies. So one part of the group sees many of the heaps at once.
+
+[pause 1.2]
+
+Interview corner. The question: "This is a very good factory. Why might we still say no?"
+
+Try it out loud.
+
+[pause 7]
+
+A good answer: "Because a good risk can sit in a bad place for us. If we already insure many buildings along the same river, one flood could hit all of them together. That's accumulation. I'd check how much we already have in that area, and whether we're close to our limit. Then I'd see if we can take a smaller share, or if reinsurance can carry a part of it. If not, I'd decline, and tell the broker that it's not about the quality of the factory."
+
+[pause 1.2]
+
+A short quiz. Question one. What's the difference between a quota share and excess of loss?
+
+[pause 5]
+
+In a quota share, the reinsurer pays a fixed part of every claim. In excess of loss, it pays only what's above an agreed amount.
+
+[pause 1]
+
+Question two. What is accumulation?
+
+[pause 5]
+
+Many risks that can be hit by the same event.
+
+[pause 1]
+
+Question three. Why was CrowdStrike a warning for insurers?
+
+[pause 5]
+
+Because one faulty update hit companies all over the world on the same day. The shared software was the valley.
+
+[pause 1.2]
+
+Three sentences to finish. A quota share splits everything, and excess of loss takes the big shocks. Good single decisions can still build a dangerous heap. So somebody has to watch the whole, and not just the single contract.
+
+And who is that somebody? Who decides what an underwriter may decide? That's the next part: rules, limits and control. We'll also hear about a case where the control came too late. See you there. Educational, not financial advice.

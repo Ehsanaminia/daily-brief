@@ -1,0 +1,139 @@
+Welcome back to your Daily Brief. It's Monday, the eleventh of January, and this is part six of Inside Insurance. For the markets, listen to The Flow.
+
+On Friday we looked at Oakline, our invented furniture factory. We asked our four questions, and we drew two pictures: the bad day and the worst day. Today, the broker who works for Oakline is waiting for our offer.
+
+Three ideas. One: what is inside a price. Two: the three levers that change a contract. Three: why some insurance is finished after a year, and some comes back after ten.
+
+[pause 1.2]
+
+Idea one. What's inside the price.
+
+Think of a sandwich at the station. In the price, there's the bread and the cheese. There's the rent and the person behind the counter. And there's something for the owner, who put money into the shop and could lose it. Three layers.
+
+[pause 1]
+
+An insurance price has the same three. First, the expected claims: what this risk will cost on average, over many years. Second, the costs: staff, computers, and the broker's pay. Third, a reward for the capital. The insurer has to keep money ready for the bad year, and the owners of that money want something for it.
+
+Underwriters call the result the technical price. It's the price that the risk really needs.
+
+[pause 1]
+
+What moves it? More danger lifts the first layer. A risk with a small chance of an enormous loss lifts the third one, because it ties up a lot of capital, even when nothing happens for years.
+
+[pause 1]
+
+Example one. For Oakline, our models and our experience say: about sixty thousand euros a year in expected claims. With costs and the reward for capital on top, the technical price comes to about one hundred thousand.
+
+Example two, where people fool themselves. The broker says: "Oakline hasn't had a fire in ten years. So the expected claims are zero." No. If a large fire comes only once in two or three hundred years, then ten quiet years are completely normal. The absence of a loss isn't the absence of a risk.
+
+[pause 1]
+
+Now the market. The technical price is one hundred. A competitor offers eighty. You can go a little lower, if you have a good reason. But write down the reason, and know how far you are below the technical price. If you do that for every customer, the whole book is too cheap.
+
+An asset manager knows this. It's the difference between the value of a share and its price.
+
+So in short: expected claims, costs, and a reward for capital. The market sets the price you get. The technical price tells you if you should take it.
+
+[pause 1.2]
+
+Idea two. Three levers.
+
+Imagine you lend your car to a friend. You could say: the first scratch is on you. You could say: I pay up to a thousand euros, and no more. Or you could say: not on the motorway. With three sentences, you've changed the deal, without touching the price.
+
+[pause 1]
+
+These are the levers of an insurance contract. The first scratch is the deductible, the part of each loss that the customer carries. The "no more than" is the limit, the most that the insurer pays. And the motorway is the exclusion, something that isn't covered at all.
+
+[pause 1]
+
+What do they do? A higher deductible takes away the many small claims. And it makes the customer more careful, because their own money is at stake. Remember moral hazard from Friday: people who are insured can become less careful, because someone else pays. The deductible is the medicine. A lower limit cuts off the worst day. And an exclusion takes out a danger that nobody can price, or that belongs in another policy.
+
+[pause 1]
+
+Example one. Oakline finds one hundred thousand too expensive. We offer eighty-five, but the deductible goes up. Oakline carries the first hundred thousand of each loss, instead of the first ten thousand. Both sides are happy. We don't have to handle small claims, and Oakline has a reason to clean up the wood dust.
+
+We add one more thing. Within six months, Oakline has to put sprinklers in the store. An offer can depend on something like that.
+
+[pause 1]
+
+Example two shows how a single word can break. In twenty seventeen, a cyberattack called NotPetya hit companies all over the world. The drug maker Merck claimed about one point four billion dollars under its property insurance. Some insurers refused. Their contracts excluded war, and they said that the attack came from Russia and was aimed at Ukraine. The courts in New Jersey disagreed. The old war clause wasn't written for something like this. In early twenty twenty-four, the last insurers settled. Allianz was one of them.
+
+The lesson: an exclusion is worth only as much as its words. If you mean cyberattacks, write cyberattacks.
+
+[pause 1]
+
+So in short: deductible, limit and exclusion change the risk itself. Often they're better than an argument about the price.
+
+[pause 1.2]
+
+A checkpoint. A customer has thirty small claims a year, a broken window here, a stolen drill there. Which lever would you use first?
+
+[pause 3]
+
+The deductible. If the customer carries the small losses, they disappear from your desk, and the price can come down.
+
+[pause 1.2]
+
+Idea three. Short and long tails.
+
+Some bills come at once. You drop a cup, you see it, you buy a new one. Other bills take their time. A builder makes a small mistake with a roof, and the water shows up in the living room eight years later.
+
+[pause 1]
+
+Insurance has both kinds. A fire in a factory is a short tail. You know the same night that it happened, and usually within a year or two what it costs. Liability is often a long tail. A customer is hurt by a product today, a lawyer writes a letter in three years, and a court decides in seven.
+
+[pause 1]
+
+Why does that matter? With a long tail, you sell today, and you learn the true cost many years later. In between, wages, medical bills and court awards can go up. So a mistake in the price stays hidden for a long time, and is repeated every year until somebody notices. On the other hand, the float stays longer, and earns more.
+
+[pause 1]
+
+Example one. A hailstorm in June. By Christmas, most of the damage is paid, and in January you can correct the price. Example two, the misleading one. A liability book looks fantastic in its first year: hardly any claims. Is it good? Nobody knows yet. The letters from the lawyers haven't been written.
+
+So in short: a short tail tells you quickly if you were wrong. A long tail lets you be wrong for years.
+
+[pause 1.2]
+
+Now a quick tour of the main covers, one line each. Property pays when your own things are damaged. Business interruption pays for the standstill afterwards. Liability pays when you hurt others, or damage their things. Cyber pays after an attack on your systems: for experts, for lost income, and for claims from others. And directors and officers insurance, D and O, protects managers when somebody claims that they made a wrong decision.
+
+You don't have to know the details. But be ready to say which ones have the longer tail: the ones where somebody else has to make a claim against you.
+
+[pause 1.2]
+
+Interview corner. The question: "The broker says your price is too high. What can you offer, apart from a discount?"
+
+Try it out loud.
+
+[pause 7]
+
+A good answer: "I'd first ask what matters most to the customer. Then I'd look at the terms. If they carry more of each loss themselves, with a higher deductible, the price can come down for a good reason. We could also adjust the limit, or agree on improvements, for example sprinklers within six months. What I wouldn't do is go far below the technical price just to win. Then the customer is happy today, and the book has a problem tomorrow."
+
+[pause 1.2]
+
+A short quiz. Question one. Which three layers are inside the technical price?
+
+[pause 5]
+
+Expected claims, costs, and a reward for the capital.
+
+[pause 1]
+
+Question two. Why does a higher deductible help against moral hazard?
+
+[pause 5]
+
+Because the customer's own money is at stake, so they're more careful.
+
+[pause 1]
+
+Question three. Why is a new liability book hard to judge after one year?
+
+[pause 5]
+
+Because it has a long tail: many claims only arrive years later.
+
+[pause 1.2]
+
+Three sentences to finish. The technical price is what the risk needs. The deductible, the limit and the exclusions shape what you really take on. And the tail decides how soon you find out whether you were right.
+
+In the next part, we meet the person on the other end of the phone: the broker. Who they are, whose side they're on, and how to work with them. See you there. Educational, not financial advice.

@@ -73,14 +73,14 @@ New idea: a futures contract on a rate or a bond is a price agreed today for lat
 ## Dates (slot C, one a day)
 | Date | Slot C | What it moves |
 |---|---|---|
-| Tue 29 Dec | RM-1 | FI-02 to Tue 5 Jan |
+| Tue 29 Dec | RM-1 | FI-02 (now Tue 19 Jan) |
 | Wed 30 Dec | RM-2 | the Wednesday series lesson to the next open C slot |
 | Thu 31 Dec | RM-3 | a review slot |
 | Fri 1 Jan | RM-4 | a review slot |
 | Sat 2 Jan | RM-5 | the Saturday series lesson to the next open C slot |
 | Sun 3 Jan | FP-3 | the Sunday series lesson; it needs this mechanism, so it plays after RM-5 |
 
-Moved from 26 to 31 Dec by Ehsan's pause (25 Dec 2026: no episodes on 26, 27 and 28 Dec). DC-06 stays Mon 4 Jan.
+Moved from 26 to 31 Dec by Ehsan's pause (25 Dec 2026: no episodes on 26, 27 and 28 Dec). DC-06 moved on 27 Dec: Inside Insurance takes slot C from Mon 4 to Fri 15 Jan.
 
 ## After the series
 - D reviews may re-explain one RM scenario a day, fully told, no question, until RM-5 has played. From Tue 5 Jan, D may ask about single scenarios already told.

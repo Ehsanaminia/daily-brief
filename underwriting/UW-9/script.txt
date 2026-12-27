@@ -1,0 +1,141 @@
+Welcome back to your Daily Brief. It's Thursday, the fourteenth of January, and this is part nine of Inside Insurance. For the markets, listen to The Flow.
+
+So far, our underwriter has been quite free. They ask questions, set a price, and talk to brokers. Today we ask: who controls the underwriter? That sounds dry. But it's about one of the most expensive mistakes an insurer can make: letting one person promise too much.
+
+Three ideas. One: how much may you decide alone? Two: who checks afterwards? Three: who watches the watchers?
+
+[pause 1.2]
+
+Idea one. How much may you decide alone?
+
+Think of a company credit card. The trainee may spend fifty euros. The team leader may spend a thousand. For a new car, you ask the boss. Nobody feels insulted. It just means that a big mistake needs more than one person.
+
+[pause 1]
+
+In insurance, this is called underwriting authority. It's written down for each person: which types of risk, up to which amount, in which countries, and with which terms. If a risk is larger, or unusual, you pass it up to somebody with more authority. That's called a referral.
+
+[pause 1]
+
+Why does it work? Two reasons. A bigger loss gets more experienced eyes. And a second person sees what the first one didn't want to see, because they had fallen in love with the deal.
+
+[pause 1]
+
+Let's walk through one, step by step. The broker calls. Oakline is buying a competitor, and now it needs cover for a hundred million euros. Your authority ends at sixty.
+
+Step one: you don't promise anything. You tell the broker that you need approval, and by when you'll have it.
+
+Step two: you write a short note. What's the risk, what do I recommend, at what price, and what worries me?
+
+Step three: your senior colleague reads it, and asks questions. For example: is the second factory by the same river?
+
+Step four: the answer comes. Yes, but only with sprinklers in both stores, and with a part passed on to reinsurers.
+
+Step five: the decision goes into the file, with the name and the date. Only then do you quote.
+
+[pause 1]
+
+That's a good example. Now one that breaks. The amount is a hundred, and your authority is sixty. Someone has a clever idea: let's write two contracts of fifty. On paper, each one is fine. In reality, it's one customer, and if both factories stand by the same river, one flood hits both. A good rule looks at the whole customer, not at a single sheet of paper.
+
+An asset manager lives with the same thing. A fund has limits for a single share, for the same reason.
+
+So in short: small decisions alone, big ones together, and no slicing.
+
+[pause 1.2]
+
+Now a true story. In Sydney, there was a small firm called B C C. It wasn't an insurer itself. It was an agency that signed policies in the name of a larger insurer, within limits that were set for it. The policies protected companies against customers who don't pay. One of its clients was a finance firm, Greensill. Over time, the cover for Greensill grew to more than ten billion Australian dollars. By its own earlier account, B C C had about two dozen employees.
+
+In July twenty twenty, B C C dismissed a senior manager. Court documents give the company's reason: acting outside the limits of his authority. That's the company's side, and no court has decided whether it's right. B C C also decided not to renew the cover. In March twenty twenty-one, it ran out, and within days Greensill collapsed. Its investors, among them clients of a large Swiss bank, had to wait years for their money. The last big lawsuits about these policies ended only in the autumn of twenty twenty-six, with settlements, and the terms are secret.
+
+All of this comes from court documents and press reports. I'm not judging any person here. The question for us is simple. How can cover of ten billion grow in a firm of that size, without somebody ringing a bell? That question is bigger than one person. It's about limits, reports, and who reads them.
+
+[pause 1.2]
+
+A checkpoint. Which signal would have been visible early, even to someone who understands nothing about finance? Think for a moment.
+
+[pause 3]
+
+The size. Ten billion for one single client, in a firm with two dozen people. You don't need a model to see that this heap is too high for that shelf.
+
+[pause 1.2]
+
+Idea two. Who checks afterwards?
+
+In a good hospital, doctors meet and go through cases together, also the ones that went well. They don't look for someone to blame. They want to know whether the decision was right with what was known at the time.
+
+[pause 1]
+
+Underwriters do that too. It's called peer review. An experienced colleague, who didn't write the contract, takes a sample of the files. Some are chosen because they're large or unusual, and some at random, so that nobody can feel too safe.
+
+What do they check? Was the person allowed to decide this? Were the important questions asked? Is there a reason for the price, above all if it's below the technical price? Are the words in the contract what was agreed? And were the customer and the countries checked against the sanctions lists? These are the lists of people and companies that nobody may do business with.
+
+[pause 1]
+
+Example one. A reviewer finds the same gap in seven of twenty files: nobody wrote down when the sprinklers were tested. That isn't seven bad people. That's one bad form. You change the form, and the problem is gone.
+
+Example two, the misleading one. A file has no claim, so everyone says it was a good decision. But the underwriter never asked about the river. They were lucky. And another file ends in a huge fire, although every step was right. So don't judge a decision only by how it ended. Judge it by what could be known.
+
+So in short: peer review checks the decision, not the luck.
+
+[pause 1.2]
+
+Idea three. Who watches the watchers?
+
+In football, there are the players, there's the referee, and after the match somebody looks at the referee. If the players were their own referee, the game would be faster, and nobody would trust the result.
+
+[pause 1]
+
+Many insurers speak of three lines. The first line is the business: the underwriters and their managers. They own the risk, and control themselves first. The second line sets the rules and watches: risk management, compliance, and the actuaries, the mathematicians of insurance. The third line is internal audit. It belongs to the company, but it's independent of the managers it checks, and it reports to the top.
+
+In Europe, this isn't just a good idea. Solvency Two asks insurers for four such functions: risk management, compliance, internal audit, and the actuarial function. And that last one has to give an opinion on the underwriting policy.
+
+[pause 1]
+
+An example from a public report. The Allianz company for large corporate risks describes an underwriting committee. The chief underwriting officer leads it. It decides on new products, and on exceptions from its own standards. The chief risk officer sits at the table too, without a vote, but with a veto. Think about that for a moment. The person who can't win a vote can still stop it.
+
+[pause 1]
+
+Now the example that breaks. More control isn't always better. If every little decision needs five signatures, good brokers go elsewhere, and people start to sign without reading. So good governance has two sides: strict where it's dangerous, and simple where it isn't.
+
+That's why many insurers are now cleaning up their rules. Can a standard case go through automatically? Are there two forms that ask the same thing? Does the new artificial intelligence help the underwriter, and can a human still explain the decision? The European insurance supervisor published its view on that in August twenty twenty-five. The short version: the more an A I decides that matters to customers, the more control it needs.
+
+So in short: one line plays, one line is the referee, one line checks the referee. And the rules should be as simple as the risk allows.
+
+[pause 1.2]
+
+Interview corner. The question: "A colleague accepted a risk above their authority. The deal is good, and nothing has happened. What do you do?"
+
+Try it out loud.
+
+[pause 7]
+
+A good answer: "I'd report it, even though the deal looks good. First I'd make sure of the facts: what was the limit, what was accepted, and are we already bound? Then the risk goes to somebody with the right authority, who decides whether we keep it, change it, or share it with a reinsurer. After that, I'd ask why it happened. If it was a mistake, perhaps the limit wasn't clear, or the system didn't stop it, and we can fix that. That there was no loss is luck. It doesn't make the decision right."
+
+[pause 1.2]
+
+A short quiz. Question one. What is a referral?
+
+[pause 5]
+
+You pass a risk that's above your authority to somebody who's allowed to decide it.
+
+[pause 1]
+
+Question two. Why does a peer review pick some files at random?
+
+[pause 5]
+
+So that every file can be checked, not only the large ones, and nobody can feel too safe.
+
+[pause 1]
+
+Question three. What are the three lines?
+
+[pause 5]
+
+The business itself, then risk management and compliance, then internal audit.
+
+[pause 1.2]
+
+Three sentences to finish. Authority says who may decide what, and a referral brings in more eyes. Peer review checks the decision, not the luck. And three lines keep the game fair, as long as the rules stay simple enough to use.
+
+In the next part, the last one, you're the one who has to answer. Five interview questions, and the most important German words. See you there. Educational, not financial advice.

@@ -1,0 +1,139 @@
+Welcome back to your Daily Brief. It's Friday, the eighth of January, and this is part five of Inside Insurance. For the markets, listen to The Flow.
+
+Today you sit at the underwriter's desk. A file arrives. It's a furniture factory, let's call it Oakline. It's an invented company, and it stays with us until the end of the series. Oakline makes tables and beds. It has one big building, two hundred employees, and a lot of wood. It wants insurance against fire.
+
+What do you need to know? Three ideas today. One: four questions that open up any building. Two: how bad could it get? Three: why the customer has to tell you the truth, and why you have to ask.
+
+[pause 1.2]
+
+Idea one. Four questions.
+
+Imagine a friend asks you to look after their dog for a week. You wouldn't just say yes. How big is it? What does it do all day? Is there a fence? And who lives next door? With these four questions, you know most of what you need.
+
+[pause 1]
+
+Property underwriters have the same four, and a short word for them: cope. C, O, P, E. The letters stand for construction, occupancy, protection, and exposure.
+
+Construction: what is the building made of? Steel, concrete, or wood?
+
+Occupancy: what happens inside? An office and a paint shop can be in the same building, and still be completely different risks.
+
+Protection: what stops a fire? Sprinklers, alarms, fire doors, and how far away is the fire brigade?
+
+Exposure: what can come from outside? A river, a forest, or the fireworks store next door.
+
+[pause 1]
+
+The mechanism: the first two tell you how easily a fire starts and spreads. The third tells you how quickly it's stopped. And the fourth tells you what could hit the building, even if the owner does everything right.
+
+[pause 1]
+
+Example one, Oakline. Construction: a concrete hall with a wooden roof. Occupancy: sawing and painting, so there's wood dust and paint. That's a real danger. Protection: sprinklers in the hall, but none in the store. Exposure: a small river, two hundred metres away. You can already see the three points you want to talk about: the dust, the store, and the river.
+
+Example two, where a good answer misleads. The form says: sprinklers, yes. Wonderful. But when were they last tested? And were they built for wood, or for the office furniture that used to be stored there? A yes on a form isn't the same as a sprinkler that works. That's why insurers send risk engineers, people who visit the site and look for themselves.
+
+So in short: construction, occupancy, protection, exposure. Four questions, and then check the answers.
+
+[pause 1.2]
+
+Idea two. How bad could it get?
+
+When you park your car under an old tree, two pictures come to mind. The likely one: a small branch falls, and you get a scratch. The ugly one: the whole tree comes down. You know that the second one is rare. But you'd still like to know what it would cost.
+
+[pause 1]
+
+Underwriters draw these two pictures for every large risk. The first is the probable maximum loss, P M L for short. It's the largest loss you'd reasonably expect. One thing may go wrong, for example one sprinkler line is out of order, but the rest of the protection holds. The second is the maximum foreseeable loss, M F L. It's the worst you can imagine: the sprinklers fail, and the fire brigade is late. Companies use these terms a bit differently, so always ask what the number in front of you means.
+
+[pause 1]
+
+Why does it matter? The first picture helps you with the price, together with the small claims of an average year. The ugly one tells you how much of this risk you can afford to carry.
+
+[pause 1]
+
+Example one. The building and the machines at Oakline are worth forty million euros. If most of the protection holds, you expect a bad fire to cost about ten million. If everything fails, the hall is gone: forty million.
+
+Example two, where people forget something. After the fire, there's no factory for a year. No tables, no sales, but wages and rent still have to be paid. This is called business interruption. At Oakline it could add another fifteen million. So the ugly picture isn't forty. It's more like fifty-five. In many large claims, it's the standstill that hurts most.
+
+An asset manager cares, because one single building can cost more than a whole year of premiums from a hundred others.
+
+So in short: one number for a bad day, one for the worst day, and never forget the standstill.
+
+[pause 1.2]
+
+A checkpoint. Imagine Oakline had two halls instead of one, with fifty metres of empty ground between them. Does that change the ugly picture?
+
+[pause 3]
+
+Yes. If a fire can't jump from one hall to the other, the worst case is one hall, not two. That empty ground is worth money. And if somebody fills it with stacks of wood, that value is gone.
+
+[pause 1.2]
+
+Idea three. The truth, and how you get it.
+
+If you sell your used car, you know about the strange noise in the engine. The buyer doesn't. An honest seller tells. A smart buyer asks.
+
+[pause 1]
+
+Insurance has the same gap. The customer knows their factory, and you don't. So the law gives the customer a duty to answer. In Germany, before the contract is signed, the customer has to tell the insurer the important facts that the insurer has asked for in writing. If they hide something on purpose, or out of gross carelessness, the insurer may be able to step back from the contract, as long as it warned the customer about this beforehand. And "in writing" can simply mean an email.
+
+[pause 1]
+
+Now look at the mechanism. The duty is tied to your question. So if you ask badly, you get a bad risk, and a weak position in a dispute. Good questions protect both sides.
+
+[pause 1]
+
+Example one. You ask in writing: did you have any fires in the last five years? Oakline says no. After a big loss, you find out there were two. That's a serious problem for Oakline.
+
+Example two. You forgot to ask about the paint store. Oakline didn't mention it either. Now it's burnt down. For an ordinary oversight, it's mostly your problem. You had the chance to ask.
+
+[pause 1]
+
+And there's a cousin of this problem. When people are insured, some become less careful, because someone else pays. It's called moral hazard. We'll see next week how a contract can deal with it.
+
+So in short: ask clearly, ask in writing, and read the answers.
+
+[pause 1.2]
+
+So what's in a good file? Whatever the type of insurance, five things come up again and again. What does the company do, and where? What are the values, or the sales? What losses did it have in the last five years or so? What does it do to prevent them? And what cover does it want, starting when?
+
+Then each type has its own questions. For liability: what do you sell, and to which countries? America is a question of its own. For cyber: do you use a second step at login, and do you have backups that a hacker can't reach? For managers' cover: how healthy are the finances? The full checklist is in the show notes.
+
+[pause 1.2]
+
+Interview corner. The question: "A company that makes plastic parts wants fire insurance. What do you ask first?"
+
+Try it out loud.
+
+[pause 7]
+
+A good answer: "I'd start with four areas. Construction: what is the building made of? Occupancy: what happens inside, and how much plastic is stored there? Protection: are there sprinklers, and when were they last tested? Exposure: what's around the site, such as rivers or neighbours? Then I'd ask for the values and the losses of the last years. And I'd want to know the worst case, including how long the factory would stand still after a big fire."
+
+[pause 1.2]
+
+A short quiz. Question one. What does the O in cope stand for, and what does it ask?
+
+[pause 5]
+
+Occupancy: what happens inside the building.
+
+[pause 1]
+
+Question two. Why isn't the worst case for a factory just the value of the building?
+
+[pause 5]
+
+Because of the standstill. While nothing is produced, the company loses income and still has costs.
+
+[pause 1]
+
+Question three. Why should an underwriter ask in writing?
+
+[pause 5]
+
+Because the customer's duty to tell is tied to what the insurer has asked for in writing.
+
+[pause 1.2]
+
+Three sentences to finish. Four questions open up any building. Two pictures, the bad day and the worst day, tell you how much is at stake. And the quality of your questions decides the quality of your risk.
+
+In the next part, on Monday, Oakline gets its offer. We'll build the price, and we'll set the terms. See you there. Educational, not financial advice.

@@ -116,6 +116,8 @@ W39 Hedge funds: as v4.
 ## 6. Series 2: Risk and Insurance (RI), Thursday C
 The asset and investment manager's view (Ehsan, 29 Nov): how insurers and pension funds think about liabilities, and what that means for what they buy. Not actuarial exam level. FRM content stays in the main course (W44 to W50) and is tagged RI for publishing.
 
+**27 Dec 2026:** the ten-part detour Inside Insurance (UW, `underwriting/PLAN.md`, 4 to 15 Jan 2027) touches some of these ideas from the insurer's side. All lessons below still play; where UW taught an idea, they recap it briefly and use a new example.
+
 | # | Lesson | Real example (name and year only; numbers checked at writing) |
 |---|---|---|
 | **Level 1 Beginner** (opens after W9) | | |
