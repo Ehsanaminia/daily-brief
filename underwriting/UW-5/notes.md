@@ -1,5 +1,5 @@
 # UW-5 notes: What an underwriter asks before saying yes (planned 2027-01-08, slot C)
-Series "Inside Insurance", part 5 of 10 (`../PLAN.md`). Takes over: -. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
+Series "Inside Insurance", part 5 of 10 (`../PLAN.md`). Overlaps with (that lesson still plays): -. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
 
 ## Claims and sources
 - COPE (construction, occupancy, protection, exposure), probable maximum loss: https://insurancejournal.com/news/national/2015/02/03/356085.htm

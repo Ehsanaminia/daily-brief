@@ -1,5 +1,5 @@
 # UW-6 notes: Price and terms: how an offer is built (planned 2027-01-11, slot C)
-Series "Inside Insurance", part 6 of 10 (`../PLAN.md`). Takes over: -. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
+Series "Inside Insurance", part 6 of 10 (`../PLAN.md`). Overlaps with (that lesson still plays): -. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
 
 ## Claims and sources
 - Premium = expected claims + expenses + profit for the capital: Werner and Modlin, Basic Ratemaking (Casualty Actuarial Society): https://casact.org/library/studynotes/Werner_Modlin_Ratemaking.pdf

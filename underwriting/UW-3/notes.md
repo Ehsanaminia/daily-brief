@@ -1,5 +1,5 @@
 # UW-3 notes: Allianz in numbers: how to read an insurer (planned 2027-01-06, slot C)
-Series "Inside Insurance", part 3 of 10 (`../PLAN.md`). Takes over: RI-03, basics of RI-12 and RI-13. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
+Series "Inside Insurance", part 3 of 10 (`../PLAN.md`). Overlaps with (that lesson still plays): RI-03, basics of RI-12 and RI-13. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
 
 ## Claims and sources
 - Allianz property-casualty 2025: combined ratio 92.2, loss ratio 68.3, expense ratio 23.9: https://www.allianz.com/en/mediacenter/news/media-releases/financials/260226-4q-2025-earnings-release.html

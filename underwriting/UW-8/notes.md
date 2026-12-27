@@ -1,5 +1,5 @@
 # UW-8 notes: Reinsurance: when the insurer buys insurance (planned 2027-01-13, slot C)
-Series "Inside Insurance", part 8 of 10 (`../PLAN.md`). Takes over: RI-09. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
+Series "Inside Insurance", part 8 of 10 (`../PLAN.md`). Overlaps with (that lesson still plays): RI-09. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
 
 ## Claims and sources
 - Quota share, excess of loss per risk and per event: Swiss Re, https://www.swissre.com/dam/jcr:1ec8b4cd-dafc-411f-aafd-385d6517ccfd/pub_proportional_non_proportional_en.pdf ; treaty and facultative: https://www.gov.uk/hmrc-internal-manuals/general-insurance-manual/gim8020

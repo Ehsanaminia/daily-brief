@@ -1,5 +1,5 @@
 # UW-2 notes: Allianz: how it grew, what it does, where it works (planned 2027-01-05, slot C)
-Series "Inside Insurance", part 2 of 10 (`../PLAN.md`). Takes over: (part of RI-04). No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
+Series "Inside Insurance", part 2 of 10 (`../PLAN.md`). Overlaps with (that lesson still plays): (part of RI-04). No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
 
 ## Claims and sources
 - Founded 5 Feb 1890 in Berlin, Carl Thieme and Wilhelm Finck: https://www.allianz.com/en/mediacenter/news/articles/250205-135-years-of-allianz-wiser-stronger-and-ready-to-soar.html . Began with casualty and transport insurance: https://www.allianz.com/en/about-us/company/history.html . Berlin stock exchange 12 Dec 1895: https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/about-us/who-we-are/at-a-glance/en-Allianz-fact-sheet.pdf

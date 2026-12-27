@@ -1,5 +1,5 @@
 # UW-10 notes: Practice interview and the German words (planned 2027-01-15, slot C)
-Series "Inside Insurance", part 10 of 10 (`../PLAN.md`). Takes over: -. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
+Series "Inside Insurance", part 10 of 10 (`../PLAN.md`). Overlaps with (that lesson still plays): -. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
 
 ## Claims and sources
 - No new facts. German terms: German Insurance Contract Act (VVG), GDV and the sources of UW-1 to UW-9.

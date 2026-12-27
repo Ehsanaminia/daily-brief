@@ -1,5 +1,5 @@
 # UW-1 notes: The underwriter's job, and how an insurer earns money (planned 2027-01-04, slot C)
-Series "Inside Insurance", part 1 of 10 (`../PLAN.md`). Takes over: RI-01, RI-02. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
+Series "Inside Insurance", part 1 of 10 (`../PLAN.md`). Overlaps with (that lesson still plays): RI-01, RI-02. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
 
 ## Claims and sources
 - Pooling, law of large numbers, adverse selection: textbook "Risk Management for Enterprises and Individuals", ch. 6.2: https://saylordotorg.github.io/text_risk-management-for-enterprises-and-individuals/s10-02-nature-of-insurance.html

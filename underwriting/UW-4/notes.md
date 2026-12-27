@@ -1,5 +1,5 @@
 # UW-4 notes: Insuring companies: Allianz Commercial and the price cycle (planned 2027-01-07, slot C)
-Series "Inside Insurance", part 4 of 10 (`../PLAN.md`). Takes over: -. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
+Series "Inside Insurance", part 4 of 10 (`../PLAN.md`). Overlaps with (that lesson still plays): -. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
 
 ## Claims and sources
 - Allianz Commercial: one name for the business with companies since July 2023; about 17.3 bn euros premium in 2025; mid-sized and large corporate customers: https://commercial.allianz.com/news-and-insights/news/allianz-commercial-launch.html

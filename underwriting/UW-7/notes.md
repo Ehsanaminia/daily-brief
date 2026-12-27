@@ -1,5 +1,5 @@
 # UW-7 notes: Brokers: whose side they're on and how to work with them (planned 2027-01-12, slot C)
-Series "Inside Insurance", part 7 of 10 (`../PLAN.md`). Takes over: -. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
+Series "Inside Insurance", part 7 of 10 (`../PLAN.md`). Overlaps with (that lesson still plays): -. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
 
 ## Claims and sources
 - Allianz Commercial distribution 2024: international brokers 33%, domestic 32%, regional 12% (together 77%), agents 20%, direct 3%: https://www.allianz.com/content/dam/onemarketing/azcom/Allianz_com/investor-relations/en/conferences/inside-allianz-series/en-25-06-27-Inside-Allianz-Series-13.pdf

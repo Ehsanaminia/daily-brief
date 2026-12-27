@@ -1,5 +1,5 @@
 # UW-9 notes: Who controls the underwriter? Limits, reviews and the three lines (planned 2027-01-14, slot C)
-Series "Inside Insurance", part 9 of 10 (`../PLAN.md`). Takes over: -. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
+Series "Inside Insurance", part 9 of 10 (`../PLAN.md`). Overlaps with (that lesson still plays): -. No market prices used. Company facts from public sources only, read 27 Dec 2026 (some through a page-reading tool, not the original file).
 
 ## Claims and sources
 - Peer review: risk-based and random sample, checks that pricing and underwriting rules are followed: Lloyd's guidance, February 2021: https://assets.lloyds.com/media/aa6b3c31-ee41-4ce1-ac39-0b1edcfee8a3/Peer Review Guidance - February 2021.pdf

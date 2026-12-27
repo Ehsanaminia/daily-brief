@@ -100,10 +100,13 @@ date,weekday,slot,series,lesson,level
 2027-01-04,Mon,C,DC,DC-08 Spin-offs and break-ups,1
 2027-01-05,Tue,A,MM,W11 #1,2
 2027-01-05,Tue,B,MM,W11 #2,2
+2027-01-05,Tue,C,RI,"RI-01 Insurance in plain words: pooling risk, the law of large numbers",1
 2027-01-06,Wed,A,MM,W11 #3,2
 2027-01-06,Wed,B,MM,W11 #4,2
+2027-01-06,Wed,C,RI,"RI-02 How an insurer makes money: premiums, claims and the float",1
 2027-01-07,Thu,A,MM,W11 #5,2
 2027-01-07,Thu,B,MM,W11 #6,2
+2027-01-07,Thu,C,RI,RI-03 The combined ratio: underwriting profit vs investment income,1
 2027-01-08,Fri,C,MM,W11 #7,2
 2027-01-09,Sat,A,MM,W11 #8,2
 2027-01-09,Sat,B,MM,W12 #1,2
@@ -221,6 +224,7 @@ date,weekday,slot,series,lesson,level
 2027-02-20,Sat,C,SP,SP-19 Cost curves and capex cycles (iron ore and Rio Tinto results),2
 2027-02-21,Sun,A,MM,W20 #8,2
 2027-02-21,Sun,B,MM,W21 #1,2
+2027-02-21,Sun,C,RI,RI-09 Reinsurance: the insurers' insurers,2
 2027-02-22,Mon,A,MM,W21 #2,2
 2027-02-22,Mon,B,MM,W21 #3,2
 2027-02-22,Mon,C,SP,"SP-20 Order backlog, operating leverage, the EV shift (Volkswagen and Tesla deliveries)",2
