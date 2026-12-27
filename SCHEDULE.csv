@@ -59,6 +59,11 @@ date,weekday,slot,series,lesson,level
 2026-12-21,Mon,A,MM,W8 #7,1
 2026-12-21,Mon,B,MM,W8 #8,1
 2026-12-21,Mon,C,DC,DC-04 A merger that worked,1
+2026-12-22,Tue,C,FP,FP-1 Net long / net short and netting (Ehsan 21 Dec; inserted),1
+2026-12-23,Wed,C,FP,FP-2 Trader groups in the CFTC report: who hedges and who bets (inserted),1
+2026-12-29,Tue,C,RM,RM-1 Rates slowly: who sets which rate (inserted; moved from 26 Dec by the pause),1
+2026-12-30,Wed,C,RM,RM-2 Rates slowly: short against long (inserted; moved from 27 Dec by the pause),1
+2027-01-03,Sun,C,FP,FP-3 Paired trades: the basis trade (inserted; moved from 26 Dec),1
 2026-12-22,Tue,A,MM,W9 #1,1
 2026-12-22,Tue,B,MM,W9 #2,1
 2026-12-22,Tue,C,OD,"OD-08 A real trade walk-through: buying an ETF, from order to settlement, with costs",2
@@ -80,18 +85,25 @@ date,weekday,slot,series,lesson,level
 2027-01-03,Sun,A,MM,W10 #5,2
 2027-01-03,Sun,B,MM,W10 #6,2
 2027-01-03,Sun,C,DC,DC-07 Venture capital in plain words,1
+2027-01-04,Mon,C,UW,"UW-1 The underwriter's job, and how an insurer earns money (inserted)",1
+2027-01-05,Tue,C,UW,"UW-2 Allianz: how it grew, what it does, where it works (inserted)",1
+2027-01-06,Wed,C,UW,"UW-3 Allianz in numbers: how to read an insurer (inserted)",1
+2027-01-07,Thu,C,UW,"UW-4 Insuring companies: Allianz Commercial and the price cycle (inserted)",1
+2027-01-08,Fri,C,UW,"UW-5 What an underwriter asks before saying yes (inserted)",1
+2027-01-11,Mon,C,UW,"UW-6 Price and terms: how an offer is built (inserted)",1
+2027-01-12,Tue,C,UW,"UW-7 Brokers: whose side they're on and how to work with them (inserted)",1
+2027-01-13,Wed,C,UW,"UW-8 Reinsurance: when the insurer buys insurance (inserted)",1
+2027-01-14,Thu,C,UW,"UW-9 Who controls the underwriter? Limits, reviews and the three lines (inserted)",1
+2027-01-15,Fri,C,UW,"UW-10 Practice interview and the German words (inserted)",1
 2027-01-04,Mon,A,MM,W10 #7,2
 2027-01-04,Mon,B,MM,W10 #8,2
 2027-01-04,Mon,C,DC,DC-08 Spin-offs and break-ups,1
 2027-01-05,Tue,A,MM,W11 #1,2
 2027-01-05,Tue,B,MM,W11 #2,2
-2027-01-05,Tue,C,RI,"RI-01 Insurance in plain words: pooling risk, the law of large numbers",1
 2027-01-06,Wed,A,MM,W11 #3,2
 2027-01-06,Wed,B,MM,W11 #4,2
-2027-01-06,Wed,C,RI,"RI-02 How an insurer makes money: premiums, claims and the float",1
 2027-01-07,Thu,A,MM,W11 #5,2
 2027-01-07,Thu,B,MM,W11 #6,2
-2027-01-07,Thu,C,RI,RI-03 The combined ratio: underwriting profit vs investment income,1
 2027-01-08,Fri,C,MM,W11 #7,2
 2027-01-09,Sat,A,MM,W11 #8,2
 2027-01-09,Sat,B,MM,W12 #1,2
@@ -209,7 +221,6 @@ date,weekday,slot,series,lesson,level
 2027-02-20,Sat,C,SP,SP-19 Cost curves and capex cycles (iron ore and Rio Tinto results),2
 2027-02-21,Sun,A,MM,W20 #8,2
 2027-02-21,Sun,B,MM,W21 #1,2
-2027-02-21,Sun,C,RI,RI-09 Reinsurance: the insurers' insurers,2
 2027-02-22,Mon,A,MM,W21 #2,2
 2027-02-22,Mon,B,MM,W21 #3,2
 2027-02-22,Mon,C,SP,"SP-20 Order backlog, operating leverage, the EV shift (Volkswagen and Tesla deliveries)",2
