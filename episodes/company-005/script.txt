@@ -1,0 +1,117 @@
+Hello, and welcome to Road to CIO, The Company File. This is episode P zero zero five, for Thursday, the seventh of January. Today: Apple, part two, the business today. Apple sits in the Information Technology sector, and it's the biggest company in the S&P 500, at about eight percent of the index as of late December. Today's question: how does Apple actually make its money, and what could disturb that?
+
+[pause 1]
+
+Part one. The story in thirty seconds.
+
+Yesterday you heard the long version. Here's the short one. A small computer maker brings out the Mac. One of its founders, Steve Jobs, leaves, and later comes back. Then comes the iPod, then the iPhone, and then the App Store, where other people's software is sold on Apple's phone. Tim Cook takes over from Jobs, and Apple moves its Macs to chips of its own design.
+
+And the people in charge today, as of late December: John Ternus has been chief executive since September. Tim Cook is executive chairman, so he leads the board.
+
+[pause 1]
+
+Part two. What it sells, and who pays.
+
+Picture a market hall. To get in, you buy one thing from the owner: the phone. Once you're in, you shop there every day. Other traders sell in the hall too, and on many sales the owner keeps a cut. That's Apple: it sells you the device, and then it earns from what happens on the device.
+
+So there are two parts. The first is products: the iPhone, the Mac, the iPad, and wearables, such as the watch. The iPhone alone brings in more than half of all sales.
+
+The second part is services. That includes the App Store, and also money that Google pays to Apple. We'll come back to Google. Services are about a quarter of sales. But they matter more than that sounds, because they keep more of each dollar. Think of a baker who sells bread, and also sells recipes. Each loaf needs flour and an oven. A recipe costs almost nothing to sell again. At Apple, after the direct costs, a dollar of services leaves roughly twice as much as a dollar of products.
+
+And who hands Apple the money? Often not the person who uses the device. About sixty percent of sales go through other sellers, who sell on to the customer. The rest go through Apple's own shops, website and sales teams.
+
+Where are the buyers? The Americas are the biggest region, then Europe. Greater China is about a sixth of sales. It was also the fastest growing region in the last financial year.
+
+[pause 1]
+
+Part three. Who it depends on.
+
+Start with the factories. Apple designs its products, but other companies do most of the building. Its annual report says these partners are mainly in mainland China, India, Japan, South Korea, Taiwan and Vietnam. It also says some parts come from a single supplier, or only a few. New products often use custom parts that only one source makes. Imagine a restaurant whose most famous dish needs one spice, from one farm. If that farm has a bad week, the dish is off the menu.
+
+Next, the price of parts. Apple reports tight supply and rising costs for advanced chips, memory and storage. Memory is where a phone keeps what it's working on. For memory and storage, Apple expects these pressures to get stronger. When parts cost more, Apple has two choices: charge customers more, or keep less for itself.
+
+Then tariffs. A tariff is a tax on goods that come into a country. Apple brings in goods from many places, so its report lists new or higher tariffs as a risk. Here's a detail that's easy to miss. In the last reported quarter, Apple got a boost from tariff refunds. That's money coming back, not better business. A careful analyst takes it out before comparing one quarter with the next.
+
+And competitors. Apple says its markets are highly competitive, with aggressive price competition. It also says that it has only a minority share of the world market in phones, computers, tablets and wearables. So most of the devices sold in the world are not Apple's. In phones, the main rival is Samsung. The research firm Omdia ranked it just ahead of Apple, by phones shipped, in the third quarter of last year.
+
+Finally, Google. Google pays Apple for a place on its devices, so that searches go to Google. But in twenty twenty-four, a court found that Google had broken American competition law. In twenty twenty-five, the judge set the remedies, and still allowed payments like these. The Justice Department has appealed, because it wants more, and Google has appealed too. Apple warns in its report that a different outcome could stop Google from paying for this. As of November, the appeal hearing was planned for this month.
+
+[pause 1]
+
+Part four. The ripple map. If Apple grows or shrinks, who feels it?
+
+We only draw lines that a source confirms. First, a small supplier: Cirrus Logic, an American chip company. In its last financial year, about nine of every ten dollars of its sales came from Apple. So if Apple orders less, Cirrus Logic feels it. It says so itself: losing a key customer could seriously cut its sales and profit.
+
+Second, Micron, which makes memory chips. In December, the two companies announced a bigger partnership. Micron will make memory for Apple's own modems, the part that connects a phone to the mobile network. It'll be made in the American state of Virginia, and production is expected to begin in twenty twenty-eight. So here the ripple reaches a factory.
+
+Third, Google, which pays for that search traffic. And fourth, app developers, the traders in the market hall. For them, the owner's cut is a cost. If a court or regulator makes the cut smaller, developers keep more, and Apple keeps less. One side's gain is the other side's loss.
+
+[pause 1]
+
+Part five. Five numbers worth remembering.
+
+They all come from Apple's financial year that ended on the twenty-sixth of September, twenty twenty-six.
+
+Number one, size. Apple's sales were about four hundred and eighty billion dollars.
+
+Number two, growth. Sales grew by about fifteen percent in one year. Most of the extra sales came from the iPhone.
+
+Number three, the profit margin. That means: out of every hundred dollars of sales, how many are left after all costs and taxes. At Apple, about twenty-eight.
+
+Number four, cash. Think of the till at the end of the year: what really came in, minus what really went out to run the business. Apple's business brought in about one hundred and forty-five billion dollars of cash.
+
+Number five, debt. Apple owed lenders about eighty billion dollars.
+
+[pause 1]
+
+Part six. The lender's view.
+
+Put yourself in the chair of someone who lends to Apple. The first question is simple: could it pay me back? Think of a neighbour who owes less than one year's take-home pay, and also has savings in the bank. Apple was in that position in late September. Its debt was smaller than one year's profit. And it held more in cash and investments than it owed to lenders.
+
+Agencies grade borrowers, a bit like a school report. A borrower with a good enough grade is called "investment grade", which means lenders see it as fairly safe. S&P, one of these agencies, grades Apple double A plus. That was reported in early November, when Apple borrowed more. A high grade is an opinion, not a promise.
+
+And if things ever went badly wrong? You know the order from the very first week of the course: lenders are paid before shareholders. So the owners would be hurt first.
+
+[pause 1]
+
+Part seven. The critics.
+
+The strongest published case against Apple's business comes from the American government. In March twenty twenty-four, the Justice Department and a group of states took Apple to court. They say Apple illegally protects a monopoly in smartphones. A monopoly means one seller has so much power that customers can't easily go elsewhere.
+
+Their argument is about the walls of the market hall. They say Apple held back things that would make it easier to leave: messaging that works well across different phones, watches from other makers, and digital wallets from other companies. If that's right, part of Apple's success comes from locked doors, and not only from good products.
+
+Now the other side. These are claims, not findings. Apple asked the judge to throw the case out. The judge refused, but that only means the case goes on. As of September, no trial date was set. Settlement talks were reported in the summer, but neither side had confirmed them.
+
+A second fight is about the owner's cut. The games company Epic sued Apple over its App Store rules. In twenty twenty-five, a judge found that Apple had disobeyed a court order, and told it to stop charging a commission when customers pay through links outside the app. An appeals court agreed that Apple had disobeyed, but overturned the total ban on a commission. Now the Supreme Court will decide one question: can breaking the spirit of an order count as disobeying it? It won't set the commission. The hearing is planned for this Monday, the eleventh of January.
+
+In Europe, too, regulators fined Apple over App Store rules, and Apple has appealed. Since October, it has had new fees for developers there.
+
+Notice the pattern. These fights are about the rules inside the market hall. And that's where services earn part of their money.
+
+[pause 1]
+
+Part eight. What to watch next.
+
+The next report covers the final months of twenty twenty-six. When we prepared this episode in late December, we hadn't found a date confirmed by Apple. Last year, the same report came in January.
+
+Check three things. One: services. Are they still growing, and what do the courts say about the commission? Two: the margin. Do dearer memory chips eat into it, once you take out one-off items such as tariff refunds? Three: the iPhone, and Greater China. Both grew strongly last year. Does that continue?
+
+[pause 1]
+
+Let's put the five numbers together once more. Sales: about four hundred and eighty billion dollars. Growth: about fifteen percent. Profit margin: about twenty-eight dollars out of every hundred. Cash from the business: about one hundred and forty-five billion. Debt: about eighty billion, less than one year's profit.
+
+[pause 1]
+
+Now, tell it back. In thirty seconds: what does Apple do, how does it make money, and what is one risk?
+
+[pause 30]
+
+Here's one way to say it. Apple designs phones, computers and other devices, and partner companies, mainly in Asia, build most of them. The iPhone brings in more than half of its sales. Services, such as the App Store, are about a quarter, but they keep more of each dollar. One risk is that courts or regulators cut the commission Apple takes from app developers.
+
+[pause 1]
+
+Tomorrow: the Financials tour, who is who in the sector. The sources are in the show notes.
+
+This is a profile of a company, not a view on its shares.
+
+Educational, not financial advice.

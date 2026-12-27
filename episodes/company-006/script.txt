@@ -1,0 +1,115 @@
+Hello, and welcome to Road to CIO, The Company File. This is episode P zero zero six, for Friday, the eighth of January. Today is a sector tour: Financials. Our question: who is who in this sector, and how is it connected to everything else?
+
+A one-line recap from Tuesday. The Global Industry Classification Standard, or GICS, is the official sorting system that puts every company in the S&P 500 into one of eleven sectors.
+
+Today we stay with names and connections. We leave out how banks and insurers make their money, and how to value them.
+
+[pause 1]
+
+Part one. The high street.
+
+Picture the high street of an old town. There are two banks: a grand one, with branches all over the country, and a smaller one that mainly serves this region. There is an insurance office. There is a market hall, where people come to trade. There is a firm with a strong room, which looks after other people's savings. And in every shop on the street, on the counter, there is a little card machine.
+
+Every one of those is a place in the Financials sector. And everybody else in town walks down this street sooner or later: the baker, the builder, the young family buying a home.
+
+How big is this street? As of late December, Financials make up about twelve percent of the S&P 500. That figure comes from a large fund that follows the index. It makes Financials the second largest sector, behind Information Technology. There are about seventy-five companies on the street.
+
+The official map divides it into three blocks. Banks. Insurance. And between them, a block called Financial Services, which holds almost everything else. Let's walk.
+
+[pause 1]
+
+Part two. The banks.
+
+The map has two kinds of bank. The first is called diversified banks. These are large banks that work across the whole country, and lend to families and to companies. The biggest is JPMorgan Chase. Then come Bank of America, Wells Fargo and Citigroup.
+
+The second kind is called regional banks. They usually work in a limited area. Examples are Fifth Third, Huntington and M and T Bank.
+
+You may be missing two famous names: Goldman Sachs and Morgan Stanley. People call them banks every day. But on the official map they don't stand in the bank block at all. They stand in the next one.
+
+[pause 1]
+
+Part three. Financial Services: the crowded block.
+
+This block has many doors. We open five.
+
+Door one: investment banking and brokerage. An investment bank helps companies to sell new shares and bonds, and to buy other companies. A broker carries out investors' orders. Here you find Goldman Sachs, Morgan Stanley and Charles Schwab.
+
+Door two: asset management and custody. This is the firm with the strong room. An asset manager invests money for other people. A custody bank keeps the shares and bonds safe, and keeps the records. One decides what goes into the strong room. The other holds the key and the list. BlackRock and Blackstone are asset managers. B N Y, the old Bank of New York, stands behind the same door.
+
+Door three: exchanges and data. This is the market hall, and the notice board beside it. C M E Group and Intercontinental Exchange run markets. Moody's judges how safe a borrower looks. And here is a small surprise. The sorting system itself is run by two organisations: S&P Dow Jones Indices, which is mostly owned by S&P Global, and M S C I. S&P Global and M S C I are both in the S&P 500, and both stand behind this door. The people who draw the map are on the map.
+
+Door four: payments. The official name is transaction and payment processing. These are the companies behind the card machines in every shop. The two giants are Visa and Mastercard. PayPal is here too.
+
+Door five: consumer finance. That means lending to people directly, for example with credit cards. American Express and Capital One stand here. So notice the difference. Visa and American Express can both be printed on a card in your wallet. But the map puts them behind two different doors.
+
+[pause 1]
+
+Part four. The insurers.
+
+The third block is insurance, and it has several kinds of company. Property and casualty insurers cover things like cars, homes and accidents. Progressive and Chubb are the big names. Life and health insurers cover people: MetLife and Prudential Financial, for example.
+
+Then there are insurance brokers, such as Marsh. A broker does not carry the risk itself. It helps a customer to find the right insurance. And there are reinsurers. They insure the insurers.
+
+[pause 1]
+
+Part five. Three surprises.
+
+Surprise one: the biggest name on the street is not a bank. It is Berkshire Hathaway, at about one point seven percent of the S&P 500, as of late December. You met it in Stories, in the episode about Warren Buffett's early years. Berkshire announced that Buffett, its chairman emeritus, died on the first of December, at the age of ninety-six. Berkshire gets its own episode on Monday.
+
+So which label does Berkshire carry? Not bank. Not even insurance. Its label is "multi-sector holdings". That is the box for a company with interests in at least three different sectors, where no single one brings in most of the sales or profit. Picture a family that owns a bit of everything in town. The map has to put that family somewhere, and it puts it on this street.
+
+Surprise two: the payment companies are fairly new here. The card machines used to be sorted under technology. In March twenty twenty-three, the people who run the map closed the old group inside Information Technology, called data processing. They opened a new one, for payments, inside Financials. The payment companies did the same work the next morning. Only the address changed. That matters when you compare. A chart of the Financials sector over ten years is not a chart of the same group of companies all the way.
+
+Surprise three: someone moved out. Until twenty sixteen, real estate was part of Financials. At the end of August that year, it became a sector of its own, the eleventh. One small group stayed behind: trusts that own mortgages, not buildings. So a building now stands on one street, and the loan on that building stands on another.
+
+[pause 1]
+
+Part six. How the street connects to the town.
+
+Now the arrows. Who does this sector sell to, and who does it buy from?
+
+First, real estate. The Federal Reserve, America's central bank, publishes what the country's commercial banks own and lend. In early December, about forty percent of their loans were real estate loans. That includes homes, and also business property.
+
+Second, companies in general. The same report shows around three trillion dollars of loans to businesses, besides property. And insurers lend as well, by buying bonds. A bond is a loan that you can trade. At the end of twenty twenty-five, about half of the bonds owned by American insurers came from companies. That is from the insurance regulators' own association. So a factory's money may come from the bank on the corner, or from the insurance office across the road.
+
+Third, the street lends to itself. In the Federal Reserve's figures, banks now lend more to other financial firms, the kind that do not take deposits, than they lend to consumers, if you leave out home loans.
+
+And the other direction: what does the street buy? A lot of technology. In February twenty twenty-six, JPMorgan's finance chief, Jeremy Barnum, said the bank expected to spend about twenty billion dollars on it in the year. He talked about hardware, software and the public cloud, which means renting computers from someone else over the internet. Part of one sector's cost is another sector's sale. When banks change their technology budgets, their suppliers can feel it.
+
+[pause 1]
+
+Part seven. When trouble runs along the street.
+
+Connections carry business. They can also carry trouble.
+
+In March twenty twenty-three, the same month the payment companies moved, Silicon Valley Bank failed. It served the technology and venture capital world. Venture capital means investors who put money into young companies. So this bank's customers came largely from one corner of town. On one single Thursday, they pulled out more than forty billion dollars.
+
+Why did it fail? The Federal Reserve's top supervisor at the time, Michael Barr, told the Senate that the bank's management did not effectively manage two risks. One was the risk from changing interest rates. The other was the risk of running short of cash. Then a second bank, Signature Bank, had a run too, and it also failed. A run means that many customers want their money back at the same moment. Barr said it appeared that the damage could spread far into the banking system.
+
+So here is the lesson of the map. A bank's customers are part of its risk. If they all come from one street, one piece of bad news can reach them all.
+
+Now the fair counter-view. In the same testimony, Barr said the banking system was sound and resilient. But within five weeks, another large bank, First Republic, failed too. In June twenty twenty-six, the Federal Reserve published its yearly stress test. That is a fire drill on paper: what would happen to the banks in a very bad recession? All thirty-two large banks that were tested stayed above their minimum safety cushion. The Federal Reserve called large banks "well positioned to weather a severe recession".
+
+Both sides have a limit. A few failed banks do not prove that the whole street is weak. And a fire drill tests the fire you imagined, at the banks you invited.
+
+[pause 1]
+
+Part eight. The numbers, and who comes next.
+
+Four numbers worth remembering. Financials are about twelve percent of the S&P 500. Berkshire, the biggest name, is about one point seven percent. About forty percent of American bank loans are real estate loans. And about half of the bonds that American insurers own come from companies.
+
+The Company File will visit this street many times. Berkshire Hathaway is on Monday. Later come JPMorgan, Visa, Mastercard, Bank of America, Wells Fargo, Goldman Sachs and Morgan Stanley, one episode each. Others share an episode: the card lenders, the money managers, the exchanges, the insurers, and a last group of banks.
+
+[pause 1]
+
+Now, tell it back. In thirty seconds: name the three blocks of the Financials sector, its biggest company and that company's label, one link to another sector, and one risk.
+
+[pause 30]
+
+Here's one way to say it. The Financials sector has three blocks: banks, financial services and insurance. Its biggest company is Berkshire Hathaway, and its label is multi-sector holdings, not bank or insurer. One link: about forty percent of American bank loans go into real estate. One risk: customers from one corner can all leave together, as Silicon Valley Bank saw in March twenty twenty-three.
+
+[pause 1]
+
+On Monday: Berkshire Hathaway. This was a map of a sector, not a view on any share. The sources are in the show notes.
+
+Educational, not financial advice.

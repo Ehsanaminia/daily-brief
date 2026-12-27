@@ -1,0 +1,123 @@
+Hello, and welcome to Road to CIO, The Company File. This is episode P zero zero four, for Wednesday, the sixth of January. Today and tomorrow, one company: Apple, from the information technology sector. As of late December, it is the biggest single company in the S&P 500, at about eight percent of the index.
+
+Today is part one, the story. And here is the one question. In nineteen ninety-seven, Apple reported a loss of about one billion dollars, and customers were worried about its future. How did that company become the biggest in the index?
+
+We'll take it in seven turning points.
+
+[pause 1]
+
+Turning point one. Three founders, and one who left after eleven days.
+
+It starts in California. Steve Wozniak has built a computer. His friend Steve Jobs sees something to sell. A local computer shop, the Byte Shop, wants fifty of them, already assembled. According to the Computer History Museum, that order pushed the two Steves to start a company.
+
+On the first of April, nineteen seventy-six, they signed a partnership agreement. There was a third name on it: Ronald Wayne. Eleven days later, he was out. He received eight hundred dollars for giving up his place, and later another one thousand five hundred.
+
+Why leave? One reason, Wayne later told a newspaper, was that he was the only one of the three with anything that lenders could take. Think of two students and a homeowner opening a café together, as partners. If the café can't pay its bills, the people it owes can come after the partners themselves. The students have nothing to lose. The homeowner has a house. So walking away can make sense at the time, even if it looks terrible fifty years later.
+
+And the famous garage? The museum's own timeline says Apple was founded in one. Wozniak told Bloomberg Businessweek something different in twenty fourteen. "The garage is a bit of a myth," he said. "We did no designs there."
+
+[pause 1]
+
+Turning point two. A real product, and real owners.
+
+An investor joined: Mike Markkula. He put in money and wrote the business plan. In January nineteen seventy-seven, the partnership became a proper corporation. That April, Apple showed the Apple Two at a computer fair. It had colour graphics, and slots where owners could add extra parts.
+
+Then came the stock market. In December nineteen eighty, Apple sold shares to the public for the first time, at twenty-two dollars each. The sale raised over one hundred million dollars.
+
+[pause 1]
+
+Turning point three. The Macintosh, and the founder leaves.
+
+In those days, most people controlled a computer by typing commands. Jobs had seen another way at a Xerox research centre: pictures on the screen that you could point at. Apple's first try was called the Lisa. It cost almost ten thousand dollars, and it sold poorly.
+
+The second try was the Macintosh, in January nineteen eighty-four. The museum puts its price at about a quarter of the Lisa's.
+
+Meanwhile, Jobs had hired an experienced boss, John Sculley, from PepsiCo. It turned sour. In nineteen eighty-five, Apple made its first ever quarterly loss. The New York Times reported that the dispute between the two played out as Apple's fortunes declined, and that Jobs had been losing power. In September, he resigned as chairman. He left to start a new computer company, called NeXT. Remember that name.
+
+[pause 1]
+
+Turning point four. The near-failure, and the return.
+
+Jump to the nineteen nineties. Most personal computers ran Microsoft's Windows. Apple's worldwide share of the market was small, and shrinking. In its annual report for nineteen ninety-seven, Apple said that share had fallen to under four percent. Its sales had dropped by more than a quarter in one year. The loss, about one billion dollars, means that Apple's costs were higher than its sales by that much.
+
+What was going wrong? In that same report, Apple put the fall in demand mainly down to two things. One was the pressure from competitors. The other was worry. Customers were worried about the company's strategy, its finances, and its future.
+
+Picture a restaurant that is half empty. People see the empty tables, and choose the place next door. So it gets emptier. A computer has a second problem. It is only useful if other companies write programs for it. And Apple warned that its losses and falling demand could make those programmers doubt its future too, and write more for Windows instead.
+
+During that same business year, three things happened. First, in December nineteen ninety-six, Apple agreed to buy NeXT, for four hundred million dollars. With it came NeXT's software, and Steve Jobs. At first he reported to Apple's chief executive, Gil Amelio.
+
+Second, during nineteen ninety-seven, Jobs took over from Amelio. After that, he cut most of the product line.
+
+Third, in August, came a surprise. The rival stepped in. Microsoft agreed to invest one hundred and fifty million dollars in Apple, in shares without a vote. That means it owned a small piece, but had no say in how Apple was run. It also agreed to keep making its Office programs for the Macintosh, for five years. Our reading: for a customer afraid of being left with a dying computer, that promise spoke to the fear.
+
+How close was the end? In twenty ten, Jobs told a conference: "We were ninety days from going bankrupt." That is what he said, looking back. We haven't found that figure in a company filing, so take it as his memory, not as an audited fact.
+
+And NeXT? In two thousand one, Apple released a new system for the Mac, built on NeXT's software. The museum says it became the basis for Apple's later systems.
+
+[pause 1]
+
+Turning point five. Music.
+
+In October two thousand one, Apple launched a music player, the iPod. It already had a program for organising your music, called iTunes. In April two thousand three, it added a shop: songs from the big record companies, for ninety-nine cents each, with no subscription.
+
+Notice the pattern. The player, the program and the shop were made to fit together. It's like a company that makes the coffee machine and the capsules, and runs the store that sells them.
+
+[pause 1]
+
+Turning point six. The phone.
+
+In January two thousand seven, Jobs presented the iPhone. Apple's press release called it three products in one: a mobile phone, an iPod with a wide touch screen, and an internet device. It went on sale that June.
+
+Look at the second item on that list. Apple put its own music player inside its new phone. When a new product might replace your old one, it's tempting to protect the old one. Apple didn't.
+
+A year later, in July two thousand eight, came the App Store. Outside developers could now offer their own programs to iPhone owners. By the end of its first weekend, it had more than eight hundred apps, and ten million downloads.
+
+Think back to the empty restaurant. An app store can turn the same circle the other way. More phones attract more developers. More apps make the phone more useful. In last week's pilot, we listed that as one kind of moat: a network that gets better as more people use it.
+
+[pause 1]
+
+Turning point seven. After the founder.
+
+In August two thousand eleven, Jobs resigned as chief executive. Tim Cook, who had run Apple's operations, took over. Jobs died that October.
+
+Could Apple grow without him? In sales, it did. In the business year when Cook took over, Apple sold about one hundred and eight billion dollars' worth. In the business year that ended last September, it was about four hundred and seventy-nine billion.
+
+One big decision of the Cook years was about fitting the pieces together again. In twenty twenty, Apple said it would stop using Intel's chips in its Macs, and move to chips of its own design. The first Macs with them arrived that November.
+
+And the newest chapter is only four months old. On the first of September, twenty twenty-six, John Ternus became chief executive. He joined Apple's product design team in two thousand one, and later led hardware engineering. Cook became executive chairman. In plain words, he now leads the board of directors, the group that watches over the managers for the owners. That is the position as of late December.
+
+[pause 1]
+
+So what does it sell today, and who pays?
+
+The short version, as tomorrow covers this. Apple sells devices, like the iPhone and the Mac. And it sells services on them, like the App Store. In April, Apple said more than two and a half billion of its devices were in active use. Picture a town. The device is your house there, and the services are the shops on your street. So the same customer can pay twice: once for the house, and again in the shops.
+
+[pause 1]
+
+What does the story teach?
+
+Here is our reading, in three lessons. First, confidence is part of a business. In nineteen ninety-seven, Apple's customers were asking, will this company still be here? An analyst should ask what customers and partners believe, not only what the product can do.
+
+Second, a company can choose to compete with itself. The iPhone had an iPod inside it.
+
+Third, Apple likes to own the pieces that must fit together: the device, the software, the shop, and now the main chip.
+
+But now the counter-view. Phil Rosenzweig is a business professor, and he wrote a book called The Halo Effect. His warning is this. When a company does well, we see a halo around it. We say its leaders are brilliant. When it does badly, we call the same leaders arrogant. He distrusts books that promise a formula for success, because they pick the winners afterwards.
+
+Applying that to Apple is our step, not his. Apple already made both the computer and its software in the nineteen nineties, when it was losing money. So owning all the pieces can't be the whole secret. And the same Steve Jobs lost his fight in nineteen eighty-five, and was a hero later. Timing, rivals and luck may have mattered too. So use the three lessons as questions to ask, not as a recipe.
+
+[pause 1]
+
+Now, tell it back. In thirty seconds: how did Apple start, how did it get into trouble, what helped it come back, and who runs it now?
+
+[pause 30]
+
+Here's one way to say it. Apple was founded in nineteen seventy-six by Steve Jobs, Steve Wozniak and Ronald Wayne. By nineteen ninety-seven, it was losing about a billion dollars, as customers worried about its future. It bought NeXT, which brought Jobs back, and Microsoft invested. Then came the iPod, the iPhone and the App Store. After Tim Cook's years, John Ternus is now chief executive.
+
+[pause 1]
+
+Tomorrow, Thursday: Apple, part two. The business today. The sources are in the show notes.
+
+This is a profile of a company, not a view on its shares.
+
+Educational, not financial advice.

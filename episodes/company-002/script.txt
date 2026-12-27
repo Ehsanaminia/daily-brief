@@ -1,0 +1,115 @@
+Hello, and welcome to Road to CIO, The Company File. This is episode P zero zero two, for Monday, the fourth of January. Today is part two of our toolkit: the money, the debt, and what could go wrong. The question: once you understand a business and its people, how do you check that the money tells the same story?
+
+In part one, someone offered you a part of the bakery on your street. Before any numbers, we made five checks: what the company says about itself, who pays and who supplies, the story from the outside, the competition, and the people in charge. Today, as promised, we go back to the bakery and open the books.
+
+[pause 1]
+
+Part one. Three questions about the money.
+
+The baker puts a thick folder on the counter. Behind all those pages there are three simple questions.
+
+Question one: did the bakery earn money over the year? Think of a film of the whole year. Take all the bread it sold, minus everything it cost to make and sell it: flour, wages, rent, interest, tax. What is left is the profit. The page that answers this is called the income statement.
+
+Here is a phrase you will hear often in this series: profit margin. Of every hundred euros of sales, how many are left after the costs? If five are left, the profit margin is five percent. A thin margin leaves little room for mistakes. If flour gets more expensive, and the baker can't raise prices, the profit can vanish. A thick margin is a cushion. The analyst asks: is it thicker or thinner than at similar companies, and which way is it moving?
+
+Question two: what does the bakery own and owe today? This is not a film. It is a photo, taken on one day. On one side is what it owns: the ovens, the van, the flour, the cash in the till. On the other side is what it owes: the bank loan, and the bills it hasn't paid yet. Take away what it owes, and what remains is the owners' part. This page is called the balance sheet.
+
+Question three: did the cash really arrive? This page follows the money. What came in, what went out, and what for. It is called the cash flow statement.
+
+[pause 1]
+
+Part two. Why profit and cash can differ.
+
+Guess first. How can a bakery make a profit, and still not be able to pay its staff?
+
+[pause 4]
+
+Here is one simple way. A big café chain orders bread every day, and pays three months later. The baker delivers today. In the accounts, the sale normally counts now, because the bread has been delivered. So the profit shows up now. But the till is still empty. And the flour and the wages can't wait three months.
+
+Now imagine the café chain doubles its order. Profit goes up. But the baker must buy twice the flour, long before the money comes in. A business can run short of cash because it is growing.
+
+So a gap between profit and cash isn't proof of anything bad. It is a reason to ask: who owes us this money, and will they really pay? If profit keeps rising year after year, and the cash never follows, a careful analyst doesn't move on until there is an answer.
+
+[pause 1]
+
+Part three. Who checked the books?
+
+The baker wrote these pages. So who says they are true? That is the job of the auditor: an outside accounting firm that must be independent of the company. It tests the accounts, and then gives an opinion: do they present a fair picture, in everything important?
+
+Think of an inspector before you buy a house. A careful inspector still can't open every wall. An audit gives a high level of confidence, not a guarantee. And it is an opinion on the accounts, not on whether the company is a good investment.
+
+So an analyst reads the auditor's report for warning signs. Does the auditor hold something back? Does the auditor write that there is serious doubt the company can keep going?
+
+[pause 1]
+
+Here is a real case. Carillion was a British company that built things and looked after buildings. In March twenty seventeen, it published accounts that showed a profitable company, and the auditor's opinion was clean. In July, only four months later, it cut the value of its contracts by eight hundred and forty-five million pounds. In January twenty eighteen, it collapsed. It owed nearly seven billion pounds. The cash it had left was twenty-nine million.
+
+Years later, the British audit regulator fined the auditor, KPMG. It found that the auditor had failed to respond to many signs that Carillion's main business was losing money, and that the company relied on short-term, unsustainable measures to support its cash.
+
+So a clean opinion is where the analyst's questions start. It isn't where they end.
+
+[pause 1]
+
+Part four. The debt.
+
+Debt is money the company has borrowed and must pay back, usually with interest. Borrowing isn't bad in itself. A loan can pay for a second oven that earns more than the loan costs. But interest is due in good years and in bad years. So the analyst asks four questions.
+
+First: how much? Not only the size of the debt, but the size compared with what the business earns.
+
+Second: when is it due? Companies often repay an old loan by taking out a new one. That works as long as someone is willing to lend. If a lot of debt comes due in one bad year, lenders may ask for a much higher interest rate, or say no. So two companies can owe the same amount, and the one that must repay next year is under more pressure than the one with ten years to go.
+
+Third: who lends? Banks lend. Investors lend, by buying the company's bonds. Suppliers lend too, in a way, when they wait for their money. Some lenders also hold a pledge, like a bank that can take the oven if the loan isn't paid.
+
+Fourth: how safe is the debt? This is where you hear the words investment grade. You met them in episode twenty-six: the safer, higher-rated group of company bonds. Rating agencies, such as S&P, give companies a grade, a bit like a school report, for how likely they are to pay their lenders back on time. Above a certain line, the grade is called investment grade. Below it, it is called speculative grade, or high yield.
+
+Does the line mean anything? Look at S&P's own record since nineteen eighty-one, for the groups on each side of it. Just above the line, fewer than one company in a hundred failed to pay within three years, on average. Just below it, about three in a hundred. So investment grade means safer. It doesn't mean safe. A rating is an opinion, and it can change.
+
+And remember who is paid first if things go wrong. In December, in episode ninety-eight, you heard the rule: lenders come before owners. In most bankruptcies, shareholders get little or nothing. That's why an analyst reads the debt even when they only want the shares.
+
+[pause 1]
+
+Part five. The question of price.
+
+Now the baker names a price for your part. A wonderful bakery can still disappoint you, if you pay for perfection and get only very good.
+
+Today, only the questions a professional asks. Is the price high or low, compared with what the business earns? And why might that be? Maybe people expect faster growth. Maybe they fear a risk. And perhaps the most useful question: what does this price already assume about the future? What has to go right, just to justify it?
+
+[pause 1]
+
+Part six. What could go wrong.
+
+By now, you probably like this bakery. That is exactly the danger. When we like an idea, we tend to look for reasons to like it more. So a good analyst writes down the bear case: the strongest argument against the company, made as well as its best critic would make it.
+
+For the bakery, it might sound like this. The café chain is half of the sales, and its contract ends next year. The margin is thin. The loan is due in the same year. Together, these could sink the bakery. So look for the two or three dangers that could hit at the same time.
+
+Then ask: what would I see first, if the critics were right? Cash that stops following the profit? A big customer leaving?
+
+And listen to people who disagree with you. You heard about Wirecard in episode eighty-seven: the short sellers, who profit when a price falls, had been right to doubt it. Critics aren't always right. But you should have an answer.
+
+[pause 1]
+
+Now the strongest argument against this whole method. If everyone can read the annual report, why should reading it help you? In episode forty-three, you met market efficiency: the idea that prices already include public information. And the scorecard you heard there, as of June twenty twenty-six, is a warning. Over fifteen years, about nine in ten actively managed large American share funds fell behind the S&P 500. The index funds from episode four simply copy the index.
+
+So be honest about what this checklist can do. It doesn't promise that you will beat the market. It helps you understand what you own, ask better questions about the dangers, and explain a company clearly. Lenders and risk managers need that too.
+
+[pause 1]
+
+Part seven. The complete checklist.
+
+Here it is, all ten. The first five are the business and its people. One: what the company says about itself. Two: who pays, and who supplies. Three: the story checked from the outside. Four: the competition and the moat, whatever keeps competitors out. Five: the people, how they spend the cash, and how they are paid.
+
+The second five are the money. Six: did it earn a profit, and how thick is the margin? Seven: did the cash really arrive, and what does the auditor say? Eight: what does it own and owe, above all how much debt, due when, and to whom? Nine: what does the price already assume? And ten: what could go wrong, and what would I see first?
+
+[pause 1]
+
+Now, tell it back. In thirty seconds, name the three questions behind the financial statements, the four questions about debt, and what a bear case is.
+
+[pause 30]
+
+Here's one way to say it. The three questions are: did it earn money over the year, what does it own and owe today, and did the cash really arrive? For the debt, I ask how much, when it is due, who lends, and how safe it is. And the bear case is the strongest argument against the company, made as well as its best critic would make it.
+
+[pause 1]
+
+Tomorrow, we use the toolkit for the first time, on a tour of the biggest sector in the S&P 500: Information Technology, who is who in the sector. The sources are in the show notes.
+
+Educational, not financial advice.

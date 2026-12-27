@@ -1,0 +1,105 @@
+Hello, and welcome to Road to CIO, The Company File. This is episode P zero zero three, for Tuesday, the fifth of January. Today is our first sector tour: Information Technology. The question for today: who is in this sector, and how does it connect to the rest of the economy?
+
+A sector is a group of companies that do a similar kind of business. This tour is a map, not a deep study. We won't ask how these companies make their money. We'll walk through the building, read the names on the doors, and see who the neighbours are.
+
+[pause 1]
+
+Part one. The town with eleven buildings.
+
+Imagine the big companies of the stock market as a town. The town has eleven buildings, and each building is one sector. Banks and insurers are in one building, called Financials. Drug makers are in another, called Health Care. Oil companies are in Energy. And so on.
+
+Who decides which company goes into which building? Two index companies do it together: S&P Dow Jones Indices, which runs the S&P 500, and MSCI. They created the system in nineteen ninety-nine. It has a long name, the Global Industry Classification Standard. Most people use the short form, GICS, which sounds like "gicks".
+
+Think of it as the town's address office. Every company gets one address, and only one. The office looks mainly at one thing: where do most of the company's sales come from? Not what the company calls itself. Not how modern it feels. As a general rule, the business that brings in more than sixty percent of sales decides the address. If that isn't clear, the office also looks at profits, meaning what is left after the costs. And it looks at how the market sees the company. When a new annual report comes out, the address is checked again.
+
+[pause 1]
+
+Part two. The biggest building in town.
+
+Before I tell you the size, guess. Imagine you put one hundred dollars into the S&P 500, the main share index of America's biggest companies. How many of those dollars go to Information Technology?
+
+[pause 4]
+
+About thirty-five dollars. That is as of late December, using the published holdings of a large fund that copies the index. More than a third of the index is in one building. The next biggest is Financials, with about twelve dollars. So this one building is nearly three times the size of the next one.
+
+[pause 1]
+
+Part three. Three floors.
+
+Now let's go inside. The address office splits this building into three floors. The official name for a floor is an industry group.
+
+The ground floor is semiconductors, which is the technical word for computer chips. A chip is a tiny piece of silicon that does the calculating or the remembering inside a machine. There is one in your phone, and there are many in a modern car. The biggest name on this floor is Nvidia. Next comes Broadcom. Then Micron, which makes memory chips, the part of a computer that remembers. Then AMD and Intel. The companies that build the machines for making chips live here too. Applied Materials and Lam Research are two of them.
+
+The middle floor is hardware and equipment. These are the things you can touch: phones, computers, storage, and the network gear that connects them. The biggest name here, by far, is Apple. Down the corridor you find Cisco, known for network equipment, and Dell, known for computers.
+
+The top floor is software and services. Software is the set of instructions that tells a machine what to do. The services are the firms that help other companies to set up and run their technology. The biggest name here is Microsoft. Near it are Palantir, Oracle and IBM, and two security companies, Palo Alto Networks and CrowdStrike. Accenture, a consulting firm, is on this floor as well.
+
+So remember it from the ground up. Chips. Then the machines the chips go into. Then the software that runs on the machines. Each floor stands on the one below.
+
+[pause 1]
+
+Part four. The famous names that are not here.
+
+Here is what surprises almost everyone. Guess again: which building holds Alphabet, the owner of Google?
+
+[pause 4]
+
+Not this one. Alphabet is in the building called Communication Services. So is Meta, the owner of Facebook and Instagram. Both used to live in Information Technology. In September twenty eighteen the address office renamed the old telecom sector and made it wider. Alphabet and Facebook moved in, and so did Netflix, which came from a different building.
+
+What about Amazon? Many people call it a technology company. Its address is Consumer Discretionary, the building for things people want but could put off buying. That building has a floor for shops of all kinds. Amazon sits there among the broad retailers, meaning shops that sell a bit of everything.
+
+And one more move. Visa and Mastercard, the payment networks, were in Information Technology for years. In March twenty twenty-three they moved to Financials. S&P's own analyst called it the most significant move between sectors in that round. It happened because the address office redrew its map.
+
+Why does this matter to an asset manager? Imagine someone says, "I own a technology fund." Your next question should be: whose definition of technology? A fund that follows the official sector doesn't hold Alphabet, Meta or Amazon. And there is a second lesson. If you compare a sector's size today with its size ten years ago, part of the difference is companies changing address.
+
+[pause 1]
+
+Part five. Who the building buys from, and who it sells to.
+
+Let's follow a few real connections. Each one comes from a company's own words.
+
+Start on the ground floor, with Nvidia. In its yearly report it says that it uses outside factories to make its chips. In this business, such a factory is called a foundry. Think of a cookbook author who writes the recipes and pays someone else's kitchen to cook them. It names two of these kitchens: T S M C, from Taiwan, and Samsung, from South Korea. It buys memory chips from three companies, and one of them is Micron, its neighbour on the same floor. And other firms, such as Hon Hai, put the finished products together.
+
+Now go one step further back. Chips are printed with light: a machine projects tiny patterns onto silicon. One important type uses what is called extreme ultraviolet light. In its annual report for twenty twenty-five, A S M L, from the Netherlands, says it is the world's only maker of that type. So part of this building's foundation lies outside America. T S M C, Samsung and A S M L are not in the S&P 500 at all. They get their own episodes in this series anyway, because you can't understand the building without them.
+
+The building also buys from other sectors. From Materials: Linde, a supplier of industrial gases, told its shareholders that demand from chip makers remained strong. From Utilities, the electricity sector: in September twenty twenty-four, the power company Constellation announced a twenty-year deal to sell electricity to Microsoft. It is linked to Microsoft's data centers. A data center is a warehouse full of computers. And Microsoft's own yearly report says its data centers depend on land, predictable energy, network supplies and servers. In other words, the top floor needs the two floors below it, and it needs the power station down the road.
+
+Who buys from the building? Often, the famous neighbours. In February twenty twenty-six, AMD announced a deal lasting several years to supply its chips to Meta. So Meta doesn't live here, but it shops here. And Microsoft lists its customers as big companies, small businesses, schools and governments.
+
+Here is what the map gives you. When a company in this building has news, you can ask two questions. Which floor is it on? And who is upstairs, downstairs or next door? But the map shows connections, not results. A link between two companies doesn't tell you that their shares will move together.
+
+[pause 1]
+
+Part six. A few very big tenants.
+
+Now the most important feature of the building. It isn't shared out equally. Three companies, Apple, Microsoft and Nvidia, fill about half of it. One on each floor.
+
+And because the building itself is so big, those three alone are about eighteen percent of the whole S&P 500, as of late December. You may remember the reason from the lesson on benchmarks: most big indexes weigh companies by size, so the biggest ones move the index the most. Someone who buys an index fund buys about five hundred companies. But nearly a fifth of the money goes to these three. Professionals call this concentration.
+
+Is that dangerous? The common view says yes: when a few companies become a very large part of the market, the market becomes riskier. If one of them stumbles, everyone who owns the index feels it.
+
+But there is a serious counter-view. In April twenty twenty-six, Mark Kritzman and David Turkington published a paper in the Financial Analysts Journal, called "The Fallacy of Concentration". They agree that the American market has become more concentrated. But they argue that the evidence doesn't support the idea that this makes it riskier, or that investors should act to offset it. So the fact is agreed. What it means is still debated. A careful analyst knows both sides.
+
+[pause 1]
+
+Part seven. The numbers, and what comes next.
+
+Four numbers worth remembering. Eleven sectors in the town. About thirty-five percent of the S&P 500 in this one building. Three floors: chips, hardware, software and services. And three companies that fill about half of it.
+
+The Company File will visit this building about thirty times between now and June. Apple comes first, this week. Later in January, the plan is Nvidia, followed by T S M C and A S M L, so you can follow the chip back to the machine that prints it. In February come Microsoft and Broadcom. After that, the other names you heard today, and groups of smaller ones.
+
+[pause 1]
+
+Now, tell it back. In thirty seconds: name the three floors of the sector, with the biggest company on each. Then name one famous company that isn't in the building, and say where it lives. And finally, name one thing the building buys from outside.
+
+[pause 30]
+
+Here's one way to say it. Information Technology has three floors. Chips, where the biggest name is Nvidia. Hardware, where it is Apple. And software and services, where it is Microsoft. Alphabet, the owner of Google, isn't in the building. It lives in Communication Services. And the building buys from outside: for example, Microsoft agreed to buy electricity from the power company Constellation for twenty years.
+
+[pause 1]
+
+Tomorrow, on Wednesday: Apple, part one. The story. The sources are in the show notes.
+
+This was a map of a sector, not a view on any share in it.
+
+Educational, not financial advice.
