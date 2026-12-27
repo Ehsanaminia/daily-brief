@@ -1,0 +1,135 @@
+Welcome back to your Daily Brief. It's Monday, the fourth of January. For the markets, listen to The Flow.
+
+Today we start something new. It's a series of ten episodes called Inside Insurance. For two weeks, we sit on the other side of the desk, next to the person who decides which risks an insurer takes. That person is called an underwriter.
+
+[pause 1]
+
+Why does this belong in a course about investing? Insurers invest huge amounts of their customers' money. And an underwriter does what a good investor does. They look at a risk, put a price on it, and sometimes they say no.
+
+Three ideas today. One: how a pool turns bad luck into a small bill. Two: why somebody has to choose who gets into the pool. Three: the two ways an insurer earns its money.
+
+[pause 1.2]
+
+Idea one. The pool.
+
+Picture a village with one thousand houses. On average, one house a year burns down. Nobody knows which one. Rebuilding a house costs three hundred thousand euros, and hardly anyone has that in the kitchen drawer.
+
+So everybody puts three hundred euros into a pot. The pot pays for the one house that burns. In some years two will burn, so a real insurer keeps a reserve as well. But a disaster for one family becomes a small bill for everyone.
+
+[pause 1]
+
+That is a pool: many people share losses that only hit a few of them.
+
+It works because of the law of large numbers. In plain words: the bigger the group, the closer the result gets to the average. You can't say anything useful about one house. About a hundred thousand houses, you can say a lot.
+
+[pause 1]
+
+First example. An insurer covers ten houses. For years nothing happens. Then one burns, and the bill is a hundred times what the pot took in that year. With ten houses, it was never insurance. It was a lottery ticket.
+
+Second example, and here the pool breaks. An insurer covers one thousand houses, but all in the same valley. A flood comes, and hundreds of houses are hit on the same night. The group is large, but the losses arrive together. The law of large numbers needs risks that are mostly separate. Keep that valley in mind. It comes back next week.
+
+So in short: a pool works when there are many risks, and when they don't all go wrong on the same day.
+
+[pause 1.2]
+
+Idea two. Somebody has to choose.
+
+Picture a restaurant with one price for everybody: eat as much as you want for twenty euros. Who comes twice a week? The hungriest people in town. Who stays away? Those who only want a salad. After a month, the owner wonders why the food costs more than expected.
+
+[pause 1]
+
+Insurance has the same problem. It's called adverse selection. The people with the highest risk want the insurance most, and if the price is the same for all, they are the ones who come.
+
+[pause 1]
+
+An example. There are two kinds of workshops in town. The careful ones cost an insurer one hundred euros a year in claims. The careless ones cost three hundred. The insurer can't tell them apart, so everybody pays two hundred. The careful owners think: that's too much for me. They leave. Now only the careless ones are left. They still pay two hundred, and they still cost three hundred.
+
+And this is where the underwriter comes in. Underwriting means looking at a risk before the insurer accepts it, and then making three decisions. Do we want this risk at all? At what price? And on what terms?
+
+[pause 1]
+
+The name is wonderfully literal. In the London of the sixteen eighties, a man called Edward Lloyd ran a coffee house. Ship owners and captains met there, and at the tables, merchants sold insurance for ships. A merchant who wanted to carry a part of the risk signed his name below the text of the contract. He wrote under it. That made him an underwriter. The coffee house became Lloyd's of London, and it's still one of the most important insurance markets in the world.
+
+[pause 1]
+
+Now an example of where choosing goes wrong. Imagine a very strict underwriter. They say no to every risk that looks a little unusual. At the end of the year they are proud: not a single claim. But they also have hardly any customers, and the office, the staff and the computers still cost money. An underwriter isn't paid for avoiding risk. They are paid for taking the right risk at the right price.
+
+So in short: the underwriter protects the pool, by making sure that each risk pays its fair share.
+
+[pause 1.2]
+
+A small checkpoint. A new insurer gives every driver in the country the same price. What happens to its group of customers after a few years? Think for a moment.
+
+[pause 3]
+
+The safe drivers find something cheaper elsewhere, and leave. The risky drivers stay. The average claim goes up, and the price no longer fits. That's adverse selection.
+
+[pause 1.2]
+
+Idea three. Two ways to earn.
+
+Think of a landlord who takes a deposit from every tenant. The money isn't the landlord's. One day it has to go back. But until then, it's sitting in an account, and it can earn interest.
+
+[pause 1]
+
+An insurer lives in a similar world. The customer pays the premium first. That's the price of the insurance. The claims come later, sometimes months, sometimes many years. Between the two, the insurer holds a mountain of money that's meant for future claims. This money has a name: the float.
+
+So there are two sources of profit. The first is the underwriting result: premiums, minus claims, minus costs. The second is the investment result: what the float earns while it waits.
+
+[pause 1]
+
+First example. An insurer takes in one hundred euros. Claims and costs come to ninety-five. So five are left from underwriting. While the money was waiting, it earned another three. Both sources helped.
+
+Second example, and here it misleads. Another insurer wants to grow fast. It sells cheaply, takes in one hundred, and claims and costs come to one hundred and ten. The boss says: no problem, we have a large float to invest. But the float only earned three. So they lost money, and with more customers they'd lose more.
+
+[pause 1]
+
+The most famous case is Warren Buffett's company, Berkshire Hathaway. At the end of twenty twenty-five, its insurance float stood at about one hundred and seventy-six billion dollars. And in that year, its underwriting made a profit too, about seven billion dollars after tax. In other words, the customers didn't cost Berkshire anything for the use of that money. They paid for the privilege.
+
+That's why an asset manager cares. When you look at an insurer, the first question isn't how large the float is. It's what the float costs.
+
+So in short: an insurer earns from underwriting and from investing, and weak underwriting can eat up both.
+
+[pause 1.2]
+
+Three words you'll hear in every insurance office. The insured is the customer. The premium is the price. And a book, as in "my property book", is all the contracts an underwriter looks after, taken together.
+
+[pause 1.2]
+
+Interview corner. The question: "If the law of large numbers works, why does an insurer need underwriters at all?"
+
+Try it out loud.
+
+[pause 7]
+
+A good answer: "The law of large numbers makes the total predictable, but it doesn't make the price right. If everybody pays the same, the good risks leave and the bad ones stay. That's adverse selection. The underwriter decides which risks to accept, at what price and on what terms, so each one pays its fair share. And they watch that the risks don't all sit in the same place, because then even a large pool can fail in one night."
+
+[pause 1.2]
+
+A short quiz. Question one. Why is a pool of one thousand houses in one valley weaker than it looks?
+
+[pause 5]
+
+Because one flood can hit hundreds of them together.
+
+[pause 1]
+
+Question two. What are the three decisions of an underwriter?
+
+[pause 5]
+
+Whether to take the risk, at what price, and on what terms.
+
+[pause 1]
+
+Question three. What is the float?
+
+[pause 5]
+
+Money from premiums that the insurer holds until the claims are paid, and can invest in the meantime.
+
+[pause 1.2]
+
+Let's sum up in three sentences. A pool makes bad luck affordable, if there are many risks that are mostly separate. The underwriter keeps the pool healthy by choosing, pricing and setting terms. And an insurer earns twice, but only if the underwriting is sound.
+
+In the next part, we look at a real one: the largest insurer in Germany, Allianz. Where it came from, what it does, and where in the world it earns its money. See you there. Educational, not financial advice.

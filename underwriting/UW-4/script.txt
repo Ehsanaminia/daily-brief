@@ -1,0 +1,125 @@
+Welcome back to your Daily Brief. It's Thursday, the seventh of January, and this is part four of Inside Insurance. For the markets, listen to The Flow.
+
+So far, we know how an insurer earns money, and how to read its main numbers. Today we leave cars and homes behind. We look at insurance for companies. It's called commercial insurance, and at Allianz it has its own name: Allianz Commercial.
+
+Three ideas. One: why a factory isn't just a big house. Two: how you insure a company that works in forty countries. Three: why the price of the same insurance goes up for years, and then down for years.
+
+[pause 1.2]
+
+Idea one. A factory isn't a big house.
+
+Think of clothes. A T-shirt comes in four sizes, and it fits most people. A wedding dress is made for one person, with many fittings. Car insurance is the T-shirt. Insurance for an airline is the wedding dress.
+
+[pause 1]
+
+Commercial insurance covers companies. The small end is still close to the T-shirt: a hairdresser or a small shop gets a standard product, often from a computer. At the large end, an underwriter looks at every single customer.
+
+Why? Remember the law of large numbers. An insurer may have millions of cars, so the average is reliable. But it may have only a few dozen large chemical plants, and each one is different. The average helps much less. So judgment has to do more of the work.
+
+[pause 1]
+
+First example. One million drivers: if one of them has a crash, nobody at the insurer even notices. Second example, the misleading one. One hundred big factories. For nine years, there's no large fire, and the business looks wonderful. In the tenth year, one plant burns down and takes away the profit of all those years. Nine good years don't prove that the price was right.
+
+[pause 1]
+
+Now the real company. Allianz put its business for companies under one name in twenty twenty-three. In twenty twenty-five, it wrote premiums of about seventeen billion euros. It speaks of two main groups of customers. Large corporate: the big, international companies. And mid corp: the many medium-sized firms, often family-owned, which Germans call the Mittelstand.
+
+What does it insure? By the mix for twenty twenty-four, about three euros in ten were property. Roughly a quarter was liability, which means damage you cause to others. About one in eight was financial lines, such as cover for managers, and cyber. The rest was specialty: ships, planes, energy, and construction.
+
+An asset manager cares, because results in this business jump around more than in car insurance.
+
+So in short: in commercial insurance there are fewer risks, bigger and more different ones, so the underwriter's judgment counts for more.
+
+[pause 1.2]
+
+Idea two. One customer, forty countries.
+
+Picture a family that travels a lot. They could buy a new travel policy in every country, each with other rules and in another language. Or they could have one good policy for the whole world, plus a local paper where the law demands one.
+
+[pause 1]
+
+A large company has that problem every day. Its solution is an international programme. There's one master policy, usually where the headquarters is. And there are local policies in the countries, because many countries don't allow an insurer without a local licence to cover risks there.
+
+The mechanism is simple. The local policy pays first. If it's too small, or if it leaves something out, the master policy can fill the gap.
+
+[pause 1]
+
+An example. A factory in Spain has damage of ten million. The local policy covers six. The master policy can add the other four. Now the example where it breaks. In some countries, such as Brazil, a foreign insurer generally isn't allowed to insure a local company directly. Then the master policy may have to pay the parent company at home instead. If nobody checked this before, a good cover on paper is worth little on the day of the fire.
+
+So in short: one master policy for the whole group, local policies where they're needed, and the details are checked before the loss, not after it.
+
+[pause 1.2]
+
+A checkpoint. A company says: "We've bought one policy in Germany, and it covers all of our forty countries. Done." What would you ask?
+
+[pause 3]
+
+Whether each country allows that. Some want a local insurer, and a policy that isn't allowed can mean trouble with the authorities, and no payment.
+
+[pause 1.2]
+
+Idea three. The cycle.
+
+Think of flats in a city. When there are too few, landlords can ask high rents and choose their tenants. Then many new houses are built. Suddenly, landlords have to compete, rents fall, and even a difficult tenant finds a flat.
+
+[pause 1]
+
+Insurance has the same waves. In a hard market, cover is scarce: prices rise, and insurers are strict. In a soft market, there's plenty of cover: prices fall, and the terms get more generous. The word for how much cover insurers are willing to offer is capacity.
+
+Now let's walk through the wave once, slowly. After years with heavy losses, some insurers pull back. There's less capacity, so prices go up. High prices make the business attractive. Fresh capital comes in. There's more capacity, so insurers compete, and prices go down. In the end, some of them sell too cheaply. When the losses arrive, they pull back, and the wave starts again.
+
+[pause 1]
+
+Where are we now? In a soft market. The broker Marsh measures prices around the world. In the third quarter of twenty twenty-six, prices for commercial insurance fell by about five percent on average. It was the ninth quarter of falling prices in a row. Property insurance fell by about ten percent. But there's an exception: liability insurance in America went up, by about six percent.
+
+And our example company? In its large corporate business, prices at renewal were down by between five and six percent in the first nine months of twenty twenty-six. In the third quarter, that unit even shrank, by about five percent. The company says the main reason was a special line of business that had been unusually large the year before. In general, though, shrinking in a soft market can be a good sign. If you refuse to follow the price all the way down, you lose some customers.
+
+[pause 1]
+
+Now the misleading example. An underwriter grows by thirty percent in a soft market, and everyone is clapping. But why was it so easy? Perhaps because they were the cheapest. In this business, you know the price today, and often the real cost only years later. Fast growth in a soft market is a question, not a medal.
+
+So in short: capacity goes up and prices go down, until losses turn the wave.
+
+[pause 1.2]
+
+Names to know. The company itself lists four big international competitors: Chubb, Zurich, A I G, and Axa. If you hear these names in an insurance office, now you know why.
+
+[pause 1.2]
+
+Interview corner. The question: "Prices are falling. How would you grow in this market?"
+
+Try it out loud.
+
+[pause 7]
+
+A good answer: "Carefully. In a soft market there's a lot of capacity, and the easiest way to grow is to be the cheapest, which usually ends badly. I'd rather keep good customers with service and advice, and look for areas where the price still pays for the risk, even if that means growing more slowly. And I'd be ready to let business go when the price no longer covers the risk. Losing a badly priced customer isn't a defeat."
+
+[pause 1.2]
+
+A short quiz. Question one. Why does the average help less with factories than with cars?
+
+[pause 5]
+
+Because there are far fewer of them, and they are bigger and more different.
+
+[pause 1]
+
+Question two. In an international programme, what does the master policy do?
+
+[pause 5]
+
+It covers the whole group, and can fill the gaps that the local policies leave.
+
+[pause 1]
+
+Question three. What is capacity?
+
+[pause 5]
+
+How much cover insurers are willing to offer. When it grows, prices tend to fall.
+
+[pause 1.2]
+
+Three sentences to finish. Company risks are few, large and different, so judgment counts. International customers need one master policy, and local ones underneath. And prices move in waves, which test an underwriter's discipline.
+
+In the next part, we sit down at the desk. A furniture factory wants insurance. What do you need to know before you say yes? See you there. Educational, not financial advice.

@@ -1,0 +1,137 @@
+Welcome back to your Daily Brief. It's Wednesday, the sixth of January, and this is part three of Inside Insurance. For the markets, listen to The Flow.
+
+Yesterday, we walked through the house. Three shops: property and casualty, life and health, and asset management. Today we open the books. Don't worry, there are only three numbers to learn, and we take them slowly.
+
+One: the combined ratio, which tells you if the insurance itself makes money. Two: what a single year can hide. Three: the solvency ratio, which tells you if the insurer could survive a terrible year.
+
+[pause 1.2]
+
+Number one. The combined ratio.
+
+Picture a small bakery. For every hundred euros in the till, some goes on flour, and some goes on rent and wages. If both together are less than a hundred, the baker earns something. If they're more, the baker pays to work.
+
+[pause 1]
+
+The combined ratio is that sum for an insurer. Of every hundred euros of premium, how many go out again for claims and costs? Below one hundred, the underwriting makes a profit. Above one hundred, it makes a loss.
+
+It has two parts. The loss ratio is the flour: the share that goes on claims. The expense ratio is the rent and wages: the share that goes on staff, computers, and the people who sell the insurance.
+
+[pause 1]
+
+What moves it? A storm pushes it up. So does cheap pricing, because the same claims are measured against less premium. Higher prices and fewer accidents push it down.
+
+[pause 1]
+
+A real example. In twenty twenty-five, Allianz had a combined ratio of about ninety-two in property and casualty. Of every hundred euros, about sixty-eight went on claims. Costs took about twenty-four more. So roughly eight euros were left, before the investments had earned a cent.
+
+Now the example that misleads. An insurer reports one hundred and two. Is it losing money? In underwriting, yes, two euros in every hundred. But remember the float. If the money that is waiting earns five, the company as a whole still makes a profit. So above one hundred isn't always a disaster. It means that the investments have to carry the insurance.
+
+An asset manager cares, because this number shows how much of the profit comes from skill in insurance, and how much from the markets.
+
+So in short: the combined ratio is claims plus costs out of every hundred euros of premium, and lower is better.
+
+[pause 1.2]
+
+Number two. What one year can hide.
+
+Think of an ice cream shop. You visit it once, in August, and it's full. You visit it once in November, and it's empty. Neither visit tells you what the shop is worth. You have to ask what's normal.
+
+[pause 1]
+
+With insurers, the season is the weather, and large accidents. A quiet year looks brilliant, and a year of storms looks terrible. So professionals ask how much of the ratio comes from natural catastrophes.
+
+[pause 1]
+
+A real example. In the third quarter of twenty twenty-six, the combined ratio at Allianz rose to almost ninety-four. Did the underwriters suddenly do bad work? Look closer. Natural catastrophes took about five euros out of every hundred. In the same quarter a year earlier, it was close to nothing. That alone was more than the whole rise. The company itself says the change came mainly from the sky.
+
+Second example, a comparison that misleads. In twenty twenty-five, Munich Re reported a combined ratio of about seventy-four in its property and casualty reinsurance. That means it insures other insurers. Its daughter ERGO, which sells ordinary insurance in Germany, reported about eighty-nine. So is one of them more than twice as clever? No. Reinsurance has few claims in quiet years, and enormous ones in bad years. In twenty twenty-five, Munich Re had far fewer large losses than it expects. For a normal year, Munich Re itself calculates about eighty. So compare an insurer with others in the same business, and over several years.
+
+[pause 1]
+
+So in short: before you praise or blame the underwriters, ask what the weather did.
+
+[pause 1.2]
+
+A checkpoint. Insurer A reports ninety, in a year with no storms at all. Insurer B reports ninety-five, in a year with heavy storms, and the storms took ten. Whose everyday business looks better?
+
+[pause 3]
+
+Insurer B. Without the storms, it would be around eighty-five. And insurer A had the good luck of a quiet year.
+
+[pause 1.2]
+
+Number three. The solvency ratio.
+
+Picture a bridge. The law says it has to carry the heaviest truck that you'd expect once in two hundred years. A careful engineer builds it for twice that weight. The extra strength costs money, and on a normal day nobody sees it. But that's why you drive over it without thinking.
+
+[pause 1]
+
+The European rules for insurers are called Solvency Two. They ask: how much capital does this insurer need to survive a year so bad that it only happens once in two hundred years? The solvency ratio compares the capital it has with the capital it needs. One hundred percent means just enough. Two hundred percent means twice as much.
+
+[pause 1]
+
+What moves it? Profits push it up. Dividends and share buybacks push it down, because money leaves the house. Taking on more risk pushes it down too, because the insurer then needs more capital.
+
+That last one matters to an underwriter. Every big risk they accept uses up a part of this capital. So the price has to pay for that capital as well. We'll meet this again on Monday.
+
+[pause 1]
+
+A real example. At the end of September twenty twenty-six, the ratio at Allianz was two hundred and nineteen percent. So it had a bit more than twice what the rules ask for.
+
+And the example that misleads. Insurer A has three hundred percent and insurer B two hundred. A is safer. But is it the better company? Not necessarily. Perhaps it's sitting on money it can't use well, and its owners earn little. Too little capital is dangerous. Far too much is lazy.
+
+So in short: the solvency ratio shows how much stronger the bridge is than the law demands.
+
+[pause 1.2]
+
+Now let's put the picture together for our example company, with public numbers.
+
+In twenty twenty-five, business volume was about one hundred and eighty-seven billion euros. The operating profit was about seventeen billion, a record. Property and casualty brought in half of that.
+
+In the first nine months of twenty twenty-six, the operating profit was about fourteen billion, again a record for that period. In November, the company raised the upper end of its target for the whole year to about eighteen point six billion. The final result comes in February, so check it then.
+
+The shareholders received seventeen euros and ten cents a share as dividend for twenty twenty-five. The year before, it was fifteen forty.
+
+[pause 1]
+
+You don't have to remember all of it. Three are enough. Combined ratio: about ninety-two. Solvency ratio: a bit above two hundred. Operating profit: about seventeen billion in twenty twenty-five.
+
+[pause 1.2]
+
+Interview corner. The question: "Our combined ratio went up by three points this quarter. Is that bad?"
+
+Try it out loud.
+
+[pause 7]
+
+A good answer: "It means that three euros more out of every hundred went on claims and costs, so underwriting earned less. But I'd first look at where it came from. If it was one big storm, the everyday business may be fine. If it was the ordinary claims, or if we sold too cheaply, it's a warning. And I'd compare it with other insurers in the same line, and with several years, not just one quarter."
+
+[pause 1.2]
+
+A short quiz. Question one. What are the two parts of the combined ratio?
+
+[pause 5]
+
+The loss ratio, for claims, and the expense ratio, for costs.
+
+[pause 1]
+
+Question two. An insurer has one hundred and three. How can it still make a profit?
+
+[pause 5]
+
+The float can earn more than the three euros it lost in underwriting.
+
+[pause 1]
+
+Question three. What happens to the solvency ratio when an insurer pays a large dividend?
+
+[pause 5]
+
+It falls, because capital leaves the company.
+
+[pause 1.2]
+
+Three sentences to finish. The combined ratio tells you if the insurance itself earns money. One year can be lucky or unlucky, so ask about the weather. And the solvency ratio shows whether the bridge would hold in a terrible year.
+
+In the next part, we go into one of the global lines: insurance for companies, from a furniture maker to an airline. And we'll see why prices there are falling at the moment. See you there. Educational, not financial advice.
