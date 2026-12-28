@@ -1,0 +1,143 @@
+Welcome back to your Daily Brief. This is episode one hundred and twenty, on Tuesday, the twenty-ninth of December. For the markets, listen to The Flow, first in your feed.
+
+[pause 1.2]
+
+A quick recap of the last lesson. The deficit is this year's gap in the government's budget. The debt is the whole pile. And a debt gets heavy when the interest runs faster than the economy.
+
+This is the last lesson of Economics one. You know G D P, jobs and inflation by now. Today it's about the day when such a number comes out. At half past two in the afternoon, Berlin time, a new American number appears. A second later, prices jump. Sometimes the number is bad, and shares go up. How can you make sense of that?
+
+Three ideas. One: only the surprise counts. Two: look under the headline. Three: ask which worry the market has right now.
+
+[pause 1]
+
+Idea one. The surprise.
+
+The everyday picture. In German schools, a one is the best mark, and a six is the worst. Two children come home with the same mark in maths, a three. The first one usually gets a five. At home, there's cake. The second one always gets a one. At home, there's a serious talk. It's the same mark. What counts is what the family expected.
+
+Before every important number, banks and economists publish their forecasts. The middle or the average of these forecasts is called the consensus. It's what the market expects. The surprise is the difference between the real number and the consensus.
+
+[pause 1]
+
+The mechanism. Investors don't wait for the day. If everyone expects high inflation, they sell bonds before the number is out. So the expected part is already in the price. On the day itself, only the surprise is new. And only something new can move the price.
+
+First example, round numbers. A country is expected to add two hundred thousand jobs. It adds one hundred and fifty thousand. That's a good number, isn't it? More people have work. But the market reacts as if it were bad news, because fifty thousand jobs are missing, compared with the plan.
+
+Second example, a real one, and one of the most famous. The tenth of November, twenty twenty-two. American inflation came out at seven point seven percent. That's terribly high. But economists had expected about eight. That small gap was enough. The S and P 500 rose by five and a half percent, its best day in more than two years. And the ten-year yield fell by more than a quarter of a point. A high number, and a party on the market, because it was lower than feared.
+
+[pause 1]
+
+Why does an asset manager care? Because "good" and "bad" don't exist on that day. There's only better or worse than expected. If you don't know the consensus, you can't read the reaction.
+
+So in short: the market doesn't react to the number, it reacts to the surprise.
+
+[pause 1.2]
+
+Idea two. Look under the headline.
+
+The picture. A friend tells you: "I lost two kilos this week." Great. But last week he had weighed himself in his shoes. And his scales can easily be wrong by a kilo or two. So before you congratulate him, you ask two questions. Was the old number right? And how exact are the scales?
+
+It's the same with economic numbers. The first question is about revisions. The numbers of the last months are often corrected on the same day. The second is about noise. These numbers come from surveys, and a survey is never exact.
+
+[pause 1]
+
+The mechanism. A statistics office can't ask every company. It asks a sample. Some answers arrive late, so the office corrects the number later. And even then, it stays an estimate. A small change in the headline may be nothing at all.
+
+First example, round numbers. Last month was first reported as plus one hundred thousand jobs. Today's number is plus one hundred and twenty thousand. It looks like things are getting better. But in the same report, last month is corrected to plus thirty thousand. Today's headline is good. But the story has become weaker.
+
+Second example, a real one: the American jobs report from the fourth of December. You met its headline in episode ninety-five. Six thousand jobs were lost, when economists had expected a gain of about ninety thousand. Now look under it. September and October were corrected too, and together seventy-eight thousand jobs disappeared. So the revisions were almost as important as the headline. And the noise? The office that makes the report gives a range for the error: about one hundred and twenty thousand, in either direction. Nine times out of ten, the truth should be inside that range. So nobody can say for sure that America really lost jobs in November. It may have gained some.
+
+And one more thing from that report. The unemployment rate went down to four percent. That sounds like strength. But it fell mainly because people had left the labour force. The headline smiled, and the detail didn't.
+
+[pause 1]
+
+Why does an asset manager care? Because the first jump on the screen is made by the headline. The details need a few minutes. Sometimes, the price turns round once people have read page two.
+
+So in short: check the old numbers, check the noise, and then look at the details.
+
+[pause 1]
+
+Checkpoint. Guess first. The consensus was plus one hundred thousand jobs. The number is plus one hundred and ten thousand. Does that tell you that the job market is stronger than people thought?
+
+[pause 3]
+
+No. The gap is tiny compared with the noise. It's as good as in line. Look at the revisions instead.
+
+[pause 1.2]
+
+Idea three. Which worry is it?
+
+The picture. It rains all day. The farmer is happy, because his field was dry. The bride is crying, because her party is in the garden. It's the same rain. You have to know who is worried about what.
+
+A market also has a main worry, and it changes over the years. Sometimes it's inflation, and the fear of higher interest rates. Sometimes it's a recession, and the fear of falling profits.
+
+[pause 1]
+
+The mechanism. A weak number about the economy sends two messages to shares, and they pull in opposite directions. Message one: interest rates may stay lower than we thought. That's good for shares, because loans stay cheaper, and future profits are worth more today. Message two: companies may earn less. That's bad for shares. Which message wins? It depends on the worry of the moment. For bonds it's simpler. Both messages say the same thing: a weak number tends to push yields down, and the prices of existing bonds up.
+
+First example, round numbers. The economy is booming, and everybody is afraid of higher rates. Jobs come in fifty thousand below the consensus. Shares rise, because the fear of higher rates gets smaller. People say: bad news is good news. It also works the other way round. In such a year, a very strong number can push shares down, because people fear higher rates.
+
+Second example, the same number in another year. The economy is close to a recession. Again, jobs come in fifty thousand too low. Now shares fall, because people think about lost customers and lost profits. Bad news is simply bad news.
+
+There's research on this. A well-known study looked at how American shares react to news about unemployment. When the economy was growing, bad news about jobs tended to lift shares. In a recession, it pushed them down.
+
+[pause 1]
+
+And here's where this idea misleads. You can use it to explain everything afterwards. So be careful. On the fourth of December, after that weak jobs report, bond yields fell, just as you'd expect. But shares fell too. The S and P 500 lost about one and a half percent. Was that the fear of a recession? Nobody can know from the price alone. In the same days, the chip company Nvidia had told investors that its report would be late, and its share was falling hard. Several things happen on the same day.
+
+Another case came six days later. American inflation was three point seven percent, about what economists had expected. No real surprise in the headline. And yet the S and P 500 fell by almost three percent that day. Reporters named several reasons. Inflation was still high. The central bank had signalled more rate rises the day before. And there were worries about the boom in artificial intelligence. So the number was part of the story, but not the whole story.
+
+Why does an asset manager care? Because clients call on days like these, and ask why. "I don't know yet" is sometimes the most professional answer.
+
+So in short: the same surprise can lift shares in one year and sink them in another. It depends on the main worry.
+
+[pause 1.2]
+
+Now the counter-view. Should you trade on such days at all? Many professionals say no. Computers read the number and act in less than a second. By the time you've understood the headline, the price has moved. And the spread gets wider in the minutes around the release, so trading costs more. For most long-term investors, the number is there to be understood, and not to be chased.
+
+[pause 1]
+
+A three-sentence recap. The market reacts to the surprise against the consensus, not to the number itself. Under the headline, check the revisions and the noise. And whether bad news is good or bad for shares depends on what the market is afraid of.
+
+[pause 1.2]
+
+Interview corner. The question: "Inflation comes out at a very high level, and shares jump. How do you explain that to a client?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "The level was high, but the market had expected something even higher. The expected part was already in the price. What was new was a pleasant surprise, and it means that the central bank may not have to raise its rate as much as people feared. That helps shares. It happened in November twenty twenty-two, for example. But I'd add two warnings. It's one number, and it can be corrected. And one good day doesn't mean that inflation is beaten. For your long-term plan, nothing changes because of a single afternoon."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. A country grows by three percent, and its shares fall on that day. What could have been the reason?
+
+[pause 6]
+
+Perhaps the consensus was higher, for example four percent. Then three is a disappointment. Or growth was stronger than expected, and people feared higher rates. Or something else happened on the same day.
+
+Question two. The headline number of jobs is better than expected. What do you check before you celebrate?
+
+[pause 6]
+
+The revisions of the last months, and how big the surprise is, compared with the noise.
+
+Question three. Everybody is worried about inflation and higher rates. A number about the economy comes in weaker than expected. What do shares often do, and why?
+
+[pause 6]
+
+They often rise, because the fear of higher rates gets smaller.
+
+Question four, an older idea. Cue: core inflation leaves out food and energy. Headline inflation is exactly as expected, but core is higher than expected. Why could bond investors still be unhappy?
+
+[pause 6]
+
+Because core is a better hint of what will last. A high core number says that inflation may stay with us, so rates may have to stay high. Then yields tend to rise, and the bonds they already own lose value.
+
+[pause 1.2]
+
+If you'd like to practise: the next American jobs report comes on Friday, the eighth of January, at half past two in the afternoon, Berlin time. Look up the consensus before. Then read page two.
+
+That was the last lesson of Economics one. Tomorrow, Economics two begins, with trade between countries, and the money that flows the other way. And next today, in episode one hundred and twenty-one, the slow series about interest rates begins. No quiz, just listening. See you there. Educational, not financial advice.

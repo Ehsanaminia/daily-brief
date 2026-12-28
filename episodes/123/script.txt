@@ -1,0 +1,141 @@
+Good morning, and welcome back to your Daily Brief. This is episode one hundred and twenty-three, on Tuesday, the twenty-ninth of December. The markets are in The Flow, first in your feed.
+
+[pause 1]
+
+Part one is the spaced review: seven ideas from earlier weeks. I repeat each one briefly, then I ask, then you answer out loud. Part two is the Instrument Atlas, card six.
+
+[pause 1.2]
+
+One. From episode four: passive investing. A passive fund doesn't choose. It copies an index, in the same proportions.
+
+Here is a mechanism question. A company in the index has terrible news, and its share falls by half. An active manager can sell it. What does the index fund do on that day?
+
+[pause 6]
+
+Usually nothing. The share is now a smaller part of the index, and it has become a smaller part of the fund in the same way. The fund doesn't judge. That's its weakness on a day like this, and its strength over many years, because it costs so little.
+
+[pause 1]
+
+Two. From episode seven: opportunity cost. That's the return you give up, because your money is not somewhere else with the same risk.
+
+Here is a mechanism question. A friend has had twenty thousand euros in a current account for five years. The account pays no interest. A safe savings account would have paid three percent a year. He says: "At least I didn't lose anything." What did he miss?
+
+[pause 6]
+
+The interest he could have had, with about the same safety. That's roughly three thousand euros over the five years. No bank statement shows it, and that's why people overlook it. And we haven't even talked about rising prices.
+
+[pause 1]
+
+Three. From episode eight: a mortgage with equal monthly payments. At the start, most of each payment is interest, and only a little pays back the loan. Later it's the other way round.
+
+Here is a mechanism question. Why is that so, although the payment never changes?
+
+[pause 6]
+
+Because interest is charged on what you still owe. At the start, you owe a lot, so the interest eats up most of the payment. Each month, the loan gets a bit smaller. So the interest gets smaller too, and more of the same payment is left to pay back the loan. It speeds up by itself.
+
+[pause 1]
+
+Four. From episode eleven: a swinging price is not the same as a permanent loss. Volatility measures how strongly the price moves. The deeper risk is that the money never comes back.
+
+Here is a mechanism question. Two investors own the same broad share fund, and it falls by thirty percent. One needs the money next month. The other needs it in twenty years. For whom does the swing turn into a real loss?
+
+[pause 6]
+
+For the first one. She has to sell at the low price, so her loss is final. The second one can wait. A recovery isn't promised, but he has the time for it. So the same fund can be fine for one person, and too risky for the other.
+
+[pause 1]
+
+Five. From episode sixty-six: misrepresentation. That means saying something untrue, or leaving something out, so that the client gets a wrong picture.
+
+Here is a mechanism question. An adviser says: "Our fund gained forty percent in three years." Every word is true. He doesn't mention that its benchmark gained sixty. Is that a problem?
+
+[pause 6]
+
+Yes. A true sentence can still mislead. The client now thinks that the fund did well, and it did much worse than its yardstick. What you leave out counts as well.
+
+[pause 1]
+
+Six. From episode sixty-seven: inside information. It has two parts. It isn't public yet, and it would probably move the price. If you have it, you must not trade on it, and you must not pass it on.
+
+Here is a mechanism question. In the lift, you hear two directors of a listed company talk about a takeover that nobody knows about. You didn't ask, and you didn't do anything wrong. May you buy the share?
+
+[pause 6]
+
+No. It doesn't matter how you got it. The news isn't public, and it would clearly move the price. So you don't trade, and you don't tell your friends. At work, you'd go to the compliance department.
+
+[pause 1]
+
+And seven. From episode sixty-eight: the free float. That's the part of a company's shares that can really be traded, because it isn't locked up with the founders or a government.
+
+Here is a mechanism question. Two companies are worth the same. In one, almost all shares trade freely. In the other, only a twentieth. Suddenly, many people want to buy both. Where does the price tend to jump more?
+
+[pause 6]
+
+In the one with the small free float. Many buyers meet few shares. It works in the other direction as well. If the big owner sells one day, a lot of extra shares come to the market, and the price can fall fast.
+
+[pause 1.2]
+
+That's the seven. A quick recap. An index fund doesn't judge. Money that lies around has a hidden price. A mortgage speeds up by itself. A swing becomes a loss when you have to sell. A true sentence can mislead. A secret stays a secret, however you heard it. And a small free float makes for big jumps.
+
+[pause 1.5]
+
+Part two. The Instrument Atlas. Card number six: I P O allocations. Who gets the shares when a company goes public?
+
+This is a plumbing card. It explains how the market works. It isn't something you can buy. It builds on episode sixty-eight, the listing of Saudi Aramco. There, you met the underwriters, the banks that collect the orders in a book. And you met the first-day jump. A quick reminder: in an I P O, a company's shares are sold to the public for the first time. The jump means that the price on the exchange then rises above the price that the first buyers paid.
+
+[pause 1]
+
+First, the recipe. An allocation is the bank's answer to your order. You ask for one hundred shares, and you're told how many you get. Maybe one hundred, maybe ten, maybe none.
+
+[pause 1]
+
+Second, why it's needed. In an I P O, there's one price for everybody. If that price is attractive, people order far more shares than there are. In a normal market, the price would go up, until only enough buyers are left. Here, the price is fixed on that day. So something else has to decide. And that's the bank, together with the company.
+
+Think of a bakery that sells its cakes very cheaply today. There are one hundred cakes, and four hundred people are queuing. The price doesn't sort them out. The baker does.
+
+[pause 1]
+
+Third, how it works. A round-number example. A company sells one million shares at twenty euros. The orders add up to four million. So the book is four times covered. If everyone were treated the same, each buyer would get a quarter. But that's rarely how it goes. The banks look at who is asking. A large fund that wants to keep the shares for years may get half of its order. A trader who only wants the first day may get almost nothing. And sometimes, a slice is set aside for small investors. How that slice is shared out differs. There can be a lottery, a fixed small number for everyone, or the same percentage for all.
+
+Big investors know this. So some of them order more than they want, because they expect to be cut. That means the order book can look fuller than it really is.
+
+[pause 1]
+
+Fourth, who has what from it. The company wants loyal owners. The bank wants happy clients, because they'll also come back for the next deal. The large funds get most of the shares. Small investors usually get few, or they aren't offered any. You need a broker who takes part in the deal. There's often no order fee for the investor, because the company pays the banks.
+
+[pause 1]
+
+Fifth, the risks. The most important one has a name: the winner's curse. Imagine two I P Os. The shares cost the same, and you order one hundred in each. The first one is excellent. Everybody wants it, and you get ten shares. The second one is poor. The big funds stay away, and you get all one hundred. The first one jumps by twenty percent, the second one falls by ten. On average, the two did well. But you lost money, because you got a lot of the bad one, and little of the good one.
+
+That isn't just theory. Researchers looked at about three hundred I P Os in Israel, in the early nineteen nineties. On average, the new shares beat the market by about twelve percent at the start. But when they counted how many shares people had really been given, that gain was gone. It was even slightly negative.
+
+So a full allocation isn't always good news. Sometimes it means that nobody else wanted it.
+
+The second risk is a conflict of interest. A bank that hands out something valuable can ask for something in return. In two thousand and two, the American regulator accused the bank Credit Suisse First Boston of exactly that. According to the regulator, more than one hundred clients got shares in hot I P Os around the year two thousand. In return, it said, they sent back between a third and two thirds of their quick gains, hidden in much too high trading fees. The bank paid one hundred million dollars. It neither admitted nor denied the accusations. In the European Union, such deals are now named in the rules, and they're not acceptable. The bank also has to keep a record of why each investor got what.
+
+[pause 1]
+
+Sixth, a real case, from this year. In June, the space company SpaceX went public. It was the largest I P O ever. The shares were sold at one hundred and thirty-five dollars. All in all, it brought in about eighty-six billion.
+
+The news agency Bloomberg reported on the orders. All investors together had asked for more than three hundred and fifty billion dollars' worth. Small investors alone had asked for more than one hundred billion. In the end, about a fifth of the shares went to them. That's a lot for an I P O. And still, many of them got only a small part of what they had ordered. In Europe, about a quarter of all the private orders was filled. One investor wrote online that he had asked for one thousand shares, and got eighty-five.
+
+On the first day, the price rose by nineteen percent. So the lucky ones had a gain on paper, but on few shares. And many private investors bought on the market that day, at a much higher price. Whether that was a good idea isn't something the first day can tell you. What matters for us is the plumbing: the headline said plus nineteen percent. But many investors earned it only on a small part of the money they had wanted to invest.
+
+[pause 1]
+
+So in short. In an I P O, the price doesn't sort out the buyers. The bank does. You get little of what everyone wants, and a lot of what nobody wants.
+
+[pause 1]
+
+Now the interview question. "A client says: new shares jump on the first day, on average. So I'll simply order shares in every I P O. What do you tell him?" A little help: think of the two I P Os, and how many shares you got in each. Think about a thirty-second answer.
+
+[pause 5]
+
+Here is a model answer, and yours can be different. "The average is true, but you won't get the average. You get only a few shares of the popular I P Os, and a lot of the unpopular ones. That's called the winner's curse. So your own result can be much worse than the average. In the study from Israel, the gain disappeared once you counted what people were really given. So I'd look at each company on its own. And if you get a full allocation, ask yourself why."
+
+[pause 1.2]
+
+That's card six. The next card is about gold and silver that you can hold in your hand. Have a good day.
+
+Educational, not financial advice.

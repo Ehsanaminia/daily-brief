@@ -1,0 +1,151 @@
+Welcome back to your Daily Brief. This is episode one hundred and nineteen, on Tuesday, the twenty-ninth of December. I hope you had a good break. The markets are in The Flow, first in your feed.
+
+[pause 1.2]
+
+A quick recap from before the holidays. A central bank sets one short interest rate. It can also buy long bonds, or let them go. That was monetary policy.
+
+Today we meet the other big player: the government. This is lesson seven of Economics one. Three ideas. One: the difference between a deficit and a debt. Two: what happens in the economy when a government spends more. Three: when a debt becomes too heavy.
+
+[pause 1]
+
+Idea one. Deficit and debt.
+
+The everyday picture. A student earns nine hundred euros a month and spends one thousand. Every month, one hundred euros are missing. So he borrows them from his parents. The hundred that is missing this month is his deficit. Everything he owes his parents, after all these months, is his debt.
+
+It's the same for a country. The deficit is how much more the government spends than it takes in, in one year. The debt is everything it still owes from all the years before.
+
+[pause 1]
+
+The mechanism. When taxes don't cover the spending, the government sells bonds. You know that from the bond auctions in episode seventy-one. Every year with a deficit adds a new layer of bonds to the pile. A smaller deficit only means a thinner layer. The pile still grows.
+
+First example, round numbers. A government had a deficit of one hundred billion last year. This year it's only sixty. The newspaper writes: "The debt problem is getting smaller." Is that right? No. The government borrowed another sixty billion. The debt is higher than last year. It's just growing more slowly.
+
+Second example, where people get it wrong in another way. A recession comes. The government changes nothing, no new law, no new programme. And still, the deficit jumps. Why? People who lose their jobs pay less income tax. Companies with lower profits pay less tax as well. And more people receive unemployment benefit. So less money comes in, and more goes out, all by itself. Economists call that an automatic stabiliser. It puts money into people's pockets just when they need it. So a bigger deficit isn't always a decision. Sometimes it's just bad weather.
+
+[pause 1]
+
+Why does an asset manager care? Because the deficit tells you how many new bonds the market has to take this year. The debt tells you how many old ones will have to be replaced one day.
+
+So in short: the deficit is this year's gap, and the debt is the whole pile.
+
+[pause 1.2]
+
+Idea two. When the government spends more.
+
+Decisions about taxes and public spending are called fiscal policy. The central bank works with interest rates. The government works with its own wallet.
+
+The picture. Remember the restaurant kitchen from episode one hundred and nine. It can cook one hundred meals an evening. Now a big company books a table for thirty people. On an evening with sixty guests, that's wonderful. The cooks were standing around anyway. But on an evening with one hundred guests, those thirty meals have to be taken from somebody else. Or the prices go up.
+
+[pause 1]
+
+The mechanism. The government builds a bridge. It pays a building company. The company pays its workers, and the workers spend part of their wages at the baker and the hairdresser. So one euro can be spent more than once. How much the economy really gains depends on the kitchen. If people and machines are idle, a lot of new work gets done. If everyone is busy already, the government only competes for the same builders, and the private house next door has to wait. That's called crowding out. It can also happen through interest rates: the government borrows so much that loans get more expensive for companies, and they build less.
+
+First example, round numbers, in a recession. The government spends one hundred million on a bridge. Many builders have no work. They are hired, they earn, and they spend. In the end, the economy may have made more than one hundred million extra.
+
+Second example, where it disappoints. The same bridge, but now every builder in the country is booked out. The government gets its bridge, because it pays more. But a factory is built a year later than planned, and building gets more expensive for everybody. On paper, one hundred million was spent. In reality, the country made little that's new.
+
+[pause 1]
+
+Now a real case: Germany. The Bundesbank expects this year's deficit to be about four percent of G D P. By twenty twenty-nine, it could be above five. Defence is one big reason. And growth? About one percent this year. That sounds small. But remember, the speed limit there is only about zero point four. The Bundesbank names higher government spending as one reason for the upswing.
+
+And what does all this borrowing do to interest rates? Investors have to take more bonds, and they often want a better deal for that. I won't rush through it here. Later today, in episode one hundred and twenty-one, we walk through exactly this case, slowly, step by step.
+
+[pause 1]
+
+Why does an asset manager care? Because the same spending plan can be good news in one year, and mostly higher prices in another.
+
+So in short: government spending helps most when the kitchen is half empty.
+
+[pause 1]
+
+Checkpoint. Guess first. A country is in a deep recession. A second country is booming, and firms can't find workers. Both governments start the same building programme. Where does the economy gain more?
+
+[pause 3]
+
+In the first one. There, people and machines are waiting for work. In the second, the government mostly takes workers away from somebody else.
+
+[pause 1.2]
+
+Idea three. When is a debt too heavy?
+
+The picture. Two neighbours. One owes two hundred thousand euros. The other owes fifty thousand. Who has the bigger problem? You can't say. If the first one is a doctor with a cheap mortgage, she's fine. If the second one has a small income and pays credit card interest, he may be in trouble.
+
+So nobody looks at a country's debt alone. You compare it with what the country makes in a year. That's called the debt ratio: the debt as a percentage of G D P.
+
+[pause 1]
+
+As of the middle of this year, the euro area stood at about eighty-nine percent. France was at about one hundred and nineteen, and Greece at about one hundred and forty-one. In America, the part of the debt that investors hold has just reached one hundred percent of G D P. It hasn't been that high since nineteen forty-six.
+
+[pause 1]
+
+The mechanism is a race. Two things grow every year. The debt grows, because interest is added to it. And the economy grows, in money terms, so with price rises included. If the economy grows faster than the interest, the debt gets lighter by itself, compared with the income. If the interest is faster, the debt gets heavier, even if the government spends nothing extra.
+
+First example, round numbers. A government covers all its normal spending with taxes. It only borrows to pay its interest. The interest rate on its debt is two percent, and the economy grows by five. Nobody pays anything back, and still the debt ratio falls, year after year. Now turn it round. The interest rate is five, and the economy grows by two. The ratio climbs, although the government did nothing wrong this year.
+
+Second example, where the ratio misleads. Country A has a debt of one hundred and twenty percent of G D P, and pays two percent interest on it. Country B has a debt of only fifty percent, but it pays eight. Who hands over more to its lenders each year, compared with the size of its economy? Country B. Its debt is less than half as big, and its bill is much bigger.
+
+[pause 1]
+
+And a real case, a surprising one. In twenty twenty, the debt of Greece was about two hundred and nine percent of G D P. In twenty twenty-five, it was about one hundred and forty-six. How? Some loans were paid back early. But a big part of it was the race. The Greek economy grew, and prices rose as well, so G D P in money terms grew quickly. And in the last few years, before interest, the government took in more than it spent.
+
+Now look at America. In the last budget year, the deficit was about two trillion dollars. Net interest alone cost more than one trillion. That's more than the Department of Defense spent on the military. And of every five dollars the government took in, about one went to interest.
+
+[pause 1]
+
+Why does an asset manager care? Because old bonds with low interest are paid back, and new ones with today's higher interest take their place. So the bill can rise for years after rates have gone up.
+
+So in short: a debt is heavy when the interest runs faster than the economy.
+
+[pause 1.2]
+
+Now the counter-view, and here good economists disagree. One side says: public debt is less dangerous than people think. The economist Olivier Blanchard pointed out in twenty nineteen that the interest rate on America's debt had usually been lower than the growth of its economy. Then a debt can shrink, compared with the economy, without extra taxes. He didn't ask for more debt. He wanted an honest look at what it costs.
+
+The other side says: that race can turn. Rates have gone up a lot since then. And investors can lose patience suddenly, as in Britain in twenty twenty-two. So there's no magic number where the trouble starts. Watch the direction, and not only the level. But a high debt does leave less room. If a crisis comes, a country with a low debt can borrow a lot to help its people. A country with a high debt may have to pay much higher interest for that, or help less.
+
+[pause 1]
+
+A three-sentence recap. The deficit is this year's gap, and the debt is the whole pile. Government spending helps most when people and machines are idle, and much less when everyone is busy. And whether a debt is too heavy depends on the race between interest and growth.
+
+[pause 1.2]
+
+Interview corner. The question: "A country has a government debt of one hundred percent of G D P. Is that too much?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "The number alone doesn't tell me. First I'd ask what interest the country pays on it, and how fast its economy grows in money terms. If growth is faster, the debt gets lighter over time. If the interest is faster, it gets heavier. Second, I'd look at the deficit, because it tells me how much is added every year. And I'd ask why: is it a recession, which passes, or is it there in good years as well? Third, I'd look at the direction. Greece still has a higher ratio than France, but the Greek one has been falling fast, and the French one is rising. There is no fixed limit. But a country with a high debt has less room when the next crisis comes."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. A minister says: "We've cut the deficit by half, so our debt is shrinking." What's wrong?
+
+[pause 6]
+
+There's still a deficit. So the government still borrows, and the debt still grows, only more slowly.
+
+Question two. In a recession, the deficit grows, although the government has decided nothing. Why?
+
+[pause 6]
+
+Less tax comes in, and more unemployment benefit goes out. That's the automatic stabiliser.
+
+Question three. Why can a building programme do little for an economy that's already booming?
+
+[pause 6]
+
+Because the workers and machines are busy. The government takes them away from other projects, and prices go up.
+
+Question four, an older idea. Cue: a government sells new bonds at an auction. This time, only a few buyers turn up. What happens to the yield that the government has to pay?
+
+[pause 6]
+
+It goes up. With few buyers, the government has to offer a better deal.
+
+[pause 1.2]
+
+Next, in episode one hundred and twenty, the last lesson of Economics one: how to read an economic number on the day it comes out. Why can a good number make prices fall?
+
+That's Economics one, lesson seven. See you there. Educational, not financial advice.

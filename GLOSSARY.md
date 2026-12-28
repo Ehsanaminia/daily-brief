@@ -373,3 +373,12 @@
 | 109 | Inflation target | the rate of price rises a central bank promises to aim for, two percent in America and the euro area. It keeps a distance from falling prices and leaves room to cut rates. (ep 109) |
 | 109 | Deflation | prices in general fall, month after month; people wait with spending and debts get heavier. (ep 109) |
 | 109 | Potential growth | the speed an economy can keep up for a long time without prices rising too fast. Example: Germany about 0.4 percent a year, December 2026. (ep 109) |
+| 119 | Deficit / debt | the deficit is what a government is short of in one year; the debt is everything it still owes. Example: a deficit of 60 billion after 100 billion still adds 60 to the debt. (ep 119) |
+| 119 | Automatic stabiliser | in a recession taxes fall and benefits rise without any new decision, which supports incomes and widens the deficit. (ep 119) |
+| 119 | Fiscal policy | a government's decisions about taxes and public spending. (ep 119) |
+| 119 | Crowding out | government spending takes workers, or borrowing room, away from private projects; strongest when the economy is busy. (ep 119) |
+| 119 | Debt ratio | government debt as a percentage of GDP. It falls when the economy grows faster (in money terms) than the interest on the debt. (ep 119) |
+| 120 | Consensus / surprise | the consensus is what forecasters expect; the surprise is the gap between the real number and the consensus. (ep 120) |
+| 121 | The road and the extra (expected policy path, term premium) | the two parts of a long interest rate: the average short rate people expect, plus pay for tying up money for long. (ep 121) |
+| 123 | IPO allocation | how many shares each investor gets when a company goes public; the banks and the company decide. (ep 123) |
+| 123 | Winner's curse | you get few shares of the popular IPOs and all you ordered of the weak ones. (ep 123) |
