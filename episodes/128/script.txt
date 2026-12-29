@@ -1,0 +1,141 @@
+Good morning, and welcome back to your Daily Brief. This is episode one hundred and twenty-eight, on Wednesday, the thirtieth of December. The markets are in The Flow, first in your feed.
+
+[pause 1]
+
+Part one is the spaced review: seven ideas from earlier weeks. I repeat each one briefly, then I ask, then you answer out loud. Part two is the Instrument Atlas, card seven.
+
+[pause 1.2]
+
+One. From episode thirteen: the binomial distribution. It counts how often something happens, when each try has only two outcomes, yes or no.
+
+Here is a mechanism question. A bank has given one hundred small loans. Each one is either paid back, or it isn't. The bank uses this simple picture to guess how many will fail. The picture assumes that the loans have nothing to do with each other. When does that go badly wrong?
+
+[pause 6]
+
+When something hits all of them at once. In a recession, many borrowers lose their jobs at the same time. Then the loans don't fail one by one, like tosses of a coin. They fail in groups, and the simple picture shows far too little risk.
+
+[pause 1]
+
+Two. From episode fourteen: correlation. It runs from minus one to plus one, and tells you how closely two investments move together.
+
+Here is a mechanism question. Two funds have a correlation of almost plus one. Does that mean that they earn about the same?
+
+[pause 6]
+
+No. It only means that their good days and bad days come together. One can go up by two percent whenever the other goes up by one. Correlation is about the rhythm, and not about how much you earn.
+
+[pause 1]
+
+Three. From episode fifteen: an average gets more reliable with more data, but only slowly. For half the uncertainty, you need four times as much data.
+
+Here is a mechanism question. A fund manager has a track record of four years. You'd like to know his average return twice as precisely. How many years would you need, and what's the problem with that?
+
+[pause 6]
+
+Sixteen years. By then, the manager may have retired, or the market may work differently. That's why it's so hard to prove skill with numbers alone.
+
+[pause 1]
+
+Four. From episode sixteen: underlying assets. Those are the real investments inside a fund, the shares or bonds that it holds.
+
+Here is a mechanism question. Two funds have different names, different colours, and different companies behind them. Both hold almost the same five hundred American shares. If you buy both, are you better diversified?
+
+[pause 6]
+
+Hardly at all. What counts is what's inside, and not the name on the label. You own the same shares twice, and perhaps you pay two different fees.
+
+[pause 1]
+
+Five. From episode seventy-one: primary and secondary market. In the primary market, new shares are sold, and the company gets the money. In the secondary market, investors trade the old ones with each other.
+
+Here is a mechanism question. Your friend buys shares of a carmaker on the exchange, and says: "Now I've helped them to build a new factory." Has he?
+
+[pause 6]
+
+Not directly. His money went to another investor, who wanted to sell. The carmaker got nothing from it. But he helps a little in another way. If many people want to buy the share, the company can sell new ones at a better price one day.
+
+[pause 1]
+
+Six. From episode seventy-two: over the counter. Two sides trade directly with each other, without a public order book. Most bonds are traded like this, usually with a dealer. He buys at one price, and sells at a slightly higher one.
+
+Here is a mechanism question. A fund buys a rare bond from a dealer, for one hundred. The next day nothing has happened, and the fund wants to sell it back. The dealer offers only ninety-nine. Is he cheating?
+
+[pause 6]
+
+Not necessarily. The gap between his two prices is how a dealer earns his money. A rare bond may sit on his shelf for weeks, and its price can fall in that time. So he wants a wider gap than for a bond that he can sell on in a minute.
+
+[pause 1]
+
+And seven. From episode seventy-three: the auction at the exchange. For a few minutes, all the orders are collected. Then one price is set, for everybody at once.
+
+Here is a mechanism question. In an auction, you offer to buy a share for fifty-two euros at most. The auction sets the price at fifty. What do you pay, and was it a mistake to say fifty-two?
+
+[pause 6]
+
+You pay fifty, like everybody else. Your fifty-two was only the most that you'd accept. And it wasn't a mistake. Somebody who offered only forty-nine gets nothing, and you get your shares.
+
+[pause 1.2]
+
+That's the seven. A quick recap. Loans can fail in groups. Correlation is rhythm, not return. Skill takes many years to prove. Look at what's inside a fund. On the exchange, your money goes to another investor. A dealer lives from the gap between his two prices. And in an auction, everybody pays the same price.
+
+[pause 1.5]
+
+Part two. The Instrument Atlas. Card number seven: physical gold and silver. Bars, coins and vaults.
+
+It builds on episode fifty-eight, about custody: who keeps your things safe, and what happens if that firm fails. Keep this in mind, it will be the main point.
+
+[pause 1]
+
+First, the recipe. In card two, you met the Lego bricks of finance: loans, shares, options, wrappers. This time, there are none. A gold bar isn't a promise. Nobody owes you anything, and nobody pays you anything. It's a thing, like a table. You own it, and that's all.
+
+[pause 1]
+
+Second, why people want it. Most other things in a portfolio depend on somebody. A bond needs a government that pays. A share needs a company that earns money. A bank account needs a bank. Gold needs nobody. It doesn't rust, it's scarce, and people have accepted it for thousands of years. All the gold that has ever been mined would fit into a cube of about twenty-three metres on each side. Almost half of it is jewellery. About a fifth is bars and coins, and central banks hold a bit less than that.
+
+[pause 1]
+
+Third, how it works. In the big market, one standard bar weighs about four hundred ounces, or twelve and a half kilos. At a gold price of about three thousand six hundred dollars an ounce, as of Monday, one single bar costs roughly one point four million dollars. Most of these bars never leave their vault. London is the centre. At the end of November, almost ten thousand tonnes were stored there, including the gold at the Bank of England.
+
+Private people buy small. A bar of one hundred grams, or a coin of one ounce. And small pieces are more expensive for each gram, because making and selling them costs the dealer almost as much as a big one.
+
+A round-number example. The metal in a coin is worth one thousand euros. The dealer sells it for one thousand and fifty. If you bring it back the next day, he gives you nine hundred and ninety. So the gold price has to rise by about six percent, before you've earned a single cent. With a tiny coin of a tenth of an ounce, the costs can be about a fifth of what you pay.
+
+[pause 1]
+
+Silver is different in two ways. It's bulky. For one hundred thousand dollars, you get less than a kilo of gold. In silver, it's about seventy kilos. And in Germany, you normally pay nineteen percent V A T on silver, but not on investment gold. So silver has to rise much more, before you're back where you started. That's as of December twenty twenty-six.
+
+[pause 1]
+
+Fourth, who gets what out of it. Central banks hold gold as a reserve that no other country can freeze, at least if it's stored at home. Some private people want something that works even if a bank doesn't. The dealer earns the gap between his two prices, and the vault earns a yearly fee. For someone who trades often, or needs a regular income, it's the wrong tool.
+
+[pause 1]
+
+Fifth, the risks. First, the price swings a lot. In the year to November, it swung about twice as much as the big American share index. You heard in episode one hundred and twenty-five how gold fell in the middle of a crisis this spring. Second, it pays nothing. Remember opportunity cost: when American government bonds pay about five percent, that's the income you give up by holding gold. Third, theft and fakes. And fourth, the one people overlook: is the gold really yours?
+
+There are two ways to keep it with a firm. The first is called allocated. Certain bars, with their numbers, belong to you. The firm only looks after them, like a cloakroom looks after your coat. If the firm goes broke, the coat is still yours. The second way is called unallocated. The firm owes you a certain amount of gold. You have a line in its books, as with a bank account. That's cheaper and handy. But if the firm goes broke, you're one of its lenders, and you stand in the queue with the others. So here, there's a promise again. The thing has turned back into a Lego brick.
+
+[pause 1]
+
+Sixth, a real case, from Germany. A company near Frankfurt, called P I M Gold, sold gold to private savers. Many of them didn't take it home. The company promised to store it, and to give them a bonus on top, in more gold. That should make you stop for a second. Gold doesn't pay interest. So where does a bonus come from?
+
+In September twenty nineteen, the head of the company was arrested, and it went bankrupt. The insolvency administrator told the court that about three tonnes of gold should have been in the vaults. Less than three hundred kilos were found, and some jewellery. About seven thousand people had claims, for roughly one hundred and forty million euros. The bonuses were reportedly paid with the money of new customers. In December twenty twenty-two, the court in Darmstadt found him guilty of fraud and money laundering. The sentence was six years and nine months in prison. When it was reported, the judgment wasn't final yet.
+
+The gold price had nothing to do with it. In those years, gold even went up. The customers were right about gold, and they lost money anyway. They didn't own gold. They owned a promise about gold.
+
+[pause 1]
+
+So in short. Physical gold is one of the few things in a portfolio that are nobody's promise. But only if it's really there, and really yours.
+
+[pause 1]
+
+Now the interview question. "A client wants to buy gold as protection against a crisis. He has found an offer: the seller stores the gold for him, and pays three percent interest a year on it. What do you tell him?" A little help: think of the recipe, and of the two ways to store it. Think about a thirty-second answer.
+
+[pause 5]
+
+Here is a model answer, and yours can be different. "I'd stop at the three percent. Gold in a vault earns nothing. It costs money. So if somebody pays you interest, your gold is being lent out or used for something, or it isn't there at all. Then you don't own a thing any more, you own a promise from this company. And in a crisis, that's just what you wanted to avoid. I'd ask: which bars are mine, with which numbers? Who checks them, and what happens if you go bankrupt? And I'd also say what gold can't do. It pays no income, it swings a lot, and this spring it fell in the middle of a crisis. So it's one part of a portfolio at most, and not a guarantee."
+
+[pause 1.2]
+
+That's card seven. Tomorrow and on Friday there's no card, because of the holidays. The next one is about the simplest product of all: your savings account, and who pays if the bank fails. Have a good day.
+
+Educational, not financial advice.

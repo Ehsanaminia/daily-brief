@@ -382,3 +382,12 @@
 | 121 | The road and the extra (expected policy path, term premium) | the two parts of a long interest rate: the average short rate people expect, plus pay for tying up money for long. (ep 121) |
 | 123 | IPO allocation | how many shares each investor gets when a company goes public; the banks and the company decide. (ep 123) |
 | 123 | Winner's curse | you get few shares of the popular IPOs and all you ordered of the weak ones. (ep 123) |
+| 124 | Current account | what a country earns abroad minus what it spends abroad: goods, services and investment income. Example: Germany, a surplus of about 200 billion euros in 2025. (ep 124) |
+| 124 | Capital flows | money that crosses a border to buy shares, bonds, companies or houses; the mirror of the current account. (ep 124) |
+| 124 | Sudden stop | money from abroad dries up quickly, the currency falls, and debts in foreign currency get heavier. Example: Thailand, 1997. (ep 124) |
+| 124 | Tariff | a tax on imports. (ep 124) |
+| 125 | Sanctions | bans set by governments: no trade, frozen accounts, or a closed market. (ep 125) |
+| 125 | Scenario planning | asking "what if" on a quiet day and deciding in advance what loss you could not stand. (ep 125) |
+| 126 | Yield curve | the line you get when you draw interest rates from one night to thirty years. The gap between the two-year and the ten-year rate shows how steep it is. (ep 126) |
+| 126 | Inverted yield curve | short rates are higher than long ones; investors expect cuts. (ep 126) |
+| 128 | Allocated / unallocated gold | allocated: certain bars are yours and the firm only stores them; unallocated: the firm owes you gold, and you are one of its lenders. (ep 128) |

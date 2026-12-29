@@ -1,0 +1,165 @@
+Welcome back to your Daily Brief. This is episode one hundred and twenty-six, on Wednesday, the thirtieth of December. It's the second of our five slow episodes about interest rates. Again, you don't have to guess anything. There's no quiz. Just listen.
+
+[pause 1.2]
+
+A short look back at part one. There are four players: politicians, the central bank, banks and investors. The central bank makes the rate for one night. The investors make the rate for ten years.
+
+And that ten-year rate has two parts. The road: that's the one-night rate which investors expect, on average, over the next ten years. And the extra: that's what they want on top, because their money is tied up for so long.
+
+[pause 1]
+
+Our starting world is the same as yesterday. The one-night rate is three percent. The ten-year rate is four. Three for the road, and one for the extra. And you own a ten-year bond that pays four euros a year for every hundred. When the ten-year rate goes up, the price of your bond falls. When it goes down, the price rises.
+
+[pause 1.2]
+
+Today, one new thing joins in: the two-year rate.
+
+Think of two drivers. One is going to the next village. The other is going right across the country. Roadworks just outside the town are half the trip for the first driver. The second one hardly notices.
+
+The two-year rate is the short trip. It's a road as well, but only two years long. And for such a short time, investors want hardly any extra. So the two-year rate mostly tells you one thing: what people expect from the central bank in the next two years.
+
+In our starting world, investors expect a quiet time. So the two-year rate is a little above three. Let's say three and a quarter.
+
+[pause 1]
+
+And now you can look at the gap. The ten-year rate, minus the two-year rate. In our starting world, that's three quarters of a point.
+
+If you draw all these rates in one picture, from one night on the left to thirty years on the right, you get a line. Professionals call it the yield curve. Usually it climbs, from left to right. When they say "the curve gets steeper", the gap is growing. When they say "it gets flatter", the gap is shrinking. We'll simply say: the gap.
+
+[pause 1.5]
+
+Scenario seven. A rise that nobody expected.
+
+Starting world. Three for one night, four for ten years. Everybody thinks that the central bank will do nothing. Then it raises its rate by half a point, to three and a half. Out of the blue.
+
+The one-night rate goes up at once. The central bank sets it.
+
+The two-year rate jumps as well, let's say to three and three quarters. Why so much? Because the next two years now look different. After one surprise, there may be another.
+
+And the ten-year rate? It usually goes up too, but less. Let's say to four point two. Why less? Think of the long trip. The roadworks are right at the beginning. Investors now expect higher one-night rates this year and next year. But what do they expect for year nine? Hardly anything different from yesterday. And year nine counts just as much in the average as year one. So the road goes up only a little.
+
+Your bond loses a bit. It falls from one hundred to about ninety-eight.
+
+And the gap? The two-year rate went up by half a point, and the ten-year rate by less. So the gap shrinks.
+
+So in short: a surprise rise lifts all the rates, but the short ones most.
+
+[pause 1.5]
+
+Scenario eight. A rise, but a smaller one than people had feared.
+
+This time, the world is nervous. For weeks, there has been talk of big steps. So investors have put these big steps into their road. The one-night rate is still three. But the two-year rate has already gone up to four, and the ten-year rate to four point three.
+
+Now the central bank meets. It raises its rate by half a point. And then its head says: "We're not thinking about bigger steps."
+
+What happens? The one-night rate goes up, to three and a half. The central bank sets it, so there's no question.
+
+But the two-year rate goes down, from four to three and three quarters. How can that be, on a day when the central bank has raised its rate? Because investors had expected more. They take the big steps out of their road again.
+
+The ten-year rate goes down a little too, let's say to four point two. And your bond? Its price rises a bit, on the day of a rate rise.
+
+[pause 1]
+
+A real case. On the fourth of May, twenty twenty-two, America's central bank raised its rate by half a point. That was its biggest step in more than twenty years. But its chairman, Jerome Powell, said that a step of three quarters of a point was not something they were actively considering. That same afternoon, the two-year rate fell by more than a tenth of a point. The ten-year rate slipped as well, a little. And shares jumped by three percent.
+
+So in short: the two-year and the ten-year rate don't follow the step. They follow the difference between the step and what people had expected.
+
+[pause 1.5]
+
+Scenario nine. Nothing is changed, but something is said.
+
+Starting world. Three and four. The central bank meets, and it does nothing. The one-night rate stays at three. Everybody expected that.
+
+Then the head of the central bank stands in front of the cameras. The message is: "Inflation still worries us. Our rate may have to go higher next year, and stay high for longer than you think."
+
+And investors change their road. Until now, it stayed at about three. Now they expect more than that, next year and for some time after. So the road goes up, for two years and also for ten. The two-year rate rises. The ten-year rate rises too, let's say to four and a quarter.
+
+Your bond falls to about ninety-eight.
+
+[pause 1]
+
+A real case. In September twenty twenty-three, America's central bank left its rate unchanged. But its new forecast showed fewer cuts for the next year than before: half a point instead of a full point. On the next day, the ten-year rate climbed by more than a tenth of a point. It reached almost four and a half percent, the highest level since two thousand and seven. The words weren't the only reason. On that same day, there was also a strong number from the job market. But the direction was the one from our story.
+
+So in short: the central bank has two tools, its rate and its words. And the words work on the road.
+
+[pause 1.5]
+
+Scenario ten. The economy gets weaker, and the central bank starts to cut.
+
+Starting world. Three and four. Now companies sell less, and more people lose their jobs. Prices are calm. So the central bank wants to help. It cuts its rate, step by step, from three percent to one.
+
+The two-year rate falls almost as far. In the next two years, people expect low rates. Let's say it goes to one and a half.
+
+And the ten-year rate? It falls too, but less. Investors think: "This weak time will pass. It will take some years, but then the rate will be back to normal." So the first part of the road is low, and the rest is almost where it was. On average, the road comes down from three to about two. The extra stays at one. So the ten-year rate goes to about three.
+
+Now look at the gap. It was three quarters of a point. Now it's one and a half. The gap has doubled. The curve has become steeper, because the short end has fallen away under it.
+
+And your bond? It rises, to more than one hundred and eight. New bonds pay only three. Yours still pays four.
+
+So in short: when a central bank cuts in a weak economy, all the rates tend to fall, but the short ones fall most. So the gap grows.
+
+[pause 1.5]
+
+Scenario eleven. The central bank cuts, and the long rate goes up.
+
+This time, the economy isn't weak at all. It's running quite well. The central bank cuts anyway, because inflation has come down, and its rate is higher than it has to be. Investors have known about these cuts for months. So they were already in the road.
+
+The one-night rate goes down. That's the central bank.
+
+But then, two things happen at the long end. First: the news is better than expected. So investors think: "Perhaps they won't cut as often as we thought." They take a few cuts out of the later years. The road goes up a bit.
+
+Second: the extra grows. Maybe investors worry about inflation again. Maybe they worry about how much the government is borrowing. They're less sure what the next ten years will bring, and they want more for that.
+
+A slightly higher road, plus a bigger extra. So the ten-year rate goes up, let's say from four to four and a half. And your bond falls to about ninety-six, in a time of rate cuts.
+
+[pause 1]
+
+A real case, and a famous one. In September twenty twenty-four, America's central bank started to cut. By Christmas, it had cut three times. And the ten-year rate? In the middle of September, it was at about three point six five percent. By the middle of January, it was at almost four point eight. Economists at the central bank in Saint Louis looked at it afterwards. According to them, more than half of that rise came from the extra.
+
+So in short: a cut lowers the short rate for sure. The long rate goes where the road and the extra take it.
+
+[pause 1.5]
+
+Scenario twelve. The short rate is higher than the long one.
+
+A different starting world, only for this one. The central bank has been fighting inflation. The one-night rate is at five percent. The two-year rate is at four and a half. The ten-year rate is at four.
+
+So you get more for one night than for ten years. That seems upside down.
+
+Look at the road. Today the rate is five. But investors don't believe that it will stay there. They think that the fight against inflation will be won, or that the economy will get weaker. Either way, the central bank will cut. Perhaps to four next year, and then to somewhere below three. The average over the ten years is about three. Add one for the extra, and you get four.
+
+Professionals call this an inverted yield curve. Inverted means turned upside down. In our words: the gap has fallen below zero.
+
+And your bond? That depends. If the cuts come as expected, not much happens, because they were already in the road. If more cuts come than expected, the ten-year rate falls, and your bond rises. If fewer cuts come, it's the other way round.
+
+[pause 1]
+
+A real case. In America, from the summer of twenty twenty-two, the two-year rate was higher than the ten-year rate. That lasted for about two years, until September twenty twenty-four.
+
+You may have read that this is a sign of a coming recession. There's something to it. A study from the central bank in San Francisco looked at the American recessions from nineteen fifty-five to twenty eighteen. Before every one of them, short rates had risen above the long one. But it took between six months and two years until the recession came. And in the nineteen-sixties, there was one false alarm. And the last time? When the gap turned positive again, after two years, no recession had come.
+
+So it's a sign that investors expect cuts. It's not a timetable. As of the twenty-fourth of December, the American gap is above zero again, but it's small, about a fifth of a point.
+
+So in short: when the short rate is above the long one, investors expect cuts. Why they expect them, the curve doesn't tell you.
+
+[pause 1.5]
+
+Let's put the six side by side.
+
+A surprise rise, or strong words: the two-year and the ten-year rate go up, and your bond falls.
+
+A rise that's smaller than feared: those two rates go down, and your bond rises.
+
+Cuts in a weak economy: all the rates go down, the short ones most, and your bond rises.
+
+Cuts in a strong economy: the long rate can go up, and then your bond falls.
+
+And a short rate above the long one: investors expect cuts.
+
+[pause 1.2]
+
+Do you see the pattern? When the news is only about the next few months, the short end moves most. And when the news is about the far future, like inflation or government debt, the long end moves.
+
+Tomorrow, in part three, we look at the biggest enemy of a bond: inflation. Six more scenarios. Why does a short jump in prices hardly matter, while a long one hurts so much? And why does a thirty-year bond lose so much more than a two-year one?
+
+See you there. Educational, not financial advice.

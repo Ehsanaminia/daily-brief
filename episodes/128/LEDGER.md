@@ -1,0 +1,2 @@
+| 549 | Physical gold and silver: a thing and nobody's promise; pays nothing; small pieces cost more, dealer's gap must be earned back first; silver bulky and with VAT in Germany | 128 (Atlas 7) | FULL (coin 1,050 / 990; 400-ounce bar; vault data Nov 2026) | 128 interview | "A gold bar isn't a promise." |
+| 550 | Allocated vs unallocated gold: certain bars are yours (custody) vs the firm owes you gold (you are a lender) | 128 (Atlas 7) | FULL (cloakroom vs line in the books; PIM Gold 2019) | 128 interview | "They owned a promise about gold." |

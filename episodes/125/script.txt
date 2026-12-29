@@ -1,0 +1,141 @@
+Welcome back to your Daily Brief. This is episode one hundred and twenty-five, on Wednesday, the thirtieth of December. For today's markets, listen to The Flow, first in your feed.
+
+[pause 1.2]
+
+In the last lesson, we saw how goods and money cross borders. Today is about what happens when politics gets in the way. This is Economics two, lesson two: geopolitics and markets. That means wars, sanctions, and conflicts between countries.
+
+Behind every event in this episode, there are people who lost much more than money. We only look at one small part of it: how a manager of other people's savings should think in such a week.
+
+Three ideas. One: how a distant conflict reaches your portfolio. Two: the usual pattern of share prices, and when it breaks. Three: why you need a plan, and not a prediction.
+
+[pause 1]
+
+Idea one. Three doors.
+
+The everyday picture. There's a fire in a factory at the other end of town. It isn't your house. But the road to work is closed, so you're late. Your neighbours are nervous, and nobody wants to sign a contract today. And the city has forbidden anyone to enter the area, even the people who own something there. That's three ways in which one fire can reach you.
+
+[pause 1]
+
+It's the same with markets. Door one is goods. Something important gets scarce, often oil or gas. Door two is mood. Investors become more careful, and want a better deal for every risk. Door three is rules. Governments forbid trade, freeze accounts, or close a market. Those bans are called sanctions.
+
+The mechanism. Through the first door, costs go up and people have less money for other things. So inflation rises, and growth suffers. Through the second door, prices of risky things fall, even if no company has earned a cent less yet. Through the third door, you may not be able to sell at all.
+
+First example, round numbers. A war closes a sea route, and one barrel of oil in ten can't get through. Remember the eggs from episode ninety-four. When people can't easily do without something, a small shortage moves the price a lot. So oil doesn't go up by ten percent. It may go up by half.
+
+Second example, where a simple rule misleads. "War is bad for shares." For whose shares? The same oil price hurts an airline, and helps an oil company in a safe country. It hurts a country that buys its energy abroad, and helps one that sells it. So the first question is never "is this bad?" It's "bad for whom, and through which door?"
+
+[pause 1]
+
+Why does an asset manager care? Because she can check in advance which of her holdings stand near which door.
+
+So in short: a conflict reaches your portfolio through goods, through mood, and through rules.
+
+[pause 1.2]
+
+Idea two. The usual pattern, and its limits.
+
+The picture. A loud bang in the street. Everybody jumps up and runs to the window. If it was only a tyre, they sit down again after a minute. If the house is on fire, they don't. The first jump is the same. What differs is what comes next.
+
+[pause 1]
+
+The mechanism. A share price is about the profits of many years. On the first day of a crisis, nobody knows how bad it will get. So prices fall, to be on the safe side. Then, day by day, the worst case becomes more likely or less likely. If it looks as if profits in the coming years are hardly touched, prices come back, often before the conflict is over. If the conflict really changes profits, inflation or interest rates for years, they don't come back quickly.
+
+First example, a real one, from this year. On the twenty-eighth of February, the United States and Israel attacked Iran, and Iran blocked the Strait of Hormuz. That's a narrow sea route, and a large part of the world's oil passes through it. Oil, measured by Brent, went from about seventy-two dollars before the war to about one hundred and eighteen at the end of March. The S and P 500 fell by almost eight percent, up to the thirtieth of March. And then? In early April, a two-week ceasefire was announced, and shares jumped. By the thirteenth of April, the index was back above the level from before the war. Oil was still expensive, and there was no peace deal. But according to the news agency A P, investors now hoped that the worst case for the world economy wouldn't happen.
+
+Second example, where the pattern breaks. February twenty twenty-two, Russia invades Ukraine. If you held Russian shares as a foreigner, there was no quick recovery. The market was closed to you. In March, the index provider M S C I took Russian shares out of its indexes, at a price of effectively zero. That was door three. The loss wasn't a swing. For many foreign owners, it was the end.
+
+[pause 1]
+
+How big is it on average? The I M F looked at many of these events, in many countries. In a month with a big geopolitical event, shares fell by about one percent on average. In emerging markets, it was about two and a half. In a war between countries, it was about five there. So the average is smaller than the headlines. But the average hides the Russias.
+
+[pause 1]
+
+Why does an asset manager care? Because "it always comes back" is true for a broad world portfolio more often than for one single country.
+
+So in short: the first fall is about fear, and the recovery depends on whether profits are really hurt.
+
+[pause 1]
+
+Checkpoint. Guess first. A conflict breaks out, and the share market of a rich, distant country falls by four percent. Two weeks later it's back, although the conflict goes on. Has the market gone mad?
+
+[pause 3]
+
+Not necessarily. The market isn't judging the conflict. It's judging the future profits of its companies. If those look hardly touched, the price can come back, however sad the news is.
+
+[pause 1.2]
+
+Idea three. A plan, and not a prediction.
+
+The picture. Nobody knows when it will rain next month. But a good organiser of a garden party doesn't try to guess. He rents a tent, he knows who will carry the chairs inside, and he has decided at which first drops they'll do it.
+
+[pause 1]
+
+That's called scenario planning. You ask "what if", before it happens. What would this event do to each part of my portfolio? What could I not stand? And what will I do then?
+
+The mechanism. In the middle of a crisis, people decide badly. They are afraid, they do what the others do, and everything costs more to trade. A rule written on a quiet day protects you against yourself.
+
+First example, round numbers. A fund has one hundred million. Fifteen million are in one country, with a difficult neighbour. The manager asks: "What if this market is closed for a year, and I have to write it down to zero?" The answer is minus fifteen percent. If the clients can't stand that, fifteen is too much, today, while the sun is shining. So he cuts it to five. He made no prediction at all.
+
+Second example, where a plan can fool you. Many plans say: "If there's a war, gold and government bonds will protect us." You know that from yesterday's slow episode: frightened investors usually run to safe bonds. Usually. Look at this spring again. In the first four weeks of the war, gold was down by about seventeen percent at its lowest close. And the American ten-year rate didn't fall, it rose, so government bonds lost value as well. How could that be? This crisis came through the oil door. It brought the fear of inflation and higher interest rates, and higher rates are bad for bonds. For gold, people disagree about the main reason. Some point to the higher rates, because gold pays no interest. The World Gold Council, an association of gold mining companies, says it was mostly investors who had to cut their positions and needed cash.
+
+[pause 1]
+
+So a safe haven is only safe against certain storms. For a scare about growth or banks, safe government bonds often help. For an oil shock, they may not. A plan needs both kinds of storm.
+
+Why does an asset manager care? Because clients rarely forgive a loss that nobody had warned them about.
+
+So in short: don't guess the event, decide in advance what you could not stand.
+
+[pause 1.2]
+
+Now the counter-view. Some professionals say: ignore all of it. If you'd sold at every scary headline of the last fifty years, you'd have missed most of the gains. For a broad portfolio and a long time, there's a lot of truth in that.
+
+But others warn: that story is mostly told by countries that survived. You know survivorship bias. Investors in Russia in nineteen seventeen, or in China in nineteen forty-nine, lost everything, and those markets are missing in many charts. And even a threat can do damage without a war. Research shows that when tension between countries rises, companies invest less. So the sensible middle is: stay calm about headlines, and be strict about how much sits in one place.
+
+[pause 1]
+
+A three-sentence recap. A conflict comes in through goods, mood and rules. Shares usually fall quickly, and recover if future profits are hardly touched, but a closed market may never come back. And because nobody can predict it, you decide on a quiet day what you couldn't stand.
+
+[pause 1.2]
+
+Interview corner. The question: "How would you prepare a portfolio for a geopolitical shock that nobody can predict?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "I wouldn't try to forecast the event. First I'd make a map: where are our companies, where do they sell, and which of them depend on energy or on one country? Then I'd run two or three what-if cases. One with an oil shock, where shares and bonds can fall together. One with a scare about growth, where safe bonds usually help. And one where a market is simply closed, and I write it down to zero. If one of these losses is more than the client can stand, I make that position smaller now, on a quiet day. I'd also write down what we'll do in the first week, so that nobody sells in a panic. And I'd tell the client about it before it happens."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. Name the three doors through which a distant conflict can reach a portfolio.
+
+[pause 6]
+
+Goods, such as oil. Mood, so investors want a better deal for risk. And rules, such as sanctions or a closed market.
+
+Question two. Why can share prices recover, while a conflict is still going on?
+
+[pause 6]
+
+Because prices are about future profits. If the worst case gets less likely, prices can rise, even if the news is still bad.
+
+Question three. In March of this year, shares fell, and government bonds didn't protect investors. Why not?
+
+[pause 6]
+
+Because the shock came through oil. It brought fear of inflation and higher interest rates, and higher rates push bond prices down.
+
+Question four, an older idea. Cue: survivorship bias means that you only look at the ones who are still there. How can it fool you, when somebody shows you that share markets always recovered after wars?
+
+[pause 6]
+
+The chart may only show the countries that survived as markets. The ones that were closed for good are missing.
+
+[pause 1.2]
+
+The next episode is a slow one. In episode one hundred and twenty-six, part two of our series on interest rates: when do short and long rates move together, and when don't they?
+
+That's Economics two, lesson two. See you there. Educational, not financial advice.
