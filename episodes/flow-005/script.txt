@@ -1,0 +1,113 @@
+Good morning. This is The Flow, from Road to CIO. It is Tuesday the twenty-ninth of December, and we are back after the holidays.
+
+Our three boxes, as always. Price says: what moved, and how much. Flow data says: who holds what, always a little older. And published sources say: news and views, from a named source.
+
+Monday in one sentence, from closing prices: shares slipped a little in New York, rose in Europe and fell in Asia, and gold and Bitcoin went down. And the headlines this morning: President Trump won't sign the chip bill, but lets it become law. American jets strike Cuba, and oil hardly cares. And America's trade gap in goods is the biggest on record.
+
+[pause 1]
+
+The headlines. Published sources say. They cover the days since Thursday. So first, two loose ends from last week. China has confirmed the trade truce until the tenth of July, Reuters reports. And inflation in Tokyo, without fresh food, came in at three point one percent. Economists had expected three point two, according to Reuters.
+
+[pause 0.7]
+
+Story one: the chip bill, with a twist. On Christmas Eve, President Trump said he would sign it. On Sunday, he changed his mind. Reuters and ABC News report that he will not sign. But he won't veto it either. A veto is the president's "no". So the bill becomes law without his name on it. The Associated Press says the new limits are set to start on Friday.
+
+What do they do? According to ABC News, American companies can't get permission any more to sell the most advanced chips to China. Slightly older chips can still go, but Congress must be told first. China had already asked Washington not to do this. Its foreign ministry promised, quote, "resolute countermeasures."
+
+Why it can matter, in three steps. Step one: when a government closes a market, the companies that sold there usually lose some customers. Step two: fewer customers usually means lower future profits, and that usually pushes their shares down. Step three: if the other side hits back, companies that need its materials can get into trouble too. A picture: a farm sells one hundred boxes of apples a week, and ten of them go to one village. The mayor forbids sales to that village. The farm loses a tenth of its orders. Then the village, which makes the boxes, stops selling boxes.
+
+Separately, price says something more mixed than you might expect. TheStreet reports that an index of American chip companies fell almost two percent early on Monday. But it finished the day eight tenths of a percent higher. Micron, a maker of memory chips, still lost almost two percent. But TheStreet links that to other news: the Pentagon is taking a Chinese rival off its list of military companies. So there is no simple story here.
+
+[pause 0.7]
+
+Story two: Cuba. The Associated Press reports that American fighter jets hit a naval shipyard in the port of Havana. President Trump said the target was Cuba's drone and missile program. Cuba's president denies that his country has offensive weapons. The AP says that Cuba's president reported one person injured. Cuba then cut its remaining diplomatic ties with the United States.
+
+Why it can matter for markets. Step one: when there is an attack, oil buyers usually ask, "Will any barrels be missing?" Step two: if the answer could be yes, they usually pay more, just to be safe. Step three: if the answer is no, that extra usually disappears quickly. A picture: an accident on a small side street doesn't change your way to work. An accident on the only bridge does. For oil, Cuba is the side street. The Strait of Hormuz, the sea route near Iran, is the bridge.
+
+And that is what the reports describe. Brent is the oil price that most of the world looks at. Reuters says it jumped briefly after the strike, and then ended the day seven tenths of a percent lower, at about ninety dollars a barrel. Analysts told Reuters that Cuba is not a major oil supplier. But travel companies did suffer. The AP reports that shares of cruise lines and airlines fell after the strikes. Carnival, a big cruise company, lost about two percent.
+
+[pause 0.7]
+
+Story three: America's trade gap. The US Census Bureau says that in November, America bought goods from abroad for about three hundred seventy-four billion dollars. It sold goods abroad for about two hundred eleven billion. The gap is about one hundred sixty-three billion dollars. That counts goods only, not services such as software or tourism. Reuters calls it a record. Economists expected only about one hundred forty-seven, says the website investingLive.
+
+Why so big? Reuters says that spending on artificial intelligence pulled in more machines and high-tech equipment from abroad. At the same time, America sold less to other countries.
+
+Why it can matter. Step one: when a country buys much more abroad, more of its spending goes to factories in other countries. Step two: that spending adds nothing to America's own growth number, because the goods were made abroad. And when a country also sells less abroad, its growth is usually lower. Reuters says trade cut more than three percentage points from America's growth in the third quarter. The economy still grew, at a yearly pace of four point three percent. Step three: slower growth usually makes a central bank less keen to raise rates, so bond yields usually fall. A yield is what you earn per year if you buy a bond today and keep it to the end.
+
+A picture: a bakery sells cakes for five thousand euros, and buys a new oven from abroad for twenty thousand. This month, the gap looks terrible. But the oven will bake for ten years. So a trade gap isn't automatically bad. It depends on what you buy.
+
+Separately, price says: US government bonds hardly moved on Monday. The AP puts the ten-year yield at about five percent, almost unchanged.
+
+[pause 1]
+
+In plain English. Three words from today.
+
+Trade deficit. A country buys more from other countries than it sells to them. Like a family that spends more at the market than it earns at its own stall.
+
+Growth, or G D P. The value of everything a country makes in a certain time. Think of all the bread, haircuts and cars, added up. Things made abroad don't count.
+
+Countermeasure. A step you take to hit back. Your neighbour parks in front of your garage, so you park in front of theirs.
+
+[pause 1]
+
+The scoreboard. Price says. These are Monday's closes, the twenty-eighth of December, unless I say another date. I compare them with each market's last trading day before that. For New York, that is Thursday. For the German DAX, it's Wednesday, because Frankfurt was already closed on Christmas Eve.
+
+One warning first. Our own data doesn't have Monday's final closes yet. So today, I use published reports, and I name each one.
+
+The S&P 500, five hundred large American companies, fell about two tenths of a percent, to about seven thousand four hundred twenty, says the AP. That's a very small move, about a fifth of a normal day.
+
+Europe rose. Yahoo Finance reports about six tenths of a percent for the German DAX. The Euro Stoxx 50, fifty big companies from the euro area, rose about half a percent, says the news site ad hoc news. London was closed.
+
+Asia fell. Tokyo's Nikkei lost about half a percent against Friday, says the news agency Armenpress. Hong Kong's Hang Seng lost about one point four percent, says ad hoc news. That's a bit more than its normal day. This morning, Bloomberg reported that Asian shares were rising again, led by Taiwan and South Korea. That's not a closing price. For emerging markets, meaning developing economies like India or Brazil, we have no Monday number.
+
+Gold fell a bit more than one percent, to about three thousand six hundred dollars, says the AP. The dollar index rose about three tenths, says the site Babypips. That index measures the dollar against six other currencies. Bitcoin fell almost two percent, also according to Babypips. For Bitcoin, that's a normal day.
+
+The German ten-year Bund, a German government bond, last showed a yield of three point three percent, on Wednesday the twenty-third. Two stress numbers. The VIX is the price of storm insurance for the S&P 500. It rose a little on Monday, to a bit over fifteen, says Yahoo Finance. That's still calm. And the credit spread on riskier companies is the extra interest they pay compared with the government. On Wednesday the twenty-third, it was about three and a half percentage points, almost unchanged.
+
+[pause 1]
+
+Where the money went. Flow data says. One item today: the Japanese yen.
+
+Why the yen? Bloomberg reports that on Monday it fell to its weakest level since July. One dollar bought almost one hundred sixty-three yen. So who was betting on what, before that?
+
+The source is the CFTC, the US futures regulator. The date is Monday the twenty-first of December, so this is one week old. The group is called leveraged funds. That mostly means hedge funds.
+
+Net means buy contracts minus sell contracts. Sixty buys and one hundred sells is net short forty. And that net short can get smaller in two ways: more buys, or fewer sells.
+
+Now the real numbers. These funds were net short the yen by about eighteen thousand contracts. Five days before, it was about twenty-eight thousand. So the net short got smaller by about a third. Their buys hardly changed. They closed about ten thousand sells.
+
+Hedge or bet? For hedge funds, a bet is more likely, or one half of a bigger trade. But the report shows only the futures, so it can't tell us for sure.
+
+For today, it means this: before Christmas, these funds had become less negative on the yen. And the yen got weaker anyway. So positions are not a forecast.
+
+And one line on savings. US money market funds held about eight point one trillion dollars on the twenty-third of December. That's about thirteen billion more than a week before, says the Investment Company Institute. That's a parking place for cash. The total also grows from interest, so it's not all new money.
+
+[pause 1]
+
+The calendar. All times are Berlin time.
+
+Today, there is nothing on our official list.
+
+Tomorrow, Wednesday, is the last trading day of the year in Frankfurt, and it's a short one. The exchange closes at two in the afternoon. Then, at eight in the evening, comes the main event of the week: the minutes of the Fed's December meeting. The Fed is the US central bank, and minutes are the written summary of what was discussed. At that meeting, it raised rates. If the minutes show more worry about inflation than investors expected, US yields and the dollar usually rise, and shares often suffer. Later that evening, we get new futures positions from the CFTC.
+
+On Thursday, New Year's Eve, Frankfurt is closed and New York is open. Very early on Thursday, at half past two in the morning, China publishes its survey of factory managers. A result above fifty means that more managers see business growing than shrinking. A better number usually helps shares in Asia, and the prices of metals such as copper.
+
+On Friday, New Year's Day, both are closed.
+
+[pause 1]
+
+What would a CIO check next? Two questions.
+
+One. What does China do when the chip law starts? If it only uses strong words, the trade truce probably still holds. If it limits important materials, the trade fight is back. So check actions, not words.
+
+Two. Are the machines behind the trade gap worth their price? If AI equipment makes companies more productive, today's gap can pay for itself. If not, it's just a big bill.
+
+[pause 1]
+
+Desk Talk. One phrase: "Santa Claus rally." It's the old idea that shares often rise in the last five trading days of the year and the first two of the new year. Yahoo Finance says that this year's window started on Thursday, and ends on the fifth of January. But Yahoo Finance also says that the S&P 500 fell in each of the last three windows. So it's a habit in old results, not a promise. A portfolio manager might say: "The Santa Claus rally had one good day and one weak day, so there is nothing to read into it yet."
+
+[pause 1]
+
+That's today's Flow. The next big date is tomorrow evening, with the Fed minutes.
+
+Educational, not financial advice.

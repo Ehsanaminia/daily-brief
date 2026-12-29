@@ -14,6 +14,8 @@ date,time_berlin,region,event,reference,call_it,confirmed,source
 2026-12-28,00:50,Japan,Bank of Japan Summary of Opinions,Dec 17-18 meeting,no,yes,https://www.boj.or.jp/en/mopo/mpmsche_minu/index.htm
 2026-12-30,20:00,US,FOMC minutes,Dec 8-9 meeting,no,yes,https://www.federalreserve.gov/newsevents/2026-december.htm
 2026-12-30,21:30,US,CFTC Commitments of Traders (positions Mon 28 Dec),28 Dec 2026,no,yes,https://cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm
+2026-12-30,14:00,DE,Xetra early close (last trading day of 2026),holiday,no,yes,https://admiralmarkets.com/analytics/traders-blog/stock-market-holiday-hours-christmas-new-year-2026
+2026-12-31,02:30,China,Official PMIs (manufacturing and services),Dec 2026,no,yes,https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html
 2026-12-31,,DE,Xetra closed (New Year's Eve),holiday,no,yes,https://www.cashmarket.deutsche-boerse.com/resource/blob/4481272/0b9e7b9077d51d574b42224af5f425c9/data/deutsche-Boerse-Handelskalender-2026.pdf
 2027-01-01,,US/DE,NYSE and Xetra closed (New Year's Day),holiday,no,yes,https://www.nyse.com/trade/hours-calendars
 2027-01-05,16:00,US,JOLTS job openings,Nov 2026,no,yes,https://www.bls.gov/schedule/2027/01_sched.htm

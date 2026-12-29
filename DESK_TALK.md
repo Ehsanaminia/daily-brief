@@ -4,6 +4,10 @@ Two phrases a day, each tied to a real move in that day's data or a published ma
 
 | Date | Phrase | Plain meaning | A PM would say (about that day) | Episode | Source |
 |---|---|---|---|---|---|
+| 2026-12-29 | Santa Claus rally | The old idea that shares often rise in the last five trading days of the year and the first two of the new year; a habit in old results, not a promise | "The Santa Claus rally had one good day and one weak day, so there is nothing to read into it yet." | F005 | Yahoo Finance 24 and 28 Dec |
+| 2026-12-29 | trade deficit (In plain English) | A country buys more from other countries than it sells to them | (headline word) | F005 | US Census Bureau 28 Dec |
+| 2026-12-29 | growth, GDP (In plain English) | The value of everything a country makes in a certain time | (headline word) | F005 | Reuters 28 Dec |
+| 2026-12-29 | countermeasure (In plain English) | A step you take to hit back | (headline word) | F005 | China's foreign ministry 25 Dec |
 | 2026-12-24 | to give back gains | A price rose and then lost that rise again | "Oil gave back nearly all of Tuesday's gains, so over two days, almost nothing happened." | F004 | Reuters 23 Dec: oil erased Tuesday's gains |
 | 2026-12-24 | core inflation (In plain English) | Inflation without food and energy, whose prices jump around a lot | (headline word) | F004 | BEA 23 Dec |
 | 2026-12-24 | tariff (In plain English) | A tax on goods that come in from another country | (headline word) | F004 | AP 23 Dec |
