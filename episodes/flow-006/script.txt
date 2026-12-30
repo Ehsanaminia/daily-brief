@@ -1,0 +1,109 @@
+Good morning. This is The Flow, from Road to CIO. It is Wednesday the thirtieth of December, the last trading day of the year in Frankfurt.
+
+Our three boxes, as always. Price says: what moved. Flow data says: who holds what. Published sources say: news and views, from a named source.
+
+Tuesday in one sentence, from closing prices: shares slipped in New York, hardly moved in Europe and rose in Asia, while bonds, gold and oil all got cheaper. And the headlines this morning: a thief copies computer code from Google's newest AI. America has to pay more to borrow. And ships are attacked near Iran, but oil falls anyway.
+
+[pause 1]
+
+The headlines. Published sources say.
+
+Story one: the break-in at Google. Alphabet is the company that owns Google. On Tuesday, it told the US market regulator that an attacker had copied code from two of its AI models, called Gemini 4 Hydrogen and Gemini 4 Carbon. It happened on the twenty-fourth and twenty-fifth of December. The attacker got in through a weak spot that involved an employee's login. Alphabet says it sees no sign that customer data was touched, and that its products work normally. Reuters says experts call it the first theft of this kind that a big Silicon Valley company has made public.
+
+Why it can matter, in three steps. Step one: an AI company spends a lot of money to build something others don't have. Step two: if a rival can copy it cheaply, that advantage gets smaller, and so do the profits people expect. Step three: lower expected profits usually push the share price down. And companies that sell protection against hackers often get more customers.
+
+A picture: a thief copies pages from a famous bakery's notebook. If they only say how to run the oven, it's annoying. If they hold the full recipe, it's serious. A security expert told Reuters much the same: stolen software that runs the model isn't that worrying. The trained brain of the model would be a different level of concern. Alphabet's report says code. It doesn't mention the brain.
+
+Separately, price says: Alphabet shares fell one point six percent on Tuesday, according to the AP. TheStreet says Alphabet and the chip makers did most of the damage to the market that day. Okta, a company that protects logins, rose four and a half percent, says the AP.
+
+[pause 0.7]
+
+Story two: America borrows, and fewer people line up. The US government borrows money by selling bonds in auctions. On Tuesday, it sold forty-four billion dollars of bonds that run for seven years. TheStreet and the Chinese news site Wallstreetcn both report weak demand. For every dollar on sale, there were bids for about two dollars thirty. That's the lowest since December 2021. So the government had to promise almost five percent a year. Two other auctions, on Monday, were weak too, says TheStreet.
+
+Why it can matter. Step one: when fewer lenders show up, the borrower usually has to offer more interest. Step two: older bonds with lower interest then look less attractive, so their price usually falls and their yield rises. A yield is what you earn per year if you buy a bond today and keep it to the end. Step three: other loans usually follow, such as mortgages and company loans. That's usually a headwind for shares, and for gold, which pays no interest at all.
+
+A picture: you hold a bond that pays four euros a year, for every hundred you lent. Now new bonds pay five. If you want to sell yours, nobody gives you the full hundred. They want a discount.
+
+One caution: three weak auctions are a warning light, not a proof that lenders have had enough.
+
+Separately, price says: the US ten-year yield rose to about five point zero six percent on Tuesday, from about five point zero four. The AP says it briefly touched five point one, the highest in almost four weeks. The news site Quartz points to Monday's auctions, and to waiting for Tuesday's auction and tonight's news from the Fed, the US central bank.
+
+[pause 0.7]
+
+Story three: tankers under attack, and oil still falls. Reuters reports two attacks, based on the British navy's shipping watch, called UKMTO. On Monday, a tanker was hit in the Strait of Hormuz, near Oman, and a fire broke out. It was put out. On Tuesday, something exploded close to another tanker, off the coast of Iraq. Nobody was hurt in either case.
+
+Why it can matter. Step one: the Strait of Hormuz is the narrow sea route next to Iran, and a lot of the world's oil has to pass through it. Step two: when ships are attacked there, buyers usually pay extra, in case some oil doesn't arrive. That extra is called a risk premium. Step three: dearer oil usually makes petrol and transport dearer. That pushes inflation up, and can keep interest rates high.
+
+Separately, price says: Brent, the oil price most of the world looks at, first rose more than one percent on Tuesday, reports the news site AsiaOne. Then it ended almost one percent lower, at about eighty-nine dollars a barrel. That tells us what happened, not why.
+
+Later, the American Petroleum Institute, an industry group, says US oil in storage grew by eight and a half million barrels last week. Analysts asked by Reuters had expected a small fall. A picture: if your cellar is full of potatoes, a blocked road worries you less. More oil in storage usually pushes the price down. And early this morning, Reuters saw Brent another nine tenths of a percent lower. That's not a closing price.
+
+[pause 1]
+
+In plain English. Three words from today.
+
+Bond auction. The government says, "I want to borrow this much," and lenders say which interest they want. The cheapest lenders are served first, until all the money is found. Like asking ten painters for a price, but you need several of them to finish the house.
+
+Demand. Here, it means how much money lenders offer. Think of a school play: two people for each ticket is fine, but last month the line was longer.
+
+Risk premium. Extra money because something could go wrong. Like a taxi driver who asks for more to drive you through a snowstorm.
+
+[pause 1]
+
+The scoreboard. Price says. These are Tuesday's closes, the twenty-ninth of December, unless I say another date.
+
+The S&P 500, five hundred large American companies, fell about three tenths of a percent, to about seven thousand three hundred ninety. That's about a third of its normal daily move. Chip makers did worse. TheStreet says an index of chip companies lost almost two percent. The AP says these shares had weakened before Friday, when the new law on chip sales to China starts.
+
+For Europe and Asia, I use published reports, because our own data isn't final yet. The German DAX and the Euro Stoxx 50, fifty big companies from the euro area, both rose about one tenth of a percent, says Dow Jones Newswires. Tokyo's Nikkei rose about one point three percent, and Hong Kong's Hang Seng half a percent, says the site ad hoc news. Our fund for emerging markets, meaning developing economies like India or Brazil, is only complete to Monday. It fell six tenths of a percent that day.
+
+The German ten-year Bund, a German government bond, now yields almost three point four percent. That's four hundredths of a point more than on Monday, a normal move. So on Tuesday, yields rose on both sides of the Atlantic. That's a pattern, not a cause.
+
+Gold fell a bit more than one percent, for the second day in a row, to about three thousand five hundred sixty dollars an ounce. The dollar index rose about a third of a percent. It measures the dollar against six other currencies. Reuters says the dollar is close to its highest level in twenty-two months. Bitcoin slipped to about forty-eight thousand dollars, says the site investingLive.
+
+Two stress numbers. The VIX is the price of storm insurance for the S&P 500. It stood at about fifteen and a half, says Yahoo Finance. That's calm. And the credit spread on riskier companies is the extra interest they pay compared with the government. On Monday, it was about three and a half percentage points, almost unchanged. So up to Monday, lenders were not more afraid of weak companies. Tuesday's number isn't out yet.
+
+[pause 1]
+
+Where the money went. Flow data says. One item today: gold.
+
+The source is the CFTC, the US futures regulator. The date is Monday the twenty-first of December, so this is nine days old. The group is called managed money. That mostly means hedge funds and professional trading advisers.
+
+Net means buy contracts minus sell contracts. One hundred buys and sixty sells is net long forty. And net can fall in two ways: fewer buys, or more sells.
+
+This group held about one hundred twenty-nine thousand buys, and only about twenty-four thousand sells. So for every sell contract, there were more than five buy contracts. Net, that's long about one hundred six thousand contracts. Compared with five days before, almost nothing changed.
+
+Hedge or bet? A gold mine sells futures to protect its income. That's a hedge. But this group doesn't dig for gold. So a bet on a higher price is more likely. The report can't tell us for sure.
+
+For today, it means this: before Christmas, many of these funds stood on the same side of the boat. When a price falls, a crowded side can make the move bigger, if many want to leave at once. We can't see yet if that happened.
+
+And fund flows, meaning money that savers put into funds or take out: there is nothing newer than what I told you last week.
+
+[pause 1]
+
+The calendar. All times are Berlin time.
+
+Today, Frankfurt closes early, at two in the afternoon. Later today, the US government is due to publish its own oil storage numbers.
+
+At eight this evening comes the main event: the minutes of the Fed's December meeting. Minutes are the written summary of what was discussed. At that meeting, the Fed raised rates. Traders now see a chance of more than eighty percent that it does so again in January, says Yahoo Finance. If the minutes sound more worried about inflation than traders expect, US yields and the dollar usually rise, and shares and gold often suffer. If they sound more relaxed, it's usually the other way round.
+
+At half past nine tonight, we get the new futures positions, as of Monday.
+
+Tomorrow, New Year's Eve, at half past two in the morning, China publishes its survey of factory managers. Above fifty means more of them see business growing than shrinking. A better number usually helps shares in Asia. Frankfurt is closed tomorrow, and New York is open. On Friday, New Year's Day, both are closed. There is nothing on our official list for the weekend.
+
+[pause 1]
+
+What would a CIO check next? Two questions.
+
+One. Do lenders come back in January? If the next auctions go well, the warning light goes out. If they are weak too, America may have to pay more for longer.
+
+Two. What exactly was taken from Google? If it was only some code, this is mostly one company's problem. If more AI companies report the same, it becomes a question for the whole industry.
+
+[pause 1]
+
+Desk Talk. One phrase: "the auction tailed." It means the government had to pay a little more than traders expected just before the auction ended. That small gap is called the tail. Picture selling your car. You expected ten thousand, but the last buyer you need offers only nine thousand nine hundred. TheStreet says Tuesday's tail was the biggest since December 2023. A portfolio manager might say: "The seven-year auction tailed, so demand was weaker than the market thought."
+
+[pause 1]
+
+That's today's Flow. Next up: the Fed minutes, tonight at eight.
+
+Educational, not financial advice.

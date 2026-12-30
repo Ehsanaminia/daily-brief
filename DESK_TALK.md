@@ -4,6 +4,10 @@ Two phrases a day, each tied to a real move in that day's data or a published ma
 
 | Date | Phrase | Plain meaning | A PM would say (about that day) | Episode | Source |
 |---|---|---|---|---|---|
+| 2026-12-30 | the auction tailed (the tail) | The government had to pay a slightly higher yield than traders expected just before the auction ended, a sign of weak demand | "The seven-year auction tailed, so demand was weaker than the market thought." | F006 | TheStreet 29 Dec |
+| 2026-12-30 | bond auction (In plain English) | The government says how much it wants to borrow, lenders say which interest they want, the cheapest are served first | (headline word) | F006 | TheStreet 29 Dec |
+| 2026-12-30 | demand at an auction (In plain English) | How much money lenders offer for the bonds on sale | (headline word) | F006 | TheStreet 29 Dec |
+| 2026-12-30 | risk premium (In plain English) | Extra money because something could go wrong | (headline word) | F006 | Tanker attacks story, Reuters 29 Dec |
 | 2026-12-29 | Santa Claus rally | The old idea that shares often rise in the last five trading days of the year and the first two of the new year; a habit in old results, not a promise | "The Santa Claus rally had one good day and one weak day, so there is nothing to read into it yet." | F005 | Yahoo Finance 24 and 28 Dec |
 | 2026-12-29 | trade deficit (In plain English) | A country buys more from other countries than it sells to them | (headline word) | F005 | US Census Bureau 28 Dec |
 | 2026-12-29 | growth, GDP (In plain English) | The value of everything a country makes in a certain time | (headline word) | F005 | Reuters 28 Dec |
