@@ -17,6 +17,7 @@ permissions:
   contents: write   # create releases, save audio info back into meta.json
   pages: write
   id-token: write
+  actions: write    # start the next run for episodes that are still open
 
 concurrency:
   group: publish
@@ -26,6 +27,8 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     timeout-minutes: 330   # the run may wait and retry until 04:40 Berlin
+    outputs:
+      more: ${{ steps.build.outputs.more }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -43,7 +46,9 @@ jobs:
           t=$(TZ=Europe/Berlin date +%H%M)
           if [ "$t" -ge 0440 ] && [ "$t" -lt 1200 ]; then echo "LAST_RESORT=1" >> "$GITHUB_ENV"; echo "last-resort voices allowed ($t Berlin)"; fi
       - name: Build and upload new episodes
+        id: build
         env:
+          EARLY_DEPLOY: "1"   # finished episodes go online before the failing ones are retried
           GH_TOKEN: ${{ github.token }}
         run: python build/publish.py
       - name: Save audio info
@@ -75,3 +80,13 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@v4
+
+  # some episodes are online, others are still open: start a new run for the rest
+  rest:
+    needs: [publish, deploy]
+    if: ${{ !cancelled() && needs.publish.outputs.more == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run publish.yml --ref main -R "$GITHUB_REPOSITORY"
