@@ -1,0 +1,21 @@
+# Ep 136 notes (Fri 1 Jan 2027, slot C, RM-4 Rates, slowly 4: the central bank's bond pile)
+Series RM, part 4 of 5 (`rates-series/PLAN.md`, scenarios 19 to 24). HARD. By Ehsan's ask of 24 Dec: every step explained, no checkpoint, no quiz, no interview. New ideas: the second lever (bond buying); run-off from zero; scarce overnight cash. No person named. QE and QT named once as a bridge to ep 105; otherwise 'buying' and 'run-off' as in PLAN.
+
+## Made-up world
+One-night 3, ten-year 4 (road 3 + extra 1); 10-year bond, 4% yearly coupon. Prices (own calculation, yearly coupon, full maturity): 4.6% 95.3; 3.9% 100.8; 3.8% 101.6; 3.5% 104.2; 4.25% 98.0; 3.25% 106.3; (4.2% 98.4, not spoken).
+S19: 1.5 + 1 = 2.5, then 1.5 + 0.5 = 2. S21 A: 3.4 + 1.2 = 4.6; B: 2.7 + 1.2 = 3.9. S22: 2.6 + 1.2 = 3.8; if the cuts were fully expected 3 + 1.2 = 4.2.
+S21 "from three to three and a half" etc. are made up; heaters, party, cash machine, trade fair are pictures.
+
+## Claims and sources
+- Lever two works mainly at the long end, through the extra (term premium); buying shrinks what is left for private investors; New York Fed (Gagnon et al. 2011) 0.3 to 1 point; sceptics (Greenlaw et al. 2018) say smaller and fading: ep 105 notes.
+- S19: 18 March 2009: up to 300 bn dollars of longer-term Treasuries over six months, plus up to 750 bn more agency mortgage-backed securities and 100 bn more agency debt: https://www.federalreserve.gov/newsevents/pressreleases/monetary20090318a.htm . Ten-year from 3.01% to about 2.50% that day, "largest single-day drop since Oct. 20, 1987": https://money.cnn.com/2009/03/18/markets/bondcenter/credit_market/ . Later programmes were largely expected and moved yields less on the day: Greenlaw et al. 2018 https://www.nber.org/papers/w24687.pdf (ep 105 notes).
+- S20: principles 26 Jan 2022, plan with caps 4 May 2022, start 1 June 2022: https://www.federalreserve.gov/monetarypolicy/policy-normalization.htm . 1 June 2022: ten-year +7.5 bp to 2.92%, report names inflation and rate hikes: https://www.cnbc.com/amp/2022/06/01/us-bonds-treasury-yields-rise-with-focus-on-inflation-rate-hikes.html .
+- S21: ep 107's interview question (23 Dec), plan scenario 21.
+- S22: first cut 18 Sep 2024; range 5.25-5.5 to 3.75-4.0 after five cuts (Sep, Nov, Dec 2024: 1 point; Sep, Oct 2025: half a point) = 1.5 points; run-off ended 1 Dec 2025: Fed page above (29 Oct 2025 item) and ep 105 notes. Ten-year 3.65% on 17 Sep 2024: https://fredblog.stlouisfed.org/2025/05/the-term-premium ; 4.02% on 28 Nov 2025: News Lab data/macro.csv (FRED DGS10; prices.csv 4.017).
+- S23: 16 and 17 Sep 2019: corporate tax date and Treasury settlement on the 16th; SOFR above 5% on the 17th; reserves about 1.34 trn, lowest since 2012; New York Fed repo operation that morning: https://www.federalreserve.gov/econres/notes/feds-notes/what-happened-in-money-markets-in-september-2019-20200227.html ; range 2 to 2.25%, run-off ended Aug 2019: ep 105 notes. Ten-year 1.843% on the 16th to about 1.80% on the 17th (1.899% on Fri 13 Sep): https://www.investing.com/news/economy/bank-stocks-slip-as-borrowing-costs-rise-10year-yields-fall-1980127 .
+- S24: ten-year 0.55% on 9 March (record low), 1.20% on 18 March, 0.67% on 27 March 2020; 15 March cut to near zero and at least 500 bn dollars of Treasuries; 23 March "in the amounts needed"; sellers: foreign investors, leveraged investors: https://libertystreeteconomics.newyorkfed.org/2020/05/treasury-market-liquidity-and-the-federal-reserve-during-the-covid-19-pandemic.html . Funds selling to pay out clients, banks funding company credit lines: https://www.brookings.edu/articles/how-did-covid-19-disrupt-the-market-for-u-s-treasury-debt/ . +64 bp from 9 to 18 March, more than 1 trn dollars bought in the quarter: https://www.bis.org/publ/work966.htm .
+
+- Central banks can also fix a long rate: Bank of Japan yield curve control from Sept 2016, https://www.boj.or.jp/en/mopo/outline/ref_qqe.htm ; so the close says "usually".
+- Run-off drains bank cash because the new buyer pays from a bank account and the money goes to the central bank: ep 105 notes (St. Louis Fed).
+
+## Questions: none by design (WRITER.md, PLAN.md). Teaser: RM-5 = Sat 2 Jan (futures; scenario 30 = the client of ep 107).

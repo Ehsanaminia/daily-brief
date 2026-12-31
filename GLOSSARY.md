@@ -393,3 +393,5 @@
 | 128 | Allocated / unallocated gold | allocated: certain bars are yours and the firm only stores them; unallocated: the firm owes you gold, and you are one of its lenders. (ep 128) |
 | 130 | Contract expiry | the last day of a futures contract; whoever wants to stay in needs a new contract with a later date. (ep 130) |
 | 131 | Expected inflation | what investors think prices will do over the whole life of a bond; it matters more for long rates than today's inflation. (ep 131) |
+| 136 | Run-off | the central bank does not replace bonds that are paid back, so its pile shrinks and somebody else has to buy. (ep 136) |
+| 136 | Dash for cash | a panic in which people sell even safe bonds because they need cash at once. Example: March 2020. (ep 136) |

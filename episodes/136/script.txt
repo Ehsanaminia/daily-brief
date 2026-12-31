@@ -1,0 +1,195 @@
+Welcome back to your Daily Brief. This is episode one hundred and thirty-six, on Friday, the first of January. It's the fourth of five slow episodes about interest rates. Today it's about the big pile of bonds that a central bank owns.
+
+[pause 1]
+
+As always in this series, there's no quiz, and nothing to guess. Six short stories, and I explain every step. Just listen.
+
+[pause 1.2]
+
+First, our picture again.
+
+There are two rates. The one-night rate is set by the central bank. The ten-year rate is made by investors, and it has two parts. The road: that's the one-night rate they expect, on average, over the next ten years. And the extra: that's what they want on top, because their money is tied up for so long.
+
+In our starting world, the one-night rate is three. The ten-year rate is four. That's a road of three, plus an extra of one. And you own a ten-year bond that pays four euros a year for every hundred. When the ten-year rate goes up, the price of your bond goes down. When it goes down, your bond goes up.
+
+[pause 1.2]
+
+Now, today's topic. In our stories so far, the central bank moved the one-night rate, and it talked. But it has a second lever, and you met it briefly yesterday. It can buy bonds, long ones, and keep them. Over the years, that can become a huge pile.
+
+Think of a house with two heaters. One is in the hall, right behind the front door. The other one is far back, in the bedroom. The central bank normally only uses the one in the hall. That's the one-night rate. Some of the warmth reaches the bedroom, but not all of it. If it wants to warm the bedroom directly, it needs the second heater. That's the pile of bonds. It works mainly at the long end.
+
+So lever one works mainly on short rates. Lever two works mainly on long ones. That's all you need for today. Before Christmas, you heard the professional names: Q E for the buying, and Q T for letting the pile shrink. We'll keep the simple words.
+
+[pause 1.5]
+
+Scenario nineteen. The central bank buys.
+
+This time, we start in a weak economy. Many people have lost their jobs. The central bank has already cut its rate, almost to zero. It can't go much lower. The road is low too, let's say one and a half. The extra is still one. So the ten-year rate is at two and a half. For a family that wants to build a house, that's still too much.
+
+Now the central bank says: "We'll buy long bonds. A lot of them."
+
+What happens? The one-night rate stays near zero. But at the long end, there's suddenly a very big buyer. Before, the sellers had to look for investors who were ready to tie up their money for ten years, and those wanted an extra for it. Now one buyer takes a large part of the bonds, and doesn't haggle. For the others, fewer bonds are left. So they accept a smaller extra. Let's say it goes from one to a half.
+
+Then the ten-year rate falls, from two and a half to two. New loans for houses and factories tend to get cheaper. And your old bond, with its four euros a year, gets even more valuable.
+
+[pause 1]
+
+A real case. In March two thousand and nine, in the middle of the financial crisis, America's central bank announced that it would buy up to three hundred billion dollars of long government bonds. And that wasn't all: it would also buy many more bonds that were backed by home loans. On that one day, the ten-year rate fell by about half a point, from about three percent to two and a half. It was the biggest fall in a single day since nineteen eighty-seven.
+
+But it doesn't always work like that. That day was a big surprise. Later programmes moved rates much less on the day, because people expected them. And economists still argue about how large the effect is, and how long it lasts.
+
+So in short: when a central bank buys a lot of long bonds, the extra tends to shrink, and the long rate tends to fall.
+
+[pause 1.5]
+
+Scenario twenty. The pile gets smaller.
+
+Now some years have passed. The economy is fine again. The central bank doesn't need its huge pile any more, and wants to make it smaller. How does it do that? It could sell bonds. But that would be rough. So it usually takes a slower way. It's called run-off, and I'd like to explain it from the very beginning.
+
+A bond has a last day. On that day, the government pays the hundred back. Let's say the central bank owns a bond like that. The government pays, and the bond is gone.
+
+Until now, the central bank has always taken that hundred, and bought a new bond with it. So the pile stayed the same.
+
+Now it says: "From today, we don't buy a new one." It hasn't sold anything. But its pile is smaller by one bond.
+
+[pause 1]
+
+And the government? It still needs the money. It can't simply do without this loan. So it has to sell a new bond to somebody else. To a pension fund, an insurer, or perhaps to you. And these people want a decent extra.
+
+What does it do to the rates? The one-night rate stays at three. The extra tends to grow a little. But it isn't a bang. It's a slow, steady pressure, month after month. And because the central bank announces it long before, most of what investors expect is already in the price on the day when it starts.
+
+[pause 1]
+
+A real case. America's central bank named its principles in January twenty twenty-two. In early May, it published the plan, with exact amounts and the date. On the first of June, it started. What did the ten-year rate do on that day? It rose, but by less than a tenth of a point. One news report that day named inflation and the coming rate rises as the reasons, and not the pile.
+
+So in short: run-off means that somebody else has to buy. That pushes long rates up a bit, slowly, and nobody can measure exactly how much.
+
+[pause 1.5]
+
+Scenario twenty-one. This is the question from the twenty-third of December, the one that was much too fast. Inflation is too high. The central bank raises its rate, and at the same time, it lets its pile run off. What does that mean for your bond?
+
+Let's go very slowly. Our starting world: three and four. Inflation is at four percent, and it should be at two.
+
+The central bank uses both levers in the same direction. It wants to slow things down.
+
+[pause 1]
+
+Lever one. It raises the one-night rate, from three to three and a half.
+
+Lever two. It lets bonds run off. That pushes on the extra. Slowly, it gets a bit bigger. Let's say it goes from one to one point two.
+
+[pause 1]
+
+So far, everything points upwards. But for the ten-year rate, we still need the road. And here, there are two possible stories.
+
+[pause 1]
+
+Story A. The rise is a surprise, and people don't really believe that it will be enough. They think: "Inflation will stay high, and more rises will come." So the road goes up, from three to three point four. Add the extra of one point two. The ten-year rate is now at four point six. And your bond falls to about ninety-five.
+
+[pause 1]
+
+Story B. Everybody had expected the rise. So it's already in the road. But something else is new. This time, the central bank's words are so firm that people really believe it. They think: "Inflation will be beaten. In two or three years, the rate will be lower than it is today." So the far part of the road goes down. On average, it falls from three to two point seven. Add the extra of one point two. The ten-year rate is at three point nine. And your bond is worth a little more than before, about one hundred and one.
+
+[pause 1]
+
+Three hands are pulling at the ten-year rate. The surprise in the rise pushes it up. The run-off pushes it up. And the belief that inflation will fall pulls it down. Your bond depends on which of them is stronger.
+
+[pause 1]
+
+If somebody asks you that question, you don't have to know the result. You can say: the short rate goes up, that's certain. For the long rate, I look at the road and at the extra. And then I ask what people had expected, and what they believe.
+
+And one more thing. For somebody who keeps the bond to the end, the price in between is only a number on paper. As long as the government pays, the hundred comes back. How much it will buy by then is another question.
+
+So in short: both levers brake, but your bond depends on what people believe about inflation.
+
+[pause 1.5]
+
+Scenario twenty-two. The central bank cuts its rate, and the pile keeps shrinking.
+
+That sounds strange. One foot comes off the brake, and the other one stays on it. Why would anybody do that?
+
+Because the two levers have different jobs. The one-night rate is the tool for everyday work. With it, the central bank answers to inflation and to the job market. Making the pile smaller is a slow job in the background.
+
+Our starting world: three and four. Inflation is back at two, and the economy is slowing a little. The central bank cuts, step by step, from three to two. The run-off goes on.
+
+The one-night rate falls. That's certain.
+
+The ten-year rate? The road gets lower, if the cuts are more than people had expected. Let's say it goes from three to two point six. But the extra gets a bit bigger, to one point two, because somebody else still has to buy the bonds. So the ten-year rate is at three point eight. It has fallen, but only a little. Your bond rises a little, to almost one hundred and two.
+
+And if everybody had expected the cuts long before? Then the road doesn't move at all. Then only the extra is left. And if that still grows, the ten-year rate can even rise a little, during a time of cuts.
+
+[pause 1]
+
+A real case. America's central bank started to cut in September twenty twenty-four. By the end of October twenty twenty-five, it had cut five times, by one and a half points in all. But it let its pile run off until the end of November twenty twenty-five. And the ten-year rate? Before the first cut, it was at about three point six five percent. At the end of November twenty twenty-five, it was at about four. So the short rate had come down a lot, and the long rate was even a bit higher. But careful: nobody can say how much of that came from the run-off, if anything. You remember scenario eleven. In the first months after that cut, people expected fewer cuts later on, and they wanted a bigger extra. There can be many reasons for that.
+
+So in short: a cut and a run-off can go on at the same time. The short rate falls, and the long one may hardly move.
+
+[pause 1.5]
+
+Scenario twenty-three. Suddenly, cash is scarce for one night.
+
+For this one, we need something that you rarely see. Every night, banks and big investors lend each other cash. For one night only. Whoever borrows leaves safe bonds as security. The price for that is normally very close to the central bank's rate. In our starting world, about three percent.
+
+Now, when the central bank lets its pile run off, there's a side effect. Somebody else buys the new bond, and pays for it from a bank account. The government uses that money to pay back the central bank. And there, the money is gone. It doesn't come back to the banks. So the banks have less spare cash. For a long time, nobody notices. There's plenty of it.
+
+A picture. In a small town, there's one cash machine. Every week, a bit less money is put into it. Nobody cares, because it's never empty. Then comes the day of the street party. Everybody needs cash on the same afternoon. And suddenly, the machine is empty.
+
+[pause 1]
+
+In our story, that's a day when companies have to pay their taxes. And on the same day, investors have to pay for a lot of new government bonds. Both of these take cash out of the banks. In the evening, everybody is looking for cash for one night, and hardly anybody has any to spare. So the price for one night jumps. Not to three and a quarter. To six.
+
+And the ten-year rate? It hardly moves. Think of the hotel. During a trade fair, one night may cost three times as much. But nobody pays more for a ten-year lease because of it.
+
+So your bond hardly notices, either. The next morning, the central bank lends out fresh cash, and the price calms down.
+
+[pause 1]
+
+A real case. It happened in America on the sixteenth and seventeenth of September, twenty nineteen. On the second day, the price for one night jumped to more than five percent. That was more than twice the central bank's own rate. In those two days, the ten-year rate even slipped a little. The run-off had ended a few weeks before, but the cash was already short. The tax day and the new bonds came on top. On the morning of the second day, the central bank stepped in.
+
+So in short: when spare cash runs low, the price for one night can jump. For ten years, it hardly matters.
+
+[pause 1.5]
+
+Scenario twenty-four, the last one. Panic.
+
+Do you remember scenario four? Frightened investors run to safe bonds, the ten-year rate falls, and your bond rises. That's the normal case. This is the exception.
+
+Our starting world: three and four. A terrible piece of news goes round the world. On the first days, everything is as you know it. People buy safe bonds. The ten-year rate falls, from four to three and a half. Your bond rises to about one hundred and four.
+
+But then it gets worse. Whole countries stand still. And now people don't want safe bonds any more. They want cash. Funds have to pay out their clients. Companies need money for wages. Investors who bought with borrowed money have to pay it back.
+
+And what do you sell, if you need cash today? You sell what you can sell. It's the government bond, because there's normally always a buyer for it. But this time, everybody is selling at once, and there are too few buyers.
+
+So the price of the safest bonds falls, in the middle of a panic. The ten-year rate jumps, from three and a half to four and a quarter. Your bond drops to about ninety-eight. The central bank is cutting its one-night rate as fast as it can. But lever one doesn't help here. The problem is that there are too few buyers for the bonds.
+
+So the central bank reaches for lever two. It says: "We'll buy." And it buys huge amounts, within days. Now there's a buyer again, for everybody who needs cash. The panic selling stops. The ten-year rate falls back, let's say to three and a quarter. And your bond rises to about one hundred and six.
+
+[pause 1]
+
+A real case: March twenty twenty, at the start of the pandemic. On the ninth of March, the American ten-year rate reached a record low, a little above half a percent. Then everybody wanted cash. Nine days later, the rate was at about one point two. That's an enormous jump, in the middle of a crisis. The central bank had cut its rate to near zero, and promised to buy at least five hundred billion dollars of government bonds. That wasn't enough at first. A week later, it said that it would buy as much as was needed. By the twenty-seventh of March, the ten-year rate was back below zero point seven.
+
+So in short: in most crises, people run to safe bonds. In a real panic, they run to cash. Then even safe bonds can fall, until a big buyer steps in.
+
+[pause 1.5]
+
+Let's put the six side by side.
+
+The central bank buys: the extra tends to shrink, the long rate falls, and your bond rises.
+
+The pile runs off: somebody else has to buy, and the long rate gets a slow push upwards.
+
+A rate rise and a run-off together: the short rate goes up, and your bond depends on what people believe.
+
+Cuts while the pile shrinks: the short rate falls, and the long one may hardly move.
+
+Cash is scarce for a night: the overnight price jumps, and your bond hardly notices.
+
+And a real panic: even safe bonds fall, until the central bank buys.
+
+[pause 1.2]
+
+One sentence for all of it. The one-night rate is the central bank's own. At the long end, the central bank is usually one buyer among many, even if it's a very big one.
+
+Tomorrow comes the last part. We look at futures: a price that's agreed today for later. With them, you can see the road, and you can protect yourself. And then the client from the twenty-third of December comes back, and we give him the full answer, step by step.
+
+See you there. Educational, not financial advice.

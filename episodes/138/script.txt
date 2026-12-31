@@ -1,0 +1,89 @@
+Welcome back to your Daily Brief. This is episode one hundred and thirty-eight, on Friday, the first of January. It's the last of today's episodes. The markets are in The Flow, first in your feed.
+
+[pause 1]
+
+This is the spaced review: seven ideas from earlier weeks. I repeat each one briefly, then I ask, then you answer out loud. There's no Instrument Atlas card today. The next one comes on Monday.
+
+[pause 1.2]
+
+One. From episode twenty-one: the bootstrap. You write every day of the past year on a slip of paper, and put all the slips into a hat. You draw one, write it down, and put it back. You do that until you have a whole new year. Then you do it again, thousands of times.
+
+Here is a mechanism question. A colleague forgets one thing. He doesn't put the slips back. He draws until the hat is empty, and does that a thousand times. At the end, he's surprised: all of his thousand years finish with exactly the same result. Why?
+
+[pause 7]
+
+Because each of his years contains the same days, only in a different order. And the order alone doesn't change where you end up, as long as nobody pays in or takes money out. Only the way there looks different. In episode twenty-one, I said that the same days in a different order could tell a very different story. That was not precise. It's the putting back that changes the result. With the slips put back, a bad day can come twice, or not at all. That's what makes the years different from each other.
+
+[pause 1]
+
+Two. From episode twenty-two: testing a rule on data it has never seen. If a trading rule was built on old data, you check it on newer data that you had kept aside.
+
+Here is a mechanism question. A salesman has kept the last three years aside. His rule fails on them. So he changes it a little, and tries again. After the twentieth change, it works. He says: "Tested on data it had never seen!" What do you say?
+
+[pause 6]
+
+That this data has been used twenty times now. With every change, he learned something from it. So the rule has slowly been fitted to those three years as well, including their accidents. Data is only fresh once. An honest test would now need new data, for example the coming year.
+
+[pause 1]
+
+Three. From episode twenty-three: percent and percentage points. A percent change compares a move with where it started. A percentage point is the plain gap between two numbers that are already percentages.
+
+Here is a quick question. A company used to sell ten percent of all the bicycles in its country. Now it sells eight percent. The boss says: "We've only lost two percent." What's wrong with that sentence?
+
+[pause 6]
+
+He means two percentage points. That's the plain gap between ten and eight. But compared with where the company started, it has lost a fifth of its share of the market. That sounds very different. So when somebody says "only two percent", ask: two percent of what, or two points?
+
+[pause 1]
+
+Four. From episode eighty-three: the prime broker. That's the bank behind a hedge fund. It keeps the fund's shares, it lends the fund money, and it lends out shares that the fund wants to sell short.
+
+Here is a mechanism question. The fund could borrow its money from any bank. Why is the one that already keeps its shares usually ready to lend, and on good terms?
+
+[pause 6]
+
+Because it has the security in its own hands. If the fund can't pay, the prime broker can sell the shares. It sees every day what they're worth, and it can ask for more security early. That makes the loan safer, so it can be cheaper. The other side of that: a fund with only one prime broker depends on one single bank for almost everything. That's why many funds use two or more.
+
+[pause 1]
+
+Five. From episode forty-three: a market can't be perfectly efficient. Efficient means that prices already include the information that's available. But somebody has to do the work of finding it.
+
+Here is a mechanism question. Imagine that everybody believes prices are always right. So nobody reads a company report any more. What happens to the prices, and what happens next?
+
+[pause 6]
+
+They stop being right. New information no longer gets into them, because nobody is looking for it. And then it pays to look again. Whoever reads the reports finds shares that are too cheap or too dear. So a market needs people who doubt it, and it has to leave them a small reward for their work.
+
+[pause 1]
+
+Six. From episode forty-five: build, rent, or buy. A company that lacks something can build it itself, use it under a contract with a partner, or buy the partner. A contract can end. That's the risk of renting, but it's also the freedom.
+
+Here is a mechanism question. A pizza chain has no delivery service of its own. It uses a delivery app, and pays a fee for every order. When might it be worth it to buy a delivery company? And what does it lose by that?
+
+[pause 6]
+
+When delivery has become the heart of its business. Then the fee eats up more and more of its profit, and it doesn't want to depend on a partner who can raise the price, or work for the competition. But by buying, it gives up freedom. With the app, if people order less one day, the fees fall too, and the contract can be ended. A company with its own drivers and bikes costs money every morning, even when nobody orders.
+
+[pause 1]
+
+And seven. From episode forty-nine: anchoring. The first number we see pulls at our judgement, even if it means nothing.
+
+Here is a mechanism question. An analyst wants to know what a company is worth. Before he starts, he looks up today's share price. It's eighty. After three days of work, his result is eighty-four. Why might you ask him to do it differently next time?
+
+[pause 6]
+
+Because the eighty may have been in his head the whole time. Whenever he had to choose between two assumptions, perhaps he took the one that led him back to eighty. So he should make his estimate first, write it down, and only then look at the price. If the two are far apart, that's not embarrassing. That's when it gets interesting.
+
+[pause 1.2]
+
+That's the seven. A quick recap.
+
+The order of the days alone doesn't change the end. Data is only fresh once. Two points can be a fifth. Whoever holds the security lends more easily. Prices are only right if somebody does the work. Buying a partner costs you freedom. And write down your own number, before you look at the market's.
+
+[pause 1.2]
+
+That last one would be a good habit for a new year, by the way. First think, then look.
+
+Tomorrow the course goes on, with the big players in the economy: the banks, and then the insurers and pension funds. And the slow series on interest rates comes to its last part. Have a good first day of the year.
+
+Educational, not financial advice.
