@@ -8,6 +8,8 @@ Three parts, all free:
 | Studio: turn scripts into MP3s, store them in GitHub Releases, rebuild the feed, publish the site | GitHub Actions (`.github/workflows/publish.yml`) | Automatically, a few minutes after new scripts land on `main` |
 | Player: download the new episodes overnight | AntennaPod on your phone | Checks the feed every hour |
 
+Finished episodes go online at once: if another episode fails or takes more than about 10 minutes, the build first updates the feed, then starts a new run for the rest (`EARLY_DEPLOY` in `publish.yml`).
+
 Only episodes whose `meta.json` has `"publish": true` are ever built, so a draft never goes out by accident.
 MP3s live in GitHub Releases (tag `ep-NNN`), not in the repo, so the repo stays small.
 
