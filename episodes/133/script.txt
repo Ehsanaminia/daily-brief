@@ -1,0 +1,89 @@
+Welcome back to your Daily Brief. This is episode one hundred and thirty-three, on Thursday, the thirty-first of December. It's the last of today's lessons. The markets are in The Flow, first in your feed.
+
+[pause 1]
+
+This is the spaced review: seven ideas from earlier weeks. I repeat each one briefly, then I ask, then you answer out loud. There's no Instrument Atlas card today. The next one comes on Monday.
+
+[pause 1.2]
+
+One. From episode seventeen: the P value. You see a good result, and you ask: how often would pure luck alone give me something at least this good? That's the P value. The test compares the result with the noise, so with how much the returns jump around.
+
+Here is a mechanism question. Two managers beat the market by the same amount a year, on average. Their returns jump around equally strongly. But the first one gets a small P value, and the second one a large one. How can that be?
+
+[pause 6]
+
+The first one probably has a much longer record. Over many years, good luck and bad luck even out more and more. So if the lead is still there, luck alone explains it badly. After only a few years, luck can still easily explain the same lead. That doesn't mean the second one is worse. We just can't tell yet.
+
+[pause 1]
+
+Two. From episode eighteen: beta changes over time. Beta measures how strongly something moves when the market moves.
+
+Here is a mechanism question. For years, a company sold bread and milk, and its beta was low. Now it has borrowed a lot of money, and has bought a chain of luxury hotels. You look up its beta, measured over the last five years. Why should you be careful with it?
+
+[pause 6]
+
+Because it describes the old company. People save on luxury hotels first when times get bad. And debt makes profits swing more. So the beta of the coming years will probably be higher than the one in your table.
+
+[pause 1]
+
+Three. From episode nineteen: the common cause. Two things move together, but neither of them causes the other. Something third moves both.
+
+Here is a mechanism question. In years when more umbrellas are sold, there are also more car accidents. Should the city forbid umbrellas?
+
+[pause 6]
+
+No. The common cause is the rain. It sells umbrellas, and it makes the roads slippery. It's the same on the markets. If two shares rise together, one doesn't have to push the other. Perhaps the same interest rate moves both of them.
+
+[pause 1]
+
+Four. From episode twenty: how you judge a manager. The time-weighted return measures how well the fund did, and ignores when clients put money in or took it out. The internal rate of return follows the real euros, so the timing counts.
+
+Here is a mechanism question. In a normal share fund, many clients happened to bring their money just before the best year. Now the fund advertises with its internal rate of return, because that looks better than the time-weighted return. Why isn't that fair?
+
+[pause 6]
+
+Because the clients chose the moment, not the manager. Their lucky timing makes the number look better, but it says nothing about how well the manager invests. The time-weighted return leaves that luck out. It's different in private equity, where funds buy whole companies that aren't listed. There, the manager decides when to ask for the money, and when to pay it back. So there, the timing should count.
+
+[pause 1]
+
+Five. From episode seventy-six: broker or dealer. A broker works for you, and looks for somebody on the other side. A dealer is the other side. It sells to you from its own stock.
+
+Here is a mechanism question. A firm calls you and recommends a certain bond. What do you want to know, before you listen to the reasons?
+
+[pause 6]
+
+If it owns the bond itself. If it does, it's a dealer here, and earns from the gap between its buying and its selling price. Perhaps it even wants to get rid of the bond. The recommendation can still be a good one. But now you know what the firm gets out of it.
+
+[pause 1]
+
+Six. From episode seventy-seven: orders that wait, and orders that take. A waiting limit order stands in the list, with its price. An order that trades at once takes away what is there.
+
+Here is a mechanism question. In a share that's hardly traded, you see an offer to sell at fifty euros. You want two thousand shares, and you send a market order. In the end, you've paid fifty-two on average. Who has cheated you?
+
+[pause 6]
+
+Nobody. At fifty, there were perhaps only three hundred shares. After that, your order took the next price, and the next one. The price on the screen is only good for the amount that's waiting there.
+
+[pause 1]
+
+And seven. From episode seventy-eight: payment for order flow. In America, trading firms pay some brokers for sending them the orders of small investors. In the European Union, that's no longer allowed for small investors.
+
+Here is a mechanism question. Trading firms like small orders, because small investors rarely know anything special. But one morning, thousands of them all want to buy the same share at the same time. Why are these orders suddenly risky for the firm?
+
+[pause 6]
+
+Not because the small investors know a secret, but because they're all on the same side. On a normal day, some buy and others sell, and the firm earns a part of the spread in between. Now it has to sell to everybody, and hardly anybody sells to it. So it has to get the shares somewhere else, while the price is rising. That's why it will probably ask for a wider spread.
+
+[pause 1.2]
+
+That's the seven. A quick recap.
+
+The same lead means more when the record is longer. An old beta describes the old company. When two things move together, look for the rain. The one who decides about the timing should be judged on it. Ask who is on the other side. A price is only good for a certain amount. And if somebody pays for your order, ask why.
+
+[pause 1.2]
+
+The year is nearly over. Almost six weeks ago, we started with the question of what an asset manager does. Since then, you've learned how to measure risk, how a trade works, how a central bank thinks, and what a bond does when rates move. Not everything will have stuck. It doesn't have to. That's what these reviews are for.
+
+Tomorrow, on the first of January, it goes on gently: a look back at the week, the report on the Myth vs Math channel, and part four of the slow series on interest rates.
+
+Happy New Year. Educational, not financial advice.

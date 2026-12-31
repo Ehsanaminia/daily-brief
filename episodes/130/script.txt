@@ -1,0 +1,171 @@
+Welcome back to your Daily Brief. This is episode one hundred and thirty, on Thursday, the thirty-first of December. For the markets, listen to The Flow, first in your feed.
+
+[pause 1.2]
+
+This is a second look at something that was new last week: futures positions. Who is long, who is short, and what does it mean? There's only one small new thing today. Mostly, we practise. You get four headlines, and together we find out what's behind them. The headlines are invented. But the numbers behind three of them are real.
+
+On Sunday, the third special lesson on this subject comes at last. After today, you'll be ready for it.
+
+[pause 1]
+
+First, the tools, in one minute.
+
+A futures contract is a deal, made today, to buy or sell something later, at a price fixed today. Who agrees to buy is long, and gains when the price rises. Who agrees to sell is short, and gains when it falls.
+
+Tool one. Every contract has one long and one short. So the whole market always adds up to zero.
+
+Tool two. Net means longs minus shorts. So a net number can change for two reasons: something happened to the longs, or something happened to the shorts.
+
+Tool three. The same short can be a hedge or a bet. A hedge makes a risk smaller that you already have. A bet takes on a new one.
+
+And tool four. The regulator's report sorts traders by their job. It doesn't know why they trade, and it doesn't see what else they own.
+
+That's all you need.
+
+[pause 1.2]
+
+Headline number one. "Hedge funds more than double their bets against American shares, within days."
+
+That would worry you, right? Let's look at the real numbers. They come from the American regulator, for futures on the S and P 500, and for the group called leveraged funds. Those are mostly hedge funds.
+
+On the sixteenth of December, this group was net short by about one hundred and seventy-six thousand contracts. On the twenty-first of December, it was net short by about three hundred and seventy-six thousand. So it's true, the net short more than doubled. In five days.
+
+Here is your question. Before you believe the word "bets", what do you want to see?
+
+[pause 6]
+
+Both sides. The longs and the shorts, one by one.
+
+So let's open it up. The shorts went up by about fifty thousand contracts. And the longs? They went down by about one hundred and fifty thousand. So three quarters of the change didn't come from new shorts at all. It came from longs that disappeared.
+
+[pause 1]
+
+And there's one more thing. A futures contract doesn't live forever. It has a last day. For futures on American share indexes, there are four big last days a year. One of them was the eighteenth of December, exactly between our two dates. On that day, the old contracts end. If you want to stay in, you need a new contract with a later date. If you don't, you're simply out.
+
+You can see it in the total. Open interest, the number of all open contracts, fell from about two point six million to about one point nine million.
+
+A picture. A gym counts its members on the last day of the year, and then again on the second of January. Hundreds of yearly contracts have just ended. The number has dropped, but nobody has left the gym in anger.
+
+I can't tell you why each fund didn't renew its longs. The report doesn't say. But "more than doubled their bets" is a story that the numbers don't support.
+
+So in short: open up the net number, and look at the calendar.
+
+[pause 1.2]
+
+Headline number two. "Funds lose faith in gold."
+
+The group here is managed money, mostly hedge funds and professional futures traders. On the sixteenth of December, it was net long gold by about one hundred and seven thousand contracts. On the twenty-first, it was still net long, by about one hundred and six thousand.
+
+Here is your question. Is the headline wrong? And what would you put next to that number, before you print it?
+
+[pause 6]
+
+The direction is right. The net long did get smaller. But only by about one percent. Next to it, I'd put two things: how big the position is as a whole, and how much it normally moves from one report to the next.
+
+A picture. You step on the scales every morning. Today it's two hundred grams less. You can call that a diet. But most likely you just had less for dinner.
+
+And there's something else. In those five days, this group closed about two thousand longs. But it also closed about seven hundred shorts. So both sides got a little smaller. That doesn't look like a loss of faith. Why did they close? The report doesn't give reasons.
+
+So in short: before you ask why a number moved, ask if it really moved.
+
+[pause 1.2]
+
+Headline number three. "Big fund managers turn against the Japanese yen."
+
+The group here is asset managers: pension funds, insurers, mutual funds. On the first of December, they were net long the yen, by about fifty-three thousand contracts. One week later, on the eighth, they were net short, by about twenty-nine thousand. From plus to minus. That really is a big change.
+
+Here is your question, in two parts. What do you check first? And can a pension fund be short the yen without expecting it to fall?
+
+[pause 7]
+
+First, both sides again. The longs were cut in half, from about one hundred and forty thousand to about sixty-nine thousand. The shorts rose too, but only from about eighty-seven thousand to ninety-eight. So most of it was people getting out, and not people betting against.
+
+And the second part: yes, it can. Imagine an American pension fund that owns Japanese shares. If the yen falls, the shares are worth less in dollars. The fund likes the shares, but it doesn't want the risk of the currency. So it sells yen futures. Now, if the yen falls, it loses on the shares, and gains on the futures. That's a hedge. In the report, you only see a big investor who is short the yen.
+
+[pause 1]
+
+Checkpoint. A headline says: "The position has crossed zero." Is zero a magic line?
+
+[pause 3]
+
+No. It makes a good headline, but for the market it makes no difference. Going from plus five to minus five looks special. But going from fifty to forty is a step of exactly the same size. What counts is the size of the step, and which side it came from.
+
+So in short: a change of sign sounds dramatic. Look at the size of the step, and at what else these people own.
+
+[pause 1.2]
+
+Headline number four. This one is completely made up. "Oil company bets on falling oil prices!"
+
+The story goes like this. An oil producer has sold futures on ten million barrels, at eighty dollars. The journalist writes: "If even the oil company doesn't believe in oil, who does?"
+
+Here is your question. What has the journalist misunderstood? And what happens to the company if oil goes to one hundred?
+
+[pause 7]
+
+The company has oil in the ground. If the price falls, it earns less. So it has a risk already, and the short makes it smaller. That's a hedge. It isn't an opinion about the price.
+
+And if oil goes to one hundred? Then it loses twenty dollars on every barrel in the futures. But it sells its real oil for twenty dollars more. So in the end, it gets about eighty, as planned. It misses the good surprise. That's the price of sleeping well.
+
+[pause 1]
+
+Now turn it round. Suppose the company has only ten million barrels to sell in all, but it has sold futures on thirty million. What would you say then?
+
+[pause 5]
+
+Then only the first ten million are a hedge. For the other twenty, there's no oil behind them. That part is a bet. So the question is never only "who are you?" It's also "how much do you have?"
+
+So in short: first ask what someone owns, and then compare the size.
+
+[pause 1.2]
+
+Let's collect that. Five questions you can ask whenever you hear a line about positions, in The Flow or anywhere else.
+
+One. Who is it? A producer, a bank, a pension fund, a hedge fund?
+
+Two. What else do they probably own?
+
+Three. Was it the longs or the shorts that changed?
+
+Four. Compared with what? Is it a big step, or the usual back and forth?
+
+And five. What was in the calendar? Did contracts just end?
+
+[pause 1]
+
+You may ask: if there are so many "buts", why look at positions at all? That's a fair question, and some professionals don't. The report is some days old when you read it. And even an extreme position can go on for months. But it does answer one question that prices can't: how crowded is one side within a group? If nearly all the funds are long, there are few funds left who can still buy. And if something goes wrong, many want to leave by the same door. That doesn't tell you when. It only tells you how narrow the door could get.
+
+[pause 1.2]
+
+The interview corner. The question: "The newspaper says that hedge funds are betting heavily against American shares. Our client is nervous. What do you tell them?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "I'd say that the number may be right, and the word 'betting' may be wrong. The report shows futures only. Many hedge funds are short futures and own shares at the same time, so the short may just protect them. Then I'd look at what has changed. Are there more shorts, or just fewer longs? Did a contract end that week? And I'd remind the client that for every short, there's a long. If the hedge funds are short, others are long by the same amount, often pension funds. Why don't we ever read that headline? So for our portfolio, it's no reason to sell. If the position were really extreme, I'd expect bigger swings when something surprises the market. We should be able to live with those anyway."
+
+[pause 1.2]
+
+A short quiz. Three questions.
+
+Question one. A group is net long by fifty thousand contracts. A week later, it's net long by seventy thousand. Name the two things that can be behind it.
+
+[pause 6]
+
+New longs, or closed shorts. Or a bit of both.
+
+Question two. A headline says: "Everybody is selling futures. Nobody is buying." Why can't that be true?
+
+[pause 6]
+
+Because every contract has one long and one short. For everyone who sells, someone buys. The whole market always adds up to zero.
+
+Question three. A bakery buys wheat futures. A fund that has no use for wheat, and nothing to protect, buys the same number. The price of wheat falls. Who is more relaxed, and why?
+
+[pause 6]
+
+The bakery. It loses on the futures, but it buys its real wheat for less. The two balance out. The fund has nothing on the other side.
+
+[pause 1.2]
+
+Next, in episode one hundred and thirty-one: Rates, slowly, part three. It's about inflation, the biggest enemy of a bond. No questions there. You can just listen. See you there. Educational, not financial advice.

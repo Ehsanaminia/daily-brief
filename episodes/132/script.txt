@@ -1,0 +1,127 @@
+Welcome back to your Daily Brief. This is episode one hundred and thirty-two, on Thursday, the thirty-first of December. For the markets, listen to The Flow, first in your feed. This is the Thursday review. No new lesson.
+
+You know how it works. I re-explain an idea with a new picture. Then a question. Pause and answer out loud. Then the answer. First one idea from this morning, then three from yesterday, then three from last Thursday.
+
+[pause 1.2]
+
+Part one. From this morning.
+
+From episode one hundred and thirty: a net number has two sides. Net means longs minus shorts. If it changes, you don't know yet which of the two has moved.
+
+A new picture. A small town proudly reports: "This year, one hundred more people moved in than moved out. Last year, it was only twenty." It sounds as if everybody suddenly wants to live there. But perhaps the same number of people came as last year, and only fewer went away.
+
+Here is your question. A group of funds was net short oil. This month, it is suddenly close to zero. A newspaper writes: "Funds now believe in oil." Which other explanation fits just as well?
+
+[pause 6]
+
+The funds have closed their shorts, and gone home. They no longer bet on a falling price. But that doesn't mean that they bet on a rising one. First look at both sides, and then write the headline.
+
+[pause 1.2]
+
+Part two. Yesterday's lessons once more, because they were hard.
+
+First, from episode one hundred and twenty-four: the current account. That's what a country earns abroad, minus what it spends abroad.
+
+A new picture. Think of a holiday island. It grows almost nothing, so it buys its food, its cars and its petrol abroad. If you only look at the harbour, you see full ships coming in, and empty ships going out. It looks like a disaster. But every evening, thousands of tourists pay for their hotels and their dinners. That money comes from abroad as well.
+
+Here is your question. The island imports goods for ten billion a year, and hardly exports any. Tourists leave twelve billion there. Does the island have a deficit?
+
+[pause 6]
+
+Not if you add goods and tourists together. In goods, it has a big deficit. But with the tourists, it earns two billion more than it spends. So don't stop at the harbour. Services count as well, and so do interest and dividends from abroad.
+
+[pause 1]
+
+Second, from episode one hundred and twenty-five: how share prices react to a shock. They often fall fast. If it turns out that the profits of the coming years are hardly touched, they come back, often early. If the shock changes profits for years, or closes the market, they don't.
+
+A new picture. Two restaurants in the same street have to close on the same evening. In the first one, the power is out. In the second one, the kitchen has burned down. From the street, they look exactly the same. Both are dark.
+
+Here is your question. What do you have to find out, before you say that the two of them will be fine again next week? And what does that mean for a share that has fallen by fifteen percent after bad news?
+
+[pause 6]
+
+You have to know what's broken. With a power cut, one evening is lost. With a burned kitchen, it can be years. And the size of the fall doesn't tell you which one it is. So you don't ask: "Has it fallen a lot?" You ask: "What will this company earn over the coming years, and has that changed?"
+
+[pause 1]
+
+Third, also from episode one hundred and twenty-five: scenario planning. On a quiet day, you ask what a bad event would do to you, and which loss you couldn't stand. You don't have to know if it will ever happen.
+
+A new picture. A family has only one car. Both parents need it for work. They don't try to guess when it will break down. They just ask: "What would we do on that morning?" And then they look up the train, while the car is still running.
+
+Here is your question. A fund has a fifth of its money in one single company. The manager says: "I've studied it for years. I'm sure that nothing will happen." What's the better question?
+
+[pause 6]
+
+What if it does? If this share goes to zero, the fund loses a fifth of its value. Can the clients live with that? If not, the position is too big, however good the company is. That's the point of the whole exercise: you don't have to be right about the future.
+
+[pause 1.2]
+
+Now a short story without a question. It's from yesterday's slow episode about interest rates. Just listen.
+
+People are afraid that the central bank will raise its rate a lot. They expect three quarters of a point.
+
+Step one. Remember the road: that's the one-night rate which investors expect over the coming years. In the weeks before, they have already put these three quarters into it. So the two-year and the ten-year rate have gone up, and the bond in your drawer has lost some value.
+
+Step two. The day of the meeting. The central bank raises its rate, but only by half a point. And the head of the bank says that bigger steps are not planned.
+
+Step three. The one-night rate goes up. That's the central bank's own decision.
+
+Step four. But the road was too high. It had more in it than what really came. So investors correct it, downwards. The two-year rate falls, and the ten-year rate falls a little.
+
+Step five. The price of your bond goes up. On the day of a rate rise.
+
+That's all. It isn't the step that counts. It's the difference between the step and what people were afraid of.
+
+[pause 1.2]
+
+Part three. From last Thursday, three ideas.
+
+From episode one hundred and nine: why falling prices make debts heavier. If prices fall in the whole economy, wages and sales often fall as well. But the debt stays exactly the same.
+
+A new picture. You have to carry a full suitcase up to the fifth floor. The suitcase doesn't get any heavier. But on every floor, you get a bit weaker.
+
+Here is your question. A shop owes one hundred thousand euros. It sells the same number of things as before, but the prices of everything it sells fall by a tenth. Why can it get into trouble, although it has the same number of customers?
+
+[pause 6]
+
+It takes in a tenth less, but its payments to the bank stay the same. So less is left over for everything else. If many shops are in that position, they all cut back at the same time. That's what a central bank is afraid of.
+
+[pause 1]
+
+From episode one hundred and ten: how a fall in prices can feed on itself. Somebody has bought something with borrowed money. The price falls, and the lender asks for more security. To find the cash, the owner has to sell, and that pushes the price down again.
+
+A new picture. People stand on a frozen lake. The ice cracks a little, and everybody runs to the same side. So the ice breaks there, although it would have carried them if they had stood still.
+
+Here is your question. In autumn twenty twenty-two, British pension funds got into such a spiral with British government bonds. Hardly anybody doubted that the government would pay. So where was the weak point?
+
+[pause 6]
+
+In the borrowed money. Many of these funds held part of their bonds through special funds that worked with loans. If you own a bond without any debt, you can simply wait. If you've borrowed for it, the lender decides when you have to sell. A safe thing isn't safe any more, if you can be forced to sell it on the worst day.
+
+[pause 1]
+
+And from episode one hundred and eleven: a Sharpe ratio always belongs to a certain period. Remember, it's the extra return above a safe investment, for each unit of swing.
+
+A new picture. A hotel advertises with the sentence: "Not one rainy day!" In small letters below it, you read: "Measured in July."
+
+Here is your question. Two funds show you their Sharpe ratios. The first one has one point two, measured since twenty twenty-three. The second has one half, measured since two thousand. Which one is better?
+
+[pause 6]
+
+You can't tell from these numbers. The second one has been through several crashes. The first one has only seen a few years, and perhaps mostly sunshine. You have to measure both over the same years. Here, that only works since twenty twenty-three, and such a short time proves little. So you don't know yet. And that's an honest answer, too.
+
+[pause 1.2]
+
+Part four. The interview corner, with a question that fits the last day of the year.
+
+"A client is proud and says: my fund made twelve percent this year. That's all I need to know. What do you ask them?"
+
+A little help. Think of three things. Compared with what? That's the benchmark, a fair yardstick, for example the index for the same kind of shares. With how much swing? And over how many years? Say it out loud now.
+
+[pause 15]
+
+A model answer. "First I'd be happy with them, because it's a good number. Then I'd ask what the fund invests in, and what a simple index fund for the same market made this year. If the index made eighteen, then twelve isn't a success. If the index made five, it's a very good year. Then I'd ask how much the fund swung on the way. Did it take much more risk than the market? Then a part of the twelve percent is just the pay for that risk. And I'd ask for the results of the last ten years, and not only of this one. One year proves very little. It can be skill, and it can be luck. I'd also check if the twelve percent are before or after costs. And at the end, I'd ask the most important question. What is this money for, and did this year bring you closer to it?"
+
+[pause 1.2]
+
+That's the Thursday review. Next comes the last episode of the day: a short spaced review, seven ideas from the past weeks, for the way home, or for a quiet moment before midnight. See you there. Educational, not financial advice.

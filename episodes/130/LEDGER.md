@@ -1,0 +1,1 @@
+| 556 | Contract expiry: a futures contract has a last day; positions and open interest can drop because contracts end | 130 | FULL (def, old contracts end and need a new one, gym picture; S&P 500 futures, 18 Dec 2026) | 130 interview | "It has a last day." |

@@ -391,3 +391,5 @@
 | 126 | Yield curve | the line you get when you draw interest rates from one night to thirty years. The gap between the two-year and the ten-year rate shows how steep it is. (ep 126) |
 | 126 | Inverted yield curve | short rates are higher than long ones; investors expect cuts. (ep 126) |
 | 128 | Allocated / unallocated gold | allocated: certain bars are yours and the firm only stores them; unallocated: the firm owes you gold, and you are one of its lenders. (ep 128) |
+| 130 | Contract expiry | the last day of a futures contract; whoever wants to stay in needs a new contract with a later date. (ep 130) |
+| 131 | Expected inflation | what investors think prices will do over the whole life of a bond; it matters more for long rates than today's inflation. (ep 131) |

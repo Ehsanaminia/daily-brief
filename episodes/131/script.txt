@@ -1,0 +1,195 @@
+Welcome back to your Daily Brief. This is episode one hundred and thirty-one, on Thursday, the thirty-first of December. It's the third of five slow episodes about interest rates. Today is about inflation, and your bonds.
+
+[pause 1]
+
+As always in this series, there's no quiz, and nothing to guess. I tell six short stories, and I explain every step. Just listen.
+
+[pause 1.2]
+
+First, our picture from the last two days.
+
+There are two rates. The one-night rate is set by the central bank. The ten-year rate is made by investors. And it has two parts. The road: that's the one-night rate they expect, on average, over the next ten years. And the extra: that's what they want on top, because their money is tied up for so long.
+
+In our starting world, the one-night rate is three. The ten-year rate is four. That's a road of three, plus an extra of one. And you own a ten-year bond. It pays you four euros a year for every hundred, and at the end, you get your hundred back. When the ten-year rate goes up, the price of your bond goes down. When it goes down, your bond goes up.
+
+[pause 1.2]
+
+Now, one new thought. Why is inflation the enemy of a bond?
+
+Think of a grandmother who gets four euros from you every year, always the same four euros. In the first year, that buys her a coffee and a piece of cake. Then prices rise. After some years, the four euros only buy the coffee. You kept your promise, to the cent. And still, she gets less and less.
+
+That's a bond. It promises a fixed amount of money. It doesn't promise what you can buy with it.
+
+[pause 1]
+
+With inflation at two percent, your four euros are fine. Two make up for the higher prices, and about two are a real gain. With inflation at four, nothing is left. With inflation at six, you get poorer every year, although you're paid on time.
+
+So investors ask one question all the time: how high will inflation be, over the whole ten years? Not this month. Over the whole ten years. Keep that in mind. It explains almost everything today.
+
+And one promise belongs to it. In America and in the euro area, the central bank aims at two percent. As long as people believe in that, they stay calm. When they stop believing, it gets expensive. Let's go.
+
+[pause 1.5]
+
+Scenario thirteen. Inflation jumps, and everybody thinks it will pass.
+
+Our starting world. Three and four, inflation at two. Then a harvest fails, or a pipeline is closed for repairs. Within a few months, inflation goes from two to four percent.
+
+What does the central bank do? It looks at the reason. It can't grow wheat, and it can't repair a pipeline. If it thinks that this will be over next year, it may wait. So the one-night rate stays at three.
+
+And the investors? They do the sum for ten years. One year is bad. The other nine are close to two. On average, that's hardly more than two. So the road stays where it is, and so does the extra. The ten-year rate moves only a little.
+
+And your bond? Its price hardly changes.
+
+[pause 1]
+
+A real example, from right now. In November, American prices were three point seven percent higher than a year before. That's well above two. But from the prices of certain bonds, you can read what investors roughly expect for the next ten years, on average. On the twenty-ninth of December, that was about two point two percent a year. So today's number is high. But investors seem to think that most of it will pass. They may be wrong, of course.
+
+So in short: a short jump in inflation hardly matters for a long bond, as long as people believe that it's short.
+
+[pause 1.5]
+
+Scenario fourteen. Inflation jumps, it stays, and the central bank is late.
+
+It starts just like before. Inflation goes from two to four. The policymakers say: "This will pass." But it doesn't. Four becomes six, and six becomes eight. Rents rise, wages rise, everything rises.
+
+Now the central bank has to run after it. It raises the one-night rate, again and again. From three percent to six, within a year.
+
+And look at the ten-year rate. This time, both parts move.
+
+First, the road. The one-night rate is much higher now, and it will probably stay high for some years. So the average over ten years goes up. Let's say from three to four and a half.
+
+Second, the extra. People have had a shock. They thought that two percent was certain, and it wasn't. So they want more, for the fear that it happens again. The extra goes from one to one and a half.
+
+Put them together, and the ten-year rate has gone from four to six.
+
+And your bond? It still pays its four euros. New bonds pay six. So nobody will give you a hundred for yours. Its price falls to about eighty-five.
+
+[pause 1]
+
+That's a real story, too. In America, inflation was already at five percent in May twenty twenty-one. The central bank kept its rate near zero until March twenty twenty-two. In June of that year, inflation reached nine percent. By December, the one-night rate was above four. The ten-year rate went from about one and a half percent to almost four, within that one year. And the ten-year government bond lost about eighteen percent. It was one of its worst years ever.
+
+So in short: when inflation stays and the bank is late, the road and the extra rise together, and that hurts a bond the most.
+
+[pause 1.5]
+
+Scenario fifteen. Inflation is high, but the central bank acts hard, and people believe it.
+
+The same beginning. Inflation jumps from two to six. But this time, the central bank doesn't wait. It raises the one-night rate quickly, from three to five. And it says: "We'll go on until this is over. Even if it hurts."
+
+You'd think that the ten-year rate now has to go up as well. Let's go through it slowly.
+
+The next two years on the road are more expensive. That's clear. But what comes after them? People think: "They mean it. In two years, inflation will be beaten. Then they can cut again." So the far part of the road stays low. Perhaps even a bit lower than before, because the economy will be weaker by then.
+
+A picture. You drive to the sea. The first part of the way is a steep mountain road. But after that, it's flat all the way to the beach. The average for the whole trip is hardly steeper than usual.
+
+And the extra? It can even get smaller, because people trust the central bank.
+
+So the ten-year rate stays at about four, or it falls a little. Let's say to three point seven five. And your bond? It's worth about one hundred, or a bit more. About one hundred and two.
+
+[pause 1]
+
+Do you see what's strange here? Inflation is at six percent. The one-night rate has jumped by two points. And your bond is fine. What saved it was not low inflation. It was belief.
+
+And that's why the people at a central bank talk so much about trust. When nobody believes them, they have to raise the rate much more to get the same result.
+
+I have to be fair, though. That's the best case. In real life, belief is hard to win and quickly lost. And often, the ten-year rate rises a bit all the same, at least at the beginning.
+
+So in short: a central bank that is believed can raise the short rate, without the long rate running away.
+
+[pause 1.5]
+
+Scenario sixteen. Inflation comes down again.
+
+Now we start in a different place. We're in the middle of the fight. Inflation was at five percent. The one-night rate is at five as well. And the ten-year rate is also at five: that's a road of four, and an extra of one. Your bond pays four, so it's only worth about ninety-two.
+
+Now the good news arrives. Month after month, inflation falls. Four percent. Three and a half. Three.
+
+What does the central bank do? At first, nothing. It wants to be sure. So the one-night rate stays at five.
+
+But the investors don't wait. They think: "If this goes on, the first cut will come next year, and then more." So the road goes down, today, long before the first cut. It falls from four to three. The ten-year rate is now at four.
+
+And your bond? It climbs from ninety-two back to one hundred. And the central bank hasn't done anything yet.
+
+[pause 1]
+
+A real case. In October twenty twenty-three, the American ten-year rate was at about five percent. By the end of December, it had fallen to below four. In those ten weeks, the central bank didn't touch its rate at all. But inflation was cooling. And in the middle of December, the policymakers themselves said that they expected to cut in the coming year. The first cut really came in September twenty twenty-four. That was about nine months later.
+
+So if you wait for the first cut to buy a long bond, you may have missed a large part of the rise. But be careful. Sometimes people hope too early, and the ten-year rate goes up again. That happened in the spring of twenty twenty-four.
+
+So in short: the road turns before the central bank does.
+
+[pause 1.5]
+
+Scenario seventeen. Prices stop rising, and people are afraid that they might fall.
+
+This is the opposite world. The economy is weak. Inflation goes from two to one, then to zero. In some months, prices even fall. You know why that worries a central bank. If everything will be cheaper next year, people wait. And debts get heavier.
+
+So the central bank cuts, as far as it can. The one-night rate goes from three to almost zero.
+
+And the ten-year rate? Investors look at the road, and it's flat, all the way down at the bottom. They think that the rate will stay near zero for many years. So on average, the road is one percent. And nobody is afraid of inflation, so the extra is small. Perhaps half a point. The ten-year rate is now at one and a half.
+
+And your bond? It still pays four euros a year. There's nothing like that on sale any more. So its price rises to more than one hundred and twenty.
+
+And remember the grandmother. Prices are even falling a little now. So her four euros buy a bit more every year. For somebody who holds a safe bond, this world is wonderful. For somebody who's looking for a job, it's terrible.
+
+[pause 1]
+
+A real case. Japan, around the year two thousand and three. Consumer prices had been falling slowly for several years. The one-night rate was practically at zero. And the ten-year rate fell to less than half a percent, in June of that year. So people lent their money to the government for ten years, for almost nothing.
+
+In a world like this, the central bank has a problem. The one-night rate is at the bottom. It can't go much lower. So it reaches for a second tool: it buys long bonds. Japan had already been doing that for two years. That's the subject of part four.
+
+So in short: when prices threaten to fall, all rates go down, and old bonds get very valuable.
+
+[pause 1.5]
+
+Scenario eighteen, the last one. One rise, and three savers.
+
+It's about a question that many people ask: why did my bond fund lose so much, and my neighbour's hardly anything?
+
+Three friends each have one hundred euros. Anna leaves her money in a savings account. The bank pays her the one-night rate. Ben buys a two-year bond. Clara buys a thirty-year bond. To keep it simple, both bonds pay four percent.
+
+Then inflation comes back, and all the rates go up by one point. New bonds now pay five.
+
+[pause 1]
+
+Anna. Her hundred euros are still a hundred. And from now on, she gets a bit more interest. For her, the rise is good news.
+
+Ben. His bond still pays four, and new ones pay five. So he gets one euro less than others, for two years. That's a small disadvantage. If he sells today, he gets about ninety-eight.
+
+Clara. She also gets one euro less than others. But she gets it for thirty years. That's thirty times a little less. So nobody will pay her a hundred. If she sells today, she gets only about eighty-five.
+
+The same rise. Nothing, about two percent, and about fifteen percent.
+
+[pause 1]
+
+A picture. You've signed a contract for a mobile phone, and the next day there's a better offer. If your contract runs for two months, you shrug. If it runs for ten years, you're really annoyed. The mistake is the same. What's different is how long you're stuck with it.
+
+It works in the other direction as well. If rates fall by one point, Clara gains the most.
+
+And nobody has lost for good yet. If Ben and Clara keep their bonds to the end, each of them gets the full hundred back, as long as the government pays. Ben waits for two years. Clara waits for thirty. An ordinary bond fund is different. It has no such end date, because it keeps buying new bonds. And nobody can tell Clara what a hundred euros will buy in thirty years.
+
+So in short: the longer the bond, the harder the price reacts, because you're stuck with the old rate for longer.
+
+[pause 1.5]
+
+Let's put the six side by side.
+
+A short jump in inflation: both rates hardly move, and your bond hardly moves.
+
+Inflation that stays, with a bank that's late: both rates rise, and your bond falls a lot.
+
+A bank that acts hard and is believed: the short rate rises, the long one doesn't run away.
+
+Inflation comes down: the long rate falls first, and your bond rises before the first cut.
+
+Prices that threaten to fall: all rates go down, and your bond rises a lot.
+
+And one rise for three savers: the account gains, the short bond loses a little, the long bond loses a lot.
+
+[pause 1.2]
+
+There's one sentence behind all six. For a long bond, today's inflation isn't the main thing. What counts is what people believe about the next ten years.
+
+Tomorrow, in part four, we look at the second tool of the central bank: its huge pile of bonds. What happens when it buys them? And what happens when it lets them run off? We'll also come back to the question from last week that was much too fast. This time, one step after the other.
+
+See you there. Educational, not financial advice.

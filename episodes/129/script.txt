@@ -1,0 +1,179 @@
+Welcome back to your Daily Brief. This is episode one hundred and twenty-nine, on Thursday, the thirty-first of December. It's the last day of the year. For the markets, listen to The Flow, first in your feed.
+
+[pause 1.2]
+
+Today and tomorrow, the course takes a break. No new main lesson. Instead, we put pieces together that you learned one by one.
+
+This episode follows one order. You press "buy" on your phone, and you end up as the owner of some shares. In between, there are eight stops. You've heard about every one of them, in different episodes. Today you walk the whole way once, slowly. And after that, we send a big pension fund down the same road, and see where it gets stuck.
+
+At some stops, I ask you something. Say your answer out loud.
+
+[pause 1.2]
+
+Here is the order. You want fifty shares of a large German company. On your screen, the price is one hundred euros. So it's about five thousand euros.
+
+Stop one. What kind of order?
+
+A reminder. A market order says: trade now, at the best price you can get. A limit order says: only at my price, or better.
+
+You're afraid of a bad surprise. So you type in a limit of one hundred euros and ten cents. You will not pay more than that.
+
+Here is your question. What have you made sure of with this limit, and what have you given up?
+
+[pause 5]
+
+You've made sure of the price. You've given up the certainty. If the share runs away to one hundred and two, your order just stays there, and you own nothing. A market order is the other way round. You get the shares, but you don't know the exact price.
+
+[pause 1.2]
+
+Stop two. The broker.
+
+You're not a member of the exchange. So your order goes to your broker, and the broker works for you. It has to look for the best result for you: mainly the price, but also the costs, and how likely it is that the trade works at all. That duty is called best execution.
+
+A picture. You ask a travel agent for a flight to Rome. A good one compares the airlines. A bad one sends you to the airline that pays him the most.
+
+[pause 1]
+
+Stop three. The order book.
+
+Your order arrives at the exchange. There, all the waiting orders stand in a list, sorted by price. On one side are the people who want to buy, on the other side those who want to sell.
+
+The best buyer offers ninety-nine ninety-five. The best seller wants one hundred euros and five cents. The small gap between them is the spread. Your limit is above the seller's price, so there's a match. You buy at one hundred euros and five cents.
+
+Who was the seller? Perhaps somebody like you. Or perhaps a market maker, a firm that shows a buying price and a selling price all day long, and earns a little on the gap.
+
+Here is your question. Why does a market maker need that gap? Why doesn't it buy and sell at the same price?
+
+[pause 5]
+
+Because it carries two risks. While it holds the shares, the price can fall. And sometimes the person on the other side knows more than it does. The gap pays for both. So when markets get wild, the gap usually gets wider.
+
+[pause 1.2]
+
+Your phone says: "Order filled." For most people, the story ends here. In fact, we're not even halfway. So far, there's only a promise. You've promised money. Somebody else has promised shares.
+
+Stop four. Clearing.
+
+What if the other side goes bust tonight? That's why the clearing house steps in between. It becomes the seller for you, and the buyer for the other one. It offsets thousands of trades against each other, so that only the differences have to be moved. And it asks its members for deposits, in case one of them can't pay.
+
+A picture. Ten friends spend a weekend together, and everybody has paid for something. Nobody makes twenty transfers. One person writes everything down, and in the end, each one pays or gets a single amount.
+
+[pause 1]
+
+Stop five. Settlement.
+
+This is the moment when it becomes real. The shares go to you, and the money goes to the seller, at the same moment. In the European Union, as of December twenty twenty-six, that's still two working days after the trade. If you buy on a Monday, it's done on Wednesday. In America, it's one working day.
+
+Here is your question. Why does everyone want to make that wait shorter?
+
+[pause 5]
+
+Because a lot can happen while you wait. One side can fail, or the price can move a lot. The shorter the wait, the smaller the danger, and the smaller the deposits.
+
+[pause 1.2]
+
+Stop six. Custody.
+
+Now you own the shares. But where are they? Not in a drawer. There is a chain of records. At the top, a central register writes down which bank holds how many shares. And your bank writes down which of them are yours.
+
+They're stored for you, like a coat in a cloakroom. If the cloakroom goes bust, it's still your coat. You may have to wait for it, but it doesn't belong to the people the cloakroom owes money to.
+
+[pause 1]
+
+Stop seven. Something happens to the share.
+
+In May, the company pays a dividend of three euros a share. You do nothing at all. The money runs down the same chain, from the company to the central register, to your bank, and to your account. If you bought in time, you get it. If you bought on the ex-dividend date or later, the seller gets it.
+
+[pause 1]
+
+Stop eight. The bill.
+
+Your broker charged one euro. So the purchase cost you one euro. Really?
+
+A reminder: some costs are never written down, because they hide in the price you pay, or in the time you wait. Here is your question. Which costs do you not see on that bill?
+
+[pause 6]
+
+First, half of the spread. The middle price was one hundred, and you paid five cents more. For fifty shares, that's two euros fifty. That's already more than the fee.
+
+Second, the delay. Let's say you thought about it for a day, and yesterday the share cost ninety-nine sixty. That has cost you about twenty euros. Nobody will ever send you a bill for that.
+
+So the smallest number is the one that's printed on the receipt.
+
+[pause 1.2]
+
+That was your order. A few seconds, and two quiet working days.
+
+Now the same road again, for someone else. A pension fund wants to buy the same share. But it doesn't want fifty. It wants one million. That's about one hundred million euros.
+
+[pause 1]
+
+At stop one, the first problem. If the fund sends one big market order, it eats through the whole list of sellers. It pays one hundred euros and five cents for the first few shares, and perhaps one hundred and three euros for the last ones.
+
+At stop two, it needs a plan. On a normal day, two million shares of this company change hands. The fund wants to be no more than a quarter of that. So it splits its order over two days, in hundreds of small pieces.
+
+At stop three, it hides. If others see that somebody wants a million shares, they buy first, or they ask for more. So it uses iceberg orders, which show only a small tip. Or it uses a dark pool, where nobody sees the orders before they trade.
+
+[pause 1]
+
+Here is your question. The fund could also spread its order over two weeks, and hardly anybody would notice. Why doesn't it do that?
+
+[pause 6]
+
+Because the price doesn't wait. If the share rises during these two weeks, the fund pays more for every piece that's still missing. Too fast costs one thing, and too slow risks another. That's the choice that a trader in such a fund makes every single day.
+
+[pause 1]
+
+At the stops four to seven, it's almost the same as for you. Clearing house, settlement, custody. Only the custodian is a big bank that looks after the shares of whole funds.
+
+And at stop eight, the bill. When the fund decided to buy, the share cost one hundred. After two days, it has paid one hundred and a half on average. That's half a euro for each of a million shares. So this one decision cost half a million euros, before the share has earned a cent. Professionals call this gap between the plan and the reality the implementation shortfall. In many funds, somebody measures it for every trade.
+
+[pause 1.2]
+
+What do we learn from the two trips?
+
+For you, the trade itself is cheap and quick. What's expensive is something else: trading often. Because you pay every time, on the way in and on the way out.
+
+For the fund, size is the problem. A good idea in a small share can be worth nothing if it takes forty days to buy it.
+
+And for both, the quiet part counts. As long as clearing, settlement and custody work, nobody talks about them. When something jams, everybody talks about it. Remember January twenty twenty-one. The clearing house suddenly asked for much bigger deposits, and some brokers stopped their customers from buying GameStop. The safety system did its job, but those brokers were squeezed.
+
+[pause 1]
+
+A fair objection: does an asset manager have to know all this? Isn't there a department for it? Yes, there is. A portfolio manager doesn't settle trades. But a manager who doesn't know the way makes plans that can't be carried out, or promises clients a return that disappears on the road.
+
+[pause 1.2]
+
+The interview corner. The question: "We have a great idea, but the company is small, and its shares hardly trade. What do you think about before we buy?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "First, the size. How much do we want, and how much normally trades in a day? That tells me how many days we need, if we don't want to push the price up ourselves. Second, the cost. The spread is probably wide, and our own buying will move the price. If the idea is worth five percent, and getting in and out costs three, it's not a great idea any more. Third, the way out. In a bad week, it can be much harder to sell than it was to buy. And if our clients can take out their money every day, that matters even more. So perhaps we take a smaller position, or we buy slowly with limit orders. Or we leave it, although the company is good."
+
+[pause 1.2]
+
+A short quiz. Three questions.
+
+Question one. Your phone says "order filled". What is still missing until the shares are really yours?
+
+[pause 6]
+
+The settlement. That's when shares and money change hands. Until then, you only have a promise, and the clearing house stands behind it.
+
+Question two. Two funds buy the same share. The first one wants ten thousand shares, the second one a million. Who pays more for each share, and why?
+
+[pause 6]
+
+Usually the second one. Its order is large compared with what normally trades, so it pushes the price up against itself.
+
+Question three. A friend says: "My app is free, so trading costs me nothing." What do you answer?
+
+[pause 6]
+
+There's still the spread, on every purchase and every sale. And the price can move while you wait. Free only means that nobody sends you a bill.
+
+[pause 1.2]
+
+Next, in episode one hundred and thirty, we do the same with futures positions. Four headlines about what the big funds are doing. Which of them can you believe? See you there. Educational, not financial advice.
