@@ -1,0 +1,107 @@
+Good morning. This is The Flow, from Road to CIO. It is Thursday the thirty-first of December, the last day of the year.
+
+Our three boxes, as always. Price says: what moved. Flow data says: who holds what. Published sources say: news and views, from a named source.
+
+Wednesday in one sentence, from closing prices: shares fell in New York but rose in Europe and Asia, oil dropped, and bonds hardly moved. And the headlines this morning: the US central bank expects to raise rates again. America has more oil in its tanks than experts thought. And China's factories are still shrinking, but no faster.
+
+[pause 1]
+
+The headlines. Published sources say.
+
+Story one: the Fed isn't finished. The Fed is the US central bank. Last night it published its minutes, the written summary of its meeting on the eighth and ninth of December. At that meeting, all twelve voters agreed to raise the interest rate by a quarter point. It's now between four and four and a quarter percent. The minutes say that almost all participants expect more increases. And a couple of them saw some merit in a bigger step already in December: half a point.
+
+Why the hurry? The minutes say almost all participants see a high risk that inflation stays too strong.
+
+Why it can matter, in three steps. Step one: when the Fed raises its rate, loans usually get dearer, for families and for companies. Step two: people then buy less on credit, and companies build less. That slows price rises, which is the goal. Step three: slower business usually means lower profits, and that's usually a headwind for shares. The dollar usually gets stronger, because savings in dollars now earn more.
+
+A picture: a family can pay one thousand euros a month for a house. When the interest rate goes up, the same thousand euros pays for a smaller loan. So they look for a smaller house, or they wait. Now imagine a million families doing that.
+
+Separately, price says: the S&P 500, five hundred large American companies, ended Wednesday down about eight tenths of a percent. But look at the clock. TheStreet reports it was already down about one percent before the minutes came out. The AP says the fall got worse around the time they came out. By the close, part of it was recovered. And the US ten-year yield, what you earn per year on a ten-year government bond, hardly moved. It stayed at about five point zero six percent.
+
+[pause 0.7]
+
+Story two: too much oil in the tanks. Yesterday we heard an estimate from an industry group. Now we have the official number, from the US Energy Information Administration. Reuters reports that American crude oil in storage grew by five million barrels last week. Analysts had expected a fall of about two million. Refineries, the plants that turn oil into petrol, used less. And less oil was shipped abroad.
+
+Why it can matter. Step one: when tanks fill up, there is more oil than buyers need right now. Step two: sellers then usually have to accept a lower price. Step three: cheaper oil usually makes petrol and transport cheaper, and that takes some pressure off inflation. It helps airlines, and it hurts oil companies.
+
+A picture: a baker sees fifty loaves left on the shelf at five o'clock. He cuts the price, because he wants them gone.
+
+Separately, price says: Brent, the oil price most of the world looks at, ended Wednesday about two and a half percent lower, at about eighty-seven dollars a barrel. Here we do have a published reason. Reuters says the main one was the rise in storage. That was stronger than the fear about attacks in the Middle East. But that's one day. Reuters also says Brent is still up more than forty percent this year.
+
+[pause 0.7]
+
+Story three: China's factories, fresh from this night. China's statistics office asks factory managers every month: is business getting better, or worse? The answers become one number. Above fifty, business is growing. Below fifty, it's shrinking. For December, Reuters reports forty-nine point five, after forty-nine point four in November. So it's the third month in a row below fifty. Reuters points to weak demand from shoppers.
+
+Why it can matter. Step one: when China's factories get fewer orders, they usually buy less metal, less oil and fewer machines. Step two: that usually pushes down the prices of raw materials, such as copper. Step three: it can also hurt countries that sell to China, such as Australia with its iron, or Germany with its machines.
+
+But one thing makes this number less exciting: it's exactly what economists expected in a Reuters poll. Markets usually react to surprises. If the weather report says rain, and it rains, nobody runs to buy an umbrella.
+
+Our price data has not traded on this yet.
+
+[pause 1]
+
+In plain English. Three words from today.
+
+Hawkish. A hawk is a central banker who worries most about inflation, and prefers higher interest rates. The opposite is a dove. Think of two parents: one says, "Bedtime is eight, no discussion." The other says, "Oh, let them play a little longer." Bloomberg calls last night's minutes hawkish.
+
+A quarter point. Say a rate goes from four percent to four and a quarter. That step is a quarter of a percentage point. On a loan of one hundred thousand euros, it's about two hundred fifty euros more interest in a year.
+
+A build. That's oil language for more oil in storage. Your cellar had ten bottles, and now it has twelve. That's a build of two. When the number goes down, it's called a draw.
+
+[pause 1]
+
+The scoreboard. Price says. These are Wednesday's closes, the thirtieth of December, unless I say another date.
+
+In New York, it was the third fall in a row. The AP says more than nine out of ten companies in the S&P 500 lost value. Nvidia, the chip maker, fell two and a half percent. Companies that protect against hackers rose, one day after Google's report about stolen code. The AP says Okta gained more than five percent. Still, for the whole index, it was a normal day.
+
+Europe looked friendlier. The German DAX rose about a third of a percent, and the Euro Stoxx 50, fifty big companies from the euro area, about a quarter. Tokyo's Nikkei gained half a percent, and Hong Kong's Hang Seng one percent. The fund for emerging markets, meaning developing economies like India or Brazil, trades in New York. It lost about six tenths. So on Wednesday, Europe and Asia rose, and New York fell. That's a pattern, not a cause.
+
+The German ten-year Bund, a German government bond, yields about three point three five percent, a touch less than on Tuesday. Gold slipped about six tenths of a percent, to about three thousand five hundred forty dollars an ounce. The dollar index, the dollar against six other currencies, rose about two tenths. Small steps, but TheStreet says it was heading for its highest close since February 2025. Bitcoin was quiet, at about forty-eight thousand dollars when New York closed, says the site Babypips.
+
+Two stress numbers. The VIX is the price of storm insurance for the S&P 500. TheStreet says it rose to almost seventeen, from about fifteen and a half. That's a little more nervous, but still calm. And the credit spread on riskier companies is the extra interest they pay compared with the government. On Tuesday, it was about three and a half percentage points, almost unchanged. Wednesday's number isn't out yet.
+
+[pause 1]
+
+Where the money went. Flow data says. One item today: the Japanese yen, because something changed.
+
+The source is the CFTC, the US futures regulator. The numbers came out last night, and show positions on Monday the twenty-eighth of December. The group is called leveraged funds. That mostly means hedge funds.
+
+Net means buy contracts minus sell contracts. If a group holds sixty buys and one hundred sells, it's net short forty. And a net short can grow in two ways: more sells, or fewer buys.
+
+One week earlier, these funds were net short the yen by about eighteen thousand contracts. Now it's about forty-one thousand. So it more than doubled. And both things happened: they added about fourteen thousand sells, and they cut about eight thousand buys.
+
+Hedge or bet? A Japanese car maker that earns dollars may use futures to protect its income. That's a hedge. A hedge fund usually has no such income. So a bet on a weaker yen is more likely. The report can't tell us for sure.
+
+For today, it means this: hedge funds now hold a bigger position on the side that wins if the yen falls. If the yen suddenly rises, many may want to leave through the same door. That can make a move faster. It doesn't tell us which way the yen goes.
+
+Now fund flows, meaning money that savers put into funds or take out. New numbers from the Investment Company Institute, for the week to the twenty-third of December. These are estimates. About seventy-eight billion dollars left long-term US mutual funds, the kind that hold shares and bonds and have one price a day. And about ninety-two billion went into ETFs, which are funds you can trade all day, like a share. So this time, a little more came in than went out. One week is noisy, so it's a detail, not a trend.
+
+[pause 1]
+
+The calendar. All times are Berlin time.
+
+Today, Frankfurt is closed, and so is Tokyo. New York is open. At half past two this afternoon, America publishes how many people asked for unemployment money for the first time last week. If that number jumps, it usually means more firms are letting people go. US yields then often fall, because traders expect fewer rate increases.
+
+Tomorrow, New Year's Day, Frankfurt and New York are both closed. The new US law on chip sales to China also starts around now. The AP says Friday. So watch for an answer from Beijing.
+
+For the weekend, there is nothing on our official list. On Monday, markets are back, and we get the next futures positions, a bit late because of the holiday.
+
+And next week has a big one: the US jobs report, on Friday the eighth of January.
+
+[pause 1]
+
+What would a CIO check next? Two questions.
+
+One. Is a January rate increase already in the prices? The AP says traders see a chance of about eighty-five percent. If the jobs report is weak, does that number fall?
+
+Two. Will the oil in the tanks keep growing? It also rose the week before, but only by a little. If storage grows a lot again next week, that's a stronger sign that there's more oil than buyers need. If it shrinks, last week's jump was probably just one odd week.
+
+[pause 1]
+
+Desk Talk. One phrase: "it's priced in." It means the market already expects something, so today's price already includes it. Picture a shop next to a new train station. The rent went up when the station was announced, not on the day the first train arrived. That may be why news everybody expects often moves little. A portfolio manager might say: "A January increase is largely priced in, so the bond market hardly reacted to the minutes."
+
+[pause 1]
+
+That's today's Flow. Next up: American jobless numbers, this afternoon. Have a good start into the new year.
+
+Educational, not financial advice.

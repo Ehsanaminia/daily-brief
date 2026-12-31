@@ -4,6 +4,10 @@ Two phrases a day, each tied to a real move in that day's data or a published ma
 
 | Date | Phrase | Plain meaning | A PM would say (about that day) | Episode | Source |
 |---|---|---|---|---|---|
+| 2026-12-31 | priced in | The market already expects something, so today's price already includes it | "A January increase is largely priced in, so the bond market hardly reacted to the minutes." | F007 | Babypips 30 Dec |
+| 2026-12-31 | hawkish, dove (In plain English) | A hawk worries most about inflation and prefers higher rates; a dove is the opposite | (headline word) | F007 | Bloomberg 31 Dec |
+| 2026-12-31 | a quarter point (In plain English) | A quarter of a percentage point, e.g. from 4 to 4.25 percent | (headline word) | F007 | Fed minutes 30 Dec |
+| 2026-12-31 | a build, a draw (In plain English) | More oil in storage, or less | (headline word) | F007 | Reuters 30 Dec |
 | 2026-12-30 | the auction tailed (the tail) | The government had to pay a slightly higher yield than traders expected just before the auction ended, a sign of weak demand | "The seven-year auction tailed, so demand was weaker than the market thought." | F006 | TheStreet 29 Dec |
 | 2026-12-30 | bond auction (In plain English) | The government says how much it wants to borrow, lenders say which interest they want, the cheapest are served first | (headline word) | F006 | TheStreet 29 Dec |
 | 2026-12-30 | demand at an auction (In plain English) | How much money lenders offer for the bonds on sale | (headline word) | F006 | TheStreet 29 Dec |
