@@ -4,7 +4,7 @@ For every episode whose meta.json says "publish": true and has no "audio_url" ye
   2. upload it to a GitHub Release named ep-NNN (keeps big files out of the repo),
   3. write audio_url, audio_bytes and audio_seconds back into meta.json.
 Voice: Andrew (Ehsan, 29 Nov). If the voice service refuses, the episode waits for the next run.
-Night runs retry Andrew every 10 minutes until 04:40 Berlin. Last resort (from 04:40 Berlin, or env LAST_RESORT=1): try Andrew briefly,
+Night runs retry Andrew every 10 minutes until 04:40 Berlin. Last resort (from 04:40 Berlin, also in the middle of an episode, or env LAST_RESORT=1): try Andrew briefly,
 then a female voice (edge Ava, then Piper lessac), then Piper ryan ("Brian"), so Ehsan has audio at 05:30.
 Ehsan, 29 Nov: "use Brian or someone else only as last resort; instead of Brian try a girl first".
 EARLY_DEPLOY=1 (set by publish.yml on main): don't keep finished episodes waiting for ones that fail. As soon as something is ready and
@@ -37,6 +37,15 @@ def last_resort():
     return os.environ.get("LAST_RESORT") == "1" or 440 <= berlin_hhmm() < 1200
 
 
+def seconds_to_last_resort():
+    """Seconds until the next 04:40 Berlin."""
+    from datetime import datetime, timedelta
+    from zoneinfo import ZoneInfo
+    now = datetime.now(ZoneInfo("Europe/Berlin"))
+    end = now.replace(hour=4, minute=40, second=0, microsecond=0)
+    return ((end if now < end else end + timedelta(days=1)) - now).total_seconds()
+
+
 def run(*cmd, env=None):
     subprocess.run(cmd, check=True, env=env)
 
@@ -44,14 +53,22 @@ def run(*cmd, env=None):
 def build(meta_path, meta):
     """Build the MP3 with Andrew; in last-resort mode fall through the backup voices. Returns the voice used."""
     err = None
-    for engine, voice, tries in (BACKUPS if last_resort() else [("edge", ANDREW, "15")]):
+    voices = list(BACKUPS) if last_resort() else [("edge", ANDREW, "15")]
+    patient = not last_resort()  # Andrew only, until 04:40 Berlin
+    while voices:
+        engine, voice, tries = voices.pop(0)
         env = dict(os.environ, VOICE_ENGINE=engine, VOICE_NAME=voice, TTS_TRIES=tries)
+        env.pop("TTS_DEADLINE", None)
+        if patient:  # build_episode.py stops retrying at 04:40, also in the middle of an episode
+            env["TTS_DEADLINE"] = str(time.time() + seconds_to_last_resort())
         try:
             run(sys.executable, str(ROOT / "build" / "build_episode.py"), str(meta_path.parent), env=env)
             return voice
         except Exception as e:
             err = e
             print(f"  voice {voice} failed for {label(meta)}", flush=True)
+            if patient and last_resort():  # 04:40 passed during this episode: go on with the backup voices now
+                patient, voices = False, list(BACKUPS)
     raise err
 
 

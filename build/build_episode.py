@@ -2,7 +2,7 @@
 usage: build_episode.py <episode_dir>
 script.txt: paragraphs separated by a blank line; a line like `[pause 7]` inserts 7 s of silence (for quiz answers).
 meta.json: {"number": 2, "title": "...", "date": "2026-11-24", "description": "..."}"""
-import asyncio, json, os, pathlib, re, subprocess, sys, tempfile
+import asyncio, json, os, pathlib, re, subprocess, sys, tempfile, time
 
 import edge_tts
 
@@ -15,6 +15,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 ENGINE = os.environ.get("VOICE_ENGINE", "edge")   # edge or piper
 VOICE = os.environ.get("VOICE_NAME", "en-US-AndrewMultilingualNeural")
 TRIES = int(os.environ.get("TTS_TRIES", "15"))
+DEADLINE = float(os.environ.get("TTS_DEADLINE", "inf"))  # stop retrying at this time (publish.py: 04:40 Berlin)
 RATE = "+12%"  # Ehsan, 27 Nov: 5 to 10% faster than the +4% used in eps 1-5
 GAP = 0.45     # seconds of silence between paragraphs
 
@@ -57,7 +58,9 @@ async def speak(text, mp3, tries=TRIES):  # Andrew: keep trying, about 15 minute
         except Exception as e:  # voice service sometimes rate-limits: back off and retry
             err = e
             print(f"  voice service error ({type(e).__name__}), retry {n + 1}/{tries}", flush=True)
-            await asyncio.sleep(min(90, 5 * 2 ** n))
+            if time.time() >= DEADLINE:
+                break
+            await asyncio.sleep(min(90, 5 * 2 ** n, max(0, DEADLINE - time.time()) + 1))
     raise err
 
 
