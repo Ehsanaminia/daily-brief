@@ -1,0 +1,159 @@
+Welcome back to your Daily Brief. This is episode one hundred and forty, still on Saturday, the second of January. For the markets, listen to The Flow.
+
+[pause 1.2]
+
+In the last lesson, a bank died because its customers could leave within a day. Today we meet the opposite: investors whose customers stay for forty years. This is Economics two, lesson four: insurers and pension funds.
+
+They own trillions of euros, and you hardly ever read about them. But if you want to know who owns all those long bonds, they're among the biggest names, next to the central banks.
+
+From Monday, we'll spend two weeks inside an insurance company, and learn how it chooses its risks. Today we only look at one side: what these giants do with the money.
+
+Three ideas. One: the promise decides what they buy. Two: a promise has a weight, and it changes. Three: who carries the risk, you or the fund.
+
+[pause 1]
+
+Idea one. The promise comes first.
+
+The everyday picture. Two people each have ten thousand euros. One of them needs it in June, for a new roof. The other one is saving for a grandchild who will start university in eighteen years. They won't put it in the same place. And neither of them is cleverer than the other. They've just promised different things.
+
+[pause 1]
+
+Something you'll have to pay in the future is called a liability. An insurer owes its customers money when something happens. A pension fund owes its members a pension every month, as long as they live. So these investors don't start with the question: what will rise the most? They start with: what have we promised, and when do we have to pay?
+
+[pause 1]
+
+The mechanism. If you have to pay soon, you need things that are worth about the same next month. So you hold short bonds and cash. If you have to pay in thirty years, you can buy things that run for thirty years. And it's even better if they pay you exactly when you have to pay the others. Choosing your investments so that they fit your promises is called matching.
+
+First example. A car insurer and a life insurer each have one hundred million. Most car claims are paid within a year or two. So the car insurer buys mainly short bonds. The life insurer has promised payments for the next thirty years. So it buys mainly long bonds. Their portfolios have to look different, even if both managers have the same opinion about the markets.
+
+Second example, where "safe" misleads. The life insurer has promised its customers three percent a year, for thirty years. A new manager says: "Long bonds swing so much. Let's keep everything in the bank, where it earns three percent today." That looks very safe. But next year, the bank may only pay one percent. The promise of three is still there. For a long promise, cash isn't safe at all. The long bond is the quiet choice here, although its price swings more.
+
+[pause 1]
+
+The real world looks like that. At a typical European insurer, about half of everything it owns is in bonds, and about a quarter in government bonds. Shares are only about six percent. That's the supervisor's picture for early twenty twenty-six.
+
+Why does an asset manager care? Because insurers and pension funds are among the largest clients in this business. If you talk to them about beating the market, before you've asked about their promises, you've lost them.
+
+So in short: first the promise, then the portfolio.
+
+[pause 1.2]
+
+Idea two. The weight of a promise.
+
+The picture. Think of an old pair of scales. On the left side is what the fund owns. On the right side is what it has promised. Everybody looks at the left side. But the right side moves as well.
+
+[pause 1]
+
+You learned this long ago, with present value: money that's due in the future is worth less today, because today's money can earn interest until then. So how heavy is a promise? It depends on the interest rate. If your money earns a lot on the way, you need little today. If it earns hardly anything, you need much more.
+
+[pause 1]
+
+An example. A fund has promised to pay one hundred million, in twenty years. If long rates are at four percent, it needs about forty-six million today. The rest comes from interest. Now long rates fall to three percent. Now it needs about fifty-five million, for the same promise. Nobody has promised a cent more. But the promise has become heavier, by about a fifth.
+
+And what the fund owns? It holds bonds, and when rates fall, bonds go up. But if they are ten-year bonds, they go up by only about eight or nine percent. The promise runs for twenty years, and it has gained about twenty percent. So the fund has earned money, and it's poorer than before.
+
+[pause 1]
+
+To see both sides at once, pension funds use one number: the funding ratio. That's what the fund owns, divided by what its promises are worth today. At one hundred percent, it's just enough. Above that, there's a reserve. Below that, something is missing.
+
+[pause 1]
+
+Second example, a real one, where the headline misleads. In twenty twenty-two, the largest Dutch pension fund, A B P, lost almost eighteen percent on its investments. It started the year with about five hundred and fifty billion euros, and ended it with about four hundred and sixty. What a disaster, you'd think. But in the same year, interest rates had risen sharply. So its promises got lighter as well, and even faster. By the autumn, its funding ratio had gone up from about one hundred and eleven percent to about one hundred and twenty-four. Then the fund decided to raise its pensions by about twelve percent. Higher pensions are a heavier promise. So at the end of the year, the ratio was back where it had started.
+
+[pause 1]
+
+Don't misunderstand me. It wasn't an easy year for its members. Prices had risen just as quickly, so the higher pensions mostly made up for that. But the fund wasn't close to the edge, as the headline made it sound.
+
+Why does an asset manager care? Because for such a client, a good year isn't a year with a high return. It's a year in which the left side does better than the right side.
+
+So in short: when long rates fall, old promises get heavier, and when they rise, the promises get lighter.
+
+[pause 1]
+
+Checkpoint. Guess first. A pension fund proudly reports: "We made ten percent this year." Long rates fell a lot in that year. What do you ask before you congratulate it?
+
+[pause 3]
+
+What happened to the promises? If they've become fifteen percent heavier, the fund is worse off, in spite of its ten percent.
+
+[pause 1.2]
+
+Idea three. Who carries the risk?
+
+The picture. You take a taxi to the airport. In one taxi, you agree on a fixed price. If there's a traffic jam, that's the driver's problem. In the other taxi, the meter is running. If there's a traffic jam, it's your problem. The road is the same, and so is the traffic. It's just that somebody else pays for it.
+
+[pause 1]
+
+Pensions come in the same two kinds. In the first, the pension itself is promised: for example, a certain part of your salary, every month, for life. That's called defined benefit. If the investments do badly, the employer or the fund has to find the money. In the second, only the contribution is fixed: so much goes into your own pot every month. What comes out at the end depends on the markets. That's called defined contribution.
+
+[pause 1]
+
+The mechanism. In the first kind, the fund has a fixed promise on the right side of the scales. So it has to buy many long bonds to match it. In the second kind, there's no fixed promise. So the money of young people can go mostly into shares, because they have many years to go. And for older people, it slowly moves into bonds.
+
+First example, round numbers. Anna has been promised one thousand euros a month. Ben has a pot of three hundred thousand, and it's still all in shares. Then shares fall by a fifth, in the year before they both retire. Anna still gets her one thousand. Ben's pot is down to two hundred and forty thousand, and his pension is smaller.
+
+Second example, where "promised" misleads. Anna's one thousand euros are safe. But nobody has promised her that they'll rise with prices. If everything gets two percent dearer each year, then after twenty years, her thousand euros buy only about two thirds of what they buy today. The number was safe. The shopping basket wasn't. So always ask: is the pension adjusted for inflation?
+
+[pause 1]
+
+And this isn't theory. It happened yesterday. In the Netherlands, on the first of January, A B P, the same fund as before, moved to the country's new system. It serves about three million people. Until now, they had a claim on a certain pension. Now each of them has a personal pot, with a shared reserve to soften the blows. In many other countries, this move started much earlier.
+
+And that reaches the markets. If there are fewer fixed promises for the distant future, the funds need fewer very long bonds. The Dutch central bank expects that the country's pension funds will give up some of their longest bonds and similar contracts, for a hundred billion euros or more. Much of that may already be in the prices, because everybody has known about it for years.
+
+Why does an asset manager care? Because the same money, in the same country, buys different things when somebody else carries the risk.
+
+So in short: with a promised pension, the fund carries the market risk. With your own pot, you do.
+
+[pause 1.2]
+
+Now the counter-view. Not everybody likes so much matching. Some say: a pension fund that only buys long bonds locks in a low return, for decades. And who, if not an investor with forty years of time, can sit out a crash in shares? So contributions are higher than they'd have to be, or pensions lower.
+
+The others answer: the members have been promised a pension, and not a chance. If shares do badly for fifteen years, people who are seventy can't wait. So most funds mix. One part matches the promise, and another part is meant to grow.
+
+[pause 1]
+
+A three-sentence recap. Insurers and pension funds start with their promises, and choose their investments to fit them. Promises have a weight of their own, and it grows when long rates fall. And the kind of pension decides who carries the risk of the markets: the fund, or you.
+
+[pause 1.2]
+
+Interview corner. The question: "Shares have earned more than bonds over the long run. So why do life insurers and pension funds hold so many long bonds?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "Because they don't invest to get rich. They invest to keep a promise. They know roughly how much they have to pay, and when. A long bond pays fixed amounts on fixed dates, so it fits. When the value of the promise changes, the value of the bond moves in the same direction. Shares may bring more in the end. But they can be down by a third in exactly the year when the payments are due, and the promise doesn't get smaller because of that. That's why many of them build two parts: one that matches the promise, and one that's meant to grow. And how big the second part can be depends on the reserve. A fund with a thick reserve can afford a bad year."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. What is a liability, and why does a life insurer look at it before it buys anything?
+
+[pause 6]
+
+It's something you'll have to pay in the future. When it has to be paid, and how much, decides which investments fit.
+
+Question two. Long interest rates fall. Does an old promise, due in twenty years, get heavier or lighter?
+
+[pause 6]
+
+Heavier. Today's money earns less on the way, so the fund needs more of it now.
+
+Question three. Who carries the risk of a market crash: with a promised pension, and with your own pot?
+
+[pause 6]
+
+With a promised pension, it's the employer or the fund. With your own pot, it's you.
+
+Question four, an older idea. Cue: risk ability means how much loss somebody can afford, and not how much they can bear in their stomach. Two people have the same pension pot. One is thirty, and the other is sixty-four. Who has more ability to take risk, and why?
+
+[pause 6]
+
+The thirty-year-old. They still have many working years ahead, so they can wait for a recovery, and they can keep paying in. The sixty-four-year-old needs the money soon.
+
+[pause 1.2]
+
+Next comes the last of our slow episodes about interest rates, in episode one hundred and forty-one. Today, falling rates were the problem, because they make old promises heavier. But somebody who simply owns bonds is hurt when rates rise. How can they protect themselves? With futures. And then an old acquaintance comes back with a question.
+
+See you there. Educational, not financial advice.

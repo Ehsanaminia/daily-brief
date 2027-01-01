@@ -395,3 +395,11 @@
 | 131 | Expected inflation | what investors think prices will do over the whole life of a bond; it matters more for long rates than today's inflation. (ep 131) |
 | 136 | Run-off | the central bank does not replace bonds that are paid back, so its pile shrinks and somebody else has to buy. (ep 136) |
 | 136 | Dash for cash | a panic in which people sell even safe bonds because they need cash at once. Example: March 2020. (ep 136) |
+| 139 | Net interest margin | what a bank earns in interest minus what it pays in interest, compared with the money it has at work. (ep 139) |
+| 139 | Bank capital | the part of a bank that belongs to its owners and takes the losses first; the cushion. (ep 139) |
+| 139 | Bank run | very many savers want their money on the same day, although the bank has lent it out for years. (ep 139) |
+| 140 | Liability | something you will have to pay in the future. (ep 140) |
+| 140 | Matching | choosing investments so that they fit your promises in size and time. (ep 140) |
+| 140 | Funding ratio | what a pension fund owns, divided by what its promises are worth today. (ep 140) |
+| 140 | Defined benefit / defined contribution | the pension itself is promised / only the payment into your own pot is fixed. (ep 140) |
+| 141 | Bond future | a price agreed today for a bond later; it falls when long rates rise. (ep 141) |

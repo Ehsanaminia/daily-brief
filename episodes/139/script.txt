@@ -1,0 +1,161 @@
+Welcome back to your Daily Brief. This is episode one hundred and thirty-nine, on Saturday, the second of January. The markets are closed today. For the last closes, listen to The Flow, first in your feed.
+
+[pause 1.2]
+
+On Wednesday, we looked at countries: how money flows between them, and what happens in a conflict. Today we go inside, to the big players. This is Economics two, lesson three: banks, and how they make money.
+
+Almost everybody has a bank account. Hardly anybody can say what the bank does with the money. And that's a pity, because a bank is a strange kind of company. It can be profitable, well run, and gone by the end of the week.
+
+Three ideas. One: the gap between two interest rates. Two: the thin cushion underneath. Three: trust, and what happens when it runs out.
+
+[pause 1]
+
+Idea one. The gap.
+
+The everyday picture. Somebody rents a large flat from the owner, and pays by the month. Then they let the rooms to students, with contracts for five years. The rent from the students is higher than the rent they pay themselves. They live on the difference. That works nicely, as long as the owner doesn't suddenly ask for more.
+
+[pause 1]
+
+A bank does the same with money. It borrows from savers, usually for a short time. It lends to families and companies, usually for a long time, and at a higher rate. The difference between what it earns in interest and what it pays in interest is called net interest income. Measured against the money it has at work, it's called the net interest margin.
+
+[pause 1]
+
+The mechanism. Savers want their money back at any time, and they accept little for it. Borrowers want to keep the money for years, and they pay more for it. The bank sits in the middle. It's paid for three things. It waits. It carries the risk that somebody doesn't pay. And it does the work of checking who gets a loan.
+
+First example, round numbers. A bank holds one hundred million from savers, and pays them one percent. It lends the money out at three and a half. So two and a half million a year are left. From that, it has to pay its staff, its computers, and the loans that go bad.
+
+Second example, where a simple rule misleads. "Higher interest rates are good for banks." Often they are, at first. New loans get dearer quickly, and savers only get a little more, and late. But think of the students with the five-year contracts. Take a bank that has lent for ten years at two percent. Now rates rise, and its savers ask for three. It has to pay three, and it still only receives two. The gap has turned against it.
+
+[pause 1]
+
+How big is the gap in real life? In September, banks in the euro area paid families about zero point three percent on money in everyday accounts. For new home loans, they took about three point six. That looks like a huge gap. But many savers have moved their money into accounts that pay more, and many loans are older and cheaper. So for the big banks in the euro area, the margin is only about one and a half percent. That was the figure for the third quarter of twenty twenty-six.
+
+And banks have a second income: fees. For payments, for advice, for managing funds, for bringing a company to the stock market. Fees don't need much borrowed money, so investors like them.
+
+Why does an asset manager care? Because when she looks at a bank, she asks first: how long are its loans fixed, and how quickly will its savers ask for more?
+
+So in short: a bank lives on the gap between the rate it pays and the rate it gets, and that gap can shrink.
+
+[pause 1.2]
+
+Idea two. The thin cushion.
+
+The picture. You buy a flat for three hundred thousand euros, and you put in only fifteen thousand of your own. The rest is a loan. If the flat loses five percent of its value, your own money is gone. Not five percent of it. All of it.
+
+[pause 1]
+
+Almost every bank is built like that. Most of the money it lends belongs to other people. Only a small part belongs to the owners of the bank, the shareholders. That part is called capital. You could also call it the cushion.
+
+[pause 1]
+
+The mechanism. When a borrower doesn't pay, somebody has to take the loss. The savers must get their money back in full. So the loss hits the cushion first. As long as the cushion is thicker than the losses, the savers hardly notice anything. When the cushion is used up, the bank is finished.
+
+One thing is often misunderstood. Capital isn't money that's lying in a safe. It's invested in loans, like everything else. It's simply the part that the bank doesn't owe to anybody.
+
+First example. A bank has lent out one hundred million. Ninety-four million come from savers, and six from the owners. In a bad year, three million of loans are lost for good. That's only three percent of the loans. But it's half of the cushion.
+
+Second example, where a good number misleads. Two banks both show their owners a return of twelve percent a year on their own money. The first one works with a cushion of eight, for every hundred it has lent. The second one has a cushion of four. So the second bank doesn't do better business. It earns only half as much on each loan. It simply spreads the profit over less money of its own. And in a bad year, it breaks first. You know the word for that from before Christmas: leverage. It makes things bigger, and not better.
+
+[pause 1]
+
+That's why regulators demand a minimum cushion. And they look at what it has to carry. A company loan counts for more than a safe home loan, because more can go wrong. Measured like this, the big euro area banks had a cushion of about sixteen percent in the third quarter of twenty twenty-six. Measured against everything they own, without these weights, it's much thinner.
+
+Why does an asset manager care? Because a bank share is a share with a lot of borrowed money behind it. In good years that's pleasant. In bad years, the owners are first in line.
+
+So in short: the cushion takes the losses first, and it's thinner than most people think.
+
+[pause 1]
+
+Checkpoint. Guess first. A bank reports the best profit in its history. Its return on the owners' money has gone from ten to fifteen percent. What's the one thing you want to know before you're pleased?
+
+[pause 3]
+
+How thick the cushion is, and if it has become thinner. If the bank earns more on its loans, that's good news. If it only works with less money of its own, it's the same business with more danger.
+
+[pause 1.2]
+
+Idea three. Trust.
+
+The picture. A gym has one thousand members, and fifty machines. That's fine, because they never all come at the same time. Now imagine that a rumour goes round: the gym is closing tonight. Everybody comes in the same hour. And the machines aren't enough, although nothing was wrong with them.
+
+[pause 1]
+
+A bank promises every saver: you can have your money at any time. But the money isn't there. It's out in the town, in houses and factories. The bank only keeps a part that it can pay out at once. When very many savers want their money on the same day, that's called a bank run.
+
+[pause 1]
+
+The mechanism. You remember the idea from the Woodford fund: a fast promise, and slow assets. A bank has exactly this problem, but it's built into the business. If the cash isn't enough, the bank has to sell something quickly. In a hurry, you get a bad price. Each bad sale eats into the cushion. Others see that, and they run as well. So fear can create the very thing that people are afraid of.
+
+First example. A healthy bank has one hundred million from savers, and ten million that it can pay out at once. A false rumour comes up, and thirty million are withdrawn. Now it has to find twenty million by tomorrow. Nobody has made a mistake with a loan. The bank is in trouble all the same.
+
+To stop this, countries protect deposits. In the European Union, it's up to one hundred thousand euros per person and bank. And central banks can lend money quickly to a healthy bank. So most savers don't have to be the first at the door.
+
+[pause 1]
+
+Second example, where the cushion looked fine and didn't help. Silicon Valley Bank in America, March twenty twenty-three. Its official cushion was about twelve percent. That was more than its rivals had. But two things were wrong. It had put a lot of its savers' money into long, safe bonds, when interest rates were very low. Then rates rose, and the price of these bonds fell. And about ninety-four percent of its deposits were above the protected limit, or not protected for other reasons. Many of them belonged to young technology companies that knew each other.
+
+On Wednesday, the eighth of March, the bank said that it had sold bonds at a loss of one point eight billion dollars, and needed new capital. On Thursday, its customers took out more than forty billion, in a single day. For Friday, the bank expected another hundred billion. On Friday morning, the regulators closed it.
+
+In the end, the savers got all their money back, because the state stepped in. The shareholders weren't protected.
+
+[pause 1]
+
+Look at what's missing in this story. It wasn't bad loans that broke this bank. The bonds were safe, and they would have been paid back in full. The bank just couldn't wait until then. But it wasn't only bad luck. The American central bank's own report says that the management had failed to manage the bank's risks.
+
+Why does an asset manager care? Because for a bank, one number is never enough. She asks for the cushion, and she also asks: who are the savers, how much of their money is protected, and how fast could they leave?
+
+So in short: a bank can survive losses for a long time, but it can't survive a day without trust.
+
+[pause 1.2]
+
+Now the counter-view. Banks often say: a thicker cushion is expensive, and then we can't lend as much. Two well-known professors, Anat Admati and Martin Hellwig, say that this is mostly wrong. Capital isn't money that's put away, so it can be lent out like any other euro. They want banks to have far more money of their own, twenty percent of everything they own, or even more. The banks answer that loans would get dearer. That argument has been going on since the crisis of two thousand and eight.
+
+And one correction to my picture with the flat. A bank doesn't only pass on the savers' money. When it gives a loan, it simply writes the amount into the customer's account. So new money is created at that moment. The gap, the cushion and the trust still decide how far it can go.
+
+[pause 1]
+
+A three-sentence recap. A bank lives on the gap between what it pays savers and what it gets from borrowers. Its own cushion is thin, and it takes the losses first. And because savers can leave faster than loans come back, everything depends on trust.
+
+[pause 1.2]
+
+Interview corner. The question: "You're comparing two banks. Both earn twelve percent on their owners' money. What do you look at next?"
+
+Pause and answer out loud.
+
+[pause 12]
+
+A model answer. "First the cushion. If one bank earns twelve percent with twice as much capital, its business is much better, and it's safer too. Then where the money comes from. A bank with many small, protected savers sleeps better than a bank with a few large customers who could leave tomorrow. Then the gap: how much does it earn on its loans after paying its savers, and are its loans fixed for a long time? I'd also check how much comes from fees, and how many borrowers have stopped paying. And I'd look at a bad year, and not only at the last good one. With a bank, a bad year shows you more."
+
+[pause 1.2]
+
+Quiz time. Four questions.
+
+Question one. What does a bank live on, in one sentence?
+
+[pause 6]
+
+On the difference between the interest it gets from borrowers and the interest it pays to savers. Fees come on top.
+
+Question two. A bank has lent out one hundred million, with a cushion of five. Borrowers fail to pay back two million. Why is that worse than it sounds?
+
+[pause 6]
+
+Two percent of the loans are gone, but that's two fifths of the bank's own money. The cushion takes the loss first.
+
+Question three. Why can a bank fail, even if its borrowers all pay on time?
+
+[pause 6]
+
+Because too many savers can want their money on the same day. Then the bank has to sell in a hurry, at bad prices.
+
+Question four, an older idea. Cue: leverage means that you control more than your own money, by borrowing. A bank's share fell much more than other shares in a crisis. What does leverage have to do with that?
+
+[pause 6]
+
+A small loss on everything the bank owns is a big loss on the thin part that belongs to the shareholders. So the share reacts much harder.
+
+[pause 1.2]
+
+Next, in episode one hundred and forty, we meet the quiet giants: insurers and pension funds. A run is much rarer there. But they've made promises that can last for forty years. That's Economics two, lesson four.
+
+See you there. Educational, not financial advice.

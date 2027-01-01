@@ -1,0 +1,223 @@
+Welcome back to your Daily Brief. This is episode one hundred and forty-one, on Saturday, the second of January. It's the last of five slow episodes about interest rates. Today it's about futures, and then we put everything together.
+
+[pause 1]
+
+As always in this series, there's no quiz, and nothing to guess. Six short stories, and I explain every step. Just listen.
+
+[pause 1.2]
+
+First, our picture, one last time.
+
+There are two rates. The one-night rate is set by the central bank. The ten-year rate is made by investors, and it has two parts. The road: that's the one-night rate they expect, on average, over the next ten years. And the extra: that's what they want on top, because their money is tied up for so long.
+
+In our starting world, the one-night rate is three. The ten-year rate is four. That's a road of three, plus an extra of one. And you own a ten-year bond that pays four euros a year for every hundred. When the ten-year rate goes up, the price of your bond goes down. When it goes down, your bond goes up.
+
+[pause 1.2]
+
+Now, today's tool: the future. You know it already, so only very briefly.
+
+A future is a price that's agreed today, for something later. Whoever is long has agreed to buy later. Whoever is short has agreed to sell later. If the price goes up in the meantime, the long wins. If it goes down, the short wins. And every day, the loser pays the winner in cash.
+
+There are futures on wheat and on gold. There are also futures on bonds, and on the one-night rate. We need those two today.
+
+[pause 1.5]
+
+Scenario twenty-five. The ten-year rate rises, and somebody has sold a bond future.
+
+Our starting world: three and four. A future on a ten-year bond stands at one hundred. A trader called Paul thinks that the ten-year rate will rise. He doesn't own any bonds. But he can sell a future. So he's short. He has agreed to sell a bond later, for one hundred.
+
+Then the government says that it will borrow much more. You know that from scenario three. Investors want a bigger extra. The ten-year rate goes from four to four and a half.
+
+What does the bond do? It falls to about ninety-six. And the future on this bond follows it. It also falls to about ninety-six.
+
+Paul has sold at one hundred. Now he can buy back at ninety-six. So he has won four.
+
+Please keep one thing in mind here, because it confuses almost everybody at the beginning. A bond future follows the price of the bond, and not the rate. Rate up, future down. So when you read, "Bond futures are falling," it means: long rates are rising.
+
+[pause 1]
+
+A real case, and it's the same story as in scenario three. On the fifth of March, twenty twenty-five, after Germany had announced its big spending plans, the German ten-year rate rose by about three tenths of a point. That's a huge jump for one day. And the future on the German ten-year bond fell by more than one percent on the same afternoon. It was one movement, seen from two sides.
+
+So in short: when the ten-year rate rises, the bond future falls, and whoever is short wins.
+
+[pause 1.5]
+
+Scenario twenty-six. Protection.
+
+Paul had nothing, and he took a bet. Now comes somebody who already has something.
+
+A fund owns long bonds, for one hundred million euros. It wants to keep them, because it needs them for its customers. But the manager is afraid that rates will rise over the next few months. Selling the bonds and buying them back later would cost money on both sides. So she keeps the bonds, and sells futures. Also for about one hundred million.
+
+Now look at what she has. One hand holds the bonds. It wins when the price goes up. The other hand holds the sold futures. It wins when the price goes down.
+
+[pause 1]
+
+Then it happens. The ten-year rate rises by a whole point, from four to five. The bonds fall from one hundred to about ninety-two. In the left hand, she loses about eight million. But the futures have fallen as well, by about the same amount. She sold them at one hundred, and now they stand at ninety-two. In the right hand, she wins about eight million.
+
+Together, that's close to zero. In real life, it's never exactly zero, because the future never fits her own bonds perfectly. But the big blow has gone.
+
+[pause 1]
+
+A picture. You have to walk across a wobbly bridge, and you carry a heavy bag in your left hand. So you take a second bag in your right hand, just as heavy. You're not faster. But you don't tip over.
+
+That's what a hedge is. It doesn't earn money. It takes away a risk that you already have.
+
+So in short: if you own bonds and sell futures, a rise in rates hurts you much less.
+
+[pause 1.5]
+
+Scenario twenty-seven. The same fund, and it comes the other way round.
+
+The same beginning. One hundred million in bonds, and futures sold against them. The manager is afraid of a rise. But the economy gets weaker. Investors expect cuts. The road goes down, and the ten-year rate falls from four to three.
+
+The bonds rise, from one hundred to about one hundred and eight. In the left hand, she wins about eight million. Wonderful. But in the right hand, the futures have gone up as well. She sold them at one hundred, and now it would cost her one hundred and eight to buy them back. So she loses about eight million.
+
+Together, that's close to zero again.
+
+[pause 1]
+
+Did she throw away eight million? No. She didn't know which way it would go. She paid for her calm with the gain that she missed. That's the real price of a hedge.
+
+And there's something else, and it's important in practice. The future is settled in cash, every day. So she has to pay the eight million now. The gain on the bonds only stands on paper, as long as she keeps them. So a fund that hedges needs some cash in the drawer. Otherwise it can get into trouble, although it hasn't really lost anything.
+
+So in short: a hedge takes away the bad surprise, and it takes away the good one too.
+
+[pause 1.5]
+
+Scenario twenty-eight. A weak jobs report, and the future already knows more than the central bank has said.
+
+For this one, we need the other kind of future, the one on the one-night rate. You can use it to agree today on what the one-night rate will be in a few months.
+
+Its price is written in an odd way. You take one hundred, and you subtract the expected rate. If people expect three percent, the future stands at ninety-seven. If they expect a lower rate, the price is higher. That's all. Low rate, high price, just like with a bond.
+
+[pause 1]
+
+Our starting world: three and four. The central bank only meets again in six weeks. Everybody expects that it will do nothing. So the future stands at ninety-seven.
+
+Then, on a Friday, the jobs report comes out. Everybody had expected a good number. It's a bad one.
+
+What does the central bank do? Nothing. It isn't meeting today. The one-night rate stays at three.
+
+But the investors think: "If people are losing their jobs, it will probably cut next time." So they want to buy the future, and its price rises. From ninety-seven to, let's say, ninety-seven point two. That means that they now expect about two point eight percent. A cut of a quarter point would bring the rate to two point seven five. Two point eight is already close to that. So they aren't sure about a cut, but they think it's very likely.
+
+The two-year rate falls as well, because the next two years on the road have become cheaper. The ten-year rate falls a little. And your bond goes up a little.
+
+[pause 1]
+
+A real case. On Friday, the first of August, twenty twenty-five, America reported seventy-three thousand new jobs for July. About one hundred and ten thousand had been expected. And the two months before were corrected sharply downwards. On the same morning, the two-year rate fell by about two tenths of a point. The day before, the futures had shown a chance of about forty percent for a cut in September. Afterwards, it was about eighty percent. And in September, the central bank really did cut.
+
+But it doesn't always come true. Futures don't show what will happen. They show what people think today. With the next number, it can look quite different.
+
+So in short: the futures on the one-night rate move first. That's how you can read the next stretch of the road before the central bank acts.
+
+[pause 1.5]
+
+Scenario twenty-nine. The oil shock.
+
+Our starting world: three and four. Then there's a conflict, and oil suddenly costs fifty percent more. That does two things at once. Petrol and heating get dearer, so inflation goes up. And people have less money left for everything else, so the economy gets weaker.
+
+For the central bank, these are two orders that don't fit together. High inflation says: raise the rate. A weak economy says: cut it. Most of the time, it waits first. So the one-night rate stays at three.
+
+And the ten-year rate? There are two possible stories.
+
+[pause 1]
+
+Story A. People think: "The bank is more afraid of inflation. It will raise its rate." Then the road goes up, from three to three and a half. The ten-year rate goes to four and a half. Your bond falls to about ninety-six.
+
+Story B. People think: "The bank is more afraid of a recession. It will cut." Then the road goes down, from three to two and a half. The ten-year rate goes to three and a half. And your bond rises to about one hundred and four.
+
+It's the same oil shock, with two opposite results. So nobody can tell you beforehand which one it will be.
+
+[pause 1]
+
+A real case, from last spring. At the end of February, the war with Iran began, and oil became very expensive. On the eighteenth of March, America's central bank left its rate unchanged. It said that the consequences for the economy were uncertain. And the investors? They were more worried about inflation. That was story A. Within four weeks, the American two-year rate rose from about three point four percent to three point nine. The ten-year rate rose by almost as much. So bonds fell, in the middle of a war.
+
+So in short: an oil shock pulls the road in both directions, and it depends on which fear is stronger.
+
+[pause 1.5]
+
+Scenario thirty. The last one. The client from the twenty-third of December comes back.
+
+Do you remember? Inflation is above target. The central bank raises its rate, and lets its pile of bonds run off at the same time. And the client asks: "What does that mean for my bonds?"
+
+Back then, it was much too fast. Yesterday, in scenario twenty-one, we walked through the first half: the day on which the bank acts. Today we go further, and look at the time after that. We go through our five stops, twice. The first time, inflation falls. The second time, it stays.
+
+[pause 1]
+
+The first time. Inflation falls.
+
+Stop one. What happens? Inflation is at four percent. The central bank raises, and the pile shrinks. And over the next months, it works. Inflation goes to three and a half, then to three, then towards two.
+
+Stop two. Who acts? First the central bank. And then the investors, who watch whether it works.
+
+Stop three. The one-night rate. It goes up from three to three and a half. There it stays for a while.
+
+Stop four. The ten-year rate. The road first. People see that inflation is falling, and that the high rate is slowing the economy. So they expect cuts, and later on a rate well below three. On average, the road falls from three to two and a half. Now the extra. The pile is running off, so somebody else has to buy the bonds. The extra grows from one to one point two. Together, that's three point seven. So the ten-year rate is lower than before.
+
+Stop five. Your bond. It rises, to a little over one hundred and two.
+
+[pause 1.2]
+
+The second time. Inflation stays.
+
+Stop one. The beginning is the same. Inflation is at four percent, the bank raises, and the pile shrinks. But this time, it doesn't work. Three months later, inflation is still at four. Six months later, it is too.
+
+Stop two. Who acts? The central bank again, because it has to do more. And the investors, who begin to have doubts.
+
+Stop three. The one-night rate. Three and a half isn't enough. It goes to four, then to five.
+
+Stop four. The ten-year rate. The road goes up, because the rate is higher, and people think that it will stay high for a long time. Let's say, from three to four point two. The extra grows as well. First because of the run-off, and second because people are now afraid of inflation. From one to one point three. Together, that's five and a half.
+
+Stop five. Your bond. It falls to about eighty-nine.
+
+[pause 1]
+
+Put the two side by side. On the first day, both of them looked exactly the same. It was the same rise, the same run-off, and the same headline in the newspaper. In the end, one bond stands at one hundred and two, and the other at eighty-nine. What made the difference was inflation, and what people believed about it.
+
+[pause 1.5]
+
+Now the full answer for the client. I'll say it slowly, the way you could say it in a real conversation.
+
+"Short rates are going up, that's certain, because the central bank sets them. What matters for your bonds is the long rate. And two things are pulling at it. The run-off pushes it up a bit. And then there's the question of whether people believe that inflation will fall. If they do, the long rate can even go down, and your bonds gain. If they don't, it goes up, and your bonds lose for now. I can't tell you which one it will be. But I can ask you three questions, and then we'll know how much it matters for you."
+
+[pause 1]
+
+These are the three questions.
+
+The first one: when do you need the money? If you need it in ten years, and your bond runs for ten years, then the price in between is only a number on paper. As long as the government pays, you get your hundred back. How much it will buy by then is another question. If you need it next year, the price matters a lot.
+
+The second one: how long do your bonds run? You remember Anna, Ben and Clara. When rates rise by a point, a two-year bond hardly feels it. A thirty-year bond gets a real blow.
+
+And the third one: what's already in the price? If everybody has expected the rise for months, it's in the long rate already. Then what counts is only what comes as a surprise.
+
+[pause 1]
+
+And if the client says, "I need the money next year, and my bonds are very long"? Then there are two ways. They can hold shorter bonds. Or a professional can protect them with futures, as in scenario twenty-six. Which one fits depends on the costs, and on what they want to give up for it.
+
+So in short: nobody has to know the future of interest rates. You have to know what the client needs, and what could happen to them.
+
+[pause 1.5]
+
+That was scenario thirty. Let's take one last look back at all five parts.
+
+One: the central bank makes the short rate, and investors make the long one.
+
+Two: what counts is the difference between what happens and what was expected.
+
+Three: a long bond fears inflation that stays, and not a jump that passes.
+
+Four: with its pile of bonds, the central bank can also push on long rates directly.
+
+And five: with a future, you can read the road, and you can protect yourself.
+
+[pause 1.2]
+
+If you only keep one thing, keep the five stops. What happens? Who acts? The short rate. The long rate, with its road and its extra. And then your bond. Whenever you read something about interest rates in the newspaper, walk through these five stops. You'll be surprised how often it's enough.
+
+And if something is still unclear, just listen to that one scenario again. That's why they have numbers.
+
+[pause 1]
+
+Next, in episode one hundred and forty-two, is the review of the week. And tomorrow, you'll need what you heard today about the two hands: we'll look at funds that buy a bond and sell a future on purpose, and see why a huge short position isn't always a bet.
+
+See you there. Educational, not financial advice.

@@ -1,0 +1,17 @@
+# Ep 139 notes (Sat 2 Jan 2027, slot A, MM W9 #3 Banks: how they make money)
+HARD (named ratios, more than 3 new terms). Three ideas: the gap (net interest income, margin); the cushion (capital); trust (bank run). Named people: Admati and Hellwig only. fund-manager curriculum lessons 7 and 15 ("How would you compare two banks?") used for the interview. Saturday: no market numbers on air (The Flow carries them).
+
+## Claims and sources
+- Net interest income / margin = interest earned minus interest paid, over interest-earning assets: standard (CFA L2 Analysis of Financial Institutions; BoE "What do banks do": "charging more interest for lending money than they pay out on people's savings" https://www.bankofengland.co.uk/explainers/what-do-banks-do).
+- Euro area, September 2026: overnight deposits of households 0.30%; composite cost of borrowing for house purchase 3.62%; new deposits with agreed maturity 2.37%: https://ecb.europa.eu/press/stats/mfi/html/ecb.mir2611~2502265512.en.html (October 2026 figures exist: https://www.banque-france.fr/en/press-release/euro-area-bank-interest-rate-statistics-october-2026 ; September is said on air, so it is correct as dated).
+- Significant institutions Q3 2026: net interest margin 1.55%, CET1 ratio 15.74%: ECB Banking Supervision, 16 Dec 2026, https://www.bankingsupervision.europa.eu/press/pr/date/2026/html/ssm.pr261216~71e8e7ca40.en.html . "Cushion of about sixteen percent" = CET1 over risk-weighted assets; unweighted leverage is lower by construction (risk weights below 100% for most assets); no number given on air.
+- EU deposit guarantee 100,000 euros per person per bank: row 305, ep 058 (Directive 2014/49/EU).
+- SVB: 12% CET1 vs 10% peer average; 94% of deposits uninsured at end 2022; 8 March 2023 sale of 21 bn of securities at a 1.8 bn after-tax loss and planned share sale of 2.25 bn; over 40 bn withdrawn 9 March; over 100 bn expected on 10 March; mostly long-dated government or agency mortgage bonds: https://www.federalreserve.gov/publications/2023-april-svb-evolution-of-silicon-valley-bank.htm . Causes: https://www.federalreserve.gov/publications/2023-april-svb-key-takeaways.htm . Closed Friday 10 March 2023.
+- Depositors fully protected, shareholders not, losses not borne by the taxpayer (special assessment on banks): joint statement 12 March 2023, https://www.federalreserve.gov/newsevents/pressreleases/monetary20230312b.htm
+- Admati and Hellwig, The Bankers' New Clothes (2013, 2024): equity of at least 20 to 30 percent of total assets; capital is not cash set aside: https://gsb-faculty.stanford.edu/anat-r-admati/parade , https://www.coll.mpg.de/125491/parade-continues-aug-2019.pdf
+- Banks create money when they lend; capital rules and liquidity limit it: https://www.bankofengland.co.uk/explainers/how-is-money-created
+- Made-up: flat sublet to students; 100 m at 1% and 3.5% = 2.5 m; 10-year loans at 2%, savers at 3%; flat 300,000 with 15,000 own; 94 + 6, 3 m lost; 12% on a cushion of 8 vs 4 (0.96 vs 0.48 per 100 lent: half); gym; 100 m deposits, 10 m cash, 30 m out.
+
+## Questions: concepts needed
+Checkpoint: cushion (today). Q1 gap, Q2 cushion, Q3 run (today). Q4 leverage (FULL ep 087, cue given). Interview: today's three ideas. Liquidity mismatch / Woodford: FULL ep 086, recalled in one sentence. Rates up, old bond prices down: FULL ep 003; here only narrated.
+No rate-chain question (Ehsan, 24 Dec). Teaser: ep 140 = W9 #4.
