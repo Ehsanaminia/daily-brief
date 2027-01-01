@@ -4,6 +4,10 @@ Two phrases a day, each tied to a real move in that day's data or a published ma
 
 | Date | Phrase | Plain meaning | A PM would say (about that day) | Episode | Source |
 |---|---|---|---|---|---|
+| 2027-01-01 | it trades at a premium | Something costs more than a very similar thing somewhere else | "New York copper trades at a premium to London, because there's now a tax between them." | F008 | Reuters 31 Dec: New York copper at an 8.6 % premium to London |
+| 2027-01-01 | yield (In plain English) | What a bond earns you per year if you buy it today; moves opposite to its price | (headline word) | F008 | AP 31 Dec |
+| 2027-01-01 | refined copper (In plain English) | Copper cleaned until it is almost pure | (headline word) | F008 | White House 30 Dec |
+| 2027-01-01 | tariff (In plain English, repeated) | A tax on goods that come in from another country | (headline word) | F008 | White House 30 Dec |
 | 2026-12-31 | priced in | The market already expects something, so today's price already includes it | "A January increase is largely priced in, so the bond market hardly reacted to the minutes." | F007 | Babypips 30 Dec |
 | 2026-12-31 | hawkish, dove (In plain English) | A hawk worries most about inflation and prefers higher rates; a dove is the opposite | (headline word) | F007 | Bloomberg 31 Dec |
 | 2026-12-31 | a quarter point (In plain English) | A quarter of a percentage point, e.g. from 4 to 4.25 percent | (headline word) | F007 | Fed minutes 30 Dec |

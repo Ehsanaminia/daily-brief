@@ -1,0 +1,115 @@
+Good morning, and happy new year. This is The Flow, from Road to CIO. It is Friday, the first of January.
+
+Our three boxes, as always. Price says: what moved. Flow data says: who holds what. Published sources say: news and views, from a named source.
+
+Thursday was the last trading day of the year. In one sentence, from closing prices: shares and bonds fell in New York, while oil, gold and the dollar rose. And the headlines this morning: oil jumps after a report that America is discussing new strikes on Iran. American bonds have a very bad day. And America puts a new tax on imported copper.
+
+[pause 1]
+
+The headlines. Published sources say.
+
+Story one: Iran, and the oil price. The AP says oil jumped after a report in the New York Times. The report says that on Wednesday, President Trump's officials met at his house in Florida. They talked about military options against Iran. Reuters names a second worry: the Houthis, an armed group in Yemen, attacked Saudi Arabia again.
+
+And then it got confusing last night. The Jerusalem Post says Iranian media reported explosions near the port city of Bandar Abbas. But the US military told the paper: there are no American strikes in Iran tonight. And Trump told reporters: nothing imminent, but Iran is misbehaving. Imminent means about to happen. What caused the explosions is not clear.
+
+Why it can matter, in three steps. Step one: a lot of the world's oil leaves the Gulf by ship, past Iran. If there is more fighting, even fewer ships may get through. Step two: buyers don't wait for that. They usually pay more today, to be sure they have oil tomorrow. Step three: dearer oil makes petrol, flights and transport dearer. That usually helps oil companies, hurts airlines, and pushes up inflation.
+
+A picture: the radio says heavy snow may come on Monday. Nobody knows for sure. But on Saturday, the shops are already full of people buying bread.
+
+Separately, price says: Brent, the oil price most of the world looks at, ended Thursday at about ninety dollars a barrel. Reuters says that's a rise of about seven percent in one day. One note, because yesterday I told you eighty-seven. That was for oil delivered in February, and that contract has now ended. Today's price is for March delivery, and it stood at about eighty-four on Wednesday. And a warning about the size of this jump. An analyst at Saxo Bank told Reuters that few people were trading between the holidays, and that this probably made the move bigger.
+
+[pause 0.7]
+
+Story two: a hard day for American bonds. The ten-year yield is what you earn per year if you buy a ten-year US government bond today. The AP says it rose to about five point two percent, from just under five point one. TheStreet says no year has ended with a yield this high since 1999.
+
+Here we have a published reason. TheStreet says yields rose as oil jumped on the Iran reports. And for the fall in shares, it names several reasons. Two of them are the jump in yields, and the expectation that the US central bank, the Fed, will raise its interest rate again.
+
+Why it can matter. Step one: when oil gets dearer, people usually expect prices in general to rise faster. Step two: then a fixed interest payment buys less in the future, so lenders want more interest. Step three: new bonds now pay more, so the old ones, which pay less, lose value. And higher yields usually make mortgages dearer. They also press on shares, because a safe bond now pays you more for waiting.
+
+An example. You own a bond that pays fifty euros a year. Now the shop next door sells a new one that pays fifty-two, for the same price. Nobody wants yours anymore, unless you make it cheaper.
+
+And yesterday I promised you the jobless number. TheStreet reports that one hundred eighty-eight thousand Americans asked for unemployment money for the first time last week. That's slightly more than expected, but still very few. So firms are hardly letting people go. For the Fed, that usually means: the economy can live with higher rates.
+
+Separately, price says: the ten-year yield rose by about fourteen hundredths of a point on Thursday. That's about three times a normal day. And the S&P 500, five hundred large American companies, lost nine tenths of a percent.
+
+[pause 0.7]
+
+Story three: a tax on copper, from today. The White House says that refined copper from other countries now pays a tariff of fifteen percent when it enters America. In one year, that doubles to thirty. The reason it gives is national security. America should make more of its own copper, for its army and its power grid. The AP says the news surprised the market.
+
+Why it can matter. Step one: copper from abroad gets dearer for American buyers. Step two: copper that is already in America doesn't have to cross the border. So its owner can usually ask for more. Step three: copper is in cables, houses, cars and data centres. So building those things in America usually gets dearer.
+
+An example. An American cable maker buys copper from Chile for one hundred dollars. From today, there are fifteen dollars of tax on top. Her neighbour has the same copper in his garage. He can now ask for more.
+
+And that's close to what happened. We don't have copper in our own price data, so these numbers come from published sources. The AP says copper jumped about ten percent on Thursday. That's the price in New York. In London, the site Mining dot com saw a rise of only about four percent, around midday in New York. Same metal, two prices, because the tax is only in America. One clear winner was Freeport, a big copper producer with American mines. The AP says its shares gained more than twelve percent.
+
+[pause 1]
+
+In plain English. Three words from today.
+
+Yield. What a bond earns you per year, if you buy it today. Think of a flat you rent out. The rent stays the same. If the price of the flat falls, the next buyer gets the same rent for less money. So his yield is higher. That's why bond prices and yields move in opposite directions, like a seesaw.
+
+Refined copper. Copper that has been cleaned until it's almost pure. Rock from the mine is like wheat from the field. Refined copper is the flour, ready to use.
+
+Tariff. A tax on goods that come in from another country. It's like an entrance fee at the border. The company that brings the goods in pays it first. Later, it often tries to pass it on to its customers.
+
+[pause 1]
+
+The scoreboard. Price says. These are Thursday's closes, the thirty-first of December, unless I say another date.
+
+New York fell for the fourth day in a row. The AP says almost nine out of ten companies in the S&P 500 lost value. And December was the fourth losing month in a row, the longest such streak since 2011.
+
+The dollar index, the dollar against six other currencies, rose about four tenths of a percent. TheStreet says it's now at its highest since February 2025. Gold gained about one and a half percent, to about three thousand five hundred ninety dollars an ounce.
+
+Europe and Asia were quiet. The Euro Stoxx 50, fifty big companies from the euro area, lost about two tenths. Hong Kong's Hang Seng gained about the same. Frankfurt and Tokyo were closed. For the fund for emerging markets, meaning developing economies like India or Brazil, our data has no Thursday price yet. Bitcoin rose about two percent, to about forty-nine thousand dollars, says TheStreet.
+
+Two stress numbers. The VIX is the price of storm insurance for the S&P 500. TheStreet says it rose to almost eighteen, from almost seventeen. And the credit spread on riskier companies is the extra interest they pay compared with the government. On Wednesday, it was a little higher, at about three point six percentage points.
+
+So on Thursday, shares and bonds fell together, and oil, gold and the dollar rose together. That's a pattern, not a cause.
+
+And because it was the last day, here's the year in one breath. The S&P 500 gained about six percent, and the dollar index about nine. Gold lost about seventeen percent. Bitcoin lost more than forty. And the big winner was oil: Reuters says Brent rose about forty-eight percent.
+
+[pause 1]
+
+Where the money went. Flow data says. One item today: American oil, because oil is the story of the day.
+
+The source is the CFTC, the US futures regulator. The newest numbers show positions on Monday, the twenty-eighth of December. So that's three days before the jump. The group is called managed money. That means hedge funds and trading advisers.
+
+Net means buy contracts minus sell contracts. If a group holds one hundred buys and sixty sells, it's net long forty. If both are the same, the net is zero, and the group as a whole leans neither way.
+
+One week earlier, this group had about ten thousand more buys than sells. On Monday, that was gone. Buys and sells were almost equal. And both things happened: they cut almost six thousand buys, and they added almost five thousand sells.
+
+Hedge or bet? An airline buys oil futures to protect itself against dear fuel. That's a hedge. A hedge fund flies no planes. So here, a bet is more likely. The report can't tell us for sure.
+
+For today, it means this: on Monday, these funds as a group were not leaning towards dearer oil. What they did on Thursday, we don't know yet.
+
+For money going into and out of ordinary funds, there are no new numbers since yesterday.
+
+[pause 1]
+
+The calendar. All times are Berlin time.
+
+Today is New Year's Day. Frankfurt and New York are closed. But two American rules start: the copper tariff, and the law on chip sales to China. China has said it will respond. So watch for news from Beijing, even with closed markets.
+
+For the weekend, there is nothing on our official list. On Monday, Frankfurt and New York are open again, and we get new futures positions.
+
+On Tuesday at two in the afternoon, Germany is expected to publish its first inflation number for December. At four, America has its factory survey, and the number of open jobs. On Wednesday at eleven comes inflation for the whole euro area. If it's higher than expected, euro yields usually rise, because traders then expect higher rates from the European Central Bank.
+
+And the big one: the American jobs report, one week from today.
+
+[pause 1]
+
+What would a CIO check next? Two questions.
+
+One. Does oil stay near ninety dollars when everybody is back at work on Monday? If it falls back quickly, without calmer news, a good part of the jump was probably the empty market. If it stays, traders with full desks take the risk seriously too.
+
+Two. Is the copper gap between New York and London still growing? If it is, traders have a reason to ship even more copper to America. If it closes, the market may expect exceptions. The White House order says the tax can be paused or changed for countries that make a trade deal.
+
+[pause 1]
+
+Desk Talk. One phrase: "it trades at a premium." It means something costs more than a very similar thing somewhere else. Picture a bottle of water. In the supermarket, it's fifty cents. At the airport, behind security, it's three euros. Same water, but you can't easily carry the cheap one in. A portfolio manager might say: "New York copper trades at a premium to London, because there's now a tax between them."
+
+[pause 1]
+
+That's today's Flow. Next up: markets rest today, and on Monday we see if Thursday's big moves last. Have a wonderful start into the new year.
+
+Educational, not financial advice.
