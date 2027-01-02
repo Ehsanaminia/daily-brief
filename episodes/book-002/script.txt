@@ -1,0 +1,141 @@
+Hello, and welcome to Road to CIO, The Shelf. This is for Sunday, the tenth of January, twenty twenty-seven. We are still on our first book: The Intelligent Investor, by Benjamin Graham, from nineteen forty-nine. Today is part two, the last part.
+
+[pause 1]
+
+The book in sixty seconds.
+
+Graham wrote it for ordinary people, not for professionals. We follow the text of his last revision, from nineteen seventy-three. The Third Edition, from twenty twenty-four, keeps those words and adds comments by Jason Zweig.
+
+Part one was about you: investor or speculator, and how to live with Mr. Market. Part two is about the thing you buy. The question is this. How do you choose shares, when you know that you will sometimes be wrong?
+
+I haven't read the whole book for this episode. I worked from the publisher's preview, an interview with Graham, and articles and studies about his rules.
+
+There are four ideas.
+
+[pause 1]
+
+Idea one. Leave yourself a margin of safety.
+
+Near the end, in chapter twenty, Graham tries to put the secret of sound investment into three words. "We venture the motto," he writes, "margin of safety." He calls it the thread that runs through everything he said before.
+
+You met the short version in Stories number three. The margin of safety is the gap between what you think something is worth, and what you pay for it. And you may remember Warren Buffett's picture. You build a bridge that can carry thirty thousand pounds, but you only drive trucks of ten thousand pounds across it.
+
+Now let's use it. Suppose you think a share is worth about a hundred euros. If you pay ninety-five, you need to be almost exactly right. If you pay sixty, you can make quite a big mistake. Say the share is really worth only seventy-five. You still paid less than it was worth.
+
+So the gap isn't a prediction. It is room for your own mistakes, and for bad luck.
+
+And here is where it breaks. The gap is measured from your own guess. If the business is really worth forty, then sixty was never cheap. The bridge was strong only on your drawing. That's why Graham doesn't stop at a low price. He also asks what you are buying, and how many different things you hold.
+
+[pause 1]
+
+Idea two. A checklist for the defensive investor.
+
+The defensive investor, from last Sunday, wants few serious mistakes and little work. In chapter fourteen, Graham gives this person a list of tests. I use the version told by the American Association of Individual Investors.
+
+Buffett said that investors from Graham's school are, in their minds, always buying the business, not the stock. So let's do that. Imagine that the kiosk on your corner is for sale. What would you want to know?
+
+First, size. Graham wants large, established companies. For our kiosk: is it a real shop, or a table that appeared last week?
+
+Second, money in the drawer. Can it pay its bills, and is the debt modest?
+
+Third, steady profits. Graham's version asks for ten years of profits, without a year of losses.
+
+Fourth, dividends, the cash a company pays its owners. He asks for twenty years of payments, without a gap.
+
+Fifth, some growth. Profits should have grown by at least about three percent a year, over ten years.
+
+And sixth, a moderate price. Here we need one ratio. The price-earnings ratio compares the price with one year of profit. Say the kiosk earns ten thousand euros a year, and the owner asks a hundred and thirty thousand. The ratio is thirteen. You are paying for thirteen years of today's profit.
+
+Graham doesn't trust a single lucky year. He compares the price with the average profit of the last three years. For a single share, his limit is fifteen. For all the shares together, it moves with interest rates. When he revised the book, bonds paid a lot, and that gave about thirteen. When bonds pay less, it can be higher.
+
+He also wants a modest price compared with book value. You met that in episode forty: what the company owns, minus everything it owes, as its accounts show it.
+
+Notice what is missing. No exciting story. No forecast of next year. Most of these tests look backwards, at what the company has already done.
+
+[pause 1]
+
+Idea three. Bargains, for the enterprising investor.
+
+Where should the enterprising investor look, the one who is ready to work harder? Away from the crowd. For example, at large companies that are unpopular for the moment, so that their price is low compared with their profits.
+
+And then there is a special kind of bargain. It has a clumsy name: net current assets.
+
+Current assets are cash, and things that should turn into cash within about a year, such as stock on the shelves and bills that customers still have to pay. Now take away everything the company owes. What is left is net current assets.
+
+Back to the kiosk. The cash and the goods are worth a hundred thousand euros. The debts are forty thousand. That leaves sixty thousand. Now somebody offers you the whole kiosk for forty thousand. You pay less than the cash and goods are worth after the debts. The fridge and the good corner come free.
+
+Why would anyone sell so cheaply? Often there is a worry. Maybe the kiosk loses money every month. So a bargain like this can be a trap.
+
+Did it work? The researcher Henry Oppenheimer tested it on American shares, from nineteen seventy to nineteen eighty-three. He took shares at two thirds of their net current assets or less. Groups of these shares earned more than the market, also after he adjusted for risk. But single groups varied widely.
+
+[pause 1]
+
+Idea four. Trust the group, not your favourite.
+
+A margin of safety can fail for any single share. So you need many.
+
+Think of an insurance company. It doesn't know which house will burn this year. So it insures many houses, and it charges a sensible price for each.
+
+Graham thought about cheap shares in the same way. In an interview in nineteen seventy-six, he recommended buying by group, on simple rules, rather than on what you expect from each single company.
+
+He also said something you might not expect from a man who wrote a famous textbook on analysing companies: "I am no longer an advocate of elaborate techniques of security analysis in order to find superior value opportunities." Security analysis means studying a company in depth, to judge what its shares are worth. One or two simple tests of the price could be enough, he argued.
+
+Oppenheimer tested such a simple rule too, for nineteen seventy-four to nineteen eighty-one. He took shares that were cheap compared with profits, in companies with limited debt. They earned far more than the market. The advantage became smaller after nineteen seventy-six, but it did not disappear. Still, eight years is a short test.
+
+[pause 1]
+
+What is out of date, and what do the critics say?
+
+This is as of early January, twenty twenty-seven.
+
+The weak spot is book value. Many companies today are built on software, research and brands. Those are called intangibles, things of value that you can't touch.
+
+The researchers Baruch Lev and Anup Srivastava make this a centre of their criticism. When a company builds a factory, the accounts show it as something it owns. But most of what it spends on its own research or brand is booked as a cost, and doesn't appear there. So book value comes out too low, and a good company can look expensive when it isn't.
+
+Picture two bakers. One spends her money on a new oven. The other spends the same on inventing a famous recipe. On paper, only the first one owns something.
+
+Their paper follows American shares up to twenty eighteen. Simply favouring cheap shares over expensive ones, measured by book value, they write, had generally been unprofitable for almost thirty years, apart from a brief comeback after the dotcom crash. Counting intangibles improved the results. But even then, after two thousand seven, it still lost out. The authors also blame the financial crisis: since then, cheap companies have recovered less often.
+
+To be fair to Graham, that tests one simple measure, not his whole checklist.
+
+[pause 1]
+
+The data check.
+
+The claim: when you pay less for each euro of profit, you do better later. That is the idea behind a moderate price.
+
+I tested it on the whole American market, not on single shares. The data are Robert Shiller's, as last Sunday, but the question is new.
+
+The yardstick is Shiller's own ratio, known as the CAPE. It is the price, divided by the average profit of the past ten years, after inflation. It's the cousin of Graham's three-year average.
+
+For every month from eighteen eighty-one to twenty sixteen, I looked at that ratio. Then I looked at the next ten years. What did an investor earn, with dividends, after inflation and before any costs? Then I sorted the starting months into five equal groups, from cheapest to dearest.
+
+The cheapest group first. In the typical case, the middle result, a hundred dollars grew to about two hundred and seventy-five, after inflation. And in that group, nobody lost money over the ten years.
+
+Now the dearest group. In the typical case, a hundred dollars grew to just under a hundred and sixty. And more than one start in four lost money, after inflation.
+
+You know this link from episode eighty-five: the price you pay shapes the return you get.
+
+Now the honest footnotes. The ten-year periods overlap, so there are really only about fourteen separate ones. That's thin evidence. I also sorted the groups with hindsight: nobody in nineteen hundred knew what would count as cheap later. And there are big exceptions. In June twenty eleven, the market was in the dearest group. Yet over the next ten years, money in it more than tripled.
+
+So the verdict. True on average, over ten years, for the whole market. Not reliable for any single start date. And it doesn't prove that Graham's rules work for picking single shares.
+
+[pause 1]
+
+Three lines for a conversation.
+
+One. "For me, the margin of safety isn't about being clever. It's about being allowed to be wrong."
+
+Two. "People forget that in nineteen seventy-six, Graham himself moved away from elaborate analysis. He wanted simple rules, and a whole group of shares."
+
+Three. "The checklist is still a good set of questions. But book value misses a lot of what a modern company is made of."
+
+[pause 1]
+
+Should you read it yourself? Read some chapters. Start with chapter twenty, on the margin of safety. Then read chapter fourteen, on choosing shares for the defensive investor. Chapter fifteen, for the enterprising investor, is for people who enjoy the details.
+
+That closes our first book. Next Sunday, the seventeenth of January, comes a German classic by André Kostolany: Die Kunst, über Geld nachzudenken: the art of thinking about money.
+
+The sources are in the show notes.
+
+Educational, not financial advice.

@@ -1,0 +1,123 @@
+Hello, and welcome to Road to CIO, The Paper. This is number one, for Friday, the eighth of January. It's a new series. Every Friday, we open one landmark research paper, and ask what it really says, what came after, and how people use it today.
+
+We start with Harry Markowitz, and "Portfolio Selection". It came out in the Journal of Finance in March nineteen fifty-two. It asks one question. Why spread your money, and how do you choose the mix?
+
+You may remember the man from story number twelve: the library, the thesis, and what he did with his own savings. Today we leave the life, and open the paper. It's only fifteen pages long.
+
+[pause 1]
+
+Part one. The world before.
+
+Everyone knew the advice about eggs and baskets. The trouble was that the theory didn't explain it.
+
+The paper begins with a rule from the theory of the time. Work out what each share should pay you in the future. Turn that into a value today. Then go for the highest value. It sounds sensible. But follow the rule strictly, and you put all your money into one single share, the one at the top of your list. The rule never says that a spread-out mix is better.
+
+Markowitz rejects it twice. It fails as an explanation of what investors do. And it fails as a guide to what they should do.
+
+Then he takes on a second idea, and this one is more tempting. Own enough shares, it says, and the surprises will average out. You'll simply get the return you expected.
+
+Think of an insurer with thousands of houses, spread all over a country. One kitchen fire here, another there. In total, the year is quite predictable. Statisticians call this the law of large numbers: with many separate chances, the average settles down.
+
+But now put all those houses in one dry forest. One fire can reach them all. They are not separate chances any more.
+
+Shares, says Markowitz, are more like the houses in the forest. Their returns are too closely linked. So spreading your money can't remove all the risk. In episode twenty-seven, you met the same idea as a floor: the market risk that stays, however many shares you own.
+
+[pause 1]
+
+Part two. What he did.
+
+First, a surprise. There's no market data in this paper. No share prices, no test. It is an argument, made with a little mathematics and a set of drawings.
+
+He splits the work of choosing a portfolio into two stages. In stage one, you look at the world, and you form beliefs about how each share may do. In stage two, you start from those beliefs, and choose the mix. Think of cooking. Stage one is shopping for ingredients. Stage two is the recipe. This paper is only about the recipe.
+
+For the recipe, he needs just two things about any mix. The first is its expected return: your best estimate of the average result. The second is its variance. That measures how widely the results spread around that average. It's the swing, in other words.
+
+His rule says: investors like more expected return, and they dislike more variance. He calls it the E V rule. E for expected return, V for variance.
+
+Then he draws it. Picture a triangular table, with one share at each corner. Stand at a corner, and all your money is in that share. Stand in the middle, and you hold some of all three. Every spot on the table is one possible mix.
+
+Now draw two kinds of line on the table. Straight lines join the mixes with the same expected return. Ovals join the mixes with the same swing, like the rings around a hilltop on a walking map. In the centre of the rings is the calmest mix.
+
+In his main example, you start at the calmest mix. You want a bit more expected return, and as little extra swing as possible. So there's one best direction to walk. You follow it until you reach an edge of the table. Then you walk along the edge, and you finish at the share with the highest expected return.
+
+That path is the set of efficient mixes. You met them in episode thirty-five, as the efficient frontier. The paper draws the path for three shares, and then for four.
+
+It doesn't tell you where on the path to stop. That's your choice: how much swing you accept for more expected return.
+
+[pause 1]
+
+Part three. What he found.
+
+The main result is this. Under his rule, the best mixes are almost always spread out. Not always. He admits that one share could be so good, and so calm, that you'd hold only that one. But for most beliefs a person might reasonably have, the rule leads to spreading.
+
+And it matters how you spread. This is the best page in the paper, page eighty-nine. He asks you to imagine a portfolio of sixty railway shares. Sixty sounds very safe. But he says it is not as well spread as a portfolio of the same size with some railways, some utilities, some mining, and some manufacturing.
+
+Why? Because companies in the same industry are more likely to do badly at the same time. So counting your shares isn't enough. You want shares that don't move closely together. The word for that is covariance: whether two returns tend to move in the same direction at the same time. Low covariance is the goal. A high number of names is not.
+
+He calls this the right kind of diversification, for the right reason.
+
+He also names a limit of his own. The rule suits investing better than speculating. Some people enjoy a small chance of a huge win, like a lottery ticket. Average and swing alone don't capture that taste for gambling.
+
+[pause 1]
+
+Part four. What happened next.
+
+Remember stage one, the shopping. At the very end, he comes back to it. Where do the beliefs come from? One suggestion, he says, is to start with past results, and then adjust them with judgment. He believes better methods can be found. But he stops there. That, he writes, is "another story".
+
+It became a very long story. You heard one side of it in episode thirty-five. Small errors in the estimates can push the computer towards the wrong mix, and simple equal amounts in everything are hard to beat.
+
+Here are two answers you haven't heard.
+
+The first is from two thousand and three, by Ravi Jagannathan and Tongshu Ma. It starts from a limit that is already in the nineteen fifty-two paper. Markowitz doesn't allow any holding below zero. In other words, you can't bet on a fall. You might think such a limit can only hurt, because it takes choices away. But Jagannathan and Ma explain why a limit like that can lower the risk, even when it is the wrong limit. Think of the rail on a child's bed. It limits every movement, good ones too. But it stops the worst falls. In the same way, a limit keeps the computer from acting fully on a wrong estimate.
+
+The second answer came in twenty ten. Mark Kritzman, Sébastien Page and David Turkington wrote a paper called "In Defense of Optimization". Optimization means letting a computer search for the best mix. Their view: don't blame the recipe for bad ingredients. Give the method sensible long-run estimates, they argue, and it can beat equal amounts.
+
+So the debate isn't settled. But look where it takes place. It's mostly about stage one, the part that Markowitz left open.
+
+[pause 1]
+
+Part five. How it's used today.
+
+On a desk, you meet this paper in three places.
+
+One: the big plan. How much should a large investor hold in shares, bonds and other assets? One well-known way to start is still his: expected return against swing. Professional analysts still study it for their exams.
+
+Two: the risk report. A good report doesn't just count the holdings. It asks which of them move together. Forty shares can be one big bet.
+
+Three: the investment committee. Someone shows a neat chart with a best mix on it. A useful question comes straight from the paper. Is this stage one, or stage two? Are we discussing the recipe, or the beliefs that went into it?
+
+[pause 1]
+
+Part six. The data check.
+
+The claim: shares from different industries protect you better than shares from the same one. The paper gives no numbers for that. So let's look.
+
+I used weekly prices for eighteen American companies. They run from nineteen ninety to twenty twenty-two. The companies fall into six industries: drugs, energy, technology, household goods, retail and banks. I built every possible group of three, with equal amounts in each. Then I measured how much of the swing cancelled out, compared with holding the shares one by one.
+
+When all three came from the same industry, about nineteen percent of the swing disappeared. When each came from a different industry, it was about twenty-eight percent.
+
+And here's the railway lesson. Take just two shares, from different industries. They cancelled about as much swing as three shares from the same industry.
+
+I also cut the period in half. The gap was there both times.
+
+Now the limits. This is a small, free teaching file, not an official record. The companies in it all survived, so it's not a fair sample of the whole market. And there's a twist. On average, the one-industry groups and the mixed groups ended up swinging about the same. Why? Half of the one-industry groups were drug companies, and those shares were calmer to begin with. They had less swing to cancel. So spreading across industries helps, but what you spread matters too.
+
+There's one more limit. In the last four months of two thousand and eight, shares from different industries moved together far more than usual. The protection shrank when it was needed.
+
+The verdict? Math, with a limit. In this sample, different industries did cancel more. But it isn't a promise, and it was weaker in a crash.
+
+[pause 1]
+
+Now, the thirty-second interview answer. In an interview: what did this paper show, and what is its main limit? Say it out loud now.
+
+[pause 30]
+
+Here's one way to say it. Markowitz showed that you should judge a whole portfolio, by its expected return and its variance. What matters is how the holdings move together, not how many there are. Sixty railway shares are not well spread. The main limit is the inputs. The paper starts from your beliefs about the future, and leaves open how to form them. If those are wrong, the best mix is wrong too.
+
+[pause 1]
+
+Next Friday, the fifteenth of January: William Sharpe, nineteen sixty-four. If some risks can be spread away, and some can't, which risk does the market pay you for?
+
+The sources are in the show notes.
+
+Educational, not financial advice.

@@ -1,0 +1,111 @@
+Hello, and welcome to Road to CIO Stories. This is story number twenty-two, for Thursday, the seventh of January. It's an economy story, told from central bank sources and economists who studied the crisis. Today's question: when a country's banks are full of bad loans, who takes the loss, and how do you get them lending again?
+
+On Monday, we were in Japan, where a bubble burst. Today we go to Sweden, which had a credit boom of its own in the nineteen eighties. And we meet an idea with a strange name: the bad bank.
+
+[pause 1]
+
+Part one. The brakes come off.
+
+For years, the Swedish state kept its banks on a short leash. There were limits on how much they could lend, and on the interest they could charge. In nineteen eighty-five, those limits went. The last big step came in November, when the ceiling on bank lending was removed. This is called deregulation: the state takes rules away.
+
+Picture a road with a low speed limit. One morning, the signs are gone. Few of the drivers have ever driven fast, and nobody has checked the brakes.
+
+Bank lending jumped by about sixteen percent in the following year. Part of that was only loans that had been kept off the banks' books before. But the boom was real. Urban Bäckström, then governor of the Swedish central bank, the Riksbank, looked back in nineteen ninety-seven. The debt of families and companies, he said, rose from eighty-five percent of the country's yearly output to one hundred and thirty-five.
+
+Property boomed too. In Stockholm, office prices rose by around twenty percent a year, even after taking out inflation.
+
+Why does that feed itself? A building is the security for a loan. When its price goes up, the bank is happy to lend more. With more loans, more people can bid for buildings. So the price goes up again. It's like a ladder that grows while you climb it. On the way down, it shrinks.
+
+[pause 1]
+
+Part two. The turn.
+
+Around nineteen ninety, several things changed. Interest rates in Germany were rising. Sweden reformed its taxes. And borrowing became much more expensive, once you count tax and inflation.
+
+The economist Peter Englund has put numbers on that. In nineteen eighty-nine, the real cost of a loan after tax was about minus one percent. So inflation and tax together more than paid for the interest. By nineteen ninety-one, it was about plus five. Imagine a moving walkway at the airport that carries you forward. Then it starts to run backwards.
+
+The first cracks showed in finance companies. These were lenders outside the banks, and they lived on short loans from investors. In the autumn of nineteen ninety, losses were rising, and the investors stopped renewing those loans. A company called Nyckeln failed, and two others with it.
+
+Then property prices fell. Englund puts the fall in office prices at about forty percent in nineteen ninety-one alone, and he says such estimates are uncertain. The loans were as big as before, but the buildings behind them were worth much less.
+
+[pause 1]
+
+Part three. The cushion runs out.
+
+In episode one hundred and thirty-nine, you met the thin cushion of a bank: the owners' own money, called capital, which takes the losses first. In Sweden, you can watch it run out.
+
+Before nineteen ninety, the banks lost well under one percent of their loans in a year. At the worst point, late in nineteen ninety-two, that rate was about seven and a half percent. Bäckström said that five of the seven largest banks needed new capital, from the state or from their owners.
+
+One of the first was Nordbanken. The state already owned most of it. It bought out the small private owners, took the whole bank, and put in new money.
+
+Then came Gota. Its largest owner refused to put in more money. In September nineteen ninety-two, the state stepped in to guarantee what the bank owed. Later that month, the company that owned the bank went bankrupt.
+
+But a guarantee like that only covered one bank at a time. All banks live on borrowed money, and frightened lenders can leave. On the twenty-fourth of September, the government and the opposition stood together and made a promise. Everyone who had lent money to a Swedish bank would be paid back. The main exception was the shareholders.
+
+This is called a blanket guarantee, because it covers the whole bed. It calms people, because nobody needs to be first at the door. But it has a price. If someone else pays for your mistakes, you may take more risk next time. Economists call that moral hazard. It's like driving a rental car when every scratch is insured. That's one reason the exception for shareholders mattered.
+
+[pause 1]
+
+Part four. Five hundred percent.
+
+In the same month, a second fire was burning. Sweden had a fixed exchange rate: the state promised to hold the value of its money, the krona, against other currencies.
+
+To bet against a currency, you can borrow it, sell it, and hope to buy it back cheaper. The central bank can make that painful, by making the borrowing very expensive. In mid-September, Britain and Italy left Europe's system of linked exchange rates. In those same days, the Riksbank raised its rate for overnight loans to five hundred percent. That's a yearly rate, and the aim was to defend the krona.
+
+But on the nineteenth of November, the Riksbank gave up the fixed rate, and let the krona float. Floating means that buyers and sellers set the price every day. By the end of the year, the krona had lost about a fifth of its value.
+
+Here's the trap. High interest rates protected the currency, and they hurt the borrowers. Englund says that defending the krona made the banks' loan losses worse.
+
+[pause 1]
+
+Part five. The bad bank.
+
+Now the strange idea. Picture a fruit stall. Somewhere in the crates, there are bad apples. Customers don't know which ones, so they stop buying from the whole stall. The owner spends all day looking for rotten fruit, and sells nothing.
+
+So you split the stall. The good apples stay at the front. All the doubtful ones go to a back room, to a different person. That person has one job, and time to do it. Some apples become juice, some are still fine, and some go in the bin. The front of the stall can open again.
+
+The back room is the bad bank. It's a company that takes over the troubled loans, and gets back as much as it can.
+
+Sweden built two, both owned by the state. The big one, Securum, took the troubled loans from Nordbanken. The smaller one, Retriva, did the same for Gota.
+
+Two details matter. First, the price. On paper, the loans and other assets that went to Securum were worth about sixty-seven billion kronor. Securum paid fifty. So part of the loss was shown at the start. Second, patience. The state gave Securum twenty-four billion kronor of its own capital. So it could wait, and it didn't have to throw thousands of buildings onto the market at once. Selling in a hurry, at any price, is called a fire sale. It can push prices down even more.
+
+The job went much faster than expected. By the end of nineteen ninety-seven, Securum was closed. It gave almost fourteen billion back to the state. That's less than it got, so the back room was no gold mine.
+
+[pause 1]
+
+Part six. The bill.
+
+For the country, those years were hard. Take the summer of nineteen ninety, and the summer of nineteen ninety-three. Between them, the economy shrank by about six percent. Unemployment went from three percent to twelve.
+
+And what did the bank rescue cost? The state first paid out about sixty-six billion kronor. That's the gross cost: everything that leaves the purse. The economist Lars Jonung puts it at about four percent of a year's output. But the state also got things back, such as shares in the bank it had saved. What's left after that is the net cost. One study closed the books in nineteen ninety-seven, and found a bill of about two percent of output. Jonung, looking further ahead, says it was close to zero.
+
+So be careful when somebody tells you that the rescue was free. It depends on when you stop counting. And these numbers only count the state's money, not the lost jobs.
+
+[pause 1]
+
+What it teaches.
+
+First: credit and property prices push each other up, and they pull each other down. Economists still argue about the start. Englund thinks that deregulation wasn't the decisive trigger, but that it may have made the boom bigger.
+
+Second: a bad bank doesn't make losses disappear. It moves them, and makes them visible. So ask two things: at what price do the loans move, and who owns the back room?
+
+Third: a clear order of loss. In the guarantee, lenders were protected, and shareholders weren't. In practice, it was less tidy. The state did pay about three billion kronor to old owners, mostly Nordbanken's small shareholders.
+
+And now the limit. Was it the method, or was it luck? A study from the Federal Reserve Bank of Cleveland, in two thousand and seven, suspected it was a bit of both. The weaker krona made Swedish goods cheaper for foreigners. Englund calls it a main reason for the fast recovery. The world economy was growing, too. Jonung warns that the model can't simply be copied. Sweden had only a few big banks, and a lot of public trust. And when every country is in trouble at once, they can't all get a cheaper currency.
+
+[pause 1]
+
+Now, the sixty-second tell it back. Tell this story in your own words, in three parts. One: the situation. What happened to lending and property after nineteen eighty-five? Two: the problem. What went wrong in the banks, and with the krona? Three: what the state did, and what it teaches, with one limit. Use these key words: cushion, blanket guarantee, bad bank. Go.
+
+[pause 60]
+
+Here's one way to tell it. In nineteen eighty-five, Sweden removed its limits on bank lending. Credit and property prices boomed. Around nineteen ninety, borrowing became expensive, and property prices fell. Losses ate the banks' cushion. In September nineteen ninety-two, the state gave a blanket guarantee for everyone who had lent to the banks, but not for shareholders. In November, it let the krona float. Troubled loans went into a bad bank, Securum, which had time to sell. The lesson: show the losses early, and decide clearly who carries them. The limit: a weaker krona and a growing world economy helped, so it can't simply be copied.
+
+[pause 1]
+
+On Saturday, the ninth of January, we meet Peter Lynch. His advice: invest in what you know. And then, check it. There's no story tomorrow.
+
+Today's facts come from Peter Englund, Lars Jonung, a speech by Urban Bäckström of the Riksbank, and the Federal Reserve Bank of Cleveland. The sources are in the show notes.
+
+Educational, not financial advice.

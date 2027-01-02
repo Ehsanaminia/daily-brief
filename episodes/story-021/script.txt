@@ -1,0 +1,121 @@
+Hello, and welcome to Road to CIO Stories. This is story number twenty-one, for Wednesday, the sixth of January. It's an investor portrait, told only from published sources. Today's question: why did a man who did so well with unusual investments tell almost everybody else to do the opposite?
+
+In story eighteen, you met Keynes, who looked after the savings of a Cambridge college. Today we go to Yale University, in America, and meet David Swensen. Like the college, Yale has an endowment: a pot of money that should support the place for as long as it exists. Keynes moved his pot into shares. Swensen went a big step further.
+
+[pause 1]
+
+Part one. The student who came back.
+
+Swensen studied for his doctorate in economics at Yale. Two economists guided his work there: James Tobin and William Brainard. You met Tobin in story twelve, when he invited Harry Markowitz to Yale.
+
+Then Swensen went to Wall Street. At the investment bank Salomon Brothers, he helped to create a new kind of deal, called a swap.
+
+Here's the picture. Two neighbours each have a loan. One has to pay in francs, and would rather pay in dollars. The other one pays in dollars, and would like francs. So they agree: you make my payments, and I'll make yours. In nineteen eighty-one, Swensen worked on a famous early swap, between the computer company I B M and the World Bank.
+
+In nineteen eighty-five, his old teacher Brainard was provost of Yale, one of its most senior leaders. He asked Swensen to come back and run the endowment. Swensen was thirty-one. By Yale's own account, he took a pay cut of about eighty percent.
+
+[pause 1]
+
+Part two. The common-sense test.
+
+What did a university's savings look like in those days? Years later, Swensen described it to Yale students, in a guest lecture. On average, he said, American universities had about half their money in American shares. Another forty percent was in American bonds and cash. Only about a tenth was in anything else.
+
+He thought this failed what he called "the basic common sense test", for two reasons.
+
+First, time. Bonds and cash are calm, but over long periods, you'd expect them to earn less than shares. A university can wait, he argued, so it should be rewarded for accepting more risk.
+
+Second, too many eggs in one basket. Half of everything in the shares of one country was, in his words, "way too much". He liked to call diversification a free lunch. You know that idea from episode twenty-seven: mix things that don't move together, and the whole swings less.
+
+So he still wanted growth, but from many more places. Step by step, Yale moved away from ordinary shares and bonds at home. People began to call it the Yale model.
+
+[pause 1]
+
+Part three. A walk through the garden.
+
+So what did Yale buy? Think of a large garden with unusual corners.
+
+Corner one: venture capital. That's money for very young companies. You plant a hundred seeds. Most of them never grow, and you hope that a few become huge trees.
+
+Corner two: buyouts, a part of what's called private equity. A fund buys a whole company, often with a lot of borrowed money. It tries to improve it, and sells it years later. Picture someone who buys a tired old house with a big loan, repairs it, and sells it again. The loan makes a good result better, and a bad result worse.
+
+Corner three: real assets. These are things you can touch: buildings, forests, oil and gas.
+
+Corner four is called absolute return. Here, a manager tries to earn something whether the stock market goes up or down. Think of an umbrella shop that also sells ice cream: it wants to earn money in any weather. That's the aim, not a promise. Many hedge funds work like this. Those are private funds that can also borrow, and bet on falling prices.
+
+Most of these corners have one thing in common. You can't sell them quickly. The word is illiquid. A share of a big company is sold in seconds. A forest may take many months.
+
+Why would anyone want that? Yale's answer was that these markets are less efficient. Prices there are less exact, so hard work may pay.
+
+[pause 1]
+
+Part four. Choosing the gardeners.
+
+Yale didn't do all this gardening itself. It hired outside managers, and choosing them carefully was a big part of the job.
+
+Here's why. Line up all the managers of one type. Then compare the top quarter with the bottom quarter, over ten years. In bonds, he told the students, the gap was only about half a percentage point a year. In large shares, it was about two points.
+
+In venture capital, it was more than forty points a year.
+
+So with bonds, it matters little which manager you take. With young companies, it matters a lot.
+
+He also cared about character, and about something called aligned interests. That means: the manager should do well when you do well, and hurt when you hurt. Think of a cook who has to eat the same soup as the guests. Yale's report tells of a firm that he refused, because its conflicts of interest were too great.
+
+And the results? Up to twenty twenty, Yale earned about thirteen percent a year. That's over thirty-five years. A plain mix of shares and bonds did about four points a year less, by Yale's count.
+
+People noticed. By twenty twenty-one, at least fifteen people from his team had gone on to lead investment offices elsewhere. Some of them went to Princeton, Stanford and M I T.
+
+[pause 1]
+
+Part five. The winter.
+
+Then came the financial crisis. In the year to June two thousand nine, Yale's investments lost about a quarter. The average American university fund lost less: about nineteen percent.
+
+Remember episode eighty-six, and the theatre with one narrow exit. When everybody wants to leave at once, selling gets hard. But a university still has to pay its teachers every month. And you can't pay a salary with a piece of forest. Many universities cut their spending in that crisis. Swensen told Yale's alumni magazine that support for the university couldn't keep growing for now. He called it "a difficult reality to deal with".
+
+In November two thousand eight, the financial newspaper Barron's argued that such funds should own more ordinary shares and bonds. The unusual corners, as Swensen retold it, gave too little protection, and were too hard to sell.
+
+Swensen answered this in his lecture, in twenty eleven. In a panic, he agreed, diversification fails. For a short time, everyone only wants safety. But Barron's, he said, was looking at far too short a time. Over the last ten years, even with the crash, Yale had earned almost nine percent a year. The average university had earned about four.
+
+[pause 1]
+
+Part six. The advice for everybody else.
+
+In two thousand, Swensen had published a book for big institutions, called Pioneering Portfolio Management. In two thousand five, he wrote a second one, for ordinary savers, called Unconventional Success.
+
+You'd expect it to say: do it like Yale. But his advice was nearly the opposite. He favoured index funds, which simply copy a whole market at a low cost. In two thousand nine, he told the alumni magazine: "Almost everybody belongs on the passive end of the continuum. A very few belong on the active end." Passive means: you take the market as it is. Active means: you try to beat it.
+
+Why two answers? Yale had a full-time team, and it could wait for decades. Most other people who try to beat the market, he told the students, pay high fees for mediocre results. "It's just not a fair fight", he said to the magazine.
+
+David Swensen died in May twenty twenty-one, at sixty-seven.
+
+[pause 1]
+
+What it teaches.
+
+First: time decides what you can own. If you can really wait, you can hold things that are hard to sell. If you can't, they can trap you.
+
+Second: diversification helps over years, but it can fail in the worst weeks. So a university also needs something it can sell on a bad day.
+
+Third: a method belongs to a situation. The same man gave two different answers, because he was talking to two different kinds of investors.
+
+And now the limits. Brad Barber and Guojun Wang studied American university funds over twenty-one years. The average fund did about as well as a simple mix of shares and bonds. The elite universities did do better than that. But when the researchers compared them with private equity and hedge fund indexes, the advantage mostly disappeared. They think it came from owning a lot of these corners, rather than from picking better managers. Swensen himself had put much more weight on the managers.
+
+There's another trap. Things that are rarely sold are rarely priced. So they look calmer on paper than they really are. Swensen said this himself.
+
+And does the model still work? In twenty twenty-four, Richard Ennis argued on the C F A Institute's blog that elite funds fall behind. Since the financial crisis, he wrote, Yale's group, the Ivy League, had trailed an index mix. But Yale's latest year was a strong one. In the year to June twenty twenty-six, it reported a gain of about twenty-six percent. The endowment stood at about fifty-four and a half billion dollars. Over ten years, Yale says, it was also ahead of a simple mix. One year proves nothing, in either direction. So the argument goes on.
+
+[pause 1]
+
+Now, the sixty-second tell it back. Tell this story in your own words, in three parts. One: the situation. What did a typical university own in the nineteen eighties, and what did Swensen dislike about it? Two: what he changed, and what happened in the crisis. Three: what he told ordinary savers, and what it teaches, with one limit. Use these key words: endowment, illiquid, aligned interests. Go.
+
+[pause 60]
+
+Here's one way to tell it. In nineteen eighty-five, David Swensen left Wall Street to run Yale's endowment. Most universities held American shares, bonds and cash. He found that too narrow for a place that wants to live for a very long time. So he moved into young companies, buyouts, forests and buildings. He chose managers with care, and wanted aligned interests. It worked very well for decades. But many of these things are illiquid, and in the financial crisis, Yale lost about a quarter. He told ordinary savers to use cheap index funds instead. The lesson: a method belongs to a situation. And researchers still argue about how much was skill.
+
+[pause 1]
+
+Tomorrow, Thursday the seventh of January, we go to Sweden, in the early nineteen nineties. A banking crisis hits the country, and the government tries something that people still talk about: a "bad bank".
+
+Today's facts come from Yale's endowment reports and Yale News; Swensen's guest lecture at Yale; the Yale Alumni Magazine; and a study by Brad Barber and Guojun Wang. The sources are in the show notes.
+
+Educational, not financial advice.

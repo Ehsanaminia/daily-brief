@@ -1,0 +1,121 @@
+Hello, and welcome to Road to CIO Stories. This is story number nineteen, for Monday, the fourth of January. It's an economy story. Today's question: how can a country's share prices need more than thirty years to get back to where they were?
+
+We're going to Japan. In episode one hundred and thirty-nine, you met the bank's thin cushion: its own money, which takes the losses first. Keep that cushion in mind today.
+
+[pause 1]
+
+Part one. The strong yen and the cheap money.
+
+It's September nineteen eighty-five. Five big economies meet at the Plaza Hotel in New York. They want the American dollar to become weaker. For Japan, that means a stronger yen. And a stronger yen makes Japanese cars and televisions dearer for buyers abroad.
+
+Three economists at the Bank of Japan later studied what happened next. Kunio Okina, Masaaki Shirakawa and Shigenori Shiratsuka published their paper in two thousand and one.
+
+The Bank of Japan is the country's central bank. From January nineteen eighty-six, it cut its main interest rate five times. By early nineteen eighty-seven, it stood at two and a half percent. And there it stayed for more than two years.
+
+Why so long? The three economists say that policy was strongly influenced by agreements with other countries. A lot of weight was placed on stopping the yen from rising further. Japan was also expected to buy more at home, and to rely less on selling abroad.
+
+So money was cheap, and it stayed cheap. Think of a shop that puts up a sign: sale, until further notice. After a while, people plan their lives around the low price.
+
+[pause 1]
+
+Part two. The ladder that builds itself.
+
+Now land and shares began to climb.
+
+Here's the mechanism. Japanese banks lent mainly against collateral. Collateral is something valuable that you promise to the bank. If you can't pay, the bank can take it. Think of leaving your watch with a friend who lends you money. In Japan, the watch was often land.
+
+A working paper from the International Monetary Fund describes the habit. Banks looked first at the collateral, and less at whether the borrower earned enough to pay the loan back. Many borrowers could get up to ninety percent of the value of their property.
+
+Now watch the circle. Land gets dearer. So the same land is good for a bigger loan. Some of that money buys more land, or shares. So land and shares get dearer again. And the next loan can be bigger still.
+
+It's a ladder that builds its own next step while you climb. It works, as long as everybody keeps climbing.
+
+How high did it go? In five years, one index of city land prices rose to almost four times its old level. It peaked in September nineteen ninety. And the Nikkei, Japan's best-known share index, reached almost thirty-nine thousand points at the end of nineteen eighty-nine. That was about three times its level at the time of the Plaza meeting.
+
+When prices climb far above what's reasonable, people call it a bubble. Was it all the fault of cheap money? The three economists say no. In their words, "no single factor was responsible". They also point to banks that were hungry for new business, to tax and land rules, and to a country that had become very sure of itself. Cheap money, it appears, was necessary for the bubble, they write, but not enough on its own.
+
+[pause 1]
+
+Part three. The ladder falls.
+
+In May nineteen eighty-nine, the Bank of Japan began to raise its rate. It continued in steps, until the rate reached six percent, in August nineteen ninety.
+
+The Nikkei peaked at the very end of nineteen eighty-nine, after several of those rises. In April nineteen ninety, the Finance Ministry also put a limit on bank lending for property.
+
+By August nineteen ninety-two, the Nikkei had lost more than sixty percent from its peak.
+
+Land fell later, and more slowly. But over about ten years, the price of commercial land, the land under shops and offices, roughly halved.
+
+And now the circle ran backwards. Land gets cheaper. So the watch in the bank's drawer is worth less than the loan. If the borrower can't pay, the bank takes a loss. And that loss eats into the cushion.
+
+[pause 1]
+
+Part four. The problem nobody wanted to write down.
+
+What would you do as a banker? You have a loan to a property company. It can't really pay. If you say so, you have to book the loss today. If you give it a bit more time, and a lower interest rate, the loan still looks healthy on paper. And perhaps land prices will recover.
+
+That working paper, by Akihiro Kanaya and David Woo, says most banks preferred to wait for prices to come back. The rules made that easier. A bad loan could be given easier terms, and then count as a good loan straight away.
+
+It's like a leaking roof. You put a bucket under it, and you tell the family that the roof is fine. But the water doesn't stop.
+
+One example. Seven special companies for home loans were in deep trouble. In nineteen ninety-three, they got a ten-year rescue plan. It assumed that property would recover. It didn't. Two years later, it was agreed to close all seven.
+
+Then came November nineteen ninety-seven. Within one month, a broker called Sanyo Securities failed. So did Hokkaido Takushoku, a large bank in the north. And so did Yamaichi, one of the country's biggest brokers.
+
+In nineteen ninety-eight, the state took over two more big banks: Long-Term Credit Bank in October, and Nippon Credit Bank a little later. In March of that year, the government had already put public money into the banks. It wasn't enough. A year later came a second round, about four times as big.
+
+[pause 1]
+
+Part five. Falling prices, and a rate at zero.
+
+Around the same time, something else began. Prices in the shops started to slip. When prices in general keep falling, it's called deflation. That sounds nice, until you have a loan. Your shop may earn less, but the loan stays the same size. So it feels heavier.
+
+In February nineteen ninety-nine, the Bank of Japan pushed its short-term rate down to almost zero. It lifted it again the next year. But in March two thousand and one, it began quantitative easing. You know that from episode one hundred and five: the central bank buys bonds, and pays with new bank reserves.
+
+More tools followed. In twenty thirteen came a much larger programme of buying. And in twenty sixteen, the Bank set a rate slightly below zero on part of the money that banks keep with it.
+
+And the share index? It passed its old peak on the twenty-second of February, twenty twenty-four. That's a little more than thirty-four years.
+
+On the last trading day of twenty twenty-six, the Nikkei closed at about sixty-one thousand points. That's below its record of about seventy-two thousand, from June. And since December, the Bank of Japan's main rate is about one and a half percent. Why it recovered is another story.
+
+[pause 1]
+
+Part six. What economists still disagree about.
+
+Why did the weak years last so long? Here are two well-known answers.
+
+The first view looks at the banks. Ricardo Caballero, Takeo Hoshi and Anil Kashyap wrote about zombies. A zombie is a company that can't really live on its own, but its bank keeps it alive with cheap loans. They looked at companies listed on the stock market. In the early two thousands, they estimate, about thirty percent were zombies. And zombies hurt the healthy. Imagine a street with ten bakeries, and three of them never have to make a profit. They keep prices low, and they keep the workers. Who would open an eleventh bakery there? So good companies invest less.
+
+The second view says: it wasn't mainly the banks. Fumio Hayashi and Edward Prescott argued that companies could still find money for good projects. The main problem, they said, was low growth in productivity. Productivity is how much you get out of an hour of work and a machine. If a baker makes no more bread per hour than last year, the bakery can hardly grow.
+
+And a Bank of Japan speech from twenty seventeen named two main causes together for the slower growth of the nineties: the burst bubble, and a population that was getting older.
+
+Could the central bank have acted earlier? Ben Bernanke and Mark Gertler ran a simulation. It suggested raising the rate to about eight percent in nineteen eighty-eight. A deputy governor of the Bank of Japan, Yutaka Yamaguchi, wasn't convinced. He didn't see how a central bank could do that, in his words, "when we don't have inflation at all".
+
+[pause 1]
+
+What it teaches.
+
+First: collateral makes booms bigger, and crashes too. The same circle turns both ways. So shares, property and banks can fall together.
+
+Second: a loss that's hidden isn't gone. Kanaya and Woo write that waiting can postpone a crisis, but it makes the final bill bigger.
+
+Third: "shares always come back" needs a second half. When? Somebody who put everything into this one index at the peak waited thirty-four years to see the same number again.
+
+But be fair to that number. The Nikkei that we hear in the news leaves out dividends, the cash that companies pay to their owners. So the real result was better than the index shows. And Japan is only one country. It's a warning, not a forecast.
+
+[pause 1]
+
+Now, the sixty-second tell it back. Tell this story in your own words, in three parts. One: the situation. What pushed up land and shares in Japan in the late nineteen eighties? Two: the problem. What happened to the banks when prices fell, and why did it take so long to come out? Three: what happened in the end, and what it teaches, with one point that economists disagree about. Use these key words: collateral, zombie, deflation. Go.
+
+[pause 60]
+
+Here's one way to tell it. In the late nineteen eighties, money in Japan was cheap. Banks lent against land as collateral, so dearer land meant bigger loans, and bigger loans meant dearer land. Then the central bank raised its rate, and share prices crashed. Land followed. Many loans went bad, but banks often waited and hoped. In nineteen ninety-seven and ninety-eight, several big names failed. Deflation came, and rates went to almost zero. The share index needed thirty-four years to pass its old peak. Some economists blame zombie companies, kept alive by their banks. Others blame low productivity. The lesson: a hidden loss isn't gone, and waiting can make the bill bigger.
+
+[pause 1]
+
+Tomorrow, Tuesday, the fifth of January, there's an extra company story: BioNTech, from start-up to vaccine, and back. What do you do with a win that may never repeat?
+
+Today's facts come mainly from Bank of Japan papers and decisions, a working paper of the International Monetary Fund, and the studies we named. The sources are in the show notes.
+
+Educational, not financial advice.
