@@ -18,7 +18,8 @@ date,time_berlin,region,event,reference,call_it,confirmed,source
 2026-12-31,02:30,China,Official PMIs (manufacturing and services),Dec 2026,no,yes,https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html
 2026-12-31,,DE,Xetra closed (New Year's Eve),holiday,no,yes,https://www.cashmarket.deutsche-boerse.com/resource/blob/4481272/0b9e7b9077d51d574b42224af5f425c9/data/deutsche-Boerse-Handelskalender-2026.pdf
 2027-01-01,,US/DE,NYSE and Xetra closed (New Year's Day),holiday,no,yes,https://www.nyse.com/trade/hours-calendars
-2027-01-04,,US,CFTC Commitments of Traders (delayed by the holiday; time not checked),early Jan 2027,no,yes,https://cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm
+2027-01-04,21:30,US,CFTC Commitments of Traders (positions Wed 30 Dec; delayed by the holiday),30 Dec 2026,no,yes,https://cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm
+2027-01-04,01:00,Japan,Tokyo Stock Exchange: first trading day of 2027,holiday schedule,no,yes,https://www.jpx.co.jp/english/corporate/about-jpx/calendar/index.html
 2027-01-05,14:00,DE,Flash consumer prices,Dec 2026,no,check,https://aktiencheck.de/boersentermine/deutschland-inflation
 2027-01-05,16:00,US,ISM manufacturing PMI,Dec 2026,no,yes,https://ismworld.org/supply-management-news-and-reports/reports/rob-report-calendar/
 2027-01-05,16:00,US,JOLTS job openings,Nov 2026,no,yes,https://www.bls.gov/schedule/2027/01_sched.htm

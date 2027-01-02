@@ -1,0 +1,111 @@
+Good morning. This is The Flow, from Road to CIO. It is Saturday, the second of January.
+
+Our three boxes, as always. Price says: what moved. Flow data says: who holds what. Published sources say: news and views, from a named source.
+
+Almost every market was closed yesterday for New Year. But the night was not quiet. The headlines this morning: America and Israel have started new strikes on Iran. Bitcoin, which trades every day of the year, fell. And South Korea sold more to the world than ever before.
+
+[pause 1]
+
+The headlines. Published sources say.
+
+Story one: the war with Iran is back. The AP says President Trump announced new strikes on Iran, together with Israel. They began on Friday night, our time. Iranian state media reported explosions in Tehran and other cities. Al-Monitor, a news site about the Middle East, says Iran then fired missiles at Israel, and that no direct hits were reported at first. Bloomberg says it's too early to know if this is one night, or a longer campaign. But Israel's prime minister said, according to the news agency AFP, that it may be a prolonged effort. Prolonged means it takes a long time. How many people were hurt is not known yet. Behind every line of this story, there are people having a terrible night. We look at the market side, because that's our job here.
+
+And the market side is oil and gas. President Trump warned Iran not to attack energy sites in the region. The news service IntelliNews says American intelligence expects exactly that: attacks on oil sites in the Gulf. But it adds that this isn't officially confirmed, and that no such attack had been verified early this morning.
+
+Why it can matter, in three steps. Step one: before the war, about a fifth of the world's traded oil and gas went through the Strait of Hormuz, a narrow sea passage next to Iran. Step two: if ships stay away, or if oil sites are damaged, there is less to buy. So oil and gas usually get dearer. Step three: dearer energy pushes up prices in general. Then central banks are usually slower to cut interest rates, or they raise them. That usually hurts bonds, and it hurts companies that burn a lot of fuel, like airlines.
+
+A picture. A town has five bakeries, and one of them is behind a bridge. If the bridge closes, the town still has four. But everybody runs to those four, and the price of bread goes up in every shop. Not only behind the bridge.
+
+There's another side, too. The National, a newspaper in Abu Dhabi, collected oil forecasts just before these strikes. Goldman Sachs expected about seventy-eight dollars a barrel by next December. And the International Energy Agency expected more oil than the world needs this year. So before last night, these forecasts pointed to cheaper oil, not dearer oil.
+
+Separately, price says: nothing yet. Our oil price has not traded on this news. Brent, the oil price most of the world looks at, ended Thursday at about ninety dollars. That was before the strikes. Bloomberg says oil had already risen sharply that day, because traders expected strikes.
+
+[pause 0.7]
+
+Story two: Bitcoin, the one big market that was open. Bitcoin Magazine says it climbed to about forty-nine thousand six hundred dollars on Friday. By ten in the evening, our time, it had already slipped to about forty-eight thousand eight hundred. Then the strikes began, and it fell further. By three this morning, our time, it was near forty-seven thousand one hundred. That's a fall of about five percent from the top. The crypto site BeInCrypto also links the fall to the strikes. Yesterday at one in the afternoon, our time, most of the hundred biggest coins were up. By midnight, most of them were down.
+
+Why it can matter. Step one: when people get scared, they usually sell the things that swing the most. Step two: at a weekend, shares and bonds are closed. So whoever wants to sell something right now can sell crypto. Step three: that's why Bitcoin often shows the mood first. But it's a small window. It doesn't tell us how shares will open on Monday.
+
+An example. It's Sunday, and you need cash today. The bank is closed, and the car dealer is closed. But the flea market is open. So you sell your bicycle there. That tells us you were in a hurry. It doesn't tell us what your car is worth.
+
+Separately, price says: our own data shows Bitcoin at about forty-seven thousand two hundred dollars, a little after three this morning. Bitcoin never closes, so that's a snapshot, and not a closing price.
+
+[pause 0.7]
+
+Story three: South Korea, and the hunger for computer chips. The Korea Herald reports the December numbers from the trade ministry. South Korea sold goods worth one hundred forty-one billion dollars to other countries. That's a record, and about double the December before. More than half of it was chips. Chip sales alone were about three and a half times as high as a year ago.
+
+Why it can matter. Step one: South Korea is home to giant makers of memory chips, like Samsung. And it publishes its trade numbers on the first day of the next month, earlier than most countries. So it works like an early thermometer. Step two: when chip sales jump, it usually means big companies are still building data centres for artificial intelligence. Step three: that usually helps chip makers and the firms that sell them machines.
+
+But there is a weak side. If a family earns more than half of its income from one customer, a great year feels wonderful. And one phone call from that customer can change everything. The ministry itself warns about trade barriers and political risk in the new year, and it wants to depend less on a few products.
+
+Separately, price says: markets were closed, so our price data hasn't traded on this either.
+
+[pause 1]
+
+In plain English. Four words from today.
+
+Strait. A narrow piece of sea between two coasts. Think of the only door in a full cinema. Everybody can use it, until somebody blocks it. Today it's the Strait of Hormuz.
+
+Blockade. Warships of one country stop all ships from getting into or out of another country's ports. Like a neighbour who parks his truck in front of your garage. America has one around Iran's ports, so Iran can't sell its oil by sea.
+
+Exports. Everything a country sells to other countries. For a baker, it would be the bread he sells outside his own village.
+
+Memory chip. The part of a computer that remembers things. The processor is the cook, and the memory is the kitchen table, where everything lies ready. Artificial intelligence needs a very big table.
+
+[pause 1]
+
+The scoreboard. Price says. New York was closed on Friday. So Thursday, the thirty-first of December, is still the last close there, and you heard it yesterday. Today, it's our starting line. These were the prices before the strikes.
+
+Brent oil: about ninety dollars a barrel. Gold: about three thousand six hundred dollars an ounce. The S&P 500, five hundred large American companies: about seven thousand two hundred seventy points. The American ten-year yield, meaning what you earn per year on a ten-year government bond: five point two percent. And the dollar index, the dollar against six other currencies: a little above one hundred seven.
+
+One number was missing yesterday. The fund for emerging markets, meaning developing economies like India or Brazil, was almost unchanged on Thursday, while American shares fell.
+
+And the credit spread on riskier companies, the extra interest they pay compared with the government, was about three point six percentage points on Wednesday. That's the newest number we have.
+
+[pause 1]
+
+Where the money went. Flow data says. One item today: the euro.
+
+Why the euro? Because the dollar ended the year very strong. So who was holding euros before that?
+
+The source is the CFTC, the US futures regulator. The numbers show positions on Monday, the twenty-eighth of December. The group is called asset managers. That means pension funds, insurers and big investment funds.
+
+Net means buy contracts minus sell contracts. If a group holds one hundred buys and sixty sells, it's net long forty.
+
+This group was net long the euro, by about two hundred thirty-nine thousand contracts. One week earlier, it was about eight thousand more. Their buys hardly changed. What changed is that they added sells. So the net got smaller, although the buys stayed almost the same.
+
+Hedge or bet? Take a pension fund in Germany. It owns American shares, but it pays its pensions in euros. If the dollar falls, those shares are worth less in euros. So it buys euro futures, and they gain when the dollar falls. That's a hedge, like an umbrella. For this group, hedging is often a good part of the story. But the report can't tell us for sure.
+
+For today, it means this: these funds held a lot of euros, and on Thursday the euro still lost a little against the dollar. A big position is not a forecast.
+
+And one line on savings. US money market funds held about eight point one trillion dollars on the thirtieth of December, says the Investment Company Institute. That's about seven billion more than a week before. Think of it as a parking place for cash. The total also grows from interest, so it's not all new money.
+
+[pause 1]
+
+The calendar. All times are Berlin time.
+
+Today and tomorrow, there is nothing on our official list. So the news from the Gulf is what counts. In the night to Monday, at midnight, the big American oil market opens again. So that's when we see how oil traders react. Tokyo's stock market opens on Monday, too. And on Monday evening, the futures regulator publishes new positions, held one day before oil jumped.
+
+On Tuesday at two in the afternoon, Germany is expected to publish its first inflation number for December. At four, America has its factory survey, and the number of open jobs. On Wednesday at eleven comes inflation for the whole euro area. If it's higher than expected, euro yields usually rise.
+
+And on Friday, the American jobs report. Reuters says economists expect about sixty-seven thousand new jobs. In November, America lost a few thousand.
+
+One open point from this week. China promised an answer to America's new chip law. Until three this morning, I found no announcement.
+
+[pause 1]
+
+What would a CIO check next? Two questions.
+
+One. Are oil sites and ships hit, or only military targets? If oil keeps flowing, a jump in the price can fade again. If a big export site is damaged, less oil comes out for months, and the effect lasts longer.
+
+Two. On Monday, do bonds rise or fall when shares fall? Often, scared investors buy government bonds, and yields go down. But on Thursday, oil jumped, and shares and bonds both fell. If that happens again, bonds don't protect a portfolio on such days. And then a CIO asks: what does?
+
+[pause 1]
+
+Desk Talk. One phrase: "it gapped." A market gaps when it opens far away from its last price, with no trades in between. Picture a lift instead of stairs. On Friday evening you're on the second floor. On Monday morning the door opens, and you're on the fifth. You never saw the floors in between. That's why a weekend can be dangerous: you can't sell on the way. A portfolio manager might say: "The main oil market is closed until midnight on Sunday, so after this weekend's news, it could gap at the open, up or down."
+
+[pause 1]
+
+That's today's Flow. Tomorrow is our weekly memo: the whole week on one page, and what to watch next. Have a calm Saturday.
+
+Educational, not financial advice.

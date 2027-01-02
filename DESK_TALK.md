@@ -4,6 +4,11 @@ Two phrases a day, each tied to a real move in that day's data or a published ma
 
 | Date | Phrase | Plain meaning | A PM would say (about that day) | Episode | Source |
 |---|---|---|---|---|---|
+| 2027-01-02 | it gapped (a gap) | The market opens far from its last price, with no trades in between | "The main oil market is closed until midnight on Sunday, so after this weekend's news, it could gap at the open, up or down." | F009 | Deutsche Boerse glossary; strikes on Iran, AP 1 Jan |
+| 2027-01-02 | strait (In plain English) | A narrow piece of sea between two coasts | (headline word) | F009 | AP 1 Jan |
+| 2027-01-02 | blockade (In plain English) | Warships of one country stop all ships from getting into or out of another country's ports | (headline word) | F009 | AP 1 Jan |
+| 2027-01-02 | exports (In plain English) | Everything a country sells to other countries | (headline word) | F009 | Korea Herald 1 Jan |
+| 2027-01-02 | memory chip (In plain English) | The part of a computer that remembers things | (headline word) | F009 | Korea Herald 1 Jan |
 | 2027-01-01 | it trades at a premium | Something costs more than a very similar thing somewhere else | "New York copper trades at a premium to London, because there's now a tax between them." | F008 | Reuters 31 Dec: New York copper at an 8.6 % premium to London |
 | 2027-01-01 | yield (In plain English) | What a bond earns you per year if you buy it today; moves opposite to its price | (headline word) | F008 | AP 31 Dec |
 | 2027-01-01 | refined copper (In plain English) | Copper cleaned until it is almost pure | (headline word) | F008 | White House 30 Dec |
